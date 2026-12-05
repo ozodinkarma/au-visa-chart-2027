@@ -249,7 +249,11 @@ loc = lambda x: x[lang] if isinstance(x, dict) else x
 
 import random
 import altair as alt
-from icons import svg
+import importlib
+import icons as _icons
+if "moon" not in _icons.P:  # Streamlit Cloud may keep an older icons module in memory after a push
+    _icons = importlib.reload(_icons)
+svg = _icons.svg
 import calendar as _cal
 from datetime import date, timedelta
 import lunar
