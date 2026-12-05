@@ -1,0 +1,58 @@
+# Visa chart Úc 2027 + công cụ tự đánh giá sơ bộ
+
+> **Thông tin chung, không phải tư vấn di trú.** Theo Migration Act 1958 (s 276, s 280), chỉ đại lý di trú đã đăng ký (OMARA) hoặc luật sư hành nghề mới được hỗ trợ di trú cho người khác. Khi chưa đăng ký, chỉ dùng công cụ này để học hoặc cung cấp thông tin chung, không đánh giá hồ sơ cụ thể cho khách.
+
+## Các file
+
+| File | Vai trò |
+|---|---|
+| `visa_data.json` | **Nguồn dữ liệu duy nhất**: 22 nhóm visa, ngưỡng 2026–27, bảng điểm Schedule 6D, nguồn trích dẫn, cờ ⚠ "cần kiểm tra". Sửa luật/phí ở đây. |
+| `messages.py` | Câu chữ kết quả đánh giá bằng 3 ngôn ngữ (vi, en, zh). |
+| `engine.py` | Bộ luật đánh giá bằng Python thuần (không phụ thuộc web). Dùng lại được cho API, app điện thoại, hay làm "tool" cho AI. |
+| `app.py` | Giao diện web Streamlit: biểu mẫu tự đánh giá, bảng visa, bảng điểm, thay đổi hệ thống. |
+| `build_chart.py` | Sinh `visa_chart_2027.html` (bảng chart tĩnh) từ JSON. |
+| `visa_chart_2027.html` | Bảng visa chart, mở bằng trình duyệt. |
+
+## Ngôn ngữ
+
+Cả công cụ Streamlit và trang chart đều có nút chuyển **Tiếng Việt / English / 中文** ở đầu trang. Nội dung trong `visa_data.json` có dạng `{"vi": ..., "en": ..., "zh": ...}`; khi sửa một mục, nhớ sửa cả 3 ngôn ngữ. Bản tiếng Trung là chữ giản thể, do máy dịch: nên nhờ người bản ngữ đọc lại trước khi cho khách dùng.
+
+## Chạy trên máy tính (Windows/Mac)
+
+1. Cài Python 3.10+ từ python.org.
+2. Mở Terminal/Command Prompt trong thư mục này:
+   ```
+   pip install -r requirements.txt
+   streamlit run app.py
+   ```
+3. Trình duyệt tự mở `http://localhost:8501`.
+
+Sau khi sửa `visa_data.json`, chạy `python build_chart.py` để cập nhật file chart HTML.
+
+Muốn đưa lên mạng miễn phí để thử: đẩy thư mục lên GitHub rồi deploy bằng Streamlit Community Cloud (share.streamlit.io).
+
+## Những điểm cần kiểm tra (⚠)
+
+- Số Schedule 1 item của 482, 485, 494, 491, 186, 189, 190, 191, 858, 300, 600, 417/462, 155/157, 866, nhóm 103/143/173, 870, 407: lấy theo trí nhớ và chart cũ, chưa đối chiếu với bản Regulations hiện hành.
+- Lệ phí 2026 chưa xác nhận: 590, 858, 300, nhóm cha mẹ, 870, 600, 407, 866.
+- Mức tài chính du học 29.710 AUD (mức từ 5/2024), tuổi 485 (dưới 35), IELTS của 485 và 482, ngưỡng thu nhập 191.
+- Points test sẽ đổi (công bố 17/9/2026) nhưng chưa có văn bản; khi có, sửa mục `points_test_schedule_6D`.
+
+## Ý tưởng app điện thoại + AI: khả thi không?
+
+**Khả thi về kỹ thuật, và kiến trúc hiện tại đã sẵn cho việc đó**: dữ liệu (JSON) và logic (engine.py) tách khỏi giao diện.
+
+Lộ trình gợi ý:
+1. **Bây giờ (đang học)**: dùng bản Streamlit để ôn bài và thử nghiệm. Mỗi khi học một visa, cập nhật JSON. Đây cũng là cách học Schedule 2 rất tốt.
+2. **API**: bọc `engine.py` bằng FastAPI (khoảng 30 dòng) để app nào cũng gọi được.
+3. **App điện thoại nhẹ**: PWA (web app cài lên màn hình) là rẻ nhất; hoặc Flutter/React Native nếu cần lên App Store. Có thể đóng gói luôn JSON vào app để chạy offline.
+4. **Lớp AI**: cho mô hình AI (ví dụ Claude API) gọi `assess()` như một tool và trả lời dựa trên văn bản luật đã lưu (RAG trên Migration Act/Regulations, Home Affairs). AI không được tự "chế" luật; mọi câu trả lời phải dẫn nguồn và có ngày cập nhật.
+
+**Rủi ro pháp lý quan trọng nhất**: một app cho khách nhập thông tin cá nhân rồi nói "bạn đủ điều kiện visa X" có thể bị coi là *immigration assistance* (s 276). Khi chưa đăng ký, làm vậy có thể phạm tội (s 280). Cách an toàn:
+- Trước khi đăng ký: chỉ phát hành dạng **thông tin chung** (giải thích visa, bảng điểm, checklist), không kết luận cho từng người; hoặc chỉ dùng nội bộ để học.
+- Sau khi đăng ký với OMARA: app trở thành công cụ thu hút khách (lead) cho dịch vụ của bạn; kết quả vẫn ghi rõ là sơ bộ và dẫn tới buổi tư vấn chính thức.
+- Thêm: chính sách quyền riêng tư (Privacy Act / APPs) vì thu thông tin nhân thân, và cơ chế cập nhật luật định kỳ (luật đổi vài lần mỗi năm, như tháng 7, 10, 11/2026).
+
+## Nguồn chính
+
+Xem mục `sources` trong `visa_data.json` hoặc cuối trang chart. Chart cũ: `visa-chart-final-all-schedule-1-and-2-requirement.pdf` (VU, khoảng 2019–2020).
