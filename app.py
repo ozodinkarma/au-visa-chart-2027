@@ -402,6 +402,9 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .kcase .ke{font-size:34px;line-height:1;flex:none;filter:grayscale(.2)}.kcase .ky{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute,#8a8780)}
 .kcase .kt{font-size:19px;font-weight:800;letter-spacing:-.01em;margin:4px 0 6px;line-height:1.25}.kcase .kl{font-size:14.5px;line-height:1.5;color:var(--mute,#6b6b70)}
 .kp{font-size:16px;line-height:1.65;margin:0 0 12px}
+.fine{font-size:10.5px;line-height:1.45;color:#6b6b70;margin:28px 0 6px;padding-top:10px;border-top:1px solid var(--line,#e6e3dc)}
+.wmark{position:fixed;left:10px;bottom:6px;z-index:5;font-size:9.5px;letter-spacing:.02em;color:var(--ink,#141414);opacity:.22;pointer-events:none;user-select:none;max-width:60vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (prefers-color-scheme: dark){.fine{color:#9a978f}}
 .giai .gh{font-weight:800;font-size:15px;color:#8a1c1c;margin-bottom:6px;font-family:-apple-system,"Be Vietnam Pro",sans-serif}
 .tv{border-radius:26px;color:#fff;padding:20px 22px;margin:8px 0 12px;text-align:center}.tvd{font-size:96px;font-weight:800;line-height:1}.tvm{font-size:15px;opacity:.9;margin:4px 0 12px}
 .tvc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.tvc span{background:rgba(255,255,255,.18);border-radius:12px;padding:6px 10px;font-size:13px}.tvb{margin-top:12px;font-weight:700;font-size:16px}
@@ -983,7 +986,6 @@ if page == "home":
     st.markdown(f'<a class="cta" style="background:linear-gradient(160deg,#0a84ff,#5e5ce6)" href="?page=guide&lang={lang}" target="_self">👋 {esc(u("g_hi"))} · {esc(u("t_guide"))} · {esc(u("t_fb"))}</a>', unsafe_allow_html=True)
     a = ARTS["articles"][0]
     st.markdown(f'<a class="art" href="?page=articles&lang={lang}&a={a["id"]}" target="_self"><span class="top" style="--a:{a["color"].split(",")[0]}"><span class="tg">{esc(loc(a["tag"]))}</span><span class="h">{esc(loc(a["title"]))}</span></span><span class="p">{esc(loc(a["lede"]))}</span></a>', unsafe_allow_html=True)
-    st.warning(loc(meta["disclaimer"]))
 
 elif page == "check":
     title("t_check")
@@ -1546,6 +1548,5 @@ elif page == "news":
         for s in SRC.values():
             st.markdown(f"- [{s['title']}]({s['url']})")
 
-st.divider()
-st.caption(f"{u('as_at')} {meta['as_at']} · {loc(meta['disclaimer'])}")
-st.caption(u("credit"))
+st.markdown(f'<div class="fine">{esc(u("as_at"))} {esc(meta["as_at"])} · {esc(loc(meta["disclaimer"]))}</div>'
+            f'<div class="wmark">{esc(re.sub(r"[*🎓]", "", u("credit")).strip())}</div>', unsafe_allow_html=True)
