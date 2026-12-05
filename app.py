@@ -207,7 +207,7 @@ U.update({
  "tv_m_bad": ("Lục xung: dân gian bảo hay 'cãi nhau', nhưng tình cảm thật mới quan trọng 😉", "Clash: folklore says you'll bicker, but real feelings matter more 😉", "六冲：民间说爱拌嘴，但真感情更重要 😉"),
  "tv_m_ok": ("Bình hoà: không xung không hợp, tuỳ hai bạn vun đắp 🙂", "Neutral: no clash, no special bond, it's up to you 🙂", "平和：不冲不合，看你们经营 🙂"),
  "t_aus": ("Khám phá nước Úc", "Discover Australia", "认识澳洲"), "t_data": ("Dữ liệu di dân", "Migration data", "移民数据"),
- "t_articles": ("Tin & phân tích", "Stories & analysis", "资讯与分析"), "t_jokes": ("Chuyện cười kiểu Úc", "Aussie culture laughs", "澳式笑话"), "t_games": ("Trò chơi", "Mini games", "小游戏"),
+ "t_articles": ("Tin & phân tích", "Stories & analysis", "资讯与分析"), "t_jokes": ("Chuyện cười kiểu Úc", "Aussie culture laughs", "澳式笑话"), "t_games": ("Trò chơi", "Mini games", "小游戏"), "t_cases": ("Kỳ án nước Úc", "Australia's strange cases", "澳洲奇案"), "c_lesson": ("Bài học", "Lesson", "启示"), "c_src": ("Nguồn hồ sơ", "Records", "资料来源"), "c_note": ("Tóm tắt từ hồ sơ toà án, điều tra tử vong và lưu trữ công khai. Viết với sự tôn trọng người trong cuộc.", "Summarised from public court, coroner and archive records, written with respect for those involved.", "根据公开的法院、死因研讯和档案记录整理，尊重当事人。"),
  "t_news": ("Thay đổi luật", "Law changes", "法规变化"),
  "sec_tools": ("Công cụ", "Tools", "工具"), "sec_explore": ("Khám phá", "Explore", "探索"), "sec_help": ("Hỗ trợ", "Help", "帮助"),
  "live": ("Điểm ước tính (cập nhật khi bạn kéo)", "Estimated points (updates as you drag)", "估算分数（拖动即更新）"),
@@ -398,6 +398,10 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .giai .kq{font-style:italic;text-align:center;opacity:.85;margin:2px 0 8px}
 .giai .lb{text-align:center}
 .giai .lb:nth-of-type(odd){padding-right:1.4em}
+.kcase{display:flex;gap:14px;align-items:flex-start;background:var(--card,#fff);border:1px solid var(--line,#e6e3dc);border-left:6px solid var(--acc,#ff5a36);border-radius:20px;padding:16px 18px;margin:14px 0 6px;animation:pop .5s both}
+.kcase .ke{font-size:34px;line-height:1;flex:none;filter:grayscale(.2)}.kcase .ky{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute,#8a8780)}
+.kcase .kt{font-size:19px;font-weight:800;letter-spacing:-.01em;margin:4px 0 6px;line-height:1.25}.kcase .kl{font-size:14.5px;line-height:1.5;color:var(--mute,#6b6b70)}
+.kp{font-size:16px;line-height:1.65;margin:0 0 12px}
 .giai .gh{font-weight:800;font-size:15px;color:#8a1c1c;margin-bottom:6px;font-family:-apple-system,"Be Vietnam Pro",sans-serif}
 .tv{border-radius:26px;color:#fff;padding:20px 22px;margin:8px 0 12px;text-align:center}.tvd{font-size:96px;font-weight:800;line-height:1}.tvm{font-size:15px;opacity:.9;margin:4px 0 12px}
 .tvc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.tvc span{background:rgba(255,255,255,.18);border-radius:12px;padding:6px 10px;font-size:13px}.tvb{margin-top:12px;font-weight:700;font-size:16px}
@@ -734,12 +738,12 @@ TILES = {  # key: (icon, label key, gradient)
  "check": ("check", "t_check", "#0a84ff,#64d2ff"), "chart": ("chart", "t_chart", "#5e5ce6,#bf5af2"), "points": ("points", "t_points", "#ff375f,#ff6482"),
  "cost": ("cost", "t_cost", "#30b158,#63e6be"), "data": ("data", "t_data", "#0a3d91,#2f7df6"), "aus": ("aus", "t_aus", "#ff9f0a,#ffd60a"),
  "articles": ("spark", "t_articles", "#1c1c1e,#48484a"), "jokes": ("smile", "t_jokes", "#af52de,#ff6bd6"), "tuvi": ("moon", "t_tuvi", "#8a1c1c,#d4a017"), "guide": ("flag", "t_guide", "#0a84ff,#5e5ce6"), "gopy": ("heart", "t_fb", "#ff375f,#ff9f0a"), "news": ("news", "t_news", "#ff453a,#ff9f0a"),
- "naati": ("naati", "t_naati", "#ff9500,#ffb340"), "agent": ("agent", "t_agent", "#0b5d3b,#30b158"), "install": ("install", "t_install", "#636366,#aeaeb2"), "games": ("game", "t_games", "#30b158,#ffd60a"),
+ "naati": ("naati", "t_naati", "#ff9500,#ffb340"), "agent": ("agent", "t_agent", "#0b5d3b,#30b158"), "install": ("install", "t_install", "#636366,#aeaeb2"), "games": ("game", "t_games", "#30b158,#ffd60a"), "cases": ("case", "t_cases", "#3a3a3c,#8a8780"),
 }
 
 
 HINT = {"check": "2’", "chart": str(len(data["visas"])), "points": "65", "cost": "$", "naati": "文", "agent": "✓", "data": "%", "aus": "★",
-        "articles": "new", "jokes": "?!", "tuvi": "☯", "news": "!", "guide": "hi", "gopy": "♥", "install": "+", "games": "▶"}
+        "articles": "new", "jokes": "?!", "tuvi": "☯", "news": "!", "guide": "hi", "gopy": "♥", "install": "+", "games": "▶", "cases": str(len(json.load(open(Path(__file__).parent / "cases.json", encoding="utf-8"))["items"]))}
 
 
 def icon_link(k):
@@ -974,7 +978,7 @@ def joke_svg(j):
 
 # ---------------------------------------------------------------- pages
 if page == "home":
-    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "aus", "jokes", "games", "tuvi", "news"]), ("sec_help", ["guide", "gopy", "install"])):
+    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "cases", "aus", "jokes", "games", "tuvi", "news"]), ("sec_help", ["guide", "gopy", "install"])):
         st.markdown(f'<div class="sect">{esc(u(sec))}</div><div class="spring">' + "".join(icon_link(k) for k in keys) + "</div>", unsafe_allow_html=True)
     st.markdown(f'<a class="cta" style="background:linear-gradient(160deg,#0a84ff,#5e5ce6)" href="?page=guide&lang={lang}" target="_self">👋 {esc(u("g_hi"))} · {esc(u("t_guide"))} · {esc(u("t_fb"))}</a>', unsafe_allow_html=True)
     a = ARTS["articles"][0]
@@ -1482,6 +1486,21 @@ elif page == "agent":
 <div class="small">{esc(u('ag_serv'))}: {esc(', '.join(a.get('services', [])))}</div><div class="small">{esc(u('ag_fee'))}: {esc(a.get('fee_note','—'))}</div>
 <div class="small">{esc(u('ag_ver'))} {esc(a.get('verified_on','—'))}</div></div>""", unsafe_allow_html=True)
     st.caption(u("ag_disc"))
+
+elif page == "cases":
+    title("t_cases")
+    st.caption(u("c_note"))
+    CASES = json.load(open(Path(__file__).parent / "cases.json", encoding="utf-8"))["items"]
+    for ci, c in enumerate(CASES):
+        st.markdown(f'<div class="kcase" style="animation-delay:{min(ci, 8) * .05}s"><div class="ke">{c.get("emoji", "")}</div><div><div class="ky">{esc(c.get("year", ""))} · {esc(loc(c.get("place", {})))}</div>'
+                    f'<div class="kt">{esc(loc(c["title"]))}</div><div class="kl">{esc(loc(c["lede"]))}</div></div></div>', unsafe_allow_html=True)
+        with st.expander("📂 " + {"vi": "Mở hồ sơ", "en": "Open the file", "zh": "打开卷宗"}[lang]):
+            paras = c["body"].get(lang) or c["body"].get("vi", [])
+            for ptxt in paras:
+                st.markdown(f'<p class="kp">{esc(ptxt)}</p>', unsafe_allow_html=True)
+            st.markdown(f'<div class="take">⚖️ {esc(u("c_lesson"))}: {esc(loc(c.get("lesson", {})))}</div>', unsafe_allow_html=True)
+            st.markdown(f"**{u('c_src')}**  \n" + "  \n".join(("" if sx.get("gov") else "⚠ ") + f"[{sx['t']}]({sx['u']})" for sx in c.get("src", [])))
+            speak(loc(c["title"]) + ". " + loc(c["lede"]) + " " + " ".join(paras) + " " + u("c_lesson") + ": " + loc(c.get("lesson", {})), f"sp_case{ci}")
 
 elif page == "games":
     title("t_games")

@@ -1,0 +1,324 @@
+{
+ "_readme": "Kỳ án nước Úc: famous/strange Australian cases from public court, coroner and archive records. Each item: id, year, place{}, emoji, title{}, lede{}, body{vi:[],en:[],zh:[]}, lesson{}, src[{t,u,gov}]. Respectful tone, no sensational detail about victims, no naming of private individuals beyond the public record; flag non-government sources with ⚠ and gov:false. Newest additions go at the end.",
+ "items": [
+  {
+   "id": "chamberlain",
+   "year": "1980–2012",
+   "place": {
+    "vi": "Uluru, Lãnh thổ Bắc Úc",
+    "en": "Uluru, Northern Territory",
+    "zh": "北领地乌鲁鲁"
+   },
+   "emoji": "🐕",
+   "title": {
+    "vi": "Vụ chó dingo ở Uluru: 32 năm để sự thật được công nhận",
+    "en": "The dingo at Uluru: 32 years for the truth to be recognised",
+    "zh": "乌鲁鲁野狗案：真相被承认用了32年"
+   },
+   "lede": {
+    "vi": "Tháng 8/1980, bé Azaria Chamberlain 9 tuần tuổi mất tích tại khu cắm trại gần Uluru. Người mẹ nói một con chó dingo đã mang bé đi, nhưng bà lại bị kết tội giết con.",
+    "en": "In August 1980, nine-week-old Azaria Chamberlain disappeared from a campsite near Uluru. Her mother said a dingo took her, yet she was convicted of murder.",
+    "zh": "1980年8月，九周大的阿扎丽亚·张伯伦在乌鲁鲁附近的露营地失踪。母亲说是野狗叼走了孩子，却被判谋杀罪。"
+   },
+   "body": {
+    "vi": [
+     "Năm 1982, bà Lindy Chamberlain bị kết án chung thân, chủ yếu dựa trên giám định pháp y cho rằng có vết máu trong xe gia đình. Dư luận thời đó chia rẽ dữ dội, và nhiều người tin vào bản án vì thái độ bình tĩnh của bà trước ống kính.",
+     "Năm 1986, một mảnh áo khoác của bé được tìm thấy gần một hang dingo. Bà được thả, và năm 1988 Toà phúc thẩm hình sự Lãnh thổ Bắc Úc huỷ toàn bộ bản án. Sau đó người ta còn phát hiện chất được cho là 'máu' trong xe phần lớn là chất cách âm phun từ nhà máy.",
+     "Ngày 12/6/2012, phiên điều tra tử vong (inquest) lần thứ tư kết luận bé Azaria đã bị dingo tấn công và mang đi. Vụ việc trở thành bài học kinh điển về giới hạn của giám định khoa học và sức ép của dư luận lên công lý."
+    ],
+    "en": [
+     "In 1982 Lindy Chamberlain was sentenced to life, largely on forensic evidence said to show blood in the family car. Public opinion was fiercely divided, and many believed the verdict because she looked calm on camera.",
+     "In 1986 a piece of the baby's jacket was found near a dingo lair. She was released, and in 1988 the Northern Territory Court of Criminal Appeal quashed all convictions. It later emerged that much of the supposed 'blood' in the car was factory-applied sound-deadening spray.",
+     "On 12 June 2012 a fourth coronial inquest found that a dingo attacked and took Azaria. The case is a classic lesson on the limits of forensic science and the pressure of public opinion on justice."
+    ],
+    "zh": [
+     "1982年，林迪·张伯伦被判终身监禁，主要依据是声称在家用车内发现血迹的法医证据。当时舆论严重分裂，许多人因为她在镜头前显得冷静而相信判决。",
+     "1986年，有人在野狗巢穴附近发现了婴儿外衣的一块碎片。她获释，1988年北领地刑事上诉法院撤销全部定罪。后来还发现车内所谓的“血迹”大多是出厂时喷涂的隔音材料。",
+     "2012年6月12日，第四次死因研讯认定阿扎丽亚是被野狗袭击并叼走。此案成为法医科学局限和舆论压力影响司法的经典教训。"
+    ]
+   },
+   "lesson": {
+    "vi": "Bằng chứng khoa học cũng có thể sai; quyền được xét xử công bằng không phụ thuộc vào việc bị cáo 'trông có vẻ' thế nào.",
+    "en": "Science can be wrong too; a fair trial must not depend on how an accused person 'looks'.",
+    "zh": "科学证据也可能出错；公正审判不应取决于被告“看起来”如何。"
+   },
+   "src": [
+    {
+     "t": "NT Local Court: Coroner's findings, Inquest into the death of Azaria Chamberlain (2012)",
+     "u": "https://localcourt.nt.gov.au/",
+     "gov": true
+    },
+    {
+     "t": "National Archives of Australia: Chamberlain case records",
+     "u": "https://www.naa.gov.au/",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "folbigg",
+   "year": "2003–2023",
+   "place": {
+    "vi": "New South Wales",
+    "en": "New South Wales",
+    "zh": "新南威尔士州"
+   },
+   "emoji": "🧬",
+   "title": {
+    "vi": "Kathleen Folbigg: khi di truyền học mở lại cánh cửa nhà tù",
+    "en": "Kathleen Folbigg: when genetics reopened the prison door",
+    "zh": "凯瑟琳·福尔比格：基因科学打开了牢门"
+   },
+   "lede": {
+    "vi": "Năm 2003, bà Kathleen Folbigg bị kết tội về cái chết của bốn người con nhỏ. Hai mươi năm sau, khoa học mới khiến bản án sụp đổ.",
+    "en": "In 2003 Kathleen Folbigg was convicted over the deaths of her four young children. Twenty years later new science brought the convictions down.",
+    "zh": "2003年，凯瑟琳·福尔比格因四个年幼子女的死亡被定罪。二十年后，新的科学推翻了判决。"
+   },
+   "body": {
+    "vi": [
+     "Không có bằng chứng y khoa trực tiếp cho thấy các bé bị sát hại. Bản án dựa nhiều vào nhật ký của người mẹ và lập luận rằng bốn cái chết trong một gia đình là 'không thể ngẫu nhiên'.",
+     "Các nhà khoa học sau đó phát hiện hai bé gái mang một biến thể gen CALM2 hiếm, có thể gây ngừng tim đột ngột. Cuộc điều tra đặc biệt do cựu Chánh án Tom Bathurst chủ trì kết luận có nghi ngờ hợp lý về tội trạng.",
+     "Ngày 5/6/2023 bà được ân xá và ra tù. Ngày 14/12/2023 Toà phúc thẩm hình sự NSW huỷ cả bốn bản án. Vụ việc thúc đẩy đề xuất thành lập một uỷ ban độc lập xem xét các bản án oan tại Úc."
+    ],
+    "en": [
+     "There was no direct medical evidence that the children were killed. The case relied heavily on the mother's diaries and the argument that four deaths in one family could not be chance.",
+     "Scientists later found that the two girls carried a rare CALM2 gene variant that can cause sudden cardiac death. A special inquiry led by former Chief Justice Tom Bathurst found reasonable doubt about her guilt.",
+     "On 5 June 2023 she was pardoned and released. On 14 December 2023 the NSW Court of Criminal Appeal quashed all four convictions. The case has fuelled calls for an independent commission to review wrongful convictions in Australia."
+    ],
+    "zh": [
+     "没有直接的医学证据证明孩子们是被杀害的。此案主要依据母亲的日记，以及“一个家庭四人死亡不可能是巧合”的论点。",
+     "科学家后来发现两个女孩携带一种罕见的CALM2基因变异，可导致心脏骤停。由前首席法官汤姆·巴瑟斯特主持的特别调查认定对其罪行存在合理怀疑。",
+     "2023年6月5日她获赦出狱。2023年12月14日，新州刑事上诉法院撤销全部四项定罪。此案推动了在澳洲设立独立冤案审查委员会的呼声。"
+    ]
+   },
+   "lesson": {
+    "vi": "'Trùng hợp khó tin' không phải là bằng chứng; luật cần cơ chế để khoa học mới được xem xét lại.",
+    "en": "'Too unlikely to be chance' is not proof; the law needs a way for new science to be heard.",
+    "zh": "“巧合得难以置信”不是证据；法律需要让新科学被重新审视的机制。"
+   },
+   "src": [
+    {
+     "t": "NSW Department of Communities and Justice: Inquiry into the convictions of Kathleen Megan Folbigg (2023)",
+     "u": "https://www.dcj.nsw.gov.au/",
+     "gov": true
+    },
+    {
+     "t": "NSW Caselaw: Folbigg v R [2023] NSWCCA",
+     "u": "https://www.caselaw.nsw.gov.au/",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "somerton",
+   "year": "1948–2022",
+   "place": {
+    "vi": "Bãi biển Somerton, Adelaide",
+    "en": "Somerton Beach, Adelaide",
+    "zh": "阿德莱德萨默顿海滩"
+   },
+   "emoji": "📜",
+   "title": {
+    "vi": "Người đàn ông Somerton và mẩu giấy 'Tamám Shud'",
+    "en": "The Somerton Man and the 'Tamám Shud' slip",
+    "zh": "萨默顿人与“Tamám Shud”纸条"
+   },
+   "lede": {
+    "vi": "Sáng 1/12/1948, một người đàn ông ăn mặc chỉnh tề được phát hiện đã chết trên bãi biển Somerton. Không giấy tờ, nhãn mác quần áo bị cắt hết.",
+    "en": "On the morning of 1 December 1948 a well-dressed man was found dead on Somerton Beach. No ID, and the labels had been cut from his clothes.",
+    "zh": "1948年12月1日早上，一名衣着整齐的男子被发现死在萨默顿海滩。没有证件，衣服标签全被剪掉。"
+   },
+   "body": {
+    "vi": [
+     "Trong túi quần bí mật của ông có mẩu giấy in hai chữ 'Tamám Shud', nghĩa là 'đã kết thúc', xé từ một cuốn thơ Rubaiyat của Omar Khayyam. Cuốn sách sau đó được tìm thấy với một dãy chữ cái lạ mà đến nay chưa ai giải được.",
+     "Suốt 70 năm, giả thuyết bay đầy trời: điệp viên Chiến tranh Lạnh, mối tình bí mật, đầu độc. Năm 2021, Cảnh sát Nam Úc khai quật thi thể để giám định ADN.",
+     "Năm 2022, một nhóm nghiên cứu độc lập công bố danh tính có thể là Carl 'Charles' Webb, kỹ sư điện ở Melbourne ⚠ (kết quả của nhà nghiên cứu, chưa phải kết luận chính thức của toà điều tra). Nguyên nhân cái chết vẫn là ẩn số."
+    ],
+    "en": [
+     "In a hidden trouser pocket was a slip printed with 'Tamám Shud', meaning 'it is ended', torn from a copy of Omar Khayyam's Rubaiyat. The book was later found with a string of letters that no one has decoded.",
+     "For 70 years theories flew: Cold War spy, secret love affair, poisoning. In 2021 South Australia Police exhumed the body for DNA testing.",
+     "In 2022 an independent research team named him as possibly Carl 'Charles' Webb, an electrical engineer from Melbourne ⚠ (researchers' finding, not an official coronial ruling). The cause of death remains unknown."
+    ],
+    "zh": [
+     "他裤子的暗袋里有一张印着“Tamám Shud”（意为“结束了”）的纸条，撕自一本奥马尔·海亚姆的《鲁拜集》。后来找到了那本书，上面有一串至今无人破解的字母。",
+     "70年来众说纷纭：冷战间谍、秘密恋情、中毒。2021年南澳警方开棺进行DNA检测。",
+     "2022年，一个独立研究团队称他可能是墨尔本电气工程师卡尔·“查尔斯”·韦伯⚠（研究人员的结论，并非正式死因裁定）。死因仍是谜。"
+    ]
+   },
+   "lesson": {
+    "vi": "Khoa học ADN có thể trả lại tên cho người đã khuất sau hàng chục năm.",
+    "en": "DNA science can give the dead back their names, even decades later.",
+    "zh": "DNA科学可以在数十年后为逝者找回名字。"
+   },
+   "src": [
+    {
+     "t": "South Australia Police: Somerton Man exhumation (2021)",
+     "u": "https://www.police.sa.gov.au/",
+     "gov": true
+    },
+    {
+     "t": "⚠ University of Adelaide researchers' announcement (2022), non-government",
+     "u": "https://www.adelaide.edu.au/",
+     "gov": false
+    }
+   ]
+  },
+  {
+   "id": "holt",
+   "year": "1967",
+   "place": {
+    "vi": "Bãi Cheviot, Victoria",
+    "en": "Cheviot Beach, Victoria",
+    "zh": "维多利亚州切维厄特海滩"
+   },
+   "emoji": "🌊",
+   "title": {
+    "vi": "Thủ tướng biến mất giữa biển",
+    "en": "The Prime Minister who vanished at sea",
+    "zh": "消失在大海中的总理"
+   },
+   "lede": {
+    "vi": "Ngày 17/12/1967, Thủ tướng Harold Holt xuống bơi ở bãi Cheviot gần Portsea và không bao giờ trở lại.",
+    "en": "On 17 December 1967 Prime Minister Harold Holt went for a swim at Cheviot Beach near Portsea and never came back.",
+    "zh": "1967年12月17日，总理哈罗德·霍尔特在波特西附近的切维厄特海滩下水游泳，再也没有回来。"
+   },
+   "body": {
+    "vi": [
+     "Biển hôm đó động mạnh, dòng chảy xiết. Bạn bè đứng trên bờ nhìn ông bơi ra xa rồi mất hút. Cuộc tìm kiếm lớn nhất lịch sử Úc thời đó không tìm thấy thi thể.",
+     "Vì không có thi thể, tin đồn lan nhanh: ông bị tàu ngầm nước ngoài đón đi, ông tự biến mất, ông bị ám sát. Không có bằng chứng nào ủng hộ các giả thuyết này.",
+     "Năm 2005, nhân viên điều tra tử vong (coroner) bang Victoria chính thức kết luận ông chết đuối do tai nạn. Bài học đơn giản nhưng quan trọng với người mới đến Úc: tôn trọng biển, bơi giữa hai lá cờ đỏ vàng."
+    ],
+    "en": [
+     "The surf was rough and the rip strong. Friends on the shore watched him swim out and disappear. Australia's biggest search operation of its time found no body.",
+     "With no body, rumours spread: a foreign submarine picked him up, he faked his disappearance, he was assassinated. No evidence supports any of them.",
+     "In 2005 the Victorian coroner formally found that he drowned accidentally. The lesson for newcomers is simple but vital: respect the ocean and swim between the red and yellow flags."
+    ],
+    "zh": [
+     "那天海浪汹涌，离岸流很强。岸上的朋友看着他游远后消失。当时澳洲规模最大的搜救行动没有找到遗体。",
+     "因为没有遗体，谣言四起：被外国潜艇接走、故意失踪、遭到暗杀。没有任何证据支持这些说法。",
+     "2005年，维多利亚州验尸官正式裁定他意外溺亡。对新移民来说教训简单却重要：敬畏大海，在红黄旗之间游泳。"
+    ]
+   },
+   "lesson": {
+    "vi": "Dòng chảy xa bờ (rip) nguy hiểm với cả người bơi giỏi: luôn bơi giữa hai lá cờ.",
+    "en": "Rips are dangerous even for strong swimmers: always swim between the flags.",
+    "zh": "离岸流对游泳高手也很危险：务必在旗帜之间游泳。"
+   },
+   "src": [
+    {
+     "t": "Coroners Court of Victoria: Finding into the death of Harold Edward Holt (2005)",
+     "u": "https://www.coronerscourt.vic.gov.au/",
+     "gov": true
+    },
+    {
+     "t": "National Archives of Australia: Harold Holt",
+     "u": "https://www.naa.gov.au/",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "valentich",
+   "year": "1978",
+   "place": {
+    "vi": "Eo biển Bass",
+    "en": "Bass Strait",
+    "zh": "巴斯海峡"
+   },
+   "emoji": "🛩️",
+   "title": {
+    "vi": "Chuyến bay cuối cùng của Frederick Valentich",
+    "en": "Frederick Valentich's last flight",
+    "zh": "弗雷德里克·瓦伦蒂奇的最后一次飞行"
+   },
+   "lede": {
+    "vi": "Tối 21/10/1978, phi công 20 tuổi Frederick Valentich lái chiếc Cessna 182 qua eo biển Bass và báo về đài kiểm soát rằng có một vật thể lạ bay quanh máy bay.",
+    "en": "On the evening of 21 October 1978, 20-year-old pilot Frederick Valentich was flying a Cessna 182 across Bass Strait when he radioed that a strange object was circling his plane.",
+    "zh": "1978年10月21日晚，20岁的飞行员弗雷德里克·瓦伦蒂奇驾驶塞斯纳182飞越巴斯海峡时，向管制员报告有不明物体绕着飞机飞。"
+   },
+   "body": {
+    "vi": [
+     "Trong khoảng sáu phút, anh mô tả một vật thể dài, có đèn, bay rất nhanh phía trên. Câu cuối cùng của anh là: 'Nó không phải máy bay.' Sau đó là 17 giây tiếng kim loại rồi im lặng.",
+     "Máy bay và phi công không bao giờ được tìm thấy. Báo cáo của Bộ Giao thông kết luận không xác định được lý do mất tích.",
+     "Các giả thuyết gồm mất phương hướng trong đêm (thấy ảnh phản chiếu của chính mình), hỏng động cơ, hoặc tự dàn dựng. Hồ sơ hiện lưu tại Lưu trữ Quốc gia Úc và ai cũng có thể xem."
+    ],
+    "en": [
+     "For about six minutes he described a long object with lights moving fast above him. His last words were: 'It's not an aircraft.' Then came 17 seconds of metallic noise, and silence.",
+     "Neither plane nor pilot was ever found. The Department of Transport report said the reason for the disappearance could not be determined.",
+     "Theories include night disorientation (seeing his own reflection), engine failure, or a staged disappearance. The file is held by the National Archives of Australia and anyone can read it."
+    ],
+    "zh": [
+     "大约六分钟里，他描述一个带灯的长形物体在上方高速移动。他的最后一句话是：“那不是飞机。”接着是17秒的金属噪音，然后一片寂静。",
+     "飞机和飞行员始终没有找到。交通部报告称无法确定失踪原因。",
+     "推测包括夜间迷航（看到自己的倒影）、引擎故障或刻意失踪。档案保存在澳大利亚国家档案馆，任何人都可以查阅。"
+    ]
+   },
+   "lesson": {
+    "vi": "Hồ sơ nhà nước ở Úc nhiều khi mở cho công chúng: muốn biết sự thật, hãy đọc tài liệu gốc.",
+    "en": "Many Australian government records are open to the public: to find the truth, read the originals.",
+    "zh": "许多澳洲政府档案向公众开放：想了解真相，就去读原始资料。"
+   },
+   "src": [
+    {
+     "t": "National Archives of Australia: Valentich aircraft disappearance file",
+     "u": "https://www.naa.gov.au/",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "mabo",
+   "year": "1982–1992",
+   "place": {
+    "vi": "Đảo Mer (Murray), eo biển Torres",
+    "en": "Mer (Murray Island), Torres Strait",
+    "zh": "托雷斯海峡梅尔岛"
+   },
+   "emoji": "⚖️",
+   "title": {
+    "vi": "Mabo: vụ kiện xoá bỏ huyền thoại 'đất vô chủ'",
+    "en": "Mabo: the case that ended the 'empty land' myth",
+    "zh": "马博案：终结“无主地”神话的诉讼"
+   },
+   "lede": {
+    "vi": "Eddie Koiki Mabo, một người đảo Torres làm vườn tại Đại học James Cook, kiện để được công nhận quyền với đất của tổ tiên trên đảo Mer.",
+    "en": "Eddie Koiki Mabo, a Torres Strait Islander working as a gardener at James Cook University, sued for recognition of his people's rights to their land on Mer.",
+    "zh": "在詹姆斯库克大学当园丁的托雷斯海峡岛民艾迪·马博，起诉要求承认其族人对梅尔岛土地的权利。"
+   },
+   "body": {
+    "vi": [
+     "Luật Úc khi đó dựa trên học thuyết terra nullius, coi lục địa là 'đất không thuộc về ai' khi người Anh đến năm 1788. Vụ kiện kéo dài mười năm.",
+     "Ngày 3/6/1992, Toà án Tối cao Úc phán quyết với tỉ lệ 6-1 rằng người Meriam có quyền sở hữu bản địa (native title) với đất của họ. Ông Mabo đã qua đời vài tháng trước đó và không kịp nghe phán quyết.",
+     "Phán quyết dẫn tới Luật Native Title 1993. Ngày 3/6 hằng năm nay là Ngày Mabo, nằm trong Tuần lễ Hoà giải."
+    ],
+    "en": [
+     "Australian law then rested on terra nullius, treating the continent as 'land belonging to no one' when the British arrived in 1788. The case took ten years.",
+     "On 3 June 1992 the High Court ruled 6 to 1 that the Meriam people held native title to their land. Mr Mabo had died months earlier and never heard the decision.",
+     "The ruling led to the Native Title Act 1993. Each 3 June is now Mabo Day, during National Reconciliation Week."
+    ],
+    "zh": [
+     "当时澳洲法律基于“无主地”学说，认为1788年英国人到来时这片大陆不属于任何人。诉讼持续了十年。",
+     "1992年6月3日，澳大利亚高等法院以6比1裁定梅里亚姆人对其土地拥有原住民土地权。马博在几个月前已去世，未能听到判决。",
+     "该判决促成了1993年《原住民土地权法》。每年6月3日现为马博日，属于全国和解周。"
+    ]
+   },
+   "lesson": {
+    "vi": "Một người bình thường, kiên trì đi đến cùng bằng con đường pháp luật, có thể thay đổi lịch sử cả một quốc gia.",
+    "en": "One ordinary person, persisting through the courts, can change a nation's history.",
+    "zh": "一个普通人坚持通过法律途径，也能改变一个国家的历史。"
+   },
+   "src": [
+    {
+     "t": "High Court of Australia: Mabo v Queensland (No 2) [1992] HCA 23",
+     "u": "https://www.hcourt.gov.au/",
+     "gov": true
+    },
+    {
+     "t": "AIATSIS: The Mabo case",
+     "u": "https://aiatsis.gov.au/explore/mabo-case",
+     "gov": true
+    }
+   ]
+  }
+ ]
+}

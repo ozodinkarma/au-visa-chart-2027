@@ -11,7 +11,7 @@ import unicodedata
 from datetime import date
 
 VERSION = 2
-PAGES = ["home", "check", "chart", "points", "cost", "naati", "agent", "data", "articles", "aus", "jokes", "tuvi", "news", "guide", "gopy", "install", "games"]
+PAGES = ["home", "check", "chart", "points", "cost", "naati", "agent", "data", "articles", "aus", "jokes", "tuvi", "news", "guide", "gopy", "install", "games", "cases"]
 
 
 def fold(s):
@@ -36,6 +36,7 @@ KW = [
     ("news", ["thay doi", "tin moi", "cap nhat", "tin tuc", "news", "changes", "update", "新闻", "变化", "更新"]),
     ("aus", ["nuoc uc", "ve uc", "thong tin uc", "bang nao", "australia", "澳洲", "澳大利亚"]),
     ("jokes", ["chuyen cuoi", "buon cuoi", "hai huoc", "van hoa", "joke", "funny", "laugh", "笑话", "搞笑"]),
+    ("cases", ["ky an", "vu an", "an la", "bi an", "strange case", "mystery", "case file", "奇案", "案件"]),
     ("games", ["tro choi", "choi game", "game", "ran san moi", "con ran", "vet mao", "kangaroo nhay", "play a game", "snake", "游戏", "贪吃蛇"]),
     ("tuvi", ["tu vi", "lich van su", "am lich", "lich", "ngay tot", "hoang dao", "con giap", "horoscope", "calendar", "lunar", "黄历", "农历", "生肖"]),
     ("naati", ["naati", "phien dich", "dich thuat", "translator", "interpreter", "翻译"]),
@@ -236,7 +237,7 @@ def build_context(lang, ctx):
     loc = lambda x: x.get(lang, "") if isinstance(x, dict) else (x or "")
     out = ["APP SECTIONS (id: what it has): home: menu; check: self-check questionnaire; chart: list of 22 visa groups with criteria, steps, obligations; points: points calculator; "
            "cost: cost of each pathway; naati: NAATI info; agent: MARN check of registered agents; data: migration data infographics; articles: daily articles; aus: facts about Australia and states; "
-           "jokes: Aussie culture-shock jokes; tuvi: lunar calendar, horoscope, fortune sticks (entertainment only); news: system changes; guide: welcome guide; gopy: feedback form; install: add to home screen; games: three free original mini-games (snake, cockatoo flap, kangaroo platformer).",
+           "jokes: Aussie culture-shock jokes; tuvi: lunar calendar, horoscope, fortune sticks (entertainment only); news: system changes; guide: welcome guide; gopy: feedback form; install: add to home screen; cases: famous/strange Australian cases from court and archive records; games: free original mini-games (snake, cockatoo flap, kangaroo platformer).",
            "", "DISCLAIMER: " + loc(ctx["data"]["meta"]["disclaimer"]), "", "THRESHOLDS 2026-27:"]
     for t in ctx["data"]["thresholds_2026_27"].values():
         out.append(f"- {loc(t['label'])}: {t['value']:,}")
