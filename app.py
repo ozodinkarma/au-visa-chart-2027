@@ -397,8 +397,18 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .mc{background:#fff;border-radius:12px;padding:6px 4px;text-align:center;min-height:52px}.mc b{display:block;font-size:16px}.mc span{font-size:11px;color:#8e8e93}.mc.out{background:transparent}
 .mc.g{background:#fff4e0}.mc.g b:after{content:" ☀️";font-size:9px}.mc.first span{color:#b3261e;font-weight:700}.mc.sel{outline:2px solid #b3261e}
 .state{background:#fff;border-radius:20px;padding:14px 16px;margin:6px 0}
-:root{color-scheme:light}
-.stApp,.stApp p,.stApp li,.stApp label,.stApp span,.stApp h1,.stApp h2,.stApp h3{color-scheme:light}
+@media (prefers-color-scheme: dark){
+.stApp{background:#000!important}
+.ltitle,.big,.story .lede,.app,.app span,.state b{color:#f2f2f7!important}
+.card,.vcard,.ring div,div[data-testid="stExpander"],div[data-testid="stMetric"],.gauge,.stat div,.fact,.art,.story,.state,div[data-testid="stSlider"],.q,.crit,.stp div,.mc{background:#1c1c1e!important;color:#f2f2f7!important}
+.card h4,.vcard b,.stat b,.fact div.v,.q div,.joke h3,.joke p,.story h2,.story p,.mc b{color:#f2f2f7!important}
+.card li,.vcard ul,.art .p,.small,.stat span,.vcard .meta,.fact b,.q span,.mc span,.gauge .txt div,.ring span{color:#aeaeb2!important}
+.gauge .dial div{background:#1c1c1e!important;color:#f2f2f7}.segs{background:#2c2c2e}
+.vcard .fee{background:#2c2c2e;color:#f2f2f7}.chip{background:#0a2a55!important;color:#9cc4ff!important}.vcard .new li{color:#ff9f80!important}
+.joke{background:linear-gradient(160deg,#1c1c1e,#251f3a)!important;color:#f2f2f7}.take{background:#3a2a10!important;color:#ffd38a!important}.chg{background:#3a2a10!important;color:#ffd38a!important}
+.mc.g{background:#3a2a10!important}.mc.out{background:transparent!important}.sect{color:#8e8e93}
+.stTextInput input,div[data-baseweb="select"]>div{background:#1c1c1e!important;color:#f2f2f7!important}
+}
 </style>""", unsafe_allow_html=True)
 
 # ---------------------------------------------------------------- header
