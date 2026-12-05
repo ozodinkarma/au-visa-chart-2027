@@ -1,4 +1,4 @@
-"""Voice navigation + AI helper for Wattle Way.
+"""Voice navigation + AI helper for Southern Compass.
 
 - local_command(): free, offline keyword matcher (vi/en/zh) that maps speech to app sections
   and builds a short spoken answer from the app's own data.
@@ -258,7 +258,7 @@ def build_context(lang, ctx):
 
 
 def system_prompt(lang, app_ctx, voice):
-    return (f"You are the built-in assistant of the free app 'Wattle Way' (general information about Australian visas and life in Australia, made by a team of law and technology students in Australia). "
+    return (f"You are the built-in assistant of the free app 'Southern Compass' (general information about Australian visas and life in Australia, made by a team of law and technology students in Australia). "
             f"Always reply in {LANG_NAME[lang]}.\n"
             "Rules:\n"
             "1. Use ONLY the APP CONTENT below. If the answer is not there, say the app doesn't cover it and point to the Department of Home Affairs website (immi.homeaffairs.gov.au) or a registered migration agent.\n"

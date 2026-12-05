@@ -1,4 +1,4 @@
-"""Wattle Way – preliminary self-check "super app" (Streamlit). Languages: vi / en / zh.
+"""Southern Compass – preliminary self-check "super app" (Streamlit). Languages: vi / en / zh.
 Run:  pip install -r requirements.txt  &&  streamlit run app.py
 GENERAL INFORMATION ONLY - not migration advice.
 """
@@ -13,8 +13,8 @@ import streamlit as st
 from engine import Profile, assess, load_data, points_breakdown, status_label, LIKELY, MAYBE
 
 HERE = Path(__file__).parent
-APP_NAME = "Wattle Way"
-st.set_page_config(page_title=APP_NAME, page_icon="🦘", layout="wide")
+APP_NAME = "Southern Compass"
+st.set_page_config(page_title=APP_NAME, page_icon="🧭", layout="wide")
 data = load_data()
 meta = data["meta"]
 SRC = data["sources"]
@@ -155,13 +155,13 @@ U.update({
  "t_guide": ("Hướng dẫn", "Guide", "使用指南"), "t_fb": ("Góp ý", "Feedback", "意见反馈"),
  "g_hi": ("Xin chào bạn!", "Hello!", "您好！"),
  "g_from": ("Nhóm sinh viên Luật và Công nghệ tại Úc", "A group of law and technology students in Australia", "澳洲法律与科技专业学生团队"),
- "g_body": (["Cảm ơn bạn đã ghé thăm Wattle Way. Chúng mình là một nhóm sinh viên Luật và Công nghệ tại Úc, làm ứng dụng này để mọi người dễ tìm hiểu hệ thống visa Úc bằng tiếng Việt, tiếng Anh và tiếng Trung.",
+ "g_body": (["Cảm ơn bạn đã ghé thăm Southern Compass. Chúng mình là một nhóm sinh viên Luật và Công nghệ tại Úc, làm ứng dụng này để mọi người dễ tìm hiểu hệ thống visa Úc bằng tiếng Việt, tiếng Anh và tiếng Trung.",
              "Ứng dụng chỉ cung cấp thông tin chung, lấy từ các trang chính phủ Úc. Đây không phải tư vấn di trú. Khi cần hỗ trợ hồ sơ, bạn hãy liên hệ đại lý di trú đã đăng ký (MARN) hoặc luật sư.",
              "Mọi ý kiến của bạn, dù nhỏ, đều giúp chúng mình làm app tốt hơn. Rất mong nhận được góp ý của bạn!"],
-            ["Thank you for visiting Wattle Way. We are a group of law and technology students in Australia who built this app to make the Australian visa system easier to understand in Vietnamese, English and Chinese.",
+            ["Thank you for visiting Southern Compass. We are a group of law and technology students in Australia who built this app to make the Australian visa system easier to understand in Vietnamese, English and Chinese.",
              "The app gives general information from Australian government sources. It is not migration advice. For help with an application, contact a registered migration agent (MARN) or a lawyer.",
              "Every piece of feedback, big or small, helps us improve. We'd love to hear from you!"],
-            ["感谢您访问 Wattle Way。我们是一群在澳洲学习法律与科技的学生，开发这个应用，帮助大家用越南语、英语和中文了解澳洲签证制度。",
+            ["感谢您访问 Southern Compass。我们是一群在澳洲学习法律与科技的学生，开发这个应用，帮助大家用越南语、英语和中文了解澳洲签证制度。",
              "本应用仅提供来自澳洲政府网站的一般信息，不构成移民建议。如需办理申请，请联系注册移民代理（MARN）或律师。",
              "您的每一条意见都能帮助我们改进，期待您的反馈！"]),
  "g_how": ("Cách dùng nhanh", "Quick start", "快速上手"),

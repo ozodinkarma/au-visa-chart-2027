@@ -144,7 +144,7 @@ def page(card, lang):
     i = L[lang]
     src = " · ".join(D["sources"][k]["title"] for k in SRCS[card])
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS % GRAD[card]}</style></head><body>
-<span class="tag">Wattle Way · Data</span><h1>{e(T[card]['t'][i])}</h1><div class="sub">{e(T[card]['s'][i])}</div>{body(card, lang)}
+<span class="tag">Southern Compass · Data</span><h1>{e(T[card]['t'][i])}</h1><div class="sub">{e(T[card]['s'][i])}</div>{body(card, lang)}
 <div class="foot"><b>{e(APP)}</b><br>{e(w('src', lang))}: {e(src)}<br>{e(GEN[lang])} {e(CREDIT[lang])}</div></body></html>"""
 
 
