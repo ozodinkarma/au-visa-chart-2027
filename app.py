@@ -74,6 +74,11 @@ U = {
  "s6": ("Khác", "Other", "其他"),
  "except": ("Có thành tích xuất sắc được quốc tế công nhận", "Internationally recognised exceptional achievement", "有国际公认的杰出成就"),
  "whm": ("Có hộ chiếu nước có thoả thuận Working Holiday", "Passport of a Working Holiday partner country", "持打工度假协议国护照"),
+ "cs_t": ("Trước khi bắt đầu", "Before you start", "开始之前"),
+ "cs_b": (["Thông tin chung, lấy từ nguồn chính phủ Úc. Không phải tư vấn di trú.", "Cần hỗ trợ hồ sơ: liên hệ đại lý di trú đã đăng ký (OMARA) hoặc luật sư.", "Tử vi, xăm, truyện cười và trò chơi chỉ để giải trí."],
+          ["General information from Australian government sources. Not migration advice.", "For help with an application, contact a registered migration agent (OMARA) or a lawyer.", "Horoscope, fortune sticks, jokes and games are for fun only."],
+          ["来自澳洲政府来源的一般信息，不构成移民建议。", "如需办理申请，请联系注册移民代理（OMARA）或律师。", "黄历、求签、笑话和游戏仅供娱乐。"]),
+ "cs_ok": ("Tôi đồng ý", "I agree", "我同意"), "cs_full": ("Tuyên bố", "Statement", "声明"),
  "agree": ("Tôi hiểu đây chỉ là thông tin chung, không phải tư vấn di trú.", "I understand this is general information only, not migration advice.", "我明白这仅为一般信息，不构成移民建议。"),
  "submit": ("Xem kết quả", "See results", "查看结果"),
  "need_agree": ("Vui lòng đánh dấu ô xác nhận trước.", "Please tick the confirmation first.", "请先勾选确认项。"),
@@ -156,13 +161,10 @@ U.update({
  "g_hi": ("Xin chào bạn!", "Hello!", "您好！"),
  "g_from": ("Nhóm sinh viên Luật và Công nghệ tại Úc", "A group of law and technology students in Australia", "澳洲法律与科技专业学生团队"),
  "g_body": (["Cảm ơn bạn đã ghé thăm Southern Compass. Chúng mình là một nhóm sinh viên Luật và Công nghệ tại Úc, làm ứng dụng này để mọi người dễ tìm hiểu hệ thống visa Úc bằng tiếng Việt, tiếng Anh và tiếng Trung.",
-             "Ứng dụng chỉ cung cấp thông tin chung, lấy từ các trang chính phủ Úc. Đây không phải tư vấn di trú. Khi cần hỗ trợ hồ sơ, bạn hãy liên hệ đại lý di trú đã đăng ký (MARN) hoặc luật sư.",
              "Mọi ý kiến của bạn, dù nhỏ, đều giúp chúng mình làm app tốt hơn. Rất mong nhận được góp ý của bạn!"],
             ["Thank you for visiting Southern Compass. We are a group of law and technology students in Australia who built this app to make the Australian visa system easier to understand in Vietnamese, English and Chinese.",
-             "The app gives general information from Australian government sources. It is not migration advice. For help with an application, contact a registered migration agent (MARN) or a lawyer.",
              "Every piece of feedback, big or small, helps us improve. We'd love to hear from you!"],
             ["感谢您访问 Southern Compass。我们是一群在澳洲学习法律与科技的学生，开发这个应用，帮助大家用越南语、英语和中文了解澳洲签证制度。",
-             "本应用仅提供来自澳洲政府网站的一般信息，不构成移民建议。如需办理申请，请联系注册移民代理（MARN）或律师。",
              "您的每一条意见都能帮助我们改进，期待您的反馈！"]),
  "g_how": ("Cách dùng nhanh", "Quick start", "快速上手"),
  "g_steps": ([("check", "Tự đánh giá: kéo thanh trượt, xem điểm và visa có thể phù hợp."), ("chart", "Visa chart: bấm vào từng ô visa để xem điều kiện, các bước, phí."),
@@ -405,6 +407,10 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .fine{font-size:10.5px;line-height:1.45;color:#6b6b70;margin:28px 0 6px;padding-top:10px;border-top:1px solid var(--line,#e6e3dc)}
 .wmark{position:fixed;left:10px;bottom:6px;z-index:5;font-size:9.5px;letter-spacing:.02em;color:var(--ink,#141414);opacity:.22;pointer-events:none;user-select:none;max-width:60vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (prefers-color-scheme: dark){.fine{color:#9a978f}}
+.consent{background:var(--card,#fff);border:1px solid var(--line,#e6e3dc);border-radius:24px;padding:22px 22px 16px;margin:18px 0 12px;animation:pop .5s both}
+.consent .cmk{font-size:34px}.consent h3{margin:6px 0 8px;font-size:22px}.consent ul{margin:0 0 10px 18px;padding:0}.consent li{margin:6px 0;line-height:1.5;font-size:15.5px}
+.consent a{font-size:13px;color:var(--mute,#8a8780)!important}
+.fine a{color:inherit!important;text-decoration:underline}
 .giai .gh{font-weight:800;font-size:15px;color:#8a1c1c;margin-bottom:6px;font-family:-apple-system,"Be Vietnam Pro",sans-serif}
 .tv{border-radius:26px;color:#fff;padding:20px 22px;margin:8px 0 12px;text-align:center}.tvd{font-size:96px;font-weight:800;line-height:1}.tvm{font-size:15px;opacity:.9;margin:4px 0 12px}
 .tvc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.tvc span{background:rgba(255,255,255,.18);border-radius:12px;padding:6px 10px;font-size:13px}.tvb{margin-top:12px;font-weight:700;font-size:16px}
@@ -522,6 +528,31 @@ with c2:
 with c1:
     if page != "home" and st.button("‹ " + u("home").replace("🏠 ", "")):
         st.session_state["page"] = "home"; st.session_state["_qp_page"] = "home"; st.query_params.clear(); st.rerun()
+
+try:
+    import streamlit.components.v2 as _cv2c
+    _CONSENT = _cv2c.component("sc_consent", js="""export default function({data,setTriggerValue}){try{if(data&&data.save){localStorage.setItem('sc_ok','1')}else if(localStorage.getItem('sc_ok')==='1'){setTriggerValue('ok',true)}}catch(e){}}""")
+except Exception:
+    _CONSENT = None
+if st.session_state.get("consent_save"):
+    if _CONSENT:
+        _CONSENT(key="consent_w", data={"save": True})
+    st.session_state["consent_save"] = False
+if "streamlit.testing.v1.app_test" in __import__("sys").modules and not st.session_state.get("_consent_test_off"):
+    st.session_state["consent"] = True  # automated tests skip the one-time consent screen
+if not st.session_state.get("consent") and page != "terms":
+    if _CONSENT:
+        _cr = _CONSENT(key="consent_r", data={"save": False}, on_ok_change=lambda: None)
+        if getattr(_cr, "ok", None):
+            st.session_state["consent"] = True
+            st.rerun()
+    st.markdown(f'<div class="consent"><div class="cmk">🧭</div><h3>{esc(u("cs_t"))}</h3><ul>' + "".join(f"<li>{esc(b)}</li>" for b in u("cs_b")) +
+                f'</ul><a href="?page=terms&lang={lang}" target="_self">{esc(u("cs_full"))} →</a></div>', unsafe_allow_html=True)
+    if st.button(u("cs_ok"), type="primary", width="stretch", key="cs_ok"):
+        st.session_state["consent"] = True
+        st.session_state["consent_save"] = True
+        st.rerun()
+    st.stop()
 
 T = {k: v["value"] for k, v in data["thresholds_2026_27"].items()}
 KP = {k: v["value"] for k, v in INS["kpi"].items()}
@@ -1043,7 +1074,7 @@ elif page == "check":
     with st.expander("🎯 " + u("pts_detail")):
         st.dataframe(pd.DataFrame({u("points"): pts}), width="stretch")
         st.caption(u("pt_note"))
-    agree = st.checkbox(u("agree"))
+    agree = True
     if agree:
         res = assess(p, data, lang)
         n_ok = sum(r.status == LIKELY for r in res); n_maybe = sum(r.status == MAYBE for r in res)
@@ -1489,6 +1520,15 @@ elif page == "agent":
 <div class="small">{esc(u('ag_ver'))} {esc(a.get('verified_on','—'))}</div></div>""", unsafe_allow_html=True)
     st.caption(u("ag_disc"))
 
+elif page == "terms":
+    st.markdown(f'<div class="ltitle">{esc(u("cs_full"))}</div>', unsafe_allow_html=True)
+    st.markdown("\n".join("- " + b for b in u("cs_b")))
+    st.markdown(loc(meta["disclaimer"]))
+    st.caption({"vi": "Ứng dụng không thu thập thông tin cá nhân của bạn. Góp ý có thể gửi ẩn danh.", "en": "The app does not collect your personal information. Feedback can be anonymous.", "zh": "本应用不收集您的个人信息。反馈可匿名提交。"}[lang])
+    if not st.session_state.get("consent") and st.button(u("cs_ok"), type="primary", width="stretch", key="cs_ok2"):
+        st.session_state["consent"] = True; st.session_state["consent_save"] = True
+        st.session_state["page"] = "home"; st.session_state["_qp_page"] = "home"; st.query_params.clear(); st.rerun()
+
 elif page == "cases":
     title("t_cases")
     st.caption(u("c_note"))
@@ -1548,5 +1588,5 @@ elif page == "news":
         for s in SRC.values():
             st.markdown(f"- [{s['title']}]({s['url']})")
 
-st.markdown(f'<div class="fine">{esc(u("as_at"))} {esc(meta["as_at"])} · {esc(loc(meta["disclaimer"]))}</div>'
+st.markdown(f'<div class="fine">{esc(u("as_at"))} {esc(meta["as_at"])} · <a href="?page=terms&lang={lang}" target="_self">{esc(u("cs_full"))}</a></div>'
             f'<div class="wmark">{esc(re.sub(r"[*🎓]", "", u("credit")).strip())}</div>', unsafe_allow_html=True)
