@@ -1485,6 +1485,7 @@ elif page == "agent":
 
 elif page == "games":
     title("t_games")
+    st.markdown("<style>.st-key-aichat{display:none!important}</style>", unsafe_allow_html=True)
     _g = (Path(__file__).parent / "games.html").read_text(encoding="utf-8")
     _g = _g.replace("window.__LANG__", json.dumps(lang))
     _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html

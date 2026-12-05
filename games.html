@@ -15,8 +15,9 @@ canvas{display:block;width:100%;aspect-ratio:3/4;background:var(--card);border:1
 .ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:24px;border-radius:18px;background:color-mix(in srgb,var(--card) 82%,transparent);cursor:pointer}
 .ov h2{margin:0;font-size:24px;letter-spacing:-.02em}.ov p{margin:0;color:var(--mute);max-width:280px;line-height:1.45}
 .ov .go{margin-top:8px;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:10px 22px;font:700 15px inherit}
-.pad{display:flex;justify-content:center;gap:10px;margin-top:10px}
-.pad button{width:64px;height:54px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 20px inherit;touch-action:none}
+.pad{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:12px;pointer-events:none}
+.pad.roo{justify-content:flex-start;padding:0 12px}.pad.roo button:nth-child(2){margin-right:auto}.pad.roo button:nth-child(3){width:84px}
+.pad button{pointer-events:auto;width:68px;height:58px;border-radius:18px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);color:var(--ink);font:700 22px inherit;touch-action:none;-webkit-touch-callout:none}
 .pad button:active{background:var(--ink);color:var(--paper)}
 .hide{display:none!important}
 .note{font-size:12px;color:var(--mute);text-align:center;margin-top:8px}
@@ -26,8 +27,8 @@ canvas{display:block;width:100%;aspect-ratio:3/4;background:var(--card);border:1
  <div class="hud"><span id="hl"></span><span id="hr"></span></div>
  <canvas id="c" width="360" height="480"></canvas>
  <div class="ov" id="ov"><h2 id="ovt"></h2><p id="ovp"></p><button class="go" id="ovb"></button></div>
-</div>
 <div class="pad" id="pad"></div>
+</div>
 <div class="note" id="note"></div>
 <script>
 const LANG=(new URLSearchParams(location.search).get("lang"))||window.__LANG__||"vi";
@@ -35,17 +36,17 @@ const T={
  vi:{snake:"🐍 Rắn săn trái rừng",bird:"🦜 Vẹt mào vỗ cánh",roo:"🦘 Kangaroo vượt đồi",score:"Điểm",best:"Kỷ lục",lives:"Mạng",play:"Chơi",again:"Chơi lại",
   snakeP:"Ăn trái cây bản địa Úc để dài ra. Vuốt màn hình hoặc dùng phím mũi tên. Đừng tự cắn đuôi!",
   birdP:"Chạm màn hình (hoặc phím cách) để vẹt mào vỗ cánh, luồn qua khe giữa những thân bạch đàn.",
-  rooP:"Đi trái phải, nhảy qua hố, nhặt hoa keo vàng. Nhảy lên đầu chim ác là để hạ nó. Về tới cối xay gió là thắng!",
+  rooP:"Giữ nút ◀ ▶ (hoặc giữ cạnh trái/phải màn hình) để chạy, chạm giữa màn hình hoặc nút ⤒ để nhảy. Nhảy qua hố, nhặt hoa keo vàng. Nhảy lên đầu chim ác là để hạ nó. Về tới cối xay gió là thắng!",
   over:"Hết lượt rồi!",win:"Về đích! 🎉",note:"Trò chơi tự làm, miễn phí, không quảng cáo, không thu dữ liệu."},
  en:{snake:"🐍 Bush tucker snake",bird:"🦜 Cockatoo flap",roo:"🦘 Roo hill run",score:"Score",best:"Best",lives:"Lives",play:"Play",again:"Play again",
   snakeP:"Eat native Aussie fruit to grow. Swipe or use the arrow keys. Don't bite your own tail!",
   birdP:"Tap (or press space) to flap through the gaps between the gum trees.",
-  rooP:"Run, jump the gaps and grab the golden wattle. Land on a magpie to knock it out. Reach the windmill to win!",
+  rooP:"Hold ◀ ▶ (or the left/right edge of the screen) to run; tap the middle or ⤒ to jump. Jump the gaps and grab the golden wattle. Land on a magpie to knock it out. Reach the windmill to win!",
   over:"Game over!",win:"You made it! 🎉",note:"Original games, free, no ads, no data collected."},
  zh:{snake:"🐍 丛林贪吃蛇",bird:"🦜 凤头鹦鹉飞飞",roo:"🦘 袋鼠闯山丘",score:"得分",best:"最高",lives:"生命",play:"开始",again:"再玩一次",
   snakeP:"吃澳洲本土水果变长。滑动屏幕或用方向键。别咬到自己的尾巴！",
   birdP:"点击屏幕（或空格键）让鹦鹉拍翅，穿过桉树之间的空隙。",
-  rooP:"左右移动、跳过坑洞、收集金合欢花。踩到喜鹊头上可以击退它。到达风车就赢了！",
+  rooP:"按住◀ ▶（或屏幕左右两侧）移动，点屏幕中间或⤒跳跃。跳过坑洞、收集金合欢花。踩到喜鹊头上可以击退它。到达风车就赢了！",
   over:"游戏结束！",win:"到达终点！🎉",note:"原创小游戏，免费、无广告、不收集数据。"}}[LANG]||{};
 const cv=document.getElementById("c"),x=cv.getContext("2d"),W=360,H=480;
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
@@ -117,16 +118,17 @@ function Roo(){const g={name:"roo",running:false},GY=H-70,LEN=3600;
   ground.forEach(s=>{if(s.w>300&&s.x>300&&s.x<LEN-300)mags.push({x:s.x+s.w/2,y:GY-16,l:s.x+20,r:s.x+s.w-20,v:1.1,dead:0})});
   for(let i=200;i<LEN-200;i+=150)if(ground.some(s=>i>s.x+10&&i<s.x+s.w-10))coins.push({x:i,y:GY-30,got:false});
   return {ground,plat,coins,mags}}
- g.reset=()=>{g.lv=build();g.p={x:60,y:GY-30,vx:0,vy:0,on:false,face:1};g.cam=0;g.score=0;g.lives=3;g.t=0;g.inv=0;g.won=false;g.hud()};
+ g.reset=()=>{g.lv=build();g.p={x:60,y:GY-30,vx:0,vy:0,on:false,face:1};g.cam=0;g.score=0;g.lives=3;g.t=0;g.inv=0;g.jb=0;g.won=false;g.hud()};
  g.respawn=()=>{g.p.x=Math.max(60,g.p.x-200);let s=g.lv.ground.find(s=>g.p.x>=s.x&&g.p.x<=s.x+s.w);if(!s){s=g.lv.ground.filter(s=>s.x<g.p.x).pop()||g.lv.ground[0];g.p.x=s.x+40}g.p.y=GY-60;g.p.vx=g.p.vy=0;g.inv=90};
  g.hurt=()=>{if(g.inv>0)return;g.lives--;g.hud();if(g.lives<=0)return g.end(false);g.respawn()};
- g.jump=()=>{if(g.p.on){g.p.vy=-10.2;g.p.on=false}};
+ g.jump=()=>{g.jb=10};
  g.step=()=>{const p=g.p;g.t++;if(g.inv>0)g.inv--;
-  const L=keys.ArrowLeft||keys.a||g.hold.l,R=keys.ArrowRight||keys.d||g.hold.r;
+  const L=keys.ArrowLeft||keys.a||g.hold.l||g.hold.zl,R=keys.ArrowRight||keys.d||g.hold.r||g.hold.zr;
   p.vx+=(R?.6:0)-(L?.6:0);p.vx*=.86;if(R)p.face=1;if(L)p.face=-1;p.vy+=.5;p.x+=p.vx;p.x=Math.max(10,p.x);
   const oy=p.y;p.y+=p.vy;p.on=false;
   for(const s of g.lv.ground)if(p.x>s.x-6&&p.x<s.x+s.w+6&&p.y>=GY&&oy<=GY+2){p.y=GY;p.vy=0;p.on=true}
   for(const s of g.lv.plat)if(p.vy>=0&&p.x>s.x-6&&p.x<s.x+s.w+6&&oy<=s.y&&p.y>=s.y){p.y=s.y;p.vy=0;p.on=true}
+  if(g.jb>0){g.jb--;if(p.on){p.vy=-10.2;p.on=false;g.jb=0}}
   if(p.y>H+40)return g.hurt();
   for(const c of g.lv.coins)if(!c.got&&Math.abs(c.x-p.x)<18&&Math.abs(c.y-(p.y-20))<24){c.got=true;g.score++;g.hud()}
   for(const m of g.lv.mags){if(m.dead){m.dead++;continue}m.x+=m.v;if(m.x<m.l||m.x>m.r)m.v*=-1;
@@ -157,13 +159,13 @@ function Roo(){const g={name:"roo",running:false},GY=H-70,LEN=3600;
    x.fillStyle=C.ink;x.beginPath();x.arc(10,-37,1.6,0,7);x.fill();x.restore()}
   x.restore()};
  g.hold={l:false,r:false};g.key=k=>{if(k==" "||k=="ArrowUp"||k=="w")g.jump()};g.tap=null;
- g.pad=[["◀",null,"l"],["⤒",()=>g.jump()],["▶",null,"r"]];g.intro=T.rooP;return g}
+ g.pad=[["◀",null,"l"],["▶",null,"r"],["⤒",()=>g.jump()]];g.intro=T.rooP;return g}
 
 const GAMES={snake:Snake,bird:Bird,roo:Roo};
 function pick(name){if(game)game.running=false;game=GAMES[name]();game.reset();game.hud();
  document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.g==name));
- const pad=$("pad");pad.innerHTML="";game.pad.forEach(([lab,fn,hold])=>{const b=document.createElement("button");b.textContent=lab;
-  if(hold){const on=v=>e=>{e.preventDefault();game.hold[hold]=v};b.addEventListener("pointerdown",on(true));["pointerup","pointerleave","pointercancel"].forEach(t=>b.addEventListener(t,on(false)))}
+ const pad=$("pad");pad.innerHTML="";pad.className="pad "+name;game.pad.forEach(([lab,fn,hold])=>{const b=document.createElement("button");b.textContent=lab;
+  if(hold){b.addEventListener("pointerdown",e=>{e.preventDefault();try{b.setPointerCapture(e.pointerId)}catch(_){}game.hold[hold]=true});["pointerup","pointercancel","lostpointercapture"].forEach(t=>b.addEventListener(t,()=>{game.hold[hold]=false}))}
   else b.addEventListener("pointerdown",e=>{e.preventDefault();fn()});pad.appendChild(b)});
  overlay(T[name],game.intro,T.play)}
 function start(){pal();if(!game.running){if($("ovb").textContent==T.again)game.reset();hideOv();game.hud();game.running=true}}
@@ -172,7 +174,13 @@ const tabs=$("tabs");Object.keys(GAMES).forEach(k=>{const b=document.createEleme
 addEventListener("keydown",e=>{keys[e.key]=true;if(!game)return;if(["ArrowUp","ArrowDown","ArrowLeft","ArrowRight"," "].includes(e.key))e.preventDefault();
  if(!game.running&&(e.key==" "||e.key=="Enter"))return start();if(game.running)game.key(e.key)});
 addEventListener("keyup",e=>{keys[e.key]=false});
-let ts=null;cv.addEventListener("pointerdown",e=>{ts={x:e.clientX,y:e.clientY};if(game&&game.running&&game.tap)game.tap()});
+let ts=null;const zp=new Map();
+function zone(e){const r=cv.getBoundingClientRect(),f=(e.clientX-r.left)/r.width;return f<.34?"l":f>.66?"r":"j"}
+function zsync(){if(!game||!game.hold)return;const v=[...zp.values()];game.hold.zl=v.includes("l");game.hold.zr=v.includes("r")}
+cv.addEventListener("pointerdown",e=>{e.preventDefault();ts={x:e.clientX,y:e.clientY};if(!game||!game.running)return;
+ if(game.name=="roo"){const z=zone(e);try{cv.setPointerCapture(e.pointerId)}catch(_){}if(z=="j")game.jump();else{zp.set(e.pointerId,z);zsync()}return}
+ if(game.tap)game.tap()});
+["pointerup","pointercancel"].forEach(t=>cv.addEventListener(t,e=>{if(zp.delete(e.pointerId))zsync()}));
 cv.addEventListener("pointerup",e=>{if(!ts||!game||!game.swipe)return;const dx=e.clientX-ts.x,dy=e.clientY-ts.y;if(Math.hypot(dx,dy)>18)game.swipe(dx,dy);ts=null});
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",pal);
 $("note").textContent=T.note;pick("snake");loop();
