@@ -1,5 +1,9 @@
 # Visa chart Úc 2027 + công cụ tự đánh giá sơ bộ
 
+🎓 Đồ án tốt nghiệp của **Liam Nguyen**, sinh viên ngành Luật Di trú và Thạc sĩ Trí tuệ nhân tạo.
+
+App: https://visa-uc-2027-test.streamlit.app
+
 > **Thông tin chung, không phải tư vấn di trú.** Theo Migration Act 1958 (s 276, s 280), chỉ đại lý di trú đã đăng ký (OMARA) hoặc luật sư hành nghề mới được hỗ trợ di trú cho người khác. Khi chưa đăng ký, chỉ dùng công cụ này để học hoặc cung cấp thông tin chung, không đánh giá hồ sơ cụ thể cho khách.
 
 ## Các file

@@ -4,6 +4,8 @@ Languages: Tiếng Việt / English / 中文.
 Run:  pip install -r requirements.txt  &&  streamlit run app.py
 GENERAL INFORMATION ONLY - not migration advice.
 """
+from pathlib import Path
+
 import pandas as pd
 import streamlit as st
 
@@ -84,6 +86,13 @@ U = {
  "thr_cols": (["Ngưỡng", "Giá trị", "Đã xác nhận"], ["Threshold", "Value", "Confirmed"], ["门槛", "数值", "已核实"]),
  "age_col": ("Tuổi", "Age", "年龄"),
  "sources": ("Nguồn", "Sources", "资料来源"),
+ "install": ("📲 Cài lên điện thoại", "📲 Install on phone", "📲 安装到手机"),
+ "install_cap": ("Hướng dẫn biến link thành app trên Android và iPhone. Bạn có thể lưu ảnh này để gửi cho người khác.",
+                 "How to turn this link into an app on Android and iPhone. You can save this image to share.",
+                 "在安卓和iPhone上把链接变成应用的方法。可保存此图片分享给他人。"),
+ "credit": ("🎓 Đồ án tốt nghiệp của **Liam Nguyen**, sinh viên ngành Luật Di trú và Thạc sĩ Trí tuệ nhân tạo.",
+            "🎓 Graduation project by **Liam Nguyen**, Migration Law student and Master of Artificial Intelligence.",
+            "🎓 移民法专业学生、人工智能硕士 **Liam Nguyen** 的毕业设计作品。"),
 }
 I = {"vi": 0, "en": 1, "zh": 2}[lang]
 u = lambda k: U[k][I]
@@ -106,8 +115,9 @@ fmt = lambda table: (lambda k: table[k][I])
 st.title(u("title"))
 st.warning(loc(meta["disclaimer"]))
 st.caption(f"{u('as_at')} {meta['as_at']}. {loc(meta['fee_note'])}")
+st.markdown(u("credit"))
 
-tab_check, tab_chart, tab_points, tab_changes = st.tabs(u("tabs"))
+tab_check, tab_chart, tab_points, tab_changes, tab_install = st.tabs(u("tabs") + [u("install")])
 by_sc = {v["subclass"]: v for v in data["visas"]}
 
 with tab_check:
@@ -241,3 +251,13 @@ with tab_changes:
     st.subheader(u("sources"))
     for s in data["sources"].values():
         st.markdown(f"- [{s['title']}]({s['url']})" if s["url"].startswith("http") else f"- {s['title']}")
+
+with tab_install:
+    st.caption(u("install_cap"))
+    img = Path(__file__).with_name("assets") / f"huong-dan-cai-app-{lang}.png"
+    if img.exists():
+        st.image(str(img), width=540)
+        st.download_button("⬇ PNG", img.read_bytes(), file_name=img.name, mime="image/png")
+
+st.divider()
+st.caption(u("credit"))
