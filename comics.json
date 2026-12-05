@@ -36,6 +36,42 @@
     {"scene": "home", "chars": ["ba", "me"], "who": 0, "props": ["baby"], "say": {"vi": "Con ơi, nói 'Ba' đi. Ba... Ba...", "en": "Sweetie, say 'Dad'. Da... Da...", "zh": "宝贝，叫“爸爸”。爸……爸……"}},
     {"scene": "home", "chars": ["ba", "me", "kiki"], "who": 1, "props": ["baby", "heart"], "say": {"vi": "Em bé: \"Mate!\" ... Anh ơi, con mình thành người Úc trước cả anh rồi!", "en": "Baby: \"Mate!\" ... Darling, our baby went Aussie before you did!", "zh": "宝宝：“Mate！”……老公，咱宝宝比你先变成澳洲人了！"}}
    ],
-   "moral": {"vi": "Trẻ học hai ngôn ngữ cùng lúc là chuyện tốt. Cứ nói tiếng Việt ở nhà, tiếng Anh con sẽ học ở ngoài.", "en": "Raising a bilingual child is a gift. Keep speaking Vietnamese at home; English will come from outside.", "zh": "让孩子同时学两种语言是好事。在家坚持说越南语，英语孩子会在外面学到。"}}
+   "moral": {"vi": "Trẻ học hai ngôn ngữ cùng lúc là chuyện tốt. Cứ nói tiếng Việt ở nhà, tiếng Anh con sẽ học ở ngoài.", "en": "Raising a bilingual child is a gift. Keep speaking Vietnamese at home; English will come from outside.", "zh": "让孩子同时学两种语言是好事。在家坚持说越南语，英语孩子会在外面学到。"}},
+  {"id": "no-hat",
+   "title": {"vi": "Không mũ, không chơi", "en": "No hat, no play", "zh": "不戴帽子不许玩"},
+   "panels": [
+    {"scene": "school", "chars": ["roo", "be"], "who": 0, "say": {"vi": "Bin ơi, không mũ thì chưa ra sân chơi được nhé!", "en": "Sorry Bin, no hat, no play!", "zh": "小斌，不戴帽子不能去操场玩哦！"}},
+    {"scene": "home", "chars": ["me", "be"], "who": 1, "say": {"vi": "Mẹ ơi, cả lớp chơi cầu trượt, con ngồi một mình dưới hiên...", "en": "Mum, everyone was on the slide and I sat under the verandah...", "zh": "妈妈，全班都在玩滑梯，我一个人坐在屋檐下……"}},
+    {"scene": "night", "chars": ["be"], "who": 0, "say": {"vi": "Từ nay con đội mũ đi ngủ luôn. Sáng khỏi quên!", "en": "From now on I'm wearing my hat to bed. Can't forget it then!", "zh": "从今天起我戴着帽子睡觉，早上就不会忘了！"}},
+    {"scene": "school", "chars": ["be", "kiki"], "who": 1, "say": {"vi": "Kiki cũng đội mũ rồi nè! Mào của Kiki chính là cái mũ!", "en": "Kiki's got a hat too! My crest IS my hat!", "zh": "琪琪也戴帽子啦！我的冠羽就是帽子！"}, "props": ["heart"]}
+   ],
+   "moral": {"vi": "Nắng Úc có chỉ số UV rất cao. Mũ rộng vành và kem chống nắng giúp con an toàn khi chơi ngoài trời.", "en": "Australian sun has very high UV. A broad-brimmed hat and sunscreen keep kids safe outdoors.", "zh": "澳洲阳光紫外线很强。宽檐帽和防晒霜能让孩子安全地在户外玩耍。"}},
+  {"id": "fire-ban",
+   "title": {"vi": "Ngày cấm lửa", "en": "Total fire ban", "zh": "全面禁火日"},
+   "panels": [
+    {"scene": "bbq", "chars": ["ba", "noi"], "who": 0, "say": {"vi": "Sinh nhật mẹ, con nướng sả ớt thơm cả xóm luôn!", "en": "It's Mum's birthday. Lemongrass chilli barbie for the whole street!", "zh": "妈妈生日，我烤香茅辣椒肉，香飘整条街！"}},
+    {"scene": "bbq", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Ơ khoan! Hôm nay cấm lửa toàn vùng đấy, mate!", "en": "Hang on! Total fire ban across the region today, mate!", "zh": "等一下！今天全区禁火哦，mate！"}},
+    {"scene": "home", "chars": ["ba", "me"], "who": 1, "say": {"vi": "Thôi, đem vô bếp chiên chảo. Bật quạt lên anh!", "en": "Never mind, we'll pan-fry it inside. Turn the fan on!", "zh": "算了，拿进厨房用平底锅煎。把风扇打开！"}},
+    {"scene": "home", "chars": ["noi", "kiki"], "who": 0, "say": {"vi": "Ba mươi năm bà chưa thấy cấm lửa vì trời nóng. Ở đây đến lửa cũng được nghỉ!", "en": "Thirty years and I never saw fire banned for heat. Here even fire gets a day off!", "zh": "活了这么多年没见过因为天热禁火的。这里连火都放假！"}, "props": ["heart"]}
+   ],
+   "moral": {"vi": "Vào ngày cấm lửa toàn diện, nhiều hình thức đốt lửa ngoài trời bị cấm. Hãy kiểm tra trang của cơ quan cứu hoả bang trước khi nướng.", "en": "On Total Fire Ban days many outdoor fires are banned. Check your state fire service before you fire up the barbie.", "zh": "全面禁火日禁止多种户外用火。烧烤前请查看所在州消防部门的信息。"}},
+  {"id": "queue",
+   "title": {"vi": "Xếp hàng", "en": "The queue", "zh": "排队"},
+   "panels": [
+    {"scene": "road", "chars": ["noi"], "who": 0, "say": {"vi": "Xe tới rồi! Bà lên trước cho nhanh...", "en": "Bus is here! I'll just hop on first...", "zh": "车来了！奶奶先上，快一点……"}},
+    {"scene": "road", "chars": ["roo", "kiki"], "who": 0, "say": {"vi": "Không ai chen đâu bà ơi. Mời bà cứ từ từ.", "en": "Nobody's pushing, Nan. Take your time.", "zh": "没人挤的，奶奶，您慢慢来。"}},
+    {"scene": "road", "chars": ["noi", "be"], "who": 1, "say": {"vi": "Bà ơi, ở đây mình đứng cuối hàng, người xuống trước rồi mới lên.", "en": "Nan, here we go to the back, and let people off first.", "zh": "奶奶，这里要排到队尾，先下后上。"}},
+    {"scene": "road", "chars": ["noi", "kiki"], "who": 0, "say": {"vi": "Ê mấy cậu du khách kia! Xếp hàng nhé! Queue, please!", "en": "Oi, you tourists! Line up! Queue, please!", "zh": "喂，那几位游客！排队！Queue, please！"}, "props": ["heart"]}
+   ],
+   "moral": {"vi": "Người Úc rất coi trọng việc xếp hàng. Ở trạm xe buýt, hãy để người xuống trước và lên xe theo thứ tự.", "en": "Australians take queueing seriously. At the bus stop, let people off first and board in order.", "zh": "澳洲人很重视排队。在公交站请先下后上，按顺序上车。"}},
+  {"id": "dad-swims",
+   "title": {"vi": "Ba học bơi", "en": "Dad learns to swim", "zh": "爸爸学游泳"},
+   "panels": [
+    {"scene": "beach", "chars": ["be", "ba"], "who": 0, "say": {"vi": "Ba ơi, ra chỗ sâu bơi với con đi!", "en": "Dad, come swim in the deep bit with me!", "zh": "爸爸，来深水区和我一起游吧！"}, "props": ["flags"]},
+    {"scene": "beach", "chars": ["ba", "roo"], "who": 0, "say": {"vi": "Ba... ba chỉ bơi được chỗ nước tới ngực thôi.", "en": "I... I can only swim where it's chest-deep.", "zh": "我……我只敢在齐胸深的地方游。"}, "props": ["flags"]},
+    {"scene": "park", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Hồ bơi công cộng có lớp cho người lớn đó. Không bao giờ là muộn!", "en": "The public pool runs adult classes. Never too late!", "zh": "公共泳池有成人班。永远不嫌晚！"}},
+    {"scene": "beach", "chars": ["ba", "be", "kiki"], "who": 1, "say": {"vi": "Ba bơi được hai mươi lăm mét rồi! Con tặng ba giấy khen nè!", "en": "Dad swam twenty-five metres! Here's your certificate!", "zh": "爸爸能游二十五米啦！这是给你的奖状！"}, "props": ["flags", "heart"]}
+   ],
+   "moral": {"vi": "Học bơi giúp cả nhà an toàn ở biển Úc. Luôn bơi giữa hai lá cờ đỏ vàng.", "en": "Swimming skills keep the whole family safe at Aussie beaches. Always swim between the red and yellow flags.", "zh": "会游泳能让全家在澳洲海边更安全。始终在红黄旗之间游泳。"}}
  ]
 }

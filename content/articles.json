@@ -253,9 +253,1015 @@
   "sa_sid": {
    "title": "Study Australia: New skilled worker visa in Australia (23 Jan 2025)",
    "url": "https://studyaustralia.gov.au/en/tools-and-resources/news/new-skilled-worker-visa-in-australia"
+  },
+  "fm_agvisa": {
+   "title": "Minister for Foreign Affairs: Vietnam joins the Australian Agriculture Visa Program (28 March 2022)",
+   "url": "https://www.foreignminister.gov.au/minister/marise-payne/media-release/vietnam-joins-australian-agriculture-visa-program"
+  },
+  "daff_cattle_vn": {
+   "title": "Department of Agriculture: New animal welfare standards in Vietnam",
+   "url": "https://www.agriculture.gov.au/about/news/new-animal-welfare-standards-vietnam"
+  },
+  "abares_cattle": {
+   "title": "ABARES: Case study of Australia's cattle exports to ASEAN countries",
+   "url": "https://www.agriculture.gov.au/abares/research-topics/trade/case-study-of-Australias-cattle-exports-to-ASEAN-countries"
+  },
+  "dfat_aus4skills": {
+   "title": "DFAT: Vietnam Aus4Skills fact sheet",
+   "url": "https://www.dfat.gov.au/about-us/publications/Pages/vietnam-aus4skills-fact-sheet"
+  },
+  "dfat_eees_edu": {
+   "title": "DFAT: Enhanced Economic Engagement Strategy – Education, skills and training",
+   "url": "https://www.dfat.gov.au/australia-vietnam/eees/en/strategy/opportunities/education-skills-and-training.html"
+  },
+  "legis_485_2024": {
+   "title": "Legislation: Migration Amendment (Graduate Visas) Regulations 2024 – Explanatory Statement",
+   "url": "https://legislation.gov.au/F2024L00748/asmade/2024-06-25/es/original/epub/OEBPS/document_1/document_1.html"
+  },
+  "ha_485": {
+   "title": "Home Affairs: Temporary Graduate visa (subclass 485)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485"
+  },
+  "legis_niv": {
+   "title": "Legislation: Migration Amendment (National Innovation Visa) Regulations 2024",
+   "url": "https://www.legislation.gov.au/F2024L01416/asmade/2024-12-05/text/original/epub/OEBPS/document_1/document_1.html"
+  },
+  "abs_vnborn21": {
+   "title": "ABS 2021 Census QuickStats: People in Australia who were born in Vietnam",
+   "url": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/5105_AUS"
+  },
+  "abs_cultdiv21": {
+   "title": "ABS: Cultural diversity: Census 2021",
+   "url": "https://www.abs.gov.au/statistics/people/people-and-communities/cultural-diversity-census/2021"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-industries",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffcd00",
+   "icon": "chart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Tiệm nail, quán phở và bệnh viện: người gốc Việt làm gì ở Úc?",
+    "en": "Nail salons, phở shops and hospitals: what do Vietnam-born Australians do?",
+    "zh": "美甲店、河粉店与医院：越南出生的澳洲人做什么工作？"
+   },
+   "lede": {
+    "vi": "Điều tra Dân số 2021 của ABS ghi nhận 257.997 người sinh ra ở Việt Nam; chuyên gia là nhóm nghề lớn nhất (17,8%), và tiếng Việt là ngôn ngữ dùng ở nhà phổ biến thứ ba ngoài tiếng Anh.",
+    "en": "The ABS 2021 Census counted 257,997 Vietnam-born people; professionals are the largest occupation group (17.8%), and Vietnamese is the third most common language used at home other than English.",
+    "zh": "ABS 2021年人口普查统计越南出生者257,997人；专业人员是最大职业类别（17.8%），越南语是除英语外第三常用的家庭语言。"
+   },
+   "body": {
+    "vi": [
+     "Theo ABS, các ngành lớn nhất của người sinh tại Việt Nam là dịch vụ làm tóc và làm đẹp (6,1%), quán cà phê và nhà hàng (6,0%), đồ ăn mang đi (2,8%), bệnh viện (2,2%) và siêu thị, tạp hoá (2,0%). Sau chuyên gia là lao động phổ thông (16,6%), nhân viên dịch vụ cộng đồng và cá nhân (13,7%), kỹ thuật viên và thợ (12,3%).",
+     "Những tiệm nhỏ ấy là một phần của thương mại: chúng nhập nước mắm, bánh tráng, cà phê từ Việt Nam và tạo nhu cầu cho hàng Việt trên kệ Úc. Tiếng Việt chiếm 1,3% dân số dùng ở nhà, tạo nhu cầu cho phiên dịch viên được NAATI cấp chứng chỉ, nhân viên chăm sóc người cao tuổi và nhân viên y tế song ngữ.",
+     "Cộng đồng cũng đang già đi: tuổi trung vị người sinh tại Việt Nam là 48, so với 38 của toàn dân số. Chăm sóc người cao tuổi nói tiếng Việt vì thế là một nhu cầu thật. Muốn biết nghề chăm sóc có trong danh sách visa nào, hãy tra danh sách chính thức."
+    ],
+    "en": [
+     "According to the ABS, the top industries for Vietnam-born workers are hairdressing and beauty (6.1%), cafes and restaurants (6.0%), takeaway food (2.8%), hospitals (2.2%) and supermarkets and grocery stores (2.0%). After professionals come labourers (16.6%), community and personal service workers (13.7%) and technicians and trades workers (12.3%).",
+     "Those small businesses are part of trade: they import fish sauce, rice paper and coffee from Vietnam and create demand for Vietnamese goods on Australian shelves. Vietnamese is used at home by 1.3% of the population, creating demand for NAATI-certified interpreters, aged care workers and bilingual health staff.",
+     "The community is also ageing: the median age of Vietnam-born people is 48, against 38 overall. Vietnamese-speaking aged care is therefore a real need. To see whether care roles appear on any visa list, check the official lists."
+    ],
+    "zh": [
+     "据ABS，越南出生者最多的行业是美发美容（6.1%）、咖啡馆和餐厅（6.0%）、外卖餐饮（2.8%）、医院（2.2%）和超市杂货店（2.0%）。专业人员之后依次是体力劳动者（16.6%）、社区和个人服务人员（13.7%）以及技术和技工（12.3%）。",
+     "这些小生意也是贸易的一部分：它们从越南进口鱼露、米纸和咖啡，带动越南商品上架澳洲。1.3%的人口在家使用越南语，带来对NAATI认证口译员、养老护理员和双语医护人员的需求。",
+     "社区也在老龄化：越南出生者的年龄中位数为48岁，而全国为38岁。因此，说越南语的养老护理是真实需求。护理类职业是否列入签证清单，请查官方清单。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Cộng đồng người Việt vừa là khách hàng, vừa là cầu nối, vừa cần dịch vụ song ngữ.",
+    "en": "The Vietnamese community is customer, bridge and a source of demand for bilingual services.",
+    "zh": "越南社区既是客户，也是桥梁，还需要双语服务。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Sinh tại Việt Nam 2021",
+      "en": "Vietnam-born 2021",
+      "zh": "2021越南出生"
+     },
+     "value": {
+      "vi": "257.997",
+      "en": "257,997",
+      "zh": "257,997"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chuyên gia",
+      "en": "Professionals",
+      "zh": "专业人员"
+     },
+     "value": {
+      "vi": "17,8%",
+      "en": "17.8%",
+      "zh": "17.8%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tiếng Việt ở nhà",
+      "en": "Vietnamese at home",
+      "zh": "家用越南语"
+     },
+     "value": {
+      "vi": "1,3% (thứ 3)",
+      "en": "1.3% (3rd)",
+      "zh": "1.3%（第3）"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tuổi trung vị",
+      "en": "Median age",
+      "zh": "年龄中位数"
+     },
+     "value": {
+      "vi": "48",
+      "en": "48",
+      "zh": "48岁"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Cộng đồng định cư",
+     "en": "Settled community",
+     "zh": "定居社区"
+    },
+    {
+     "vi": "Tiệm nhỏ nhập hàng Việt",
+     "en": "Shops import Vietnamese goods",
+     "zh": "小店进口越货"
+    },
+    {
+     "vi": "Nhu cầu song ngữ",
+     "en": "Bilingual demand",
+     "zh": "双语需求"
+    },
+    {
+     "vi": "Việc làm mới",
+     "en": "New jobs",
+     "zh": "新就业"
+    }
+   ],
+   "src": [
+    "abs_vnborn21",
+    "abs_cultdiv21",
+    "naati"
+   ]
+  },
+  {
+   "id": "vn-trade-niv",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffd60a",
+   "icon": "spark",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa Đổi mới Quốc gia (858): cửa dành cho nhà sáng lập và nhà nghiên cứu xuất sắc",
+    "en": "The National Innovation visa (858): a door for exceptional founders and researchers",
+    "zh": "国家创新签证（858）：为杰出创业者和研究者开的门"
+   },
+   "lede": {
+    "vi": "Từ 6/12/2024, chương trình Global Talent được đổi tên thành National Innovation; visa subclass 858 chỉ nộp được khi có thư mời của Bộ trưởng.",
+    "en": "From 6 December 2024 the Global Talent program was renamed National Innovation; a subclass 858 visa can only be applied for after a written invitation from the Minister.",
+    "zh": "自2024年12月6日起，全球人才计划更名为国家创新计划；858类签证须获部长书面邀请方可申请。"
+   },
+   "body": {
+    "vi": [
+     "Theo Quy định sửa đổi năm 2024, người nộp phải có thành tích xuất sắc được quốc tế công nhận trong lĩnh vực ghi trong thư mời và phải nộp trong thời hạn thư mời. Đây là visa thường trú, nhưng ngưỡng rất cao: không phải con đường cho đa số người lao động tay nghề.",
+     "Đầu tư hai chiều Úc–Việt mới đạt khoảng 1,8 tỷ AUD (2024), và Chiến lược đặt mục tiêu tăng gấp đôi. Nhà sáng lập công nghệ, nhà khoa học nông nghiệp hay chuyên gia năng lượng tái tạo gốc Việt có thể là người kết nối dòng vốn ấy.",
+     "Cảnh giác với lời hứa 'bao đậu visa tài năng'. Visa này dựa trên mời và hồ sơ thành tích thật; một đại lý OMARA có thể giải thích tiêu chí, nhưng không ai có thể bảo đảm kết quả."
+    ],
+    "en": [
+     "Under the 2024 amendment regulations, applicants need an internationally recognised record of exceptional and outstanding achievement in the area named in the invitation, and must apply within the invitation period. It is a permanent visa, but the bar is very high: it is not a pathway for most skilled workers.",
+     "Two-way Australia–Vietnam investment was only about A$1.8 billion (2024), and the strategy aims to double it. Vietnamese-heritage tech founders, agricultural scientists or renewable energy experts could be the people who connect that capital.",
+     "Beware of 'guaranteed talent visa' promises. This visa rests on invitation and a genuine record; an OMARA-registered agent can explain the criteria, but nobody can guarantee an outcome."
+    ],
+    "zh": [
+     "根据2024年修订条例，申请人须在邀请所列领域拥有国际公认的杰出成就，并在邀请期限内申请。这是永久签证，但门槛很高：并非大多数技术工人的路径。",
+     "澳越双向投资仅约18亿澳元（2024年），战略目标是翻一番。越南裔科技创业者、农业科学家或可再生能源专家可能成为连接资本的人。",
+     "警惕“包过人才签证”的承诺。该签证基于邀请和真实成就；OMARA注册代理可以解释标准，但没有人能保证结果。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Visa 858 dành cho số ít xuất sắc, theo diện mời; đừng tin lời 'bao đậu'.",
+    "en": "The 858 is invitation-only for the exceptional few; ignore 'guaranteed' offers.",
+    "zh": "858签证仅限受邀的少数杰出人士；别信“包过”。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Đổi tên",
+      "en": "Renamed",
+      "zh": "更名"
+     },
+     "value": {
+      "vi": "6/12/2024",
+      "en": "6 Dec 2024",
+      "zh": "2024年12月6日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Subclass",
+      "en": "Subclass",
+      "zh": "类别"
+     },
+     "value": {
+      "vi": "858",
+      "en": "858",
+      "zh": "858"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đầu tư 2 chiều 2024",
+      "en": "Two-way investment 2024",
+      "zh": "2024双向投资"
+     },
+     "value": {
+      "vi": "1,8 tỷ AUD",
+      "en": "A$1.8b",
+      "zh": "18亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cách nộp",
+      "en": "How to apply",
+      "zh": "申请方式"
+     },
+     "value": {
+      "vi": "Theo thư mời",
+      "en": "By invitation",
+      "zh": "受邀申请"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Thành tích quốc tế",
+     "en": "International record",
+     "zh": "国际成就"
+    },
+    {
+     "vi": "Bày tỏ quan tâm",
+     "en": "Expression of interest",
+     "zh": "表达意向"
+    },
+    {
+     "vi": "Thư mời",
+     "en": "Invitation",
+     "zh": "邀请"
+    },
+    {
+     "vi": "Nộp visa 858",
+     "en": "Lodge 858",
+     "zh": "递交858"
+    }
+   ],
+   "src": [
+    "legis_niv",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-tne",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "pin",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Học trường Úc ngay tại Việt Nam: 'bắt đầu ở nhà, sang sau'",
+    "en": "Studying at an Australian university without leaving Vietnam: 'start now, come later'",
+    "zh": "不出越南读澳洲大学：“先在本地开始，以后再来”"
+   },
+   "lede": {
+    "vi": "DFAT liệt kê RMIT, Swinburne, UTS, Western Sydney và Monash là các trường Úc có hiện diện hoặc chương trình tại Việt Nam; năm 2020 có gần 30.000 lượt ghi danh của người Việt ở các bậc học của Úc.",
+    "en": "DFAT lists RMIT, Swinburne, UTS, Western Sydney and Monash among Australian universities with a presence or programs in Vietnam; in 2020 there were close to 30,000 Vietnamese enrolments across Australian education.",
+    "zh": "DFAT列出RMIT、斯威本、悉尼科技大学、西悉尼大学和莫纳什等在越南设有机构或项目的澳洲大学；2020年越南人在澳洲各类教育中的注册近3万人次。"
+   },
+   "body": {
+    "vi": [
+     "Chiến lược Tăng cường Gắn kết Kinh tế nêu mô hình 'Start Now, Come Later': học một phần chương trình ở Việt Nam, sau đó chuyển sang Úc. Năm 2020, xuất khẩu liên quan giáo dục sang Việt Nam đạt 1,3 tỷ AUD, và Úc là điểm đến lớn thứ tư của du học sinh Việt trước COVID-19.",
+     "Với gia đình, mô hình này giảm chi phí sinh hoạt ở Úc trong những năm đầu và cho sinh viên thời gian quen tiếng Anh học thuật. Với nhà tuyển dụng ở Việt Nam, đó là nguồn kỹ sư, kế toán, chuyên viên IT được đào tạo theo chuẩn Úc.",
+     "Điều cần kiểm tra: phần học ở Việt Nam có được tính vào yêu cầu học tại Úc của các visa sau tốt nghiệp hay không. Thường thì visa 485 yêu cầu học tại Úc một thời gian tối thiểu, nên hãy đọc kỹ điều kiện trên trang Home Affairs trước khi chọn lộ trình."
+    ],
+    "en": [
+     "The Enhanced Economic Engagement Strategy cites 'Start Now, Come Later': study part of a program in Vietnam, then transfer to Australia. In 2020 education-related exports to Vietnam were worth A$1.3 billion, and Australia was the fourth-largest destination for Vietnamese students before COVID-19.",
+     "For families, the model cuts Australian living costs in the early years and gives students time to adjust to academic English. For employers in Vietnam, it supplies engineers, accountants and IT specialists trained to Australian standards.",
+     "What to check: whether the Vietnam-based part counts towards the Australian study requirement for post-study visas. The 485 generally needs a minimum period of study in Australia, so read the conditions on the Home Affairs site before choosing a pathway."
+    ],
+    "zh": [
+     "《加强经济联系战略》提到“Start Now, Come Later”模式：先在越南完成部分课程，再转到澳洲。2020年对越教育相关出口达13亿澳元；疫情前澳洲是越南学生第四大留学目的地。",
+     "对家庭而言，这种模式降低了前几年的在澳生活费，也让学生有时间适应学术英语。对越南雇主而言，它提供按澳洲标准培养的工程师、会计和IT人才。",
+     "需要核实：在越南的学习部分是否计入毕业后签证的在澳学习要求。485签证通常要求在澳洲学习一定时长，选择路径前请阅读内政部官网条件。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Học trường Úc tại Việt Nam rẻ hơn, nhưng hãy kiểm tra tác động tới visa sau tốt nghiệp.",
+    "en": "Australian study in Vietnam costs less, but check what it means for post-study visas.",
+    "zh": "在越南读澳洲课程更省钱，但要核实对毕业后签证的影响。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Ghi danh 2020",
+      "en": "Enrolments 2020",
+      "zh": "2020注册"
+     },
+     "value": {
+      "vi": "~30.000",
+      "en": "~30,000",
+      "zh": "约3万"
+     }
+    },
+    {
+     "label": {
+      "vi": "XK giáo dục 2020",
+      "en": "Education exports 2020",
+      "zh": "2020教育出口"
+     },
+     "value": {
+      "vi": "1,3 tỷ AUD",
+      "en": "A$1.3b",
+      "zh": "13亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Trường Úc được nêu",
+      "en": "Universities named",
+      "zh": "列名大学"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5所"
+     }
+    },
+    {
+     "label": {
+      "vi": "Điểm đến trước COVID",
+      "en": "Pre-COVID rank",
+      "zh": "疫情前排名"
+     },
+     "value": {
+      "vi": "Thứ 4",
+      "en": "4th",
+      "zh": "第4"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Học tại Việt Nam",
+     "en": "Study in Vietnam",
+     "zh": "在越南学习"
+    },
+    {
+     "vi": "Chuyển tiếp sang Úc",
+     "en": "Transfer to Australia",
+     "zh": "转学澳洲"
+    },
+    {
+     "vi": "Tốt nghiệp",
+     "en": "Graduate",
+     "zh": "毕业"
+    },
+    {
+     "vi": "Làm việc hai nước",
+     "en": "Work in either country",
+     "zh": "两国就业"
+    }
+   ],
+   "src": [
+    "dfat_eees_edu",
+    "ha_485",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-485",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "doc",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa 485 sau 1/7/2024: tuổi 35, tên luồng mới, và điều sinh viên Việt cần biết",
+    "en": "The 485 visa after 1 July 2024: age 35, new stream names and what Vietnamese students should know",
+    "zh": "2024年7月1日后的485签证：35岁、新类别名称与越南学生须知"
+   },
+   "lede": {
+    "vi": "Từ 1/7/2024, người nộp chính visa Tốt nghiệp Tạm thời (subclass 485) phải từ 35 tuổi trở xuống khi nộp, giảm từ dưới 50, theo Quy định sửa đổi về visa tốt nghiệp năm 2024.",
+    "en": "From 1 July 2024, primary applicants for the Temporary Graduate (subclass 485) visa must be 35 or under at application, down from under 50, under the Graduate Visas amendment regulations of 2024.",
+    "zh": "自2024年7月1日起，临时毕业生签证（485类）主申请人申请时须年满35岁及以下（此前为50岁以下），依据2024年毕业生签证修订条例。"
+   },
+   "body": {
+    "vi": [
+     "Luồng Graduate Work đổi thành Post-Vocational Education Work (cho bằng nghề, cao đẳng, phải liên quan nghề đề cử), luồng Post-Study Work đổi thành Post-Higher Education Work (cho bằng đại học). Luồng Replacement đóng, và gia hạn thêm hai năm cho một số bằng cấp cũng chấm dứt. Học viên thạc sĩ nghiên cứu và tiến sĩ vẫn giữ giới hạn dưới 50 tuổi.",
+     "Với hơn 36.000 sinh viên Việt Nam (2025), thị trường lớn thứ tư của Úc, đây là thay đổi lớn: thời gian ở lại làm việc sau tốt nghiệp ngắn hơn và hạn chế tuổi chặt hơn, nên kế hoạch học tập cần tính sớm.",
+     "Con đường vùng vẫn còn: người có visa PHEW đầu tiên dựa trên việc sống và học ở vùng có thể xin visa PHEW thứ hai. Thời hạn ở lại cụ thể theo bằng cấp nằm trong chính sách của Home Affairs và có thể thay đổi; hãy kiểm tra trang chính thức hoặc hỏi đại lý đăng ký OMARA."
+    ],
+    "en": [
+     "The Graduate Work stream became Post-Vocational Education Work (diplomas and trade qualifications, linked to the nominated occupation) and Post-Study Work became Post-Higher Education Work (degrees). The Replacement stream closed, and the two-year extension for certain qualifications ended. Masters by research and PhD graduates keep the under-50 limit.",
+     "With 36,000+ Vietnamese students (2025), Australia's fourth-largest market, this is a big change: shorter post-study work and tighter age limits mean study plans must be made early.",
+     "The regional pathway remains: holders of a first PHEW visa based on living and studying in a regional area can apply for a second. Exact stay periods by qualification are set in Home Affairs policy and can change; check the official page or ask an OMARA-registered agent."
+    ],
+    "zh": [
+     "Graduate Work类别更名为Post-Vocational Education Work（文凭和技工资格，须与提名职业相关），Post-Study Work更名为Post-Higher Education Work（学位）。Replacement类别关闭，部分学历的两年延期取消。研究型硕士和博士毕业生仍保留50岁以下限制。",
+     "越南在澳学生超过3.6万（2025年），是澳洲第四大生源市场。这一变化意义重大：毕业后工作期缩短、年龄限制收紧，学习规划必须尽早。",
+     "地区路径仍在：凭在地区生活和学习获得首个PHEW签证的人可申请第二个。各学历的具体停留期由内政部政策规定且可能变化；请查官网或咨询OMARA注册代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Muốn dùng visa 485, hãy tính tuổi và bằng cấp ngay từ lúc chọn khoá học.",
+    "en": "If you plan to use a 485, factor in age and qualification when choosing your course.",
+    "zh": "若计划申请485，选课时就要考虑年龄和学历。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Giới hạn tuổi mới",
+      "en": "New age limit",
+      "zh": "新年龄上限"
+     },
+     "value": {
+      "vi": "≤35",
+      "en": "≤35",
+      "zh": "≤35岁"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hiệu lực",
+      "en": "In force",
+      "zh": "生效"
+     },
+     "value": {
+      "vi": "1/7/2024",
+      "en": "1 Jul 2024",
+      "zh": "2024年7月1日"
+     }
+    },
+    {
+     "label": {
+      "vi": "SV Việt Nam 2025",
+      "en": "Vietnamese students 2025",
+      "zh": "2025越南学生"
+     },
+     "value": {
+      "vi": "36.000+",
+      "en": "36,000+",
+      "zh": "3.6万+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thị trường",
+      "en": "Market rank",
+      "zh": "市场排名"
+     },
+     "value": {
+      "vi": "Thứ 4",
+      "en": "4th",
+      "zh": "第4"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn khoá học",
+     "en": "Choose course",
+     "zh": "选择课程"
+    },
+    {
+     "vi": "Tốt nghiệp",
+     "en": "Graduate",
+     "zh": "毕业"
+    },
+    {
+     "vi": "Visa 485 (≤35)",
+     "en": "485 visa (≤35)",
+     "zh": "485签证（≤35岁）"
+    },
+    {
+     "vi": "Kinh nghiệm làm việc",
+     "en": "Work experience",
+     "zh": "工作经验"
+    }
+   ],
+   "src": [
+    "legis_485_2024",
+    "ha_485",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-alumni",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "people",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "70.000 cựu sinh viên: mạng lưới 'người quen' của thương mại Úc–Việt",
+    "en": "70,000 alumni: the 'people you know' network behind Australia–Vietnam trade",
+    "zh": "7万校友：澳越贸易背后的“熟人”网络"
+   },
+   "lede": {
+    "vi": "DFAT cho biết hơn 70.000 người Việt Nam thuộc mạng lưới cựu sinh viên toàn cầu của Úc, và hơn 6.000 lãnh đạo hiện tại và tương lai đã nhận học bổng hoặc đào tạo do Úc tài trợ.",
+    "en": "DFAT says more than 70,000 Vietnamese people belong to Australia's global alumni network, and over 6,000 current and emerging leaders have received Australian-funded study or training.",
+    "zh": "DFAT称，超过7万越南人属于澳洲全球校友网络，6,000多名现任和新兴领导人获得澳洲资助的学习或培训。"
+   },
+   "body": {
+    "vi": [
+     "Cựu sinh viên có mặt trong bộ máy nhà nước, trường đại học và doanh nghiệp Việt Nam. Khi một công ty Úc tìm đối tác, người từng học ở Melbourne hay Sydney thường là cầu nối đầu tiên: hiểu luật, hiểu văn hoá họp hành và hiểu cả câu 'no worries'.",
+     "Aus4Skills còn hỗ trợ ba trường đại học ở vùng núi phía bắc trở thành tự chủ, mang lại lợi ích cho hơn 40.500 sinh viên, và lồng ghép bình đẳng giới vào chương trình đào tạo cán bộ, với gần 60.000 cán bộ đã học tính đến 6/2021.",
+     "Lưu ý cho người muốn nộp học bổng Australia Awards: đây là học bổng phát triển, thường kèm điều kiện người nhận về nước sau khi học. Hãy đọc kỹ điều kiện trên trang chính thức của chương trình trước khi lên kế hoạch định cư."
+    ],
+    "en": [
+     "Alumni sit in Vietnam's public service, universities and businesses. When an Australian firm looks for a partner, someone who studied in Melbourne or Sydney is often the first bridge: they understand the law, the meeting culture and even 'no worries'.",
+     "Aus4Skills also helped three universities in the northern mountains become autonomous, benefiting more than 40,500 students, and built gender equality into official training, studied by nearly 60,000 officials by June 2021.",
+     "A note for anyone eyeing an Australia Awards scholarship: it is a development scholarship and usually requires recipients to return home after study. Read the conditions on the official program site before planning to settle."
+    ],
+    "zh": [
+     "校友遍布越南公共部门、大学和企业。澳洲企业寻找合作伙伴时，曾在墨尔本或悉尼求学的人往往是第一座桥梁：懂法律、懂会议文化，甚至懂“no worries”。",
+     "Aus4Skills还帮助北部山区三所大学实现自主，惠及4万500多名学生，并将性别平等纳入官方培训，截至2021年6月近6万名官员参加学习。",
+     "提醒有意申请澳大利亚奖学金的人：这是发展类奖学金，通常要求受奖者学成回国。规划定居前请在项目官网仔细阅读条件。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Quan hệ con người là hạ tầng mềm của thương mại.",
+    "en": "People-to-people links are the soft infrastructure of trade.",
+    "zh": "人文联系是贸易的软基础设施。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Cựu sinh viên",
+      "en": "Alumni",
+      "zh": "校友"
+     },
+     "value": {
+      "vi": "70.000+",
+      "en": "70,000+",
+      "zh": "7万+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Học bổng/đào tạo",
+      "en": "Funded leaders",
+      "zh": "受资助领导人"
+     },
+     "value": {
+      "vi": "6.000+",
+      "en": "6,000+",
+      "zh": "6,000+"
+     }
+    },
+    {
+     "label": {
+      "vi": "SV hưởng lợi (3 ĐH)",
+      "en": "Students benefiting",
+      "zh": "受益学生"
+     },
+     "value": {
+      "vi": "40.500+",
+      "en": "40,500+",
+      "zh": "4万500+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cán bộ học bình đẳng giới",
+      "en": "Officials trained on gender",
+      "zh": "性别平等培训官员"
+     },
+     "value": {
+      "vi": "~60.000",
+      "en": "~60,000",
+      "zh": "约6万"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Học ở Úc",
+     "en": "Study in Australia",
+     "zh": "赴澳学习"
+    },
+    {
+     "vi": "Về nước làm việc",
+     "en": "Return to work",
+     "zh": "回国工作"
+    },
+    {
+     "vi": "Kết nối đối tác",
+     "en": "Connect partners",
+     "zh": "连接伙伴"
+    },
+    {
+     "vi": "Thương mại tăng",
+     "en": "Trade grows",
+     "zh": "贸易增长"
+    }
+   ],
+   "src": [
+    "dfat_aus4skills",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-logistics",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "trend",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Học nghề logistics tăng gấp 8 lần: dự án Úc giúp Việt Nam vận hành chuỗi cung ứng",
+    "en": "Logistics enrolments up eightfold: how an Australian project helps run Vietnam's supply chains",
+    "zh": "物流专业入学增长八倍：澳洲项目如何助力越南供应链"
+   },
+   "lede": {
+    "vi": "DFAT cho biết số học viên logistics tại các trường nghề Việt Nam đã tăng gấp tám lần kể từ khi chương trình Aus4Skills bắt đầu hỗ trợ năm 2017.",
+    "en": "DFAT says logistics enrolments at Vietnam's VET colleges rose eightfold after Aus4Skills support began in 2017.",
+    "zh": "DFAT称，自2017年Aus4Skills开始支持以来，越南职业院校物流专业入学人数增长八倍。"
+   },
+   "body": {
+    "vi": [
+     "Aus4Skills lập Hội đồng Tham chiếu Ngành Logistics, nối các trường nghề với doanh nghiệp để viết chuẩn nghề và khoá học mới, theo mô hình đào tạo do ngành dẫn dắt của Úc. Đây là một phần của quan hệ hỗ trợ kỹ năng mà Úc dành cho Việt Nam từ năm 1974.",
+     "Chuỗi cung ứng là xương sống của thương mại hai chiều 28,5 tỷ AUD: điện thoại, giày dép, dầu thô đi từ Việt Nam; than, bông, quặng sắt, lúa mì đi từ Úc. Mỗi container cần người lập kế hoạch kho bãi, khai báo hải quan, điều phối vận tải và quản lý rủi ro.",
+     "Ở Úc, các nghề như quản lý chuỗi cung ứng, nhân viên khai báo hải quan và tài xế xe tải có thể xuất hiện trong các danh sách nghề khác nhau tuỳ thời điểm. Hãy tra danh sách chính thức trước khi chọn khoá học, vì không có khoá học nào tự động dẫn đến visa."
+    ],
+    "en": [
+     "Aus4Skills set up a Logistics Industry Reference Council linking VET colleges with industry to write new occupational standards and courses, following Australia's industry-led training model. It is part of skills support Australia has given Vietnam since 1974.",
+     "Supply chains are the backbone of A$28.5 billion in two-way trade: phones, footwear and crude oil from Vietnam; coal, cotton, iron ore and wheat from Australia. Every container needs warehouse planners, customs brokers, transport schedulers and risk managers.",
+     "In Australia, jobs such as supply chain manager, customs broker and truck driver may appear on different occupation lists at different times. Check the official lists before choosing a course: no course leads to a visa automatically."
+    ],
+    "zh": [
+     "Aus4Skills设立物流行业参考委员会，按照澳洲行业主导的培训模式，连接职业院校与企业，制定新的职业标准和课程。这是澳洲自1974年以来对越南技能援助的一部分。",
+     "供应链是285亿澳元双边贸易的支柱：手机、鞋类和原油从越南来；煤炭、棉花、铁矿石和小麦从澳洲去。每个集装箱都需要仓储规划、报关、运输调度和风险管理人员。",
+     "在澳洲，供应链经理、报关员和卡车司机等职业在不同时期可能出现在不同的职业清单上。选课前请核对官方清单：没有任何课程会自动通向签证。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Logistics là nghề 'vô hình' giữ cho thương mại Úc–Việt chạy.",
+    "en": "Logistics is the invisible trade that keeps Australia–Vietnam commerce moving.",
+    "zh": "物流是维持澳越贸易运转的“隐形”行业。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Học viên logistics",
+      "en": "Logistics enrolments",
+      "zh": "物流入学"
+     },
+     "value": {
+      "vi": "×8 từ 2017",
+      "en": "×8 since 2017",
+      "zh": "2017年起×8"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hỗ trợ kỹ năng từ",
+      "en": "Skills support since",
+      "zh": "技能援助始于"
+     },
+     "value": {
+      "vi": "1974",
+      "en": "1974",
+      "zh": "1974年"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thương mại 2 chiều 2024-25",
+      "en": "Two-way trade 2024-25",
+      "zh": "2024-25双边贸易"
+     },
+     "value": {
+      "vi": "28,5 tỷ AUD",
+      "en": "A$28.5b",
+      "zh": "285亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thiết bị viễn thông nhập",
+      "en": "Telecom imports",
+      "zh": "电信设备进口"
+     },
+     "value": {
+      "vi": "2,0 tỷ AUD",
+      "en": "A$2.0b",
+      "zh": "20亿澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Doanh nghiệp nêu nhu cầu",
+     "en": "Industry sets needs",
+     "zh": "企业提出需求"
+    },
+    {
+     "vi": "Chuẩn nghề mới",
+     "en": "New standards",
+     "zh": "新职业标准"
+    },
+    {
+     "vi": "Trường nghề đào tạo",
+     "en": "Colleges train",
+     "zh": "院校培训"
+    },
+    {
+     "vi": "Hàng hoá thông suốt",
+     "en": "Goods flow",
+     "zh": "货物畅通"
+    }
+   ],
+   "src": [
+    "dfat_aus4skills",
+    "dfat_vn",
+    "jsa_osl26"
+   ]
+  },
+  {
+   "id": "vn-trade-cattle",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "globe",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Gần 2 triệu con bò sang Việt Nam: chuỗi nghề phía sau chuyến tàu",
+    "en": "Almost 2 million cattle to Vietnam: the jobs behind every shipment",
+    "zh": "近200万头牛运往越南：每一船背后的职业链"
+   },
+   "lede": {
+    "vi": "Bộ Nông nghiệp Úc cho biết Việt Nam là thị trường xuất khẩu bò sống lớn thứ hai của Úc, đã nhập gần 2 triệu con trong mười năm qua.",
+    "en": "The Department of Agriculture says Vietnam is Australia's second-largest live cattle export destination, importing almost 2 million head over the past decade.",
+    "zh": "澳洲农业部称越南是澳洲第二大活牛出口目的地，过去十年进口近200万头。"
+   },
+   "body": {
+    "vi": [
+     "Tháng 11/2023, Việt Nam công bố tiêu chuẩn phúc lợi động vật quốc gia tương thích với tiêu chuẩn của Úc (hiện tự nguyện). Chương trình Xuất khẩu Gia súc do ngành chăn nuôi Úc phối hợp đã đào tạo nhân viên trại vỗ béo, vận chuyển và lò mổ tại Việt Nam.",
+     "ABARES ghi nhận thu nhập tăng chiếm hơn hai phần ba mức tăng tiêu thụ thịt bò của Việt Nam giai đoạn 2009–2019, và năm 2019 nhập khẩu đáp ứng khoảng 66% lượng thịt bò tiêu thụ. Bữa phở ở Hà Nội vì thế nối với những trang trại ở miền bắc nước Úc.",
+     "Ở đầu bên Úc, chuỗi này cần người chăn nuôi, công nhân trang trại, tài xế xe tải gia súc, nhân viên cảng, bác sĩ thú y và kiểm dịch viên. Muốn biết nghề nào đang thiếu và đủ điều kiện visa nào, hãy tra Danh sách Thiếu hụt Nghề của JSA và danh sách nghề của từng visa."
+    ],
+    "en": [
+     "In November 2023 Vietnam announced national animal welfare standards aligned with Australia's (voluntary for now). The industry's Livestock Export Program has trained Vietnamese feedlot, transport and abattoir staff.",
+     "ABARES notes that rising incomes drove over two-thirds of Vietnam's beef consumption growth between 2009 and 2019, and that imports met about 66% of beef consumption in 2019. A bowl of phở in Hanoi is thus linked to stations in northern Australia.",
+     "On the Australian side the chain needs stockpersons, farm hands, livestock truck drivers, port workers, vets and biosecurity officers. To see which jobs are in shortage and which visa they fit, check the JSA Occupation Shortage List and each visa's occupation list."
+    ],
+    "zh": [
+     "2023年11月，越南公布与澳洲接轨的国家动物福利标准（目前为自愿执行）。澳洲行业的牲畜出口计划已为越南育肥场、运输和屠宰场员工提供培训。",
+     "ABARES指出，2009–2019年越南牛肉消费增长中超过三分之二来自收入增长；2019年进口满足了约66%的牛肉消费。河内的一碗河粉因此连着澳洲北部的牧场。",
+     "在澳洲一端，这条链需要牧场工、农场帮工、牲畜卡车司机、港口工人、兽医和生物安全官员。哪些职业紧缺、适合哪种签证，请查JSA职业短缺清单及各签证的职业清单。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Nhu cầu thịt bò ở Việt Nam tạo việc làm ở vùng nông thôn Úc.",
+    "en": "Vietnam's appetite for beef creates jobs in regional Australia.",
+    "zh": "越南的牛肉需求为澳洲地区创造就业。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Xếp hạng thị trường",
+      "en": "Market rank",
+      "zh": "市场排名"
+     },
+     "value": {
+      "vi": "Thứ 2",
+      "en": "2nd",
+      "zh": "第2"
+     }
+    },
+    {
+     "label": {
+      "vi": "Bò sống, 10 năm",
+      "en": "Cattle, 10 years",
+      "zh": "十年活牛"
+     },
+     "value": {
+      "vi": "~2 triệu con",
+      "en": "~2m head",
+      "zh": "约200万头"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thịt bò nhập/tiêu thụ 2019",
+      "en": "Imported share of beef 2019",
+      "zh": "2019进口占比"
+     },
+     "value": {
+      "vi": "66%",
+      "en": "66%",
+      "zh": "66%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tiêu chuẩn phúc lợi",
+      "en": "Welfare standards",
+      "zh": "福利标准"
+     },
+     "value": {
+      "vi": "11/2023",
+      "en": "Nov 2023",
+      "zh": "2023年11月"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Trang trại miền bắc",
+     "en": "Northern stations",
+     "zh": "北部牧场"
+    },
+    {
+     "vi": "Cảng & tàu",
+     "en": "Port & ship",
+     "zh": "港口与船运"
+    },
+    {
+     "vi": "Trại vỗ béo Việt Nam",
+     "en": "Vietnamese feedlots",
+     "zh": "越南育肥场"
+    },
+    {
+     "vi": "Bữa ăn gia đình",
+     "en": "Family table",
+     "zh": "家庭餐桌"
+    }
+   ],
+   "src": [
+    "daff_cattle_vn",
+    "abares_cattle",
+    "jsa_osl26"
+   ]
+  },
+  {
+   "id": "vn-trade-agvisa",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "spark",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Thoả thuận visa nông nghiệp 2022: Việt Nam là nước đầu tiên ký với Úc",
+    "en": "The 2022 agriculture visa deal: Vietnam was the first country to sign with Australia",
+    "zh": "2022年农业签证协议：越南是首个与澳洲签约的国家"
+   },
+   "lede": {
+    "vi": "Ngày 28/3/2022, Úc và Việt Nam ký Biên bản ghi nhớ song phương đầu tiên theo Chương trình Visa Nông nghiệp Úc, gắn với Chiến lược Tăng cường Gắn kết Kinh tế mà hai Thủ tướng công bố ngày 1/11/2021.",
+    "en": "On 28 March 2022 Australia and Vietnam signed the first bilateral MOU under the Australian Agriculture Visa Program, linked to the Enhanced Economic Engagement Strategy launched by both Prime Ministers on 1 November 2021.",
+    "zh": "2022年3月28日，澳越签署澳洲农业签证计划下的首份双边谅解备忘录，与两国总理于2021年11月1日启动的《加强经济联系战略》挂钩。"
+   },
+   "body": {
+    "vi": [
+     "Theo thông cáo của Bộ trưởng Ngoại giao, chương trình nhằm cung cấp nguồn lao động dài hạn cho nông nghiệp và các ngành sơ cấp của Úc: trồng trọt, bò sữa, len, ngũ cốc, thuỷ sản và lâm nghiệp, kể cả dịch vụ hỗ trợ và chế biến sơ cấp. Chương trình bổ sung chứ không thay thế chương trình PALM dành cho các nước Thái Bình Dương và Timor-Leste.",
+     "Đằng sau là một thực tế thương mại: lúa mì, bông và thịt bò là những mặt hàng Úc bán sang Việt Nam, và những trang trại xuất khẩu ấy cần người làm ở vùng nông thôn. DFAT hiện mô tả cơ chế này là Thoả thuận Dịch chuyển Lao động Việt Nam, đang được hai chính phủ triển khai qua một biên bản ghi nhớ.",
+     "Với người đọc, điều quan trọng là phân biệt: thoả thuận giữa hai chính phủ không phải là một visa tự nộp. Hãy tìm thông tin chính thức trên trang PALM và Home Affairs, cảnh giác với 'dịch vụ' thu phí hứa hẹn suất đi Úc, và hỏi đại lý di trú đã đăng ký với OMARA khi cần tư vấn cá nhân."
+    ],
+    "en": [
+     "According to the Foreign Minister's release, the program aims to provide long-term labour for Australia's agriculture and primary industries: horticulture, dairy, wool, grains, fisheries and forestry, including support services and primary processing. It supplements, rather than replaces, the PALM scheme for Pacific countries and Timor-Leste.",
+     "Behind it is a trade fact: wheat, cotton and beef are among what Australia sells to Vietnam, and those export farms need workers in the regions. DFAT now describes the mechanism as the Vietnam Labour Mobility Arrangement, which the two governments are implementing through an MOU.",
+     "For readers, the key distinction is this: a government-to-government arrangement is not a visa you can lodge yourself. Look for official information on the PALM and Home Affairs websites, be wary of paid 'services' promising a place in Australia, and consult an OMARA-registered agent for personal advice."
+    ],
+    "zh": [
+     "据外交部长新闻稿，该计划旨在为澳洲农业和初级产业提供长期劳动力：园艺、乳业、羊毛、谷物、渔业和林业，包括配套服务和初级加工。它是对面向太平洋国家和东帝汶的PALM计划的补充，而非替代。",
+     "背后是贸易现实：小麦、棉花和牛肉都是澳洲销往越南的商品，这些出口农场需要地区劳动力。DFAT现将该机制称为“越南劳动力流动安排”，由两国政府通过谅解备忘录推进。",
+     "对读者而言，关键是区分：政府间安排不是可自行递交的签证。请在PALM和内政部官网查找官方信息，警惕收费承诺赴澳名额的“服务”，个人建议请咨询OMARA注册代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Thoả thuận lao động giữa hai chính phủ không phải visa tự nộp: chỉ tin nguồn chính thức.",
+    "en": "A government-to-government labour deal is not a self-lodged visa: trust official sources only.",
+    "zh": "政府间劳务安排不是自行申请的签证：只信官方来源。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Ngày ký MOU",
+      "en": "MOU signed",
+      "zh": "签署日期"
+     },
+     "value": {
+      "vi": "28/3/2022",
+      "en": "28 Mar 2022",
+      "zh": "2022年3月28日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chiến lược EEES",
+      "en": "EEES launched",
+      "zh": "EEES启动"
+     },
+     "value": {
+      "vi": "1/11/2021",
+      "en": "1 Nov 2021",
+      "zh": "2021年11月1日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngành được nêu",
+      "en": "Sectors named",
+      "zh": "涵盖行业"
+     },
+     "value": {
+      "vi": "6",
+      "en": "6",
+      "zh": "6个"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lúa mì xuất 2023-24",
+      "en": "Wheat exports 2023-24",
+      "zh": "2023-24小麦出口"
+     },
+     "value": {
+      "vi": "0,7 tỷ AUD",
+      "en": "A$0.7b",
+      "zh": "7亿澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Hai chính phủ ký MOU",
+     "en": "Governments sign MOU",
+     "zh": "两国签署备忘录"
+    },
+    {
+     "vi": "Ngành sơ cấp cần người",
+     "en": "Primary industries need staff",
+     "zh": "初级产业缺人"
+    },
+    {
+     "vi": "Tuyển qua kênh chính thức",
+     "en": "Official recruitment",
+     "zh": "官方渠道招募"
+    },
+    {
+     "vi": "Làm việc ở vùng",
+     "en": "Work in the regions",
+     "zh": "赴地区工作"
+    }
+   ],
+   "src": [
+    "fm_agvisa",
+    "dfat_vn",
+    "dfat_eees"
+   ]
+  },
   {
    "id": "vn-trade-mets",
    "date": "2026-12-06",

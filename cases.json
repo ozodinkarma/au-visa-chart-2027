@@ -481,6 +481,173 @@
      "gov": true
     }
    ]
+  },
+  {
+   "id": "ned-kelly",
+   "year": "1880 / 2013",
+   "place": {
+    "vi": "Glenrowan và Melbourne, Victoria",
+    "en": "Glenrowan and Melbourne, Victoria",
+    "zh": "维多利亚州格伦罗旺与墨尔本"
+   },
+   "emoji": "🛡️",
+   "title": {
+    "vi": "Ned Kelly: bộ giáp sắt, phiên toà hai ngày và lá thư ký bằng dấu X",
+    "en": "Ned Kelly: the iron armour, a two-day trial and a letter signed with an X",
+    "zh": "内德·凯利：铁盔甲、两天的审判和一封以X签名的信"
+   },
+   "lede": {
+    "vi": "Kẻ cướp đường nổi tiếng nhất nước Úc bị bắt ở Glenrowan năm 1880, bị xử tại Melbourne ngày 28–29/10/1880 và bị treo cổ ở Nhà tù Melbourne Cũ ngày 11/11/1880.",
+    "en": "Australia's most famous bushranger was captured at Glenrowan in 1880, tried in Melbourne on 28–29 October 1880 and hanged at the Old Melbourne Gaol on 11 November 1880.",
+    "zh": "澳洲最著名的丛林大盗于1880年在格伦罗旺被捕，1880年10月28–29日在墨尔本受审，同年11月11日在墨尔本旧监狱被处以绞刑。"
+   },
+   "body": {
+    "vi": [
+     "Băng Kelly hoạt động ở đông bắc Victoria cuối thập niên 1870. Trong cuộc vây bắt ở Glenrowan, Ned mặc bộ giáp tự rèn từ lưỡi cày; bộ giáp ấy nay trưng bày tại Thư viện Bang Victoria. Ông bị thương nặng và là thành viên duy nhất của băng bị bắt sống.",
+     "Tại Toà Hình sự Trung ương ở phố Russell, thẩm phán Redmond Barry chủ toạ. Bồi thẩm đoàn chỉ cân nhắc khoảng 25 phút trước khi kết luận Kelly phạm tội giết cảnh sát viên Thomas Lonigan, và bản án tử hình bắt buộc được tuyên.",
+     "Hồ sơ của Lưu trữ Công Victoria (PROV) giữ một lá thư ngày 10/11/1880, Kelly đọc cho người khác viết vì tay bị thương, ký bằng dấu X, xin được trao thi thể cho gia đình. Gần 130 năm sau, giới pháp y Victoria xác định được hài cốt của ông, và gia đình an táng ông ở Greta năm 2013."
+    ],
+    "en": [
+     "The Kelly Gang operated in north-east Victoria in the late 1870s. During the siege at Glenrowan, Ned wore home-made armour beaten from ploughshares; it is now displayed at the State Library Victoria. He was badly wounded and was the only gang member taken alive.",
+     "At the Central Criminal Court in Russell Street, Justice Redmond Barry presided. The jury deliberated for about 25 minutes before finding Kelly guilty of murdering Constable Thomas Lonigan, and the mandatory death sentence was passed.",
+     "Public Record Office Victoria holds a letter dated 10 November 1880, dictated by Kelly because of his injuries and signed with an X, asking that his body be given to his family. Some 130 years later Victorian forensic scientists identified his remains, and his family buried him at Greta in 2013."
+    ],
+    "zh": [
+     "凯利帮在19世纪70年代末活跃于维多利亚州东北部。在格伦罗旺围捕中，内德穿着用犁铧锻成的自制盔甲，这副盔甲如今陈列在维多利亚州立图书馆。他身受重伤，是帮中唯一被活捉的成员。",
+     "在拉塞尔街的中央刑事法院，雷德蒙·巴里法官主审。陪审团仅商议约25分钟便裁定凯利谋杀警员托马斯·朗尼根罪名成立，随后宣判法定死刑。",
+     "维多利亚公共档案馆保存着一封1880年11月10日的信：凯利因伤口述、以X签名，请求将遗体交还家人。约130年后，维多利亚法医鉴定出他的遗骸，家人于2013年将他安葬在格雷塔。"
+    ]
+   },
+   "lesson": {
+    "vi": "Một nhân vật có thể vừa là huyền thoại dân gian vừa là bị cáo trước toà; hồ sơ lưu trữ giúp ta phân biệt chuyện kể với sự thật.",
+    "en": "A figure can be both folk legend and court defendant; archives help us separate story from fact.",
+    "zh": "一个人物可以既是民间传奇又是法庭被告；档案帮助我们区分故事与事实。"
+   },
+   "src": [
+    {
+     "t": "State Library Victoria: Ned Kelly – trial and execution",
+     "u": "https://guides.slv.vic.gov.au/ned-kelly/trial-execution",
+     "gov": true
+    },
+    {
+     "t": "Public Record Office Victoria: Ned Kelly's burial wish",
+     "u": "https://access.prov.vic.gov.au/about-us/our-blog/ned-kellys-burial-wish",
+     "gov": true
+    },
+    {
+     "t": "Public Record Office Victoria: Ned Kelly historical collection",
+     "u": "https://prov.vic.gov.au/explore-collection/explore-topic/ned-kelly-historical-collection",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "lasseter",
+   "year": "1930–1931",
+   "place": {
+    "vi": "Trung Úc (gần dãy Petermann)",
+    "en": "Central Australia (near the Petermann Ranges)",
+    "zh": "澳洲中部（彼得曼山脉附近）"
+   },
+   "emoji": "⛏️",
+   "title": {
+    "vi": "Mỏ vàng Lasseter: cuộc săn vàng có máy bay, xe tải và một cuốn nhật ký",
+    "en": "Lasseter's Reef: a gold hunt with a plane, a truck and a diary",
+    "zh": "拉塞特金矿：有飞机、卡车和一本日记的寻金之旅"
+   },
+   "lede": {
+    "vi": "Giữa Đại Suy thoái, Harold Lasseter thuyết phục được một công ty tài trợ đoàn thám hiểm đi tìm mạch vàng khổng lồ mà ông nói từng thấy ở Trung Úc. Đoàn rời Alice Springs ngày 21/7/1930.",
+    "en": "In the depths of the Depression, Harold Lasseter persuaded a company to fund an expedition to find a vast gold reef he said he had seen in Central Australia. It left Alice Springs on 21 July 1930.",
+    "zh": "大萧条时期，哈罗德·拉塞特说服一家公司资助探险队，寻找他声称在澳洲中部见过的巨大金矿脉。探险队于1930年7月21日从艾丽斯斯普林斯出发。"
+   },
+   "body": {
+    "vi": [
+     "Công ty Thăm dò Vàng Trung Úc (CAGE) trang bị cho đoàn một xe tải sáu bánh và một máy bay nhỏ đặt tên Golden Quest, theo Thư viện Bang NSW là máy bay hạng nhẹ đầu tiên dùng cho kiểu thám hiểm này. Chiếc máy bay lật úp khi cất cánh từ đường băng tạm và phải thay bằng Golden Quest II.",
+     "Các thành viên dần nghi ngờ vì Lasseter không thông thuộc vùng đất. Ông tách đoàn đi tiếp và mất ở sa mạc năm 1931; đoàn của Bob Buck sau đó tìm thấy thi thể ông. Nhật ký của ông nói đã cắm mốc mạch vàng.",
+     "Công ty tổ chức đoàn thứ hai năm 1931 có hai nhà địa chất của chính phủ. Họ kết luận khu vực 'không chứa vàng', và các cuộc tìm kiếm đến tận thập niên 1970 cũng thất bại. Cuốn nhật ký nay nằm trong bộ sưu tập của Thư viện Bang NSW."
+    ],
+    "en": [
+     "The Central Australian Gold Exploration Company (CAGE) equipped the party with a six-wheel truck and a light plane named Golden Quest, which the State Library of NSW says was the first light aircraft used on such an expedition. It flipped on take-off from a makeshift strip and was replaced by Golden Quest II.",
+     "Members grew doubtful because Lasseter did not know the country well. He went on alone and died in the desert in 1931; a party led by Bob Buck later found his body. His diary claimed he had pegged the reef.",
+     "The company sent a second expedition in 1931 with two government geologists. They reported the area was 'not gold-bearing', and searches as late as the 1970s also failed. The diary is now in the State Library of NSW collection."
+    ],
+    "zh": [
+     "中澳黄金勘探公司（CAGE）为探险队配备了一辆六轮卡车和一架名为“Golden Quest”的轻型飞机；据新州州立图书馆，这是首架用于此类探险的轻型飞机。飞机在临时跑道起飞时翻覆，后由“Golden Quest II”替代。",
+     "由于拉塞特不熟悉地形，队员们逐渐起疑。他独自继续前行，1931年死于沙漠；鲍勃·巴克带领的小队后来找到了他的遗体。他的日记称已为矿脉立桩。",
+     "公司于1931年派出第二支探险队，随行有两名政府地质学家。他们报告该地区“不含金”，直到20世纪70年代的搜寻也都失败。这本日记现藏于新州州立图书馆。"
+    ]
+   },
+   "lesson": {
+    "vi": "Lời hứa làm giàu nhanh càng hấp dẫn thì càng cần kiểm chứng; ngày nay cũng vậy với những 'cơ hội' visa hay đầu tư.",
+    "en": "The more tempting a get-rich-quick promise, the more it needs checking; the same goes today for visa or investment 'opportunities'.",
+    "zh": "致富承诺越诱人越需要核实；今天的签证或投资“机会”也是如此。"
+   },
+   "src": [
+    {
+     "t": "State Library of NSW: Lasseter – first expedition",
+     "u": "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/exploration/lasseter/first_expedition.html",
+     "gov": true
+    },
+    {
+     "t": "State Library of NSW: Lasseter – second expedition",
+     "u": "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/exploration/lasseter/second_expedition.html",
+     "gov": true
+    },
+    {
+     "t": "State Library of NSW: Lasseter's diary",
+     "u": "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/exploration/lasseter/diary/index.html",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "marree-man",
+   "year": "1998 / 2016",
+   "place": {
+    "vi": "Gần Marree, Nam Úc",
+    "en": "Near Marree, South Australia",
+    "zh": "南澳马里镇附近"
+   },
+   "emoji": "🛩️",
+   "title": {
+    "vi": "Người khổng lồ Marree: hình vẽ dài 3,5 km mà không ai nhận là tác giả",
+    "en": "The Marree Man: a 3.5-kilometre figure nobody has claimed",
+    "zh": "马里巨人：一个3.5公里长、无人认领的地画"
+   },
+   "lede": {
+    "vi": "Tháng 6/1998, một phi công bay qua vùng hẻo lánh Nam Úc phát hiện hình một người đàn ông cầm gậy ném khắc trên mặt đất, dài khoảng 3,5 km. Đến nay vẫn chưa có ai đáng tin nhận là tác giả.",
+    "en": "In June 1998 a pilot flying over outback South Australia spotted the figure of a man with a throwing stick etched into the ground, about 3.5 km long. To this day no credible source has claimed it.",
+    "zh": "1998年6月，一名飞行员飞越南澳内陆时发现地面上刻着一个手持投掷棒的男子图案，长约3.5公里。至今没有可信的来源认领。"
+   },
+   "body": {
+    "vi": [
+     "Theo Cục Địa chất Hoa Kỳ (USGS), vệ tinh Landsat 5 đã chụp được hình này ngay tháng 6/1998. Muốn thấy trọn hình từ máy bay phải bay ở độ cao khoảng 3.000 feet. Cách tạo ra một hình lớn và cân đối như vậy mà không ai thấy vẫn là câu hỏi mở.",
+     "Mưa gió làm hình mờ dần: ảnh Landsat 7 tháng 7/2000 chỉ còn đường viền. Tháng 8/2016, hình được khắc lại bằng máy san đất và GPS, với các rãnh có thể giữ nước để cây cỏ mọc lên, giúp hình tồn tại lâu hơn.",
+     "⚠ Nhiều báo chí đưa tin về các bản fax nặc danh và giả thuyết tác giả, nhưng không có kết luận chính thức. Hình nằm trên đất có ý nghĩa với người bản địa địa phương, nên mọi câu chuyện về nó cần tôn trọng chủ sở hữu truyền thống."
+    ],
+    "en": [
+     "According to the US Geological Survey (USGS), Landsat 5 captured the figure in June 1998. To see it whole from a plane you need to be at about 3,000 feet. How such a large, well-proportioned figure was made without anyone noticing is still an open question.",
+     "Wind and rain wore it down: a July 2000 Landsat 7 image shows little more than an outline. In August 2016 it was re-etched with a grader and GPS, using grooves that trap water so plants can grow and help the figure last.",
+     "⚠ Media have reported anonymous faxes and theories about who made it, but there is no official finding. The figure sits on country that matters to local Aboriginal people, so any story about it should respect the traditional owners."
+    ],
+    "zh": [
+     "据美国地质调查局（USGS），Landsat 5卫星于1998年6月拍到了该图案。要从飞机上看到全貌，需在约3,000英尺高度。如何在无人察觉的情况下画出如此巨大且比例匀称的图案，至今仍是谜。",
+     "风雨使其逐渐模糊：2000年7月的Landsat 7图像只剩轮廓。2016年8月，有人用平地机和GPS重新刻画，沟槽可蓄水长草，使图案更持久。",
+     "⚠ 媒体报道过匿名传真和作者猜测，但没有官方结论。图案所在土地对当地原住民有重要意义，讲述它时应尊重传统所有者。"
+    ]
+   },
+   "lesson": {
+    "vi": "Không phải bí ẩn nào cũng cần lời giải ngay; điều quan trọng là phân biệt dữ kiện kiểm chứng được với tin đồn.",
+    "en": "Not every mystery needs an instant answer; what matters is separating verifiable facts from rumour.",
+    "zh": "并非每个谜都需要立即解答；重要的是区分可核实的事实与传闻。"
+   },
+   "src": [
+    {
+     "t": "USGS: EarthView – Marree Man geoglyph does reappearing act",
+     "u": "https://www.usgs.gov/news/science-snippet/earthview-marree-man-geoglyph-australia-does-reappearing-act",
+     "gov": true
+    }
+   ]
   }
  ]
 }
