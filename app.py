@@ -512,6 +512,22 @@ def svg_png_button(svgtxt, fname, key):
 const a=document.createElement('a');a.download={json.dumps(fname)};a.href=c.toDataURL('image/png');document.body.appendChild(a);a.click();}};i.src='data:image/svg+xml;base64,{b64}';}}</script>""", height=50)
 
 
+def speak(text, key):
+    """Read-aloud button using the phone/browser's built-in voice (Web Speech API)."""
+    voice = {"vi": "vi-VN", "en": "en-AU", "zh": "zh-CN"}[lang]
+    lab = {"vi": ("🔊 Đọc to", "⏹ Dừng"), "en": ("🔊 Read aloud", "⏹ Stop"), "zh": ("🔊 朗读", "⏹ 停止")}[lang]
+    _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html
+    _frame(f"""<style>body{{margin:0}}button{{height:46px;border:0;border-radius:14px;font:700 16px -apple-system,Segoe UI,sans-serif;cursor:pointer;padding:0 16px}}
+#p{{background:#ff9f0a;color:#1c1c1e;flex:1}}#s{{background:#e5e5ea;color:#1c1c1e}}#r{{background:#e5e5ea;color:#1c1c1e}}</style>
+<div style="display:flex;gap:8px"><button id="p">{lab[0]}</button><button id="r">🐢</button><button id="s">{lab[1]}</button></div>
+<script>const T={json.dumps(text)},L={json.dumps(voice)};let rate=0.9;const ss=window.speechSynthesis||(window.parent&&window.parent.speechSynthesis);
+function go(){{if(!ss){{alert('Thiết bị chưa hỗ trợ đọc to');return}}ss.cancel();const parts=T.match(/[^.!?。！？\n]+[.!?。！？]?/g)||[T];
+const vs=ss.getVoices();const v=vs.find(x=>x.lang&&x.lang.replace('_','-').toLowerCase().startsWith(L.slice(0,2)));
+parts.forEach(t=>{{const m=new SpeechSynthesisUtterance(t.trim());m.lang=L;m.rate=rate;if(v)m.voice=v;ss.speak(m)}})}}
+document.getElementById('p').onclick=go;document.getElementById('s').onclick=()=>ss&&ss.cancel();
+document.getElementById('r').onclick=()=>{{rate=rate>0.8?0.7:0.9;document.getElementById('r').innerText=rate<0.8?'🐇':'🐢';go()}};</script>""", height=52)
+
+
 def title(key, icon=None):
     st.markdown(f'<div class="ltitle">{esc(u(key))}</div>', unsafe_allow_html=True)
 
@@ -809,6 +825,7 @@ elif page == "articles":
         with c1:
             paras = "".join(f"<p>{esc(x)}</p>" for x in loc(a["body"]))
             st.markdown(f'<div class="story"><div class="small" style="margin-top:12px">{esc(loc(a["tag"]))} · {esc(a.get("date", ""))}</div><h2 style="margin:2px 0 4px">{esc(loc(a["title"]))}</h2><p class="lede">{esc(loc(a["lede"]))}</p>{paras}<div class="take">💡 {esc(u("key"))}: {esc(loc(a["takeaway"]))}</div></div>', unsafe_allow_html=True)
+            speak(loc(a["title"]) + ". " + loc(a["lede"]) + " " + " ".join(loc(a["body"])) + " " + u("key") + ": " + loc(a["takeaway"]), "sp_a" + a["id"])
             st.caption(f"{u('src')}: " + isrc(a["src"]))
         with c2:
             sv = article_svg(a, lang)
@@ -841,6 +858,7 @@ elif page == "jokes":
         idx = random.choice(choices); st.session_state["jidx"] = idx
     j = pool[idx]; seen.add(j["title"]["en"])
     st.markdown(f'<div class="joke"><div class="em">{j["emoji"]}</div><h3>{esc(loc(j["title"]))}</h3><p>{esc(loc(j["joke"]))}</p></div>', unsafe_allow_html=True)
+    speak(loc(j["title"]) + ". " + loc(j["joke"]) + " " + u("j_tip") + ": " + loc(j["tip"]), "sp_j")
     with st.expander("💡 " + u("j_tip")):
         st.write(loc(j["tip"]))
     fb = st.feedback("faces", key=f"fb_{j['title']['en']}")
@@ -864,6 +882,7 @@ elif page == "tuvi":
 <div class="tvd">{ld}</div><div class="tvm">{esc(u('tv_lunar'))} · {ld}/{lm}{(' ' + esc(u('tv_leap'))) if leap else ''} · {esc(info['year'])}</div>
 <div class="tvc"><span>{esc(u('tv_dayc'))} <b>{esc(info['day'])}</b></span><span>{esc(u('tv_monc'))} <b>{esc(info['month'])}</b></span><span>{esc(u('tv_yearc'))} <b>{esc(info['year'])}</b></span></div>
 <div class="tvb">{'☀️ ' + esc(u('tv_good')) if good else '🌑 ' + esc(u('tv_bad'))} · {esc(info['than'])}</div></div>""", unsafe_allow_html=True)
+        speak(f"{u('tv_lunar')} {ld} / {lm}. {u('tv_dayc')} {info['day']}, {u('tv_monc')} {info['month']}, {u('tv_yearc')} {info['year']}. {u('tv_good') if good else u('tv_bad')}, {info['than']}. {u('tv_hours')}: " + ", ".join(f"{c} {h}" for c, h in info["hours"]), "sp_cal")
         st.markdown(f"**{u('tv_hours')}**")
         st.markdown("".join(f'<span class="chip" style="font-size:13px">{esc(c)} · {h}</span>' for c, h in info["hours"]), unsafe_allow_html=True)
         st.caption(u("tv_visa"))
@@ -910,6 +929,7 @@ elif page == "tuvi":
             mean = loc(f.get("meaning", {})) or f.get("meaning", {}).get("vi", "")
             if mean:
                 st.markdown(f'<div class="take">🔮 {esc(u("xs_mean"))}: {esc(mean)}</div>', unsafe_allow_html=True)
+                speak(f"{u('xs_no')} {n}. {loc(f.get('rank', {}))}. {loc(f.get('verse', {}))} {mean}", f"sp_x{n}")
             else:
                 st.caption(u("xs_soon"))
             if st.button(u("xs_keo"), width="stretch"):
@@ -918,7 +938,12 @@ elif page == "tuvi":
             if k is not None:
                 face = lambda up: "🌕" if up else "🌑"
                 st.markdown(f"<div style='font-size:44px;text-align:center'>{face(k[0])} {face(k[1])}</div>", unsafe_allow_html=True)
-                (st.success(u("xs_thanh")) if k[0] != k[1] else st.warning(u("xs_am")) if not k[0] else st.info(u("xs_cuoi")))
+                if k[0] != k[1]:
+                    st.success(u("xs_thanh"))
+                elif not k[0]:
+                    st.warning(u("xs_am"))
+                else:
+                    st.info(u("xs_cuoi"))
         st.caption(u("tv_ent"))
     with tab2:
         b = st.date_input(u("tv_birth"), value=date(1995, 6, 15), min_value=date(1920, 1, 1), max_value=date(2100, 12, 31), format="DD/MM/YYYY", key="birth")
@@ -954,6 +979,7 @@ elif page == "guide":
     title("t_guide")
     st.markdown(f'<div class="story"><h2 style="margin-bottom:2px">{esc(u("g_hi"))} 👋</h2><div class="small" style="margin-bottom:10px">— {esc(u("g_from"))}</div>' +
                 "".join(f"<p>{esc(x)}</p>" for x in u("g_body")) + "</div>", unsafe_allow_html=True)
+    speak(u("g_hi") + " " + " ".join(u("g_body")), "sp_g")
     st.markdown(f"### {u('g_how')}")
     st.markdown('<div class="steps">' + "".join(f'<div class="stp"><i>{j + 1}</i><div>{svg(ic, 18)} {esc(t)}</div></div>' for j, (ic, t) in enumerate(u("g_steps"))) + "</div>", unsafe_allow_html=True)
     st.markdown(f'<a class="cta" href="?page=gopy&lang={lang}" target="_self">{esc(u("g_cta"))}</a>', unsafe_allow_html=True)
@@ -1002,7 +1028,10 @@ elif page == "agent":
     st.markdown("**" + u("ag_check") + "**")
     marn = st.text_input(u("ag_marn"), max_chars=7).strip()
     if marn:
-        st.success(u("ag_ok")) if re.fullmatch(r"\d{7}", marn) else st.error(u("ag_bad"))
+        if re.fullmatch(r"\d{7}", marn):
+            st.success(u("ag_ok"))
+        else:
+            st.error(u("ag_bad"))
     st.link_button("🔎 " + u("ag_btn"), SRC["omara"]["url"], type="primary", width="stretch")
     st.markdown("### " + u("ag_partners"))
     agents = []
