@@ -138,6 +138,34 @@ U = {
  "sys": ("Thay đổi của hệ thống", "System-wide changes", "制度性变化"), "srcs": ("Nguồn chính phủ", "Government sources", "政府来源"),
 }
 U.update({
+ "tv_xam": ("Xin xăm", "Fortune sticks", "求签"), "xs_btn": ("🙏 Lắc ống xăm", "🙏 Shake the sticks", "🙏 摇签筒"),
+ "xs_wish": ("Thành tâm nghĩ về điều bạn muốn hỏi (không bắt buộc ghi)", "Think about your question (optional)", "默想你想问的事（可不填）"),
+ "xs_no": ("Quẻ số", "Stick no.", "第"), "xs_soon": ("Nội dung quẻ này đang được cập nhật.", "This fortune's text is coming soon.", "此签内容即将更新。"),
+ "xs_keo": ("🪙 Xin keo xác nhận", "🪙 Toss the moon blocks", "🪙 掷筊确认"),
+ "xs_thanh": ("Thánh keo (một sấp một ngửa): quẻ được chấp nhận ✨", "Holy answer (one up, one down): the stick is accepted ✨", "圣筊（一阴一阳）：此签成立 ✨"),
+ "xs_am": ("Âm keo (hai sấp): thử lắc lại nhé", "Both down: shake again", "阴筊（双阴）：请重新摇签"),
+ "xs_cuoi": ("Tiếu keo (hai ngửa): thần cười, hỏi lại cho rõ 😄", "Both up (laughing blocks): ask more clearly 😄", "笑筊（双阳）：神明笑了，再问清楚 😄"),
+ "xs_verse": ("Thơ quẻ", "Verse", "签诗"), "xs_mean": ("Luận giải", "Interpretation", "解签"),
+ "t_tuvi": ("Tử vi & Lịch vạn sự", "Lunar calendar & zodiac", "黄历与生肖"),
+ "tv_ent": ("🎎 Mục giải trí và văn hoá dân gian. Không liên quan, không ảnh hưởng tới kết quả xét visa hay thông tin di trú trong app.",
+            "🎎 Entertainment and folk culture only. It has nothing to do with, and no effect on, visa outcomes or the migration information in this app.",
+            "🎎 仅供娱乐与民俗文化参考，与签证结果及本应用的移民信息无关。"),
+ "tv_cal": ("Lịch vạn sự", "Almanac", "黄历"), "tv_zod": ("Tử vi con giáp", "Zodiac", "生肖"), "tv_match": ("Xem tuổi hợp", "Compatibility", "生肖配对"),
+ "tv_day": ("Chọn ngày", "Pick a date", "选择日期"), "tv_lunar": ("Âm lịch", "Lunar date", "农历"), "tv_leap": ("nhuận", "leap", "闰"),
+ "tv_dayc": ("Ngày", "Day", "日"), "tv_monc": ("Tháng", "Month", "月"), "tv_yearc": ("Năm", "Year", "年"),
+ "tv_good": ("Ngày hoàng đạo", "Auspicious day (hoàng đạo)", "黄道吉日"), "tv_bad": ("Ngày hắc đạo", "Inauspicious day (hắc đạo)", "黑道日"),
+ "tv_hours": ("Giờ hoàng đạo", "Auspicious hours", "黄道吉时"), "tv_month": ("Lịch tháng", "Month view", "月历"),
+ "tv_tz": ("Tính theo giờ Việt Nam (UTC+7), như lịch treo tường ở Việt Nam.", "Calculated for Vietnam time (UTC+7), like a Vietnamese wall calendar.", "按越南时间（UTC+7）计算，与越南挂历一致。"),
+ "tv_visa": ("Ngày đẹp để nộp visa? Home Affairs không xem ngày hoàng đạo 😄 Hồ sơ đầy đủ mới là 'giờ tốt' nhất.", "A lucky day to lodge a visa? Home Affairs doesn't check the almanac 😄 A complete application is the best luck.", "吉日递签？内政部可不看黄历 😄 材料齐全才是最好的吉时。"),
+ "tv_birth": ("Ngày sinh (dương lịch)", "Date of birth (solar)", "出生日期（公历）"), "tv_menh": ("Mệnh (nạp âm)", "Element (nạp âm)", "纳音五行"),
+ "tv_trait": ("Tính cách", "Personality", "性格"), "tv_2027": ("Năm 2027 Đinh Mùi", "Year 2027 (Fire Goat)", "2027丁未年"),
+ "tv_harm": ("Tam hợp", "Triple harmony", "三合"), "tv_clash": ("Xung", "Clash", "相冲"),
+ "tv_tet": ("Sinh trước Tết thì tính tuổi năm âm lịch trước đó, app đã tự tính.", "Born before Lunar New Year? Your zodiac is the previous lunar year; the app handles this.", "春节前出生按上一农历年计算，本应用已自动处理。"),
+ "tv_a": ("Người A", "Person A", "甲方"), "tv_b": ("Người B", "Person B", "乙方"),
+ "tv_m_good": ("Tam hợp: rất hợp theo dân gian 💞", "Triple harmony: a great match in folklore 💞", "三合：民间认为非常相配 💞"),
+ "tv_m_six": ("Lục hợp: hợp nhau 💕", "Six harmony: a good match 💕", "六合：相配 💕"),
+ "tv_m_bad": ("Lục xung: dân gian bảo hay 'cãi nhau', nhưng tình cảm thật mới quan trọng 😉", "Clash: folklore says you'll bicker, but real feelings matter more 😉", "六冲：民间说爱拌嘴，但真感情更重要 😉"),
+ "tv_m_ok": ("Bình hoà: không xung không hợp, tuỳ hai bạn vun đắp 🙂", "Neutral: no clash, no special bond, it's up to you 🙂", "平和：不冲不合，看你们经营 🙂"),
  "t_aus": ("Khám phá nước Úc", "Discover Australia", "认识澳洲"), "t_data": ("Dữ liệu di dân", "Migration data", "移民数据"),
  "t_articles": ("Tin & phân tích", "Stories & analysis", "资讯与分析"), "t_jokes": ("Chuyện cười kiểu Úc", "Aussie culture laughs", "澳式笑话"),
  "t_news": ("Thay đổi luật", "Law changes", "法规变化"),
@@ -183,8 +211,13 @@ loc = lambda x: x[lang] if isinstance(x, dict) else x
 import random
 import altair as alt
 from icons import svg
+import calendar as _cal
+from datetime import date, timedelta
+import lunar
 
 INS = json.loads((HERE / "insights.json").read_text(encoding="utf-8"))
+FORT = {f["no"]: f for f in json.loads((HERE / "fortunes.json").read_text(encoding="utf-8"))["items"]}
+ZOD = json.loads((HERE / "zodiac.json").read_text(encoding="utf-8"))["animals"]
 JOKES = json.loads((HERE / "jokes.json").read_text(encoding="utf-8"))["items"]
 ISRC = INS["sources"]
 APP_URL = "https://visa-uc-2027-test.streamlit.app"
@@ -255,10 +288,15 @@ div[data-testid="stAlert"]{border-radius:14px}
 .story .lede{font-size:18px;font-weight:600;color:#000}.take{background:linear-gradient(160deg,#fff4e0,#ffe8c2);border-radius:16px;padding:12px 14px;font-weight:600;color:#7a4b00;margin:10px 0}
 .joke{border-radius:24px;padding:22px 22px 18px;background:linear-gradient(160deg,#fff,#f7f2ff);color:#1c1c1e;margin:8px 0;box-shadow:0 8px 20px rgba(88,86,214,.08)}
 .joke .em{font-size:46px;line-height:1}.joke h3{margin:8px 0 6px;font-size:21px;font-weight:800}.joke p{font-size:16.5px;line-height:1.55;margin:0}
+.tv{border-radius:26px;color:#fff;padding:20px 22px;margin:8px 0 12px;text-align:center}.tvd{font-size:96px;font-weight:800;line-height:1}.tvm{font-size:15px;opacity:.9;margin:4px 0 12px}
+.tvc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.tvc span{background:rgba(255,255,255,.18);border-radius:12px;padding:6px 10px;font-size:13px}.tvb{margin-top:12px;font-weight:700;font-size:16px}
+.mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:6px 0}.mh{text-align:center;font-size:12px;color:#8e8e93;font-weight:600}
+.mc{background:#fff;border-radius:12px;padding:6px 4px;text-align:center;min-height:52px}.mc b{display:block;font-size:16px}.mc span{font-size:11px;color:#8e8e93}.mc.out{background:transparent}
+.mc.g{background:#fff4e0}.mc.g b:after{content:" ☀️";font-size:9px}.mc.first span{color:#b3261e;font-weight:700}.mc.sel{outline:2px solid #b3261e}
 .state{background:#fff;border-radius:20px;padding:14px 16px;margin:6px 0}
 @media (prefers-color-scheme: dark){.stApp{background:#000!important}.card,.vcard,.ring div,div[data-testid="stExpander"],div[data-testid="stMetric"],.gauge,.stat div,.fact,.art,.story,.state,div[data-testid="stSlider"]{background:#1c1c1e!important;color:#fff!important}
 .gauge .dial div{background:#1c1c1e}.card li,.vcard ul,.art .p{color:#d1d1d6}.app{color:#fff!important}.ltitle,.vcard .fee,.big,.story .lede{color:#fff}.vcard .fee{background:#2c2c2e}.dock{background:rgba(44,44,46,.7)}
-.chip{background:#0a2a55;color:#9cc4ff}.vcard .new li{color:#ff9f80}.joke{background:linear-gradient(160deg,#1c1c1e,#251f3a);color:#fff}.take{background:#3a2a10;color:#ffd38a}}
+.chip{background:#0a2a55;color:#9cc4ff}.vcard .new li{color:#ff9f80}.joke{background:linear-gradient(160deg,#1c1c1e,#251f3a);color:#fff}.mc{background:#1c1c1e}.mc.g{background:#3a2a10}.take{background:#3a2a10;color:#ffd38a}}
 </style>""", unsafe_allow_html=True)
 
 # ---------------------------------------------------------------- header
@@ -330,7 +368,7 @@ fmt = lambda tb: (lambda k: tb[k][I])
 TILES = {  # key: (icon, label key, gradient)
  "check": ("check", "t_check", "#0a84ff,#64d2ff"), "chart": ("chart", "t_chart", "#5e5ce6,#bf5af2"), "points": ("points", "t_points", "#ff375f,#ff6482"),
  "cost": ("cost", "t_cost", "#30b158,#63e6be"), "data": ("data", "t_data", "#0a3d91,#2f7df6"), "aus": ("aus", "t_aus", "#ff9f0a,#ffd60a"),
- "articles": ("spark", "t_articles", "#1c1c1e,#48484a"), "jokes": ("smile", "t_jokes", "#af52de,#ff6bd6"), "news": ("news", "t_news", "#ff453a,#ff9f0a"),
+ "articles": ("spark", "t_articles", "#1c1c1e,#48484a"), "jokes": ("smile", "t_jokes", "#af52de,#ff6bd6"), "tuvi": ("moon", "t_tuvi", "#8a1c1c,#d4a017"), "news": ("news", "t_news", "#ff453a,#ff9f0a"),
  "naati": ("naati", "t_naati", "#ff9500,#ffb340"), "agent": ("agent", "t_agent", "#0b5d3b,#30b158"), "install": ("install", "t_install", "#636366,#aeaeb2"),
 }
 
@@ -343,7 +381,7 @@ def icon_link(k):
 
 # ---------------------------------------------------------------- pages
 if page == "home":
-    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "aus", "jokes", "news", "install"])):
+    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "aus", "jokes", "tuvi", "news", "install"])):
         st.markdown(f'<div class="sect">{esc(u(sec))}</div><div class="spring">' + "".join(icon_link(k) for k in keys) + "</div>", unsafe_allow_html=True)
     a = INS["articles"][0]
     st.markdown(f'<a class="art" href="?page=articles&lang={lang}&a={a["id"]}" target="_self"><span class="top" style="background:linear-gradient(160deg,{a["color"]})"><span class="tg">{esc(loc(a["tag"]))}</span><span class="h">{esc(loc(a["title"]))}</span></span><span class="p">{esc(loc(a["lede"]))}</span></a>', unsafe_allow_html=True)
@@ -588,6 +626,105 @@ elif page == "jokes":
     with st.expander("📚 " + u("j_all")):
         for x in pool:
             st.markdown(f"**{x['emoji']} {loc(x['title'])}**  \n{loc(x['joke'])}  \n<span class='small'>💡 {esc(loc(x['tip']))}</span>", unsafe_allow_html=True)
+
+elif page == "tuvi":
+    title("t_tuvi")
+    st.info(u("tv_ent"))
+    tab1, tab4, tab2, tab3 = st.tabs([u("tv_cal"), u("tv_xam"), u("tv_zod"), u("tv_match")])
+    with tab1:
+        d = st.date_input(u("tv_day"), value=date.today(), min_value=date(1900, 1, 1), max_value=date(2100, 12, 31), format="DD/MM/YYYY")
+        info = lunar.day_info(d, lang)
+        ld, lm, ly, leap = info["lunar"]
+        good = info["good"]
+        st.markdown(f"""<div class="tv" style="background:linear-gradient(160deg,{'#b3261e,#e8a317' if good else '#3a3a3c,#636366'})">
+<div class="tvd">{ld}</div><div class="tvm">{esc(u('tv_lunar'))} · {ld}/{lm}{(' ' + esc(u('tv_leap'))) if leap else ''} · {esc(info['year'])}</div>
+<div class="tvc"><span>{esc(u('tv_dayc'))} <b>{esc(info['day'])}</b></span><span>{esc(u('tv_monc'))} <b>{esc(info['month'])}</b></span><span>{esc(u('tv_yearc'))} <b>{esc(info['year'])}</b></span></div>
+<div class="tvb">{'☀️ ' + esc(u('tv_good')) if good else '🌑 ' + esc(u('tv_bad'))} · {esc(info['than'])}</div></div>""", unsafe_allow_html=True)
+        st.markdown(f"**{u('tv_hours')}**")
+        st.markdown("".join(f'<span class="chip" style="font-size:13px">{esc(c)} · {h}</span>' for c, h in info["hours"]), unsafe_allow_html=True)
+        st.caption(u("tv_visa"))
+        st.markdown(f"**{u('tv_month')}** · {d.month}/{d.year}")
+        wk = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"] if lang == "vi" else (["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] if lang == "en" else list("一二三四五六日"))
+        cells = "".join(f'<div class="mh">{w}</div>' for w in wk)
+        for week in _cal.Calendar().monthdatescalendar(d.year, d.month):
+            for x in week:
+                if x.month != d.month:
+                    cells += '<div class="mc out"></div>'; continue
+                di = lunar.day_info(x, lang); l = di["lunar"]
+                cls = "mc" + (" g" if di["good"] else "") + (" sel" if x == d else "") + (" first" if l[0] == 1 else "")
+                cells += f'<div class="{cls}"><b>{x.day}</b><span>{str(l[0]) + "/" + str(l[1]) if l[0] == 1 else l[0]}</span></div>'
+        st.markdown(f'<div class="mgrid">{cells}</div><div class="small">☀️ = {esc(u("tv_good"))} · {esc(u("tv_tz"))}</div>', unsafe_allow_html=True)
+    with tab4:
+        st.text_input(u("xs_wish"), key="xs_q")
+        if st.button(u("xs_btn"), type="primary", width="stretch"):
+            st.session_state["xs_n"] = random.randint(1, 100); st.session_state["xs_k"] = None; st.session_state["xs_t"] = st.session_state.get("xs_t", 0) + 1
+        n = st.session_state.get("xs_n")
+        anim = f"""<style>body{{margin:0;font-family:-apple-system,Segoe UI,sans-serif;display:grid;place-items:center;height:250px;background:transparent}}
+.w{{position:relative;width:120px;height:230px}}.tube{{position:absolute;bottom:0;left:15px;width:90px;height:140px;border-radius:12px 12px 20px 20px;background:linear-gradient(90deg,#7a1f1f,#c0392b 45%,#7a1f1f);box-shadow:inset 0 -10px 0 #5a1414;z-index:2}}
+.tube:after{{content:"籤";position:absolute;top:48px;left:0;right:0;text-align:center;color:#f5d061;font-size:30px;font-weight:700}}
+.s{{position:absolute;bottom:90px;width:10px;height:120px;border-radius:4px;background:linear-gradient(#e9c46a,#c99a2e);z-index:1}}
+.w.shake{{animation:sh .18s ease-in-out 7}}@keyframes sh{{0%,100%{{transform:rotate(0)}}25%{{transform:rotate(-9deg)}}75%{{transform:rotate(9deg)}}}}
+.pick{{position:absolute;left:55px;bottom:90px;width:12px;height:130px;border-radius:4px;background:linear-gradient(#ffd166,#e0a526);z-index:3;opacity:0;display:flex;align-items:flex-start;justify-content:center}}
+.pick.up{{animation:up .7s 1.3s forwards}}@keyframes up{{to{{opacity:1;transform:translateY(-70px) rotate(8deg)}}}}
+.num{{position:absolute;top:-6px;left:50%;transform:translateX(-50%);background:#b3261e;color:#fff;border-radius:10px;padding:2px 8px;font-weight:800;font-size:18px;white-space:nowrap;opacity:0}}
+.pick.up .num{{animation:fade .3s 2s forwards}}@keyframes fade{{to{{opacity:1}}}}</style>
+<div class="w {'shake' if n else ''}"><div class="s" style="left:30px"></div><div class="s" style="left:44px;height:130px"></div><div class="s" style="left:70px"></div><div class="s" style="left:84px;height:110px"></div>
+<div class="pick {'up' if n else ''}"><span class="num">{n or ''}</span></div><div class="tube"></div></div><!-- {st.session_state.get('xs_t', 0)} -->"""
+        _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html
+        _frame(anim, height=260)
+        if n:
+            f = FORT.get(n, {})
+            g = f.get("grade_hz", "")
+            colr = {"上上": "#b3261e", "上吉": "#c0392b", "中吉": "#d35400", "中平": "#8e6c00", "中下": "#5e5ce6", "下下": "#3a3a3c"}.get(g, "#b3261e")
+            han = esc(f.get("han", "")).replace("\n", "<br>")
+            st.markdown(f'''<div class="joke xs" style="text-align:center"><div class="small">{esc(u("xs_no"))}</div><div style="font-size:56px;font-weight:800;color:{colr};line-height:1">{n}</div>
+<div class="badge" style="background:{colr};color:#fff;font-size:13px;margin:6px 0 10px">{esc(loc(f.get("rank", {})))}</div>
+<div style="font-family:'Noto Serif TC','Noto Sans SC',serif;font-size:24px;line-height:1.7;letter-spacing:.12em;color:inherit">{han}</div>
+{f'<div class="small" style="margin-top:6px">📜 {esc(f["story"])}</div>' if f.get("story") else ""}</div>''', unsafe_allow_html=True)
+            if loc(f.get("verse", {})):
+                st.markdown(f"**{u('xs_verse')}**  \n" + loc(f["verse"]))
+            mean = loc(f.get("meaning", {})) or f.get("meaning", {}).get("vi", "")
+            if mean:
+                st.markdown(f'<div class="take">🔮 {esc(u("xs_mean"))}: {esc(mean)}</div>', unsafe_allow_html=True)
+            else:
+                st.caption(u("xs_soon"))
+            if st.button(u("xs_keo"), width="stretch"):
+                st.session_state["xs_k"] = (random.random() < .5, random.random() < .5)
+            k = st.session_state.get("xs_k")
+            if k is not None:
+                face = lambda up: "🌕" if up else "🌑"
+                st.markdown(f"<div style='font-size:44px;text-align:center'>{face(k[0])} {face(k[1])}</div>", unsafe_allow_html=True)
+                (st.success(u("xs_thanh")) if k[0] != k[1] else st.warning(u("xs_am")) if not k[0] else st.info(u("xs_cuoi")))
+        st.caption(u("tv_ent"))
+    with tab2:
+        b = st.date_input(u("tv_birth"), value=date(1995, 6, 15), min_value=date(1920, 1, 1), max_value=date(2100, 12, 31), format="DD/MM/YYYY", key="birth")
+        _, _, by, _ = lunar.solar2lunar(b)
+        ci = lunar.year_chi(by); a = ZOD[ci]
+        trio = [g for g in ([8, 0, 4], [2, 6, 10], [5, 9, 1], [11, 3, 7]) if ci in g][0]
+        clash = (ci + 6) % 12
+        st.markdown(f"""<div class="joke" style="text-align:center"><div style="font-size:72px">{a['e']}</div><h3>{esc(loc(a['n']))} · {esc(lunar.year_canchi(by, lang))} ({by})</h3>
+<p><b>{esc(u('tv_menh'))}:</b> {esc(lunar.nap_am(by))}</p></div>""", unsafe_allow_html=True)
+        c1, c2 = st.columns(2)
+        c1.markdown(f"**{u('tv_trait')}**  \n{loc(a['t'])}")
+        c2.markdown(f"**{u('tv_2027')}**  \n{loc(a['y'])}")
+        st.markdown(f"**{u('tv_harm')}:** " + " · ".join(ZOD[i]["e"] + " " + loc(ZOD[i]["n"]) for i in trio) + f"  \n**{u('tv_clash')}:** {ZOD[clash]['e']} {loc(ZOD[clash]['n'])}")
+        st.caption(u("tv_tet"))
+    with tab3:
+        c1, c2 = st.columns(2)
+        ya = c1.slider(u("tv_a"), 1940, 2025, 1995); yb = c2.slider(u("tv_b"), 1940, 2025, 1997)
+        ca, cb = lunar.year_chi(ya), lunar.year_chi(yb)
+        c1.markdown(f"<div style='font-size:56px;text-align:center'>{ZOD[ca]['e']}</div><div style='text-align:center'>{esc(loc(ZOD[ca]['n']))}</div>", unsafe_allow_html=True)
+        c2.markdown(f"<div style='font-size:56px;text-align:center'>{ZOD[cb]['e']}</div><div style='text-align:center'>{esc(loc(ZOD[cb]['n']))}</div>", unsafe_allow_html=True)
+        six = {frozenset(x) for x in ([0, 1], [2, 11], [3, 10], [4, 9], [5, 8], [6, 7])}
+        if ca != cb and any(ca in g and cb in g for g in ([8, 0, 4], [2, 6, 10], [5, 9, 1], [11, 3, 7])):
+            st.success(u("tv_m_good"))
+        elif frozenset([ca, cb]) in six:
+            st.success(u("tv_m_six"))
+        elif (ca + 6) % 12 == cb:
+            st.warning(u("tv_m_bad"))
+        else:
+            st.info(u("tv_m_ok"))
+        st.caption(u("tv_ent"))
 
 elif page == "naati":
     title("t_naati")

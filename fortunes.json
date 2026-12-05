@@ -1,0 +1,2606 @@
+{
+ "_readme": "Quan Âm linh xăm 100 quẻ (觀音靈籤). Thơ chữ Hán: bản cổ, phạm vi công cộng; có khác biệt nhỏ giữa các đền. Dịch nghĩa và luận giải do app soạn theo hướng tích cực. Giải trí, không phải tư vấn.",
+ "source_note": "Đối chiếu: temple-in-taiwan.com, temples.tw (thơ); goodfate.tw (thứ hạng).",
+ "items": [
+  {
+   "no": 1,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "鍾離成道、宋太祖黃袍加身",
+   "han": "天開地闢結良緣\n日吉時良萬事全\n若得此籤非小可\n人行中正帝王宣",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "鍾離成道、宋太祖黃袍加身"
+   },
+   "verse": {
+    "vi": "Trời đất mở ra kết duyên lành; ngày tốt giờ đẹp, mọi việc vẹn toàn. Được quẻ này không phải chuyện nhỏ: người sống ngay thẳng sẽ được trọng dụng.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ đứng đầu, rất tốt. Thời cơ đã đến, cứ giữ chính trực và mạnh dạn bắt đầu việc lớn.",
+    "en": "Top lot, excellent. The timing is right; stay upright and start the big plan with confidence.",
+    "zh": "首签大吉。时机已到，守正而行，大胆开始。"
+   }
+  },
+  {
+   "no": 2,
+   "grade_hz": "中下",
+   "rank": {
+    "vi": "Trung hạ (nên thận trọng)",
+    "en": "Fair, take care",
+    "zh": "中下"
+   },
+   "story": "蘇秦不第、姜太公渭水垂釣",
+   "han": "鯨魚未化守江湖\n未許升騰離碧波\n異日崢嶸身變態\n從教一躍禹門過",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "蘇秦不第、姜太公渭水垂釣"
+   },
+   "verse": {
+    "vi": "Cá kình chưa hoá rồng nên còn giữ sông hồ, chưa được rời sóng biếc. Ngày sau thay đổi lớn, một lần vượt qua cửa Vũ Môn.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Bây giờ là lúc tích luỹ, chưa phải lúc bứt phá. Kiên nhẫn học hỏi, cơ hội vượt vũ môn sẽ tới.",
+    "en": "Not yet time to leap. Keep building skills patiently; your breakthrough will come.",
+    "zh": "现在宜积蓄，不宜冒进。耐心学习，终有鱼跃龙门之日。"
+   }
+  },
+  {
+   "no": 3,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "董永遇仙、董永賣身",
+   "han": "衝風冒雨去還歸\n役役勞身似燕兒\n啣得泥來成疊後\n到頭疊壞復成泥",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "董永遇仙、董永賣身"
+   },
+   "verse": {
+    "vi": "Đội gió dầm mưa đi rồi về, vất vả như chim én tha bùn; xây tổ xong rồi lại đổ thành bùn.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc nên làm việc có nền móng vững, tránh dàn trải. Kiểm tra kỹ kế hoạch thì công sức sẽ không uổng.",
+    "en": "A reminder to build on solid ground and avoid spreading yourself thin. Check your plan and your effort won't be wasted.",
+    "zh": "提醒做事要打好基础，勿分散精力。计划周全，努力便不白费。"
+   }
+  },
+  {
+   "no": 4,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "玉蓮會十朋",
+   "han": "菱花鏡破復重圓\n女再求夫男再婚\n自此門閭重改換\n更添福祿與兒孫",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "玉蓮會十朋"
+   },
+   "verse": {
+    "vi": "Gương vỡ lại lành, nữ tìm lại chồng, nam tái hôn; từ đây nhà cửa đổi mới, thêm phúc lộc cho con cháu.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Chuyện cũ dang dở có cơ hội làm lại. Thành tâm hàn gắn, gia đạo sẽ khởi sắc.",
+    "en": "Something broken can be mended. Sincere effort brings a fresh start and family blessings.",
+    "zh": "破镜重圆，旧事可再续。真诚修复，家运转好。"
+   }
+  },
+  {
+   "no": 5,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "劉晨遇仙",
+   "han": "一鋤掘地要求泉\n努力求之得最先\n無意俄然遇知己\n相逢攜手上青天",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "劉晨遇仙"
+   },
+   "verse": {
+    "vi": "Cuốc đất tìm mạch nước, gắng sức thì được trước; bất ngờ gặp tri kỷ, cùng nắm tay lên trời xanh.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Chăm chỉ sẽ có kết quả, lại thêm quý nhân bất ngờ. Hãy mở lòng kết nối.",
+    "en": "Hard work pays off, and an unexpected ally appears. Stay open to new connections.",
+    "zh": "努力有成，更有意外知己相助。宜广结善缘。"
+   }
+  },
+  {
+   "no": 6,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "仁貴遇主、藺相如完璧歸趙",
+   "han": "投身巖下飼於菟\n須是還他大丈夫\n捨己也應難再得\n通行天下此人無",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "仁貴遇主、藺相如完璧歸趙"
+   },
+   "verse": {
+    "vi": "Xả thân dưới vách núi cho hổ ăn, đúng là bậc trượng phu; hy sinh vì người hiếm ai làm được.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Lòng tốt và sự dấn thân của bạn được ghi nhận, nhưng hãy giúp người trong sức mình, đừng để bản thân kiệt sức.",
+    "en": "Your generosity is admirable; just help within your limits and look after yourself too.",
+    "zh": "善心可贵，但助人量力而行，也要照顾自己。"
+   }
+  },
+  {
+   "no": 7,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "蘇娘走難",
+   "han": "奔波役役重重險\n帶水拖泥又渡山\n更慮他方求別用\n千山萬水未能還",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "蘇娘走難"
+   },
+   "verse": {
+    "vi": "Bôn ba vất vả nhiều hiểm trở, lội nước trèo non; lại lo đi xa tìm việc khác, nghìn núi vạn sông chưa về được.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Hiện chưa nên thay đổi lớn hay đi xa vội. Chuẩn bị kỹ, đi từng bước chắc thì sẽ qua.",
+    "en": "Avoid rushing into big moves or long trips now. Prepare well and go step by step.",
+    "zh": "暂不宜大变动或远行。准备充分、稳步前进即可度过。"
+   }
+  },
+  {
+   "no": 8,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "范文正公斷虀畫粥",
+   "han": "歲寒松柏古栽培\n雨雪風霜總不摧\n異日必當成大用\n功名作個棟樑材",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "范文正公斷虀畫粥"
+   },
+   "verse": {
+    "vi": "Tùng bách mùa lạnh được vun trồng từ lâu, mưa tuyết gió sương không quật ngã; ngày sau ắt thành rường cột.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Sự bền bỉ của bạn sẽ được đền đáp xứng đáng, công danh vững vàng.",
+    "en": "Excellent. Your resilience will be rewarded; you are becoming a pillar.",
+    "zh": "大吉。坚韧必有回报，终成栋梁。"
+   }
+  },
+  {
+   "no": 9,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "孔明點將、三顧草廬",
+   "han": "勞君問我心中事\n此意偏宜說向公\n一片靈臺明似鏡\n恰如明月正當空",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "孔明點將、三顧草廬"
+   },
+   "verse": {
+    "vi": "Bạn hỏi chuyện trong lòng, ý này nên nói thẳng; tâm sáng như gương, như trăng rằm giữa trời.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Tâm ý trong sáng thì việc sẽ rõ ràng. Cứ thẳng thắn trình bày, mọi chuyện thuận lợi.",
+    "en": "A clear heart brings clear results. Speak honestly and things go well.",
+    "zh": "心明如镜，坦诚相告，诸事顺利。"
+   }
+  },
+  {
+   "no": 10,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "龐涓觀陣",
+   "han": "櫝藏無價寶和珍\n只管他鄉外處尋\n好似將燈來覔火\n不如安靜莫勞心",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "龐涓觀陣"
+   },
+   "verse": {
+    "vi": "Báu vật cất trong rương mà cứ đi nơi khác tìm, như cầm đèn đi tìm lửa; chi bằng yên lặng chớ nhọc lòng.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Điều bạn cần có thể đã ở ngay bên cạnh. Bình tĩnh nhìn lại thế mạnh của mình trước khi tìm kiếm xa xôi.",
+    "en": "What you seek may already be close at hand. Look at your own strengths before searching far away.",
+    "zh": "所求或许就在身边。先审视自身优势，再往外寻。"
+   }
+  },
+  {
+   "no": 11,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "劉先主入贅東吳",
+   "han": "欲求好事喜非常\n爭相姻親只暫忙\n畢竟到頭成好事\n貴人接引貴人鄉",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "劉先主入贅東吳"
+   },
+   "verse": {
+    "vi": "Muốn cầu việc tốt, niềm vui lớn; chuyện hôn nhân chỉ bận rộn tạm thời, rốt cuộc thành tốt đẹp, quý nhân dẫn lối.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt cho hôn nhân và hợp tác. Có chút bận rộn nhưng kết quả mỹ mãn.",
+    "en": "Very good for marriage and partnerships. A little busy, but it ends well with helpers.",
+    "zh": "利婚姻合作。虽一时忙碌，终有好结果、贵人相助。"
+   }
+  },
+  {
+   "no": 12,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "武吉遇師",
+   "han": "時臨否極泰當來\n抖擻從君出暗埃\n若遇卯寅佳信至\n管教立志事和諧",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "武吉遇師"
+   },
+   "verse": {
+    "vi": "Hết vận bĩ đến vận thái, phấn chấn ra khỏi chốn tối tăm; gặp tháng Mão Dần tin vui đến, lập chí thì việc hanh thông.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Khó khăn sắp qua, vận tốt đang tới. Đặt mục tiêu rõ ràng và giữ quyết tâm.",
+    "en": "Hard times are ending and good luck is coming. Set clear goals and stay determined.",
+    "zh": "否极泰来。立定志向，事必和谐。"
+   }
+  },
+  {
+   "no": 13,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "羅通拜帥",
+   "han": "自小生身富貴家\n眼前萬事總奢華\n要君賜受金魚袋\n四海傳名足可誇",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "羅通拜帥"
+   },
+   "verse": {
+    "vi": "Sinh ra trong nhà phú quý, việc trước mắt đều sung túc; được ban túi cá vàng, danh vang bốn biển.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ rất tốt về danh tiếng và địa vị. Giữ khiêm tốn để phúc bền lâu.",
+    "en": "Very good for reputation and status. Stay humble so the luck lasts.",
+    "zh": "名利双收之兆。保持谦逊，福泽长久。"
+   }
+  },
+  {
+   "no": 14,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "子牙棄官",
+   "han": "宛如仙鶴出樊籠\n脫却羈縻處處通\n南北東西無障碍\n任君直上九霄中",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "子牙棄官"
+   },
+   "verse": {
+    "vi": "Như hạc tiên ra khỏi lồng, thoát mọi ràng buộc, đông tây nam bắc đều thông, mặc sức bay lên chín tầng mây.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Trở ngại được gỡ bỏ, tự do phát triển. Thời điểm tốt để đi xa hoặc khởi đầu mới.",
+    "en": "Obstacles lift and you are free to grow. A good time to travel or start anew.",
+    "zh": "如鹤出笼，障碍消除。宜远行或新开始。"
+   }
+  },
+  {
+   "no": 15,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "蘇秦得志",
+   "han": "觸人口氣最難吞\n忽有災危禍到門\n卵破巢空無宿處\n深為穩便把心存",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "蘇秦得志"
+   },
+   "verse": {
+    "vi": "Lời nói chạm lòng người khó nuốt trôi, bỗng có tai hoạ đến cửa; trứng vỡ tổ trống, nên giữ lòng vững vàng.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc giữ lời ăn tiếng nói, tránh tranh cãi. Cẩn trọng một chút là mọi việc yên ổn.",
+    "en": "Watch your words and avoid arguments. A little care keeps everything safe.",
+    "zh": "提醒慎言、避免争执。小心谨慎，便能平安。"
+   }
+  },
+  {
+   "no": 16,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "葉夢熊朝帝",
+   "han": "攢眉思慮暫時開\n咫尺雲開見日來\n宛似汙泥中片玉\n良工一舉出塵埃",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "葉夢熊朝帝"
+   },
+   "verse": {
+    "vi": "Chau mày lo nghĩ rồi cũng tạm vơi, mây tan thấy mặt trời; như ngọc trong bùn, thợ giỏi mài ra sáng.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Nỗi lo sắp được giải, tài năng của bạn sẽ được người hiểu biết phát hiện.",
+    "en": "Your worries will ease, and someone will recognise your talent.",
+    "zh": "愁眉将展，才华终被识得。"
+   }
+  },
+  {
+   "no": 17,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "曹操話梅止渴",
+   "han": "莫聽閑言與是非\n晨昏只好念阿彌\n若將妄語為真實\n畫餅如何療得飢",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "曹操話梅止渴"
+   },
+   "verse": {
+    "vi": "Đừng nghe chuyện thị phi, sớm tối giữ tâm thanh tịnh; nếu tin lời hão, vẽ bánh sao no.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Tránh tin đồn và lời hứa suông. Tập trung vào việc thực tế, kết quả sẽ thật.",
+    "en": "Ignore gossip and empty promises. Focus on what's real and results will follow.",
+    "zh": "勿信闲言与空话，脚踏实地，自有成果。"
+   }
+  },
+  {
+   "no": 18,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "曹國舅為仙",
+   "han": "金烏西墜兔東臨\n日夜循環亘古今\n僧道得之無不利\n工商農士各開心",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "曹國舅為仙"
+   },
+   "verse": {
+    "vi": "Mặt trời lặn, trăng lên, ngày đêm tuần hoàn từ xưa đến nay; ai được quẻ này đều thuận lợi, mọi nghề đều vui.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt, vạn sự hanh thông theo đúng nhịp tự nhiên. Cứ làm việc đều đặn.",
+    "en": "Excellent; everything flows in its natural rhythm. Keep steady.",
+    "zh": "大吉，顺应自然，诸事皆宜。"
+   }
+  },
+  {
+   "no": 19,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "子儀封王",
+   "han": "急水灘頭放艇時\n狂風作浪欲何為\n待他浪靜風停後\n穩載船歸過不危",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "子儀封王"
+   },
+   "verse": {
+    "vi": "Thả thuyền nơi ghềnh nước xiết, gió to sóng lớn; đợi sóng yên gió lặng, chở thuyền về an toàn.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Đừng hành động lúc rối ren. Chờ thời điểm ổn định rồi tiến, sẽ an toàn và thành công.",
+    "en": "Don't act in turbulent times. Wait for calm, then proceed safely.",
+    "zh": "风浪中勿急行，待风平浪静再动，稳妥成功。"
+   }
+  },
+  {
+   "no": 20,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "姜太公遇文王",
+   "han": "當春久雨喜初晴\n玉兔金烏漸漸明\n舊事已成新事遂\n看看一跳入蓬瀛",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "姜太公遇文王"
+   },
+   "verse": {
+    "vi": "Mùa xuân mưa lâu nay vừa tạnh, trăng sao dần sáng; việc cũ đã xong, việc mới cũng thành.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Thời kỳ khó khăn đã qua, việc mới thuận lợi. Tốt cho bắt đầu dự án hoặc chuyển nhà.",
+    "en": "The gloomy spell is over and new things succeed. Good for new projects or moving.",
+    "zh": "久雨初晴，旧事已成，新事亦顺。"
+   }
+  },
+  {
+   "no": 21,
+   "grade_hz": "上吉",
+   "rank": {
+    "vi": "Thượng cát",
+    "en": "Very good",
+    "zh": "上吉"
+   },
+   "story": "李旦龍鳳配合",
+   "han": "陰陽道合總由天\n女嫁男婚豈偶然\n但看龍蛇堪運動\n熊羆叶夢喜團圓",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "李旦龍鳳配合"
+   },
+   "verse": {
+    "vi": "Âm dương hoà hợp đều do trời, trai gái nên duyên đâu phải ngẫu nhiên; mộng lành báo tin vui đoàn viên.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt cho tình duyên, hôn nhân, gia đình. Duyên đến đúng lúc, hãy trân trọng.",
+    "en": "Very good for love, marriage and family. The match is meant to be; cherish it.",
+    "zh": "利姻缘家庭，缘分天定，宜珍惜。"
+   }
+  },
+  {
+   "no": 22,
+   "grade_hz": "上吉",
+   "rank": {
+    "vi": "Thượng cát",
+    "en": "Very good",
+    "zh": "上吉"
+   },
+   "story": "六郎逢救",
+   "han": "四郊田畝皆枯竭\n久旱俄然三日霖\n花果草芽俱潤澤\n始知一雨值千金",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "六郎逢救"
+   },
+   "verse": {
+    "vi": "Đồng ruộng bốn phía khô cạn, hạn lâu bỗng mưa ba ngày; hoa trái cỏ cây đều tươi tốt, mới biết một trận mưa đáng nghìn vàng.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Sự giúp đỡ đến đúng lúc cần nhất. Đừng nản, cơn mưa của bạn sắp tới.",
+    "en": "Help arrives exactly when needed. Don't give up; your rain is coming.",
+    "zh": "久旱逢甘霖，帮助适时而来。"
+   }
+  },
+  {
+   "no": 23,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "懷德招親",
+   "han": "欲攀仙桂蟾宮去\n豈慮天門不放開\n謀望一般音信好\n高人自送嶺頭來",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "懷德招親"
+   },
+   "verse": {
+    "vi": "Muốn bẻ cành quế cung trăng, lo gì cửa trời không mở; mưu cầu đều có tin tốt, người tài tự đến giúp.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Mục tiêu cao vẫn có thể đạt. Chuẩn bị tốt và chờ quý nhân hỗ trợ.",
+    "en": "High goals are reachable. Prepare well and a mentor will help.",
+    "zh": "志向虽高亦可达，自有高人相助。"
+   }
+  },
+  {
+   "no": 24,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "殷郊遇師",
+   "han": "不成鄰里不成家\n水泡痴人似落花\n若問君恩難得力\n到頭畢竟事如蔴",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "殷郊遇師"
+   },
+   "verse": {
+    "vi": "Không thành xóm, chẳng thành nhà, như bọt nước, hoa rơi; cầu ơn khó được, việc rối như tơ vò.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ khuyên tạm dừng, sắp xếp lại các mối quan hệ và kế hoạch. Gỡ từng nút một thì sẽ rõ ràng.",
+    "en": "Pause and sort out relationships and plans. Untie one knot at a time and things clear up.",
+    "zh": "宜暂停整理关系与计划，逐一理顺，自会明朗。"
+   }
+  },
+  {
+   "no": 25,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "伍子胥過昭關",
+   "han": "過了憂危第幾重\n從今再歷永無凶\n寬心自有寬心計\n得遇高人護聖功",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "伍子胥過昭關"
+   },
+   "verse": {
+    "vi": "Đã qua mấy lớp lo âu, từ nay không còn hung hiểm; lòng rộng tự có kế hay, gặp người tài che chở.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Giai đoạn khó khăn đã qua. Giữ tinh thần lạc quan, có quý nhân bảo hộ.",
+    "en": "The worst is behind you. Stay positive; protectors are near.",
+    "zh": "忧危已过，宽心自有妙计，得贵人护佑。"
+   }
+  },
+  {
+   "no": 26,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "鍾馗得道",
+   "han": "上下傳來事總虛\n天邊接得一封書\n書中許我功名事\n直待終時亦是無",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "鍾馗得道"
+   },
+   "verse": {
+    "vi": "Tin tức trên dưới truyền đến đều hư, chân trời nhận một phong thư hứa công danh, đến cuối vẫn là không.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Đừng vội tin lời hứa chưa có giấy trắng mực đen. Kiểm chứng kỹ và tự chủ động là chắc nhất.",
+    "en": "Don't rely on promises that aren't in writing. Verify and take the initiative yourself.",
+    "zh": "勿轻信未落实的承诺，核实清楚、自己主动最稳妥。"
+   }
+  },
+  {
+   "no": 27,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "劉基諫主",
+   "han": "一謀一用一番機\n慮後疑前不敢為\n時至自然逢貴助\n銀牆鐵壁好安居",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "劉基諫主"
+   },
+   "verse": {
+    "vi": "Một mưu một dụng một thời cơ, lo trước ngại sau không dám làm; thời đến tự gặp quý nhân, như tường đồng vách sắt.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Đừng quá do dự. Khi thời điểm tới, có người giúp và nền tảng vững vàng.",
+    "en": "Don't overthink. When the time comes, help arrives and you'll stand firm.",
+    "zh": "勿过度犹豫，时至自有贵人，稳如铜墙铁壁。"
+   }
+  },
+  {
+   "no": 28,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "包公尋李后",
+   "han": "東方月上正蟬娟\n頃刻雲遮月半邊\n莫道圓時還又缺\n須教缺處復重圓",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "包公尋李后"
+   },
+   "verse": {
+    "vi": "Trăng lên phương đông đang đẹp, chốc lát mây che nửa vầng; chớ nói tròn rồi lại khuyết, chỗ khuyết sẽ lại tròn.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Trở ngại chỉ tạm thời như mây che trăng. Kiên nhẫn, mọi thứ sẽ trọn vẹn trở lại.",
+    "en": "Setbacks are like clouds over the moon: temporary. Be patient and it will be whole again.",
+    "zh": "云遮月只是一时，耐心等待，缺处复圆。"
+   }
+  },
+  {
+   "no": 29,
+   "grade_hz": "上吉",
+   "rank": {
+    "vi": "Thượng cát",
+    "en": "Very good",
+    "zh": "上吉"
+   },
+   "story": "趙子龍救阿斗",
+   "han": "寶劍光芒出匣時\n匣中應不被塵欺\n貴人親手提攜起\n儘可防身更勿疑",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "趙子龍救阿斗"
+   },
+   "verse": {
+    "vi": "Kiếm báu toả sáng khi rút khỏi vỏ, không bị bụi che; quý nhân nâng đỡ, cứ yên tâm đừng ngờ.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Tài năng đã đến lúc được dùng, có người dìu dắt. Tự tin tiến lên.",
+    "en": "Your talent is ready to shine, with a helper beside you. Go ahead confidently.",
+    "zh": "宝剑出匣，才华得展，贵人提携，勿疑。"
+   }
+  },
+  {
+   "no": 30,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "楚懷王入秦武關",
+   "han": "勸君切莫向他求\n似鶴飛來暗箭投\n若去採薪蛇伏草\n恐遭毒手也堪憂",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "楚懷王入秦武關"
+   },
+   "verse": {
+    "vi": "Khuyên bạn chớ cầu người khác, như hạc bay gặp tên ngầm; như đi hái củi rắn nấp trong cỏ.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc cẩn trọng với lời mời và người lạ, tự kiểm chứng trước khi tin. Cẩn thận thì tránh được rủi ro.",
+    "en": "Be careful with offers and strangers; verify before trusting. Caution keeps you safe.",
+    "zh": "提醒对邀约和陌生人保持警惕，先核实再信任。"
+   }
+  },
+  {
+   "no": 31,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "佛印會東坡、達摩面壁",
+   "han": "清閑無事靜處坐\n飢時吃飯困時臥\n放下身心不用忙\n必定不遭殃與禍",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "佛印會東坡、達摩面壁"
+   },
+   "verse": {
+    "vi": "Thanh nhàn ngồi chỗ yên tĩnh, đói thì ăn mệt thì ngủ; buông bỏ lo toan, chắc chắn không gặp tai hoạ.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Lúc này nên nghỉ ngơi, giữ tâm an. Sống chậm lại là cách tốt nhất.",
+    "en": "Rest and keep calm. Slowing down is the best move right now.",
+    "zh": "宜静养身心，放慢脚步最好。"
+   }
+  },
+  {
+   "no": 32,
+   "grade_hz": "中下",
+   "rank": {
+    "vi": "Trung hạ (nên thận trọng)",
+    "en": "Fair, take care",
+    "zh": "中下"
+   },
+   "story": "劉備求賢",
+   "han": "渺渺前途事可疑\n石中藏玉有誰知\n一朝良臣分明剖\n始覺其中碧玉奇",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "劉備求賢"
+   },
+   "verse": {
+    "vi": "Con đường phía trước mờ mịt đáng ngờ, ngọc trong đá ai biết; một ngày người giỏi bổ ra, mới thấy ngọc quý.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Giá trị của bạn chưa được thấy ngay. Cần người có chuyên môn đánh giá đúng, hãy tìm lời khuyên của chuyên gia.",
+    "en": "Your value isn't obvious yet. Find an expert to assess it properly.",
+    "zh": "价值暂未显现，宜请行家指点。"
+   }
+  },
+  {
+   "no": 33,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "鮑叔進管仲",
+   "han": "石藏美玉在中心\n得指何須向外尋\n直待高人來剖析\n恰如靈雨滌煩襟",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "鮑叔進管仲"
+   },
+   "verse": {
+    "vi": "Ngọc quý trong đá ngay giữa lòng, đã được chỉ thì cần gì tìm ngoài; đợi người tài phân tích, như mưa lành rửa phiền.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Câu trả lời nằm trong chính bạn. Một lời khuyên đúng lúc sẽ làm sáng tỏ mọi điều.",
+    "en": "The answer is within you; the right advice will make it clear.",
+    "zh": "答案在己，高人一点便豁然开朗。"
+   }
+  },
+  {
+   "no": 34,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "桃園結義",
+   "han": "出入行藏禮義恭\n言必忠良聽必聰\n心下了然俱洞徹\n光明如日正當空",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "桃園結義"
+   },
+   "verse": {
+    "vi": "Ra vào hành xử lễ nghĩa cung kính, lời trung thực, nghe sáng suốt; lòng thông suốt, sáng như mặt trời giữa trưa.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Sống ngay thẳng, đối nhân xử thế chu đáo thì việc gì cũng sáng sủa.",
+    "en": "Excellent. Act with courtesy and integrity and everything will be bright.",
+    "zh": "大吉。守礼守信，诸事光明。"
+   }
+  },
+  {
+   "no": 35,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "唐僧取經",
+   "han": "衣冠重整舊宿風\n道是無功卻有功\n掃卻當途荊棘碍\n三人共議事相同",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "唐僧取經"
+   },
+   "verse": {
+    "vi": "Chỉnh lại áo mũ, giữ nếp nhà xưa; tưởng không công mà có công, dẹp gai góc, ba người cùng bàn việc thành.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Làm việc nhóm sẽ thành công. Tôn trọng truyền thống và lắng nghe đồng đội.",
+    "en": "Teamwork brings success. Respect tradition and listen to your partners.",
+    "zh": "齐心协力事可成，宜尊重传统、倾听伙伴。"
+   }
+  },
+  {
+   "no": 36,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "湘子遇寶",
+   "han": "目前病訟不須憂\n實地資財儘可求\n恰好繫猿金脫鎖\n得歸仙洞去來遊",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "湘子遇寶"
+   },
+   "verse": {
+    "vi": "Bệnh tật kiện tụng trước mắt không cần lo, tiền của có thể cầu; như vượn được tháo khoá vàng, về động tiên thong dong.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Phiền muộn sắp được giải, tài chính khả quan. Thư thả tận hưởng thành quả.",
+    "en": "Troubles resolve and finances look good. Relax and enjoy the results.",
+    "zh": "病讼无忧，财可求，如猿脱锁自在。"
+   }
+  },
+  {
+   "no": 37,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "李靖歸山",
+   "han": "欲問身安運泰時\n風中燈燭不相宜\n爭如收拾深堂坐\n庶免光搖靜處期",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "李靖歸山"
+   },
+   "verse": {
+    "vi": "Muốn hỏi khi nào thân yên vận tốt, như ngọn đèn trước gió không nên; chi bằng ở yên trong nhà, tránh lửa chao đảo.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Lúc này nên giữ ổn định, hạn chế mạo hiểm. Ở yên tích luỹ sẽ an toàn.",
+    "en": "Keep things stable for now and limit risks. Staying put is safe.",
+    "zh": "宜守不宜动，静待时机较安全。"
+   }
+  },
+  {
+   "no": 38,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "淮陰侯背楚歸漢",
+   "han": "鏡月當空出匣時\n剎那雲霧暗迷離\n寬心守待浮雲散\n更改相宜可望為",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "淮陰侯背楚歸漢"
+   },
+   "verse": {
+    "vi": "Trăng như gương ra khỏi hộp, chốc lát mây mù che khuất; yên lòng chờ mây tan, đổi cách phù hợp thì có hy vọng.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Có chút trắc trở tạm thời. Bình tĩnh điều chỉnh kế hoạch, sau đó mọi việc sẽ sáng ra.",
+    "en": "A temporary haze. Stay calm, adjust your plan, and things will clear.",
+    "zh": "一时迷雾，宽心调整，云散便有望。"
+   }
+  },
+  {
+   "no": 39,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "姜女尋夫",
+   "han": "天邊消息應難問\n切莫私心強望求\n若把石頭磨作鏡\n精神枉費一時休",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "姜女尋夫"
+   },
+   "verse": {
+    "vi": "Tin tức nơi chân trời khó hỏi, chớ cố cưỡng cầu; như mài đá thành gương, uổng công tinh thần.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Đừng ép điều chưa thuộc về mình. Dồn sức vào việc khả thi hơn sẽ hiệu quả.",
+    "en": "Don't force what isn't meant to be. Put your energy into what's achievable.",
+    "zh": "勿强求，把精力放在可行之事更有效。"
+   }
+  },
+  {
+   "no": 40,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "武則天登位",
+   "han": "紅輪西墜兔東升\n陰長陽消是兩形\n若是女人占此卦\n增添福祿稱心情",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "武則天登位"
+   },
+   "verse": {
+    "vi": "Mặt trời lặn, trăng lên, âm thịnh dương suy; nếu là phụ nữ được quẻ này, thêm phúc lộc vừa ý.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ thuận cho nữ giới và những việc cần sự mềm mỏng, tinh tế.",
+    "en": "Favourable for women and for matters needing gentleness and tact.",
+    "zh": "利女性及需柔和细致之事。"
+   }
+  },
+  {
+   "no": 41,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "董卓收呂布",
+   "han": "無限好事君須記\n恰如認賊作為子\n莫貪眼下有些甜\n可慮他時還受苦",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "董卓收呂布"
+   },
+   "verse": {
+    "vi": "Bao việc tốt bạn nên nhớ, như nhận giặc làm con; chớ tham chút ngọt trước mắt, kẻo sau này chịu khổ.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc cân nhắc lợi ích lâu dài, cẩn thận với người và cơ hội quá ngọt ngào.",
+    "en": "Think long-term and be wary of deals that seem too sweet.",
+    "zh": "提醒着眼长远，警惕过于甜美的诱惑。"
+   }
+  },
+  {
+   "no": 42,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "溫公入相",
+   "han": "君垂恩澤潤無邊\n覆禱祈禳沒黨偏\n一切有情皆受用\n均沾樂利得週全",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "溫公入相"
+   },
+   "verse": {
+    "vi": "Ơn vua rưới khắp không bờ, cầu khấn không thiên vị; mọi chúng sinh đều thụ hưởng, cùng được lợi lạc vẹn toàn.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Phúc lành lan toả đến cả gia đình và người xung quanh.",
+    "en": "Excellent. Blessings spread to your family and community.",
+    "zh": "大吉，恩泽广被，众皆得益。"
+   }
+  },
+  {
+   "no": 43,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "行者得道",
+   "han": "天地交泰萬物新\n自形自色自怡神\n森羅萬象皆精彩\n事事和諧得稱人",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "行者得道"
+   },
+   "verse": {
+    "vi": "Trời đất giao hoà vạn vật đổi mới, tự nhiên an vui; muôn hình vạn trạng đều tươi đẹp, việc việc hài hoà vừa ý.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt, mọi mặt hài hoà. Thời điểm lý tưởng để khởi sự.",
+    "en": "Excellent; all is in harmony. An ideal time to begin.",
+    "zh": "大吉，万象更新，诸事和谐。"
+   }
+  },
+  {
+   "no": 44,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "周郎赤壁敗曹軍",
+   "han": "棋逢對手要藏機\n黑白盤中未決時\n到底欲知誰勝負\n須教先著相機宜",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "周郎赤壁敗曹軍"
+   },
+   "verse": {
+    "vi": "Cờ gặp đối thủ phải giấu mưu, đen trắng chưa phân thắng bại; muốn biết ai thắng, phải đi trước một bước hợp thời.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Cạnh tranh gay gắt, cần chiến lược khôn ngoan và chủ động đúng lúc.",
+    "en": "Tough competition: be strategic and move first at the right time.",
+    "zh": "棋逢对手，宜藏机先着、相机而行。"
+   }
+  },
+  {
+   "no": 45,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "仁宗認母、張良受書",
+   "han": "溫柔自是勝強剛\n積善于門太吉昌\n若是有人占此卦\n宛如止渴遇瓊漿",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "仁宗認母、張良受書"
+   },
+   "verse": {
+    "vi": "Mềm mỏng thắng cứng rắn, nhà tích thiện rất tốt lành; ai được quẻ này như khát gặp nước ngọt.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Ôn hoà và làm việc thiện sẽ mang lại may mắn đúng lúc.",
+    "en": "Excellent. Gentleness and kindness bring timely good luck.",
+    "zh": "大吉。以柔克刚，积善得福。"
+   }
+  },
+  {
+   "no": 46,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "渭水釣魚",
+   "han": "勸君耐守舊生涯\n把定身心莫聽邪\n直待有人輕著力\n滿園枯木再開花",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "渭水釣魚"
+   },
+   "verse": {
+    "vi": "Khuyên bạn kiên nhẫn giữ nghề cũ, vững lòng chớ nghe lời tà; đợi có người nhẹ tay giúp, vườn cây khô lại nở hoa.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Tạm giữ con đường hiện tại, đừng đổi hướng vội. Sẽ có người giúp làm mọi thứ hồi sinh.",
+    "en": "Stick with your current path for now; someone will help revive things.",
+    "zh": "宜守旧业，待人相助，枯木逢春。"
+   }
+  },
+  {
+   "no": 47,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "梁灝登科",
+   "han": "錦上添花色更鮮\n運來祿馬喜雙全\n時人莫訝功名晚\n一舉登科四海傳",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "梁灝登科"
+   },
+   "verse": {
+    "vi": "Gấm thêm hoa càng tươi, vận đến lộc và danh đều tốt; chớ lạ công danh muộn, một lần đỗ đạt vang bốn biển.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt, thành công có thể đến muộn nhưng rực rỡ. Đừng sốt ruột.",
+    "en": "Excellent. Success may come late but will be brilliant. Don't be impatient.",
+    "zh": "大吉，功名虽晚，一举成名。"
+   }
+  },
+  {
+   "no": 48,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "韓信掛帥、班超投筆從軍",
+   "han": "鵾鳥秋光化作鵬\n遨翔得意盡飛騰\n直沖萬里雲霄外\n任是諸禽總不能",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "韓信掛帥、班超投筆從軍"
+   },
+   "verse": {
+    "vi": "Chim côn mùa thu hoá thành chim bằng, bay lượn đắc ý, vượt muôn dặm mây xanh, chim khác không theo kịp.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Thời điểm vươn lên, phát triển vượt bậc nếu đã chuẩn bị đủ.",
+    "en": "A time to soar: big growth if you're prepared.",
+    "zh": "鲲化为鹏，有备则大展宏图。"
+   }
+  },
+  {
+   "no": 49,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "王祥求鯉",
+   "han": "營圖萬事若冰澌\n何必慳貪苦所為\n只好靜心閑處坐\n待他興變復奚疑",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "王祥求鯉"
+   },
+   "verse": {
+    "vi": "Mưu tính mọi việc như băng tan, cần gì keo kiệt khổ sở; chỉ nên tĩnh tâm ngồi chỗ nhàn, chờ thời thế đổi thay.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Kế hoạch lúc này dễ trôi tuột. Tạm nghỉ, quan sát, chờ thời điểm tốt hơn.",
+    "en": "Plans may slip away now. Pause, observe and wait for better timing.",
+    "zh": "谋事如冰消，宜静心待变。"
+   }
+  },
+  {
+   "no": 50,
+   "grade_hz": "上吉",
+   "rank": {
+    "vi": "Thượng cát",
+    "en": "Very good",
+    "zh": "上吉"
+   },
+   "story": "陶朱歸五湖、三寶太監下西洋",
+   "han": "五湖四海盡行船\n高掛風帆把舵堅\n幸得順風隨所至\n滿船寶貝稱心田",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": "陶朱歸五湖、三寶太監下西洋"
+   },
+   "verse": {
+    "vi": "Năm hồ bốn biển đều đi thuyền, buồm cao vững lái; may được gió thuận đi khắp nơi, thuyền đầy châu báu vừa lòng.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt cho buôn bán, đi xa, làm ăn. Giữ vững hướng đi, gió thuận sẽ đến.",
+    "en": "Very good for business and travel. Hold your course and fair winds will come.",
+    "zh": "利经商远行，把舵坚定，顺风满载。"
+   }
+  },
+  {
+   "no": 51,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "夏日初臨日正常\n人皆愁惱熱非常\n天公也解諸人意\n故遣薰風特送涼",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Mùa hè vừa đến ngày dài nắng nóng, ai cũng khổ vì nóng; trời hiểu lòng người nên gửi gió mát.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Khó khăn chung sẽ được xoa dịu. Kiên nhẫn chút, sự giúp đỡ sẽ đến.",
+    "en": "Shared hardship will ease. Be patient; relief is coming.",
+    "zh": "酷暑终有薰风，困难将缓解。"
+   }
+  },
+  {
+   "no": 52,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "水中捉月費工夫\n費盡功夫卻又無\n莫信閑言併浪論\n枉拋心力也難圖",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Mò trăng đáy nước uổng công, tốn sức mà không được; chớ tin lời bàn suông, phí sức khó thành.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc chọn mục tiêu thực tế và tránh tin lời đồn. Đổi hướng hợp lý sẽ đỡ tốn công.",
+    "en": "Choose realistic goals and ignore hearsay. A smarter direction saves effort.",
+    "zh": "提醒定实际目标、勿信传言，换个方向更省力。"
+   }
+  },
+  {
+   "no": 53,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "",
+   "han": "失意翻成得意時\n龍吟虎嘯兩相宜\n青雲有路終須到\n許我功名必可期",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Thất ý hoá đắc ý, rồng ngâm hổ gầm đều hợp; đường mây xanh rồi sẽ đến, công danh hẳn có ngày.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Từ thất bại chuyển sang thành công. Tiếp tục cố gắng, mục tiêu chắc chắn đạt.",
+    "en": "Disappointment turns to success. Keep going; your goal is within reach.",
+    "zh": "失意转得意，青云有路，功名可期。"
+   }
+  },
+  {
+   "no": 54,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "夢中得寶醒來無\n應說巫山只是虛\n若問婚姻幷病訟\n別尋生路得相宜",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Trong mộng được báu tỉnh dậy không còn, như giấc Vu Sơn hư ảo; hỏi hôn nhân, bệnh, kiện, nên tìm lối khác.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ khuyên tỉnh táo, đừng đặt hết hy vọng vào điều mơ hồ. Tìm hướng đi khác sẽ thuận hơn.",
+    "en": "Stay grounded and don't pin hopes on vague dreams. Another route works better.",
+    "zh": "提醒勿寄望虚幻，另寻出路更顺。"
+   }
+  },
+  {
+   "no": 55,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "",
+   "han": "相傳罔替子孫贊\n衣祿豐盈富在天\n金馬玉堂人快樂\n飢時吃飯困時眠",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Truyền đời không dứt, con cháu được khen; áo cơm đầy đủ giàu có, sống an vui, đói ăn mệt ngủ.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Gia đạo ấm no, con cháu hiển đạt. Cuộc sống an nhàn, biết đủ là vui.",
+    "en": "A comfortable home and thriving family. Contentment is happiness.",
+    "zh": "家道丰盈，子孙兴旺，知足常乐。"
+   }
+  },
+  {
+   "no": 56,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "澗小石粗流水響\n力勞撐駕恐損傷\n路須指出前江去\n風靜潮平儘不妨",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Khe nhỏ đá thô nước réo, gắng chèo sợ tổn thương; tìm đường ra sông lớn, gió yên sóng lặng thì không sao.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Đoạn đường hiện tại hơi gập ghềnh. Chọn hướng rộng mở hơn và đi lúc thuận thì an toàn.",
+    "en": "The current path is bumpy. Choose a wider route at a calmer time.",
+    "zh": "小涧难行，择宽路待风平即无妨。"
+   }
+  },
+  {
+   "no": 57,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "",
+   "han": "聞是聞非風過耳\n好衣好祿日當空\n君須記取他年事\n汝意還同我意同",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Lời phải trái như gió thoảng qua tai, áo đẹp lộc tốt như mặt trời giữa trưa; nhớ lấy việc năm sau, ý bạn cũng như ý tôi.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Bỏ ngoài tai thị phi, tập trung việc chính, phúc lộc sẽ đến.",
+    "en": "Let gossip pass; focus on what matters and good fortune follows.",
+    "zh": "是非如风过耳，专注正事，福禄自来。"
+   }
+  },
+  {
+   "no": 58,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "忠言善語君須記\n莫向他方求別藝\n勸君安守舊生涯\n除卻有餘都不是",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Lời ngay nên nhớ, chớ đi nơi khác học nghề lạ; khuyên bạn giữ nghề cũ, ngoài phần dư ra đều chẳng phải.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Nghe lời khuyên chân thành, giữ vững việc đang làm thay vì thay đổi theo phong trào.",
+    "en": "Heed honest advice and stick with what you do well rather than chasing trends.",
+    "zh": "听取忠言，安守本业，勿随波逐流。"
+   }
+  },
+  {
+   "no": 59,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "直上高樓去避身\n四邊繞處是荊榛\n誰知造物安排定\n得意番成失意人",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Lên lầu cao lánh mình, bốn phía toàn gai góc; nào ngờ tạo hoá đã định, đắc ý hoá thất ý.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc đừng trốn tránh vấn đề. Đối mặt và chuẩn bị kỹ sẽ giữ được thành quả.",
+    "en": "Don't run from problems. Face them with preparation and you'll keep your gains.",
+    "zh": "提醒勿逃避问题，正视并准备周全，可保成果。"
+   }
+  },
+  {
+   "no": 60,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "抱薪救火火增烟\n燒卻三千及大千\n若問營謀併出入\n不如收拾莫憂燃",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Ôm củi chữa cháy lửa càng to, cháy cả ba nghìn đại thiên; hỏi mưu sự đi lại, chi bằng thu xếp chớ lo.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ khuyên đừng vội vàng xử lý theo cảm xúc. Tạm dừng, bình tĩnh rồi mới hành động.",
+    "en": "Don't react hastily or emotionally. Pause and calm down before acting.",
+    "zh": "勿冲动处理，先停一停、冷静再行动。"
+   }
+  },
+  {
+   "no": 61,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "",
+   "han": "日上吟詩月下歌\n逢場作戲笑呵呵\n相逢會處難藏隱\n喝啋齊聲嗹哩囉",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Ban ngày ngâm thơ đêm ca hát, vui vẻ cười vang; gặp nhau khó giấu, cùng hò reo vui.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Thời gian vui vẻ, nhiều dịp gặp gỡ. Tận hưởng nhưng đừng quên việc chính.",
+    "en": "Joyful times and gatherings. Enjoy, but don't forget your goals.",
+    "zh": "欢乐聚会多，享乐之余勿忘正事。"
+   }
+  },
+  {
+   "no": 62,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "晨昏全賴佛扶持\n雖是逢危不見危\n若得貴人來接引\n此時福祿自相隨",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Sớm tối nhờ Phật phù hộ, dù gặp nguy không thấy nguy; được quý nhân dẫn dắt, phúc lộc theo sau.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Có che chở, nguy hoá an. Quý nhân sẽ giúp mở đường.",
+    "en": "You're protected; danger turns to safety. A helper opens the way.",
+    "zh": "有佛护佑，逢危不危，贵人引福。"
+   }
+  },
+  {
+   "no": 63,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "昔日行船失了針\n今朝依舊海中尋\n若還尋得原針在\n也費工夫也費心",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Ngày trước đi thuyền mất kim, nay vẫn tìm giữa biển; nếu tìm được kim cũ, cũng tốn công tốn sức.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Lấy lại thứ đã mất là có thể nhưng tốn sức. Cân nhắc có đáng không, hoặc bắt đầu lại.",
+    "en": "Recovering what was lost is possible but costly. Decide if it's worth it or start fresh.",
+    "zh": "失而复得虽可能却费力，权衡得失或重新开始。"
+   }
+  },
+  {
+   "no": 64,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "譬若金鱗放碧漪\n暗遭羅網四邊圍\n思量無計翻身出\n命到泉關苦獨悲",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Như cá vàng thả sóng biếc, bị lưới vây bốn phía, nghĩ mãi không cách thoát.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc tránh để mình rơi vào thế bị động. Tìm người tư vấn sớm, luôn có lối ra.",
+    "en": "Avoid getting boxed in. Seek advice early; there is always a way out.",
+    "zh": "提醒勿陷被动，及早求助，必有出路。"
+   }
+  },
+  {
+   "no": 65,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "眼前歡喜未為歡\n危不危兮安不安\n割肉成瘡因甚事\n不如守舊得安全",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Vui trước mắt chưa hẳn vui, nguy mà không nguy, yên mà chưa yên; cắt thịt thành vết vì cớ gì, chi bằng giữ nếp cũ an toàn.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Đừng đánh đổi sự ổn định lấy niềm vui nhất thời. Giữ cách làm quen thuộc sẽ an toàn hơn.",
+    "en": "Don't trade stability for short-term thrills. The familiar way is safer.",
+    "zh": "勿为一时之欢舍弃安稳，守旧较安全。"
+   }
+  },
+  {
+   "no": 66,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "路險馬行人去遠\n失群羊困虎相當\n危灘船過風翻浪\n春暮花殘天降霜",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Đường hiểm ngựa đi người xa, dê lạc bầy gặp hổ; thuyền qua ghềnh sóng dữ, cuối xuân hoa tàn trời đổ sương.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Giai đoạn cần thận trọng gấp đôi. Đi cùng người tin cậy, chuẩn bị phương án dự phòng.",
+    "en": "A time for extra care. Travel with trusted people and have a backup plan.",
+    "zh": "宜加倍谨慎，结伴同行，备好后路。"
+   }
+  },
+  {
+   "no": 67,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "",
+   "han": "一條金秤等君情\n無減無增無重輕\n為是平生心正直\n文章不識義皆明",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Cán cân vàng cân lòng bạn, không thêm không bớt; vì cả đời lòng ngay thẳng, dù không chữ nghĩa vẫn sáng đạo lý.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Sự công bằng, chính trực của bạn được đền đáp.",
+    "en": "Excellent. Your fairness and integrity are rewarded.",
+    "zh": "大吉，心正公平，必得善报。"
+   }
+  },
+  {
+   "no": 68,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "門庭清吉夢禎祥\n積善于門大吉昌\n訟理婚成蠶又熟\n病逢良藥得安康",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Nhà cửa yên lành mộng tốt, nhà tích thiện rất tốt; kiện xong, cưới thành, tằm chín, bệnh gặp thuốc hay.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Mọi việc đều được giải quyết tốt đẹp: hôn nhân, sức khoẻ, tranh chấp.",
+    "en": "Things resolve well: marriage, health and disputes.",
+    "zh": "门庭吉庆，讼理婚成，病得良药。"
+   }
+  },
+  {
+   "no": 69,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "冬來嶺上一枝梅\n葉落枯枝總不摧\n探得陽春消息近\n依然還我做花魁",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Mùa đông một cành mai trên núi, lá rụng cành khô vẫn không gãy; được tin xuân gần, lại làm hoa khôi.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Dù đang khó khăn, bạn vẫn kiên cường và sẽ toả sáng khi thời cơ đến.",
+    "en": "Though times are hard, you stay strong and will shine when spring comes.",
+    "zh": "寒梅不摧，春来依旧夺魁。"
+   }
+  },
+  {
+   "no": 70,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "朝朝役役恰如蜂\n飛來飛去西復東\n春暮花殘無覔處\n此身不戀舊叢中",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Ngày ngày bận rộn như ong, bay qua bay lại đông tây; cuối xuân hoa tàn không chốn tìm, thân không luyến tổ cũ.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc đừng bận rộn vô định. Chọn trọng tâm rõ ràng thì công sức có kết quả.",
+    "en": "Don't stay busy without direction. Pick a clear focus and your effort pays off.",
+    "zh": "提醒勿瞎忙，定好重点，努力才有成果。"
+   }
+  },
+  {
+   "no": 71,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "誰知愛寵遇強徒\n女子當年嫁二夫\n自是一弓施兩箭\n騎龍跨馬上安居",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Nào ngờ được yêu lại gặp kẻ mạnh, nữ năm ấy lấy hai chồng; một cung bắn hai tên, cưỡi rồng lên ngựa được yên.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Chuyện tình cảm có lúc phức tạp. Rõ ràng, chân thành sẽ đưa đến sự ổn định.",
+    "en": "Relationships may get complicated. Clarity and sincerity lead to stability.",
+    "zh": "感情或有波折，坦诚明确终得安稳。"
+   }
+  },
+  {
+   "no": 72,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "弄蜂須要求他蜜\n只怕遭他尾上針\n雖是眼前有異路\n暗裏深藏荊棘林",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Chơi ong muốn lấy mật, chỉ sợ bị kim đuôi; dù trước mắt có lối khác, trong tối vẫn ẩn gai góc.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc lợi ích nào cũng có rủi ro. Tìm hiểu kỹ trước khi quyết định.",
+    "en": "Every reward has risks. Research carefully before deciding.",
+    "zh": "提醒利中藏险，深入了解再决定。"
+   }
+  },
+  {
+   "no": 73,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "",
+   "han": "春雷震起蟄中蟲\n脫卻塵凡出舊墉\n忽遇風雲交際處\n自然變化得成龍",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Sấm xuân đánh thức côn trùng, thoát trần tục ra khỏi tường cũ; gặp lúc gió mây giao hội, tự nhiên hoá rồng.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Thời cơ bứt phá đã đến, thay đổi lớn theo hướng tốt.",
+    "en": "Excellent. Your breakthrough moment has arrived.",
+    "zh": "大吉，春雷惊蛰，化龙之时。"
+   }
+  },
+  {
+   "no": 74,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "慵飛野鶴自投籠\n欲舉鵬霄落陷中\n南北東西混障碍\n此身憔悴恨無窮",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Hạc hoang lười bay tự vào lồng, muốn bay cao lại sa bẫy; bốn phương đều trở ngại, thân tiều tuỵ.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ khuyên tránh quyết định vội vì lười tìm hiểu. Chuẩn bị kỹ thì sẽ tránh được bẫy.",
+    "en": "Avoid quick decisions made without research. Preparation keeps you out of traps.",
+    "zh": "提醒勿草率决定，准备充分可避陷阱。"
+   }
+  },
+  {
+   "no": 75,
+   "grade_hz": "中下",
+   "rank": {
+    "vi": "Trung hạ (nên thận trọng)",
+    "en": "Fair, take care",
+    "zh": "中下"
+   },
+   "story": "",
+   "han": "宛如抱虎過山前\n戰戰兢兢膽碎寒\n幸得山前逢妙手\n方能保得一身安",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Như ôm hổ qua núi, run sợ lạnh gáy; may gặp người giỏi trước núi, mới giữ được thân an.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Việc có chút rủi ro, nhưng có chuyên gia giúp sẽ qua an toàn. Đừng làm một mình.",
+    "en": "Some risk ahead, but expert help gets you through safely. Don't go it alone.",
+    "zh": "如抱虎过山，得高人相助方保平安。"
+   }
+  },
+  {
+   "no": 76,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "",
+   "han": "魚龍混雜意和同\n耐守寒潭未濟中\n不覺一朝頭角聳\n禹門一跳到天宮",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Cá rồng lẫn lộn ý hợp, nhẫn nại chờ dưới đầm lạnh; bỗng một sớm mọc sừng, nhảy qua Vũ Môn lên thiên cung.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Hiện đang chờ thời giữa đám đông. Kiên trì, bạn sẽ nổi bật và thăng tiến.",
+    "en": "You're waiting in the crowd for now. Persist and you'll rise above.",
+    "zh": "鱼龙混杂暂守，终有一跃龙门之日。"
+   }
+  },
+  {
+   "no": 77,
+   "grade_hz": "中下",
+   "rank": {
+    "vi": "Trung hạ (nên thận trọng)",
+    "en": "Fair, take care",
+    "zh": "中下"
+   },
+   "story": "",
+   "han": "夢中說夢獲多財\n身外浮名總莫猜\n水遠山遙難信定\n貴人一指笑顏開",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Trong mộng kể mộng được nhiều tiền, danh hão ngoài thân chớ đoán; non xa nước thẳm khó định, quý nhân chỉ lối mới vui.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Đừng ảo tưởng về kết quả. Một lời khuyên đúng người sẽ giúp bạn rõ ràng.",
+    "en": "Don't daydream about outcomes; the right advice brings clarity.",
+    "zh": "勿做白日梦，贵人一指方开颜。"
+   }
+  },
+  {
+   "no": 78,
+   "grade_hz": "上吉",
+   "rank": {
+    "vi": "Thượng cát",
+    "en": "Very good",
+    "zh": "上吉"
+   },
+   "story": "",
+   "han": "冷水來澆白雪洋\n不寒不熱自溫涼\n要行天下無他事\n惟有中藏一藝強",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Nước lạnh tưới tuyết trắng, không nóng không lạnh vừa ấm; muốn đi khắp thiên hạ, chỉ cần một nghề giỏi.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Có một tay nghề vững là đi đâu cũng được. Đầu tư vào kỹ năng của bạn.",
+    "en": "One solid skill takes you anywhere. Invest in your craft.",
+    "zh": "身怀一技，行遍天下，宜精进技能。"
+   }
+  },
+  {
+   "no": 79,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "",
+   "han": "虛空結愿結人緣\n保得人安愿未還\n得兔忘蹄真絕跡\n敢將初誓謾輕瞞",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Cầu nguyện kết duyên người, giữ người bình an mà chưa trả lễ; được thỏ quên bẫy, sao dám coi nhẹ lời thề đầu.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Giữ chữ tín và nhớ ơn người giúp mình, vận may sẽ bền.",
+    "en": "Keep your promises and remember those who helped you; luck will last.",
+    "zh": "守信报恩，福运长久。"
+   }
+  },
+  {
+   "no": 80,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "",
+   "han": "直上高山去學仙\n豈知一旦帝王宣\n青天白日常明照\n志在聲名四海傳",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Lên núi cao học tiên, nào ngờ một sớm được vua vời; trời xanh ngày sáng, chí ở danh tiếng bốn biển.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Cơ hội bất ngờ đến khi bạn chuyên tâm rèn luyện.",
+    "en": "Excellent. Unexpected opportunity comes while you're focused on self-improvement.",
+    "zh": "大吉，潜心修习，忽得重用。"
+   }
+  },
+  {
+   "no": 81,
+   "grade_hz": "上吉",
+   "rank": {
+    "vi": "Thượng cát",
+    "en": "Very good",
+    "zh": "上吉"
+   },
+   "story": "",
+   "han": "庭前葉落暮秋時\n行客奔程勢若飛\n謝得天公輕着力\n順風相送寶船歸",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Lá rụng trước sân cuối thu, khách đi vội như bay; cảm ơn trời nhẹ tay, gió thuận đưa thuyền báu về.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Hành trình thuận lợi, trở về với thành quả. Tốt cho đi xa, đoàn tụ.",
+    "en": "A smooth journey home with rewards. Good for travel and reunions.",
+    "zh": "顺风送宝船归，利出行团聚。"
+   }
+  },
+  {
+   "no": 82,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "炎炎烈火焰燒天\n焰裡還生一朵蓮\n到底永成根不壞\n依然枝葉色新鮮",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Lửa cháy rực trời, trong lửa vẫn mọc đoá sen; rễ bền không hoại, cành lá vẫn tươi.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Giữa áp lực, bạn vẫn giữ được bản chất tốt đẹp và vượt qua.",
+    "en": "Under pressure you keep your goodness and come through.",
+    "zh": "火中生莲，历难不坏，依旧鲜艳。"
+   }
+  },
+  {
+   "no": 83,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "",
+   "han": "譬若初三四五蟾\n半無半有未完全\n須教十五良宵夜\n到處清光到處圓",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Như trăng mồng ba mồng năm, nửa có nửa không chưa trọn; đợi đến đêm rằm, đâu đâu cũng sáng tròn.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Việc đang tiến triển, chưa hoàn thiện. Kiên nhẫn chờ đến lúc viên mãn.",
+    "en": "Things are progressing but not complete. Be patient for the full moon.",
+    "zh": "月未圆时莫急，十五自然清光满。"
+   }
+  },
+  {
+   "no": 84,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "因名喪德不和同\n切忌忙中變作凶\n醉後不知何處去\n青松影裡睡矇矓",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Vì danh mất đức, không hoà hợp; kỵ vội vàng biến thành xấu; say rồi không biết đi đâu, ngủ dưới bóng tùng.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc giữ hoà khí, đừng vì danh lợi mà vội vàng. Chậm lại một nhịp sẽ tránh sai lầm.",
+    "en": "Keep harmony and don't rush for fame or gain. Slowing down avoids mistakes.",
+    "zh": "提醒和气为先，勿急于名利，慢一步可避错。"
+   }
+  },
+  {
+   "no": 85,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "",
+   "han": "重開山後藏前事\n萬寶園中可再團\n醉詠新詩添逸興\n貴人引接上雲衢",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Mở lại núi xưa giấu chuyện cũ, trong vườn báu có thể đoàn tụ; say ngâm thơ mới thêm hứng, quý nhân dẫn lên đường mây.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Việc cũ có thể làm lại và tốt hơn, có người nâng đỡ.",
+    "en": "Old matters can be revived and improved, with support.",
+    "zh": "旧事重开，贵人引上云衢。"
+   }
+  },
+  {
+   "no": 86,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "",
+   "han": "春來花發映陽臺\n萬里舟行進寶來\n躍過禹門三級浪\n恰如平地一聲雷",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Xuân về hoa nở rực đài, thuyền vạn dặm chở báu về; vượt ba tầng sóng Vũ Môn, như sấm vang đất bằng.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Thành công vang dội, tài lộc dồi dào.",
+    "en": "Excellent. Resounding success and abundant wealth.",
+    "zh": "大吉，春花映台，一举成名。"
+   }
+  },
+  {
+   "no": 87,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "人行半嶺日啣山\n峻險巉巖未可攀\n仰望上天垂護佑\n此身猶在太虛間",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Người đi lưng núi mặt trời gác non, vách hiểm chưa leo được; ngước trời mong che chở, thân còn giữa hư không.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Đang ở giữa chặng khó. Giữ niềm tin, nghỉ ngơi đúng lúc rồi tiếp tục.",
+    "en": "You're halfway up a hard climb. Keep faith, rest when needed, then continue.",
+    "zh": "半岭难攀，心存信念，歇后再行。"
+   }
+  },
+  {
+   "no": 88,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "木雕一虎在山林\n遠望威容意不禁\n縱說不妨終可畏\n此身如入大江心",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Hổ gỗ trong rừng, nhìn xa oai vệ khiến người e; dù nói không sao vẫn đáng sợ, như vào giữa sông lớn.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Nhiều nỗi lo chỉ là vẻ bề ngoài. Nhưng vẫn nên thận trọng, tìm hiểu rõ trước khi bước tiếp.",
+    "en": "Many fears are just appearances, but stay careful and check before moving on.",
+    "zh": "许多担忧只是表象，仍宜谨慎查明再进。"
+   }
+  },
+  {
+   "no": 89,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "",
+   "han": "出入營謀大吉昌\n無瑕玉在石中藏\n如今幸得高人指\n獲寶從心喜不常",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Ra vào mưu tính rất tốt, ngọc không tì vết ẩn trong đá; nay may được người giỏi chỉ, được báu vừa lòng mừng lớn.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Có người chỉ đường, bạn sẽ tìm ra giá trị lớn.",
+    "en": "Excellent. With guidance you'll uncover something valuable.",
+    "zh": "大吉，得高人指点，获宝称心。"
+   }
+  },
+  {
+   "no": 90,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "",
+   "han": "忽朝一信天下墀\n寶貝船裝滿載歸\n若問前程成底事\n始終應得貴人提",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Bỗng một sớm tin từ trời xuống, thuyền chở đầy báu về; hỏi tiền đồ, trước sau đều được quý nhân nâng đỡ.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Tin vui bất ngờ, có quý nhân giúp suốt chặng đường.",
+    "en": "Excellent. Unexpected good news and support all the way.",
+    "zh": "大吉，喜讯忽至，始终得贵人提携。"
+   }
+  },
+  {
+   "no": 91,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "",
+   "han": "好把愁眉須展開\n大才大用薦將來\n一條大路平如掌\n凡有施為總稱懷",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Nên giãn đôi mày sầu, tài lớn sẽ được tiến cử; một con đường rộng phẳng như bàn tay, mọi việc đều vừa ý.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Tài năng được trọng dụng, con đường phía trước rộng mở.",
+    "en": "Excellent. Your talent is recognised and the road ahead is open.",
+    "zh": "大吉，大才大用，前路平坦。"
+   }
+  },
+  {
+   "no": 92,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "",
+   "han": "經商得利稱心懷\n福祿榮華倍獲財\n若問進身謀望事\n秀才一舉狀元回",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Buôn bán được lời vừa lòng, phúc lộc vinh hoa gấp bội; hỏi chuyện thăng tiến, tú tài một lần đỗ trạng nguyên.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt cho kinh doanh, học hành, thi cử.",
+    "en": "Excellent for business, study and exams.",
+    "zh": "大吉，经商得利，考试高中。"
+   }
+  },
+  {
+   "no": 93,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "鸞鳳翎毛雨壓垂\n此時應被雀輕欺\n忽朝一日雲霄霽\n依舊還教振羽衣",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Lông chim loan phượng bị mưa đè rủ, lúc này bị chim sẻ coi thường; bỗng một ngày trời tạnh, lại tung cánh bay.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Tạm thời bị đánh giá thấp. Giữ phẩm giá, khi thời cơ đến bạn sẽ bay cao.",
+    "en": "Underestimated for now. Keep your dignity; you'll soar again.",
+    "zh": "凤羽暂垂，雨过天晴再振翅。"
+   }
+  },
+  {
+   "no": 94,
+   "grade_hz": "中平",
+   "rank": {
+    "vi": "Trung bình",
+    "en": "Balanced",
+    "zh": "中平"
+   },
+   "story": "",
+   "han": "小人君子別賢愚\n事有差訛合是非\n琴遇知音當鼓操\n爭如定靜得便宜",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Phân biệt kẻ tiểu nhân người quân tử, việc có sai lệch thị phi; đàn gặp tri âm hãy gảy, chi bằng tĩnh lặng được lợi.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Chọn người để tin và chia sẻ. Giữ bình tĩnh trước thị phi.",
+    "en": "Choose carefully whom you trust. Stay calm amid gossip.",
+    "zh": "分辨贤愚，遇知音则言，否则静守。"
+   }
+  },
+  {
+   "no": 95,
+   "grade_hz": "中吉",
+   "rank": {
+    "vi": "Trung cát",
+    "en": "Good",
+    "zh": "中吉"
+   },
+   "story": "",
+   "han": "事業功勳暮與朝\n榮華物態不勝饒\n報君記取金雞鬪\n福祿聲名價自超",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Sự nghiệp công lao sớm chiều, vinh hoa không kể xiết; nhớ lấy năm Dậu, phúc lộc danh tiếng tự vượt trội.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Chăm chỉ ngày đêm sẽ thành công lớn, danh tiếng tăng.",
+    "en": "Diligence day and night brings great success and reputation.",
+    "zh": "朝夕勤勉，福禄声名自超。"
+   }
+  },
+  {
+   "no": 96,
+   "grade_hz": "上上",
+   "rank": {
+    "vi": "Thượng thượng (Đại cát)",
+    "en": "Excellent",
+    "zh": "上上"
+   },
+   "story": "",
+   "han": "巍巍寶塔不尋常\n八面玲瓏盡放光\n勸汝志心勤頂禮\n天龍擁護降千祥",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Bảo tháp nguy nga phi thường, tám mặt lung linh toả sáng; khuyên bạn thành tâm lễ bái, rồng trời che chở giáng nghìn điềm lành.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Rất tốt. Giữ lòng thành và tâm thiện, mọi điều tốt sẽ đến.",
+    "en": "Excellent. Keep a sincere, kind heart and good things will come.",
+    "zh": "大吉，诚心礼敬，天龙护佑降千祥。"
+   }
+  },
+  {
+   "no": 97,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "園林月色搖疎影\n恍若鋪成滿地瓊\n幾度兒童來收拾\n豈知收拾總無成",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Ánh trăng vườn lay bóng thưa, như trải ngọc khắp đất; mấy lần trẻ con đến nhặt, nào ngờ nhặt mãi chẳng được.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ nhắc phân biệt điều thật và ảo. Tập trung vào thứ cầm nắm được sẽ hiệu quả hơn.",
+    "en": "Tell real from illusion. Focus on what you can actually hold.",
+    "zh": "提醒分辨虚实，专注可把握之事。"
+   }
+  },
+  {
+   "no": 98,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "經商出入事遲疑\n恐惹閒愁與是非\n如鳥飛投羅網陷\n相看能有幾人知",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Buôn bán ra vào còn do dự, sợ chuốc lo phiền và thị phi; như chim bay vào lưới, mấy ai biết được.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ khuyên kiểm tra kỹ hợp đồng, đối tác trước khi làm ăn. Cẩn thận hôm nay là bình an ngày mai.",
+    "en": "Check contracts and partners carefully before doing business. Care today means peace tomorrow.",
+    "zh": "提醒细查合约与伙伴，今日谨慎，明日平安。"
+   }
+  },
+  {
+   "no": 99,
+   "grade_hz": "中下",
+   "rank": {
+    "vi": "Trung hạ (nên thận trọng)",
+    "en": "Fair, take care",
+    "zh": "中下"
+   },
+   "story": "",
+   "han": "等閑騎馬着鞭來\n半有憂危半有財\n似火方燒頭上屋\n天教一雨蕩殃災",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Thong thả cưỡi ngựa vung roi, nửa lo nửa có của; như lửa đang cháy mái nhà, trời cho một trận mưa dập tai hoạ.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Có lo có mừng, nhưng khó khăn sẽ được hoá giải đúng lúc.",
+    "en": "Worries and gains together, but trouble will be resolved in time.",
+    "zh": "忧财参半，天降甘霖化解灾殃。"
+   }
+  },
+  {
+   "no": 100,
+   "grade_hz": "下下",
+   "rank": {
+    "vi": "Hạ (nhắc cẩn trọng)",
+    "en": "A gentle warning",
+    "zh": "下下"
+   },
+   "story": "",
+   "han": "欲就東兮欲就西\n逢人說事轉痴迷\n登山不見神仙面\n莫若歸休更勿提",
+   "title": {
+    "vi": "",
+    "en": "",
+    "zh": ""
+   },
+   "verse": {
+    "vi": "Muốn sang đông lại muốn sang tây, gặp người kể chuyện càng mê muội; lên núi không gặp tiên, chi bằng về nghỉ đừng nhắc nữa.",
+    "en": "",
+    "zh": ""
+   },
+   "meaning": {
+    "vi": "Quẻ cuối khuyên bớt phân vân, ổn định lại tâm trí rồi hãy quyết. Nghỉ ngơi một chút, câu trả lời sẽ rõ.",
+    "en": "The last lot advises less wavering. Settle your mind before deciding; rest and the answer will come.",
+    "zh": "末签劝人少犹豫，先定心再决定，稍歇自明。"
+   }
+  }
+ ]
+}
