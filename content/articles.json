@@ -197,9 +197,1011 @@
   "omara": {
    "title": "OMARA: Find a registered migration agent",
    "url": "https://portal.mara.gov.au/search-the-register-of-migration-agents/"
+  },
+  "jsa_osl26": {
+   "title": "Jobs and Skills Australia: Occupation shortages continue to ease (2026 Occupation Shortage List)",
+   "url": "https://www.jobsandskills.gov.au/news/occupation-shortages-continue-ease-while-new-analysis-reveals-whats-driving-persistent-gaps"
+  },
+  "ha_whm_caps": {
+   "title": "Home Affairs: Working Holiday Maker program, status of country caps",
+   "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/status-of-country-caps"
+  },
+  "ha_462": {
+   "title": "Home Affairs: Work and Holiday visa (subclass 462)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462"
+  },
+  "tra_vn": {
+   "title": "Tourism Research Australia (Austrade): Vietnam market profile 2025",
+   "url": "https://tra.gov.au/content/dam/austrade-assets/global/wip/tra/documents/market-profiles/tra-market-profiles-vietnam-2025.pdf"
+  },
+  "abs_travel": {
+   "title": "ABS: Overseas travel trends, 7 insights from 2025-26",
+   "url": "https://www.abs.gov.au/media-centre/media-releases/overseas-travel-trends-7-insights-2025-26"
+  },
+  "daff_longan": {
+   "title": "Department of Agriculture: Longan fruit from Vietnam (biosecurity import risk analysis)",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/policy/risk-analysis/plant/longans-from-vietnam"
+  },
+  "ahpra_reg": {
+   "title": "Ahpra: Registration for health practitioners",
+   "url": "https://www.ahpra.gov.au/Registration.aspx"
+  },
+  "daff_dragon": {
+   "title": "Department of Agriculture: Dragon fruit from Vietnam (biosecurity import risk analysis)",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/policy/risk-analysis/plant/dragon-fruit-from-vietnam"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-osl2026",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "chart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "279 nghề thiếu người năm 2026: thợ lành nghề vẫn dẫn đầu",
+    "en": "279 occupations in shortage in 2026: trades still lead the list",
+    "zh": "2026年279个职业紧缺：技工仍居首位"
+   },
+   "lede": {
+    "vi": "Danh sách Thiếu hụt Nghề nghiệp 2026 của Jobs and Skills Australia (JSA) xác định 279 nghề đang thiếu người trên toàn quốc, tức 27% số nghề được đánh giá.",
+    "en": "Jobs and Skills Australia's 2026 Occupation Shortage List finds 279 occupations in national shortage, or 27% of those assessed.",
+    "zh": "澳洲就业与技能局2026年职业紧缺清单认定全国有279个职业紧缺，占被评估职业的27%。"
+   },
+   "body": {
+    "vi": [
+     "Tỷ lệ này tiếp tục giảm, từ 36% năm 2023 xuống 29% năm 2025 và 27% năm 2026. Nhưng gần một nửa nhóm Kỹ thuật viên và Thợ lành nghề vẫn thiếu người, và 37% nhóm nghề Chuyên môn cũng vậy.",
+     "JSA cho biết 127 nghề đã thiếu liên tục từ 2021 đến 2026, và 90% trong số đó thuộc nhóm thợ lành nghề và chuyên môn. Ba nguyên nhân chính: đường ống đào tạo hạn chế, thiếu ứng viên phù hợp, và khó giữ chân người lao động.",
+     "Thương mại Úc–Việt 28,5 tỷ AUD (2024-25) dựa nhiều vào khai khoáng, nông nghiệp, năng lượng và logistics, đúng những ngành cần thợ điện, thợ máy, kỹ sư. Danh sách thiếu hụt không phải danh sách visa, nhưng là tín hiệu tốt để chọn nghề học. Muốn biết nghề của mình có trong danh sách tay nghề nào, hãy hỏi đại lý di trú đã đăng ký với OMARA."
+    ],
+    "en": [
+     "The share keeps falling, from a 36% peak in 2023 to 29% in 2025 and 27% in 2026. Yet almost half of Technicians and Trades Workers are still in shortage, and so are 37% of Professionals.",
+     "JSA says 127 occupations have been in shortage every year from 2021 to 2026, and 90% of them are trades or professional roles. The three main drivers: training pipeline limits, a lack of suitable applicants, and retention problems.",
+     "Australia–Vietnam trade of A$28.5 billion (2024-25) leans on mining, farming, energy and logistics, exactly the sectors that need electricians, mechanics and engineers. A shortage list is not a visa list, but it is a useful signal when choosing what to study. To check whether your occupation is on a skilled list, ask an OMARA-registered migration agent."
+    ],
+    "zh": [
+     "这一比例持续下降，从2023年峰值36%降至2025年的29%和2026年的27%。但技术员和技工类职业仍有近一半紧缺，专业人员类也有37%紧缺。",
+     "JSA指出，有127个职业从2021年到2026年持续紧缺，其中90%属于技工和专业类。三大原因：培训渠道受限、缺乏合适申请人、留人困难。",
+     "285亿澳元（2024-25）的澳越贸易依托采矿、农业、能源和物流，正是需要电工、机械师和工程师的行业。紧缺清单不是签证清单，但是选专业的好信号。想知道你的职业是否在技术清单上，请咨询在OMARA注册的移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Thiếu hụt đang giảm nhưng thợ lành nghề vẫn khan hiếm; xem danh sách JSA trước khi chọn nghề.",
+    "en": "Shortages are easing but trades remain scarce; check the JSA list before choosing a career.",
+    "zh": "紧缺在缓解但技工仍稀缺；选职业前先看JSA清单。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Nghề thiếu người 2026",
+      "en": "Occupations in shortage 2026",
+      "zh": "2026紧缺职业"
+     },
+     "value": {
+      "vi": "279",
+      "en": "279",
+      "zh": "279"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tỷ lệ 2026",
+      "en": "Share 2026",
+      "zh": "2026占比"
+     },
+     "value": {
+      "vi": "27%",
+      "en": "27%",
+      "zh": "27%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thiếu liên tục 2021–26",
+      "en": "Persistent 2021–26",
+      "zh": "2021–26持续紧缺"
+     },
+     "value": {
+      "vi": "127",
+      "en": "127",
+      "zh": "127"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nhóm chuyên môn thiếu",
+      "en": "Professionals in shortage",
+      "zh": "专业类紧缺"
+     },
+     "value": {
+      "vi": "37%",
+      "en": "37%",
+      "zh": "37%"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Thương mại tăng",
+     "en": "Trade grows",
+     "zh": "贸易增长"
+    },
+    {
+     "vi": "Ngành thiếu người",
+     "en": "Sectors short of staff",
+     "zh": "行业缺人"
+    },
+    {
+     "vi": "Danh sách JSA",
+     "en": "JSA list",
+     "zh": "JSA清单"
+    },
+    {
+     "vi": "Hỏi đại lý MARA",
+     "en": "Ask a registered agent",
+     "zh": "咨询注册代理"
+    }
+   ],
+   "src": [
+    "jsa_osl26",
+    "dfat_vn",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-whv462",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "flag",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa Lao động kết hợp Kỳ nghỉ 462: 1.500 suất mỗi năm cho người Việt, phải bốc thăm",
+    "en": "Work and Holiday visa 462: 1,500 places a year for Vietnamese, by ballot",
+    "zh": "打工度假签证462：越南每年1,500个名额，需抽签"
+   },
+   "lede": {
+    "vi": "Theo Home Affairs, hạn mức cấp visa 462 lần đầu cho công dân Việt Nam là 1.500 suất mỗi năm, và người Việt phải tham gia bốc thăm trước khi được nộp hồ sơ.",
+    "en": "Home Affairs lists Vietnam's annual cap for first Work and Holiday (subclass 462) visas at 1,500, and Vietnamese applicants must enter a ballot before they can apply.",
+    "zh": "据内政部，越南公民首次打工度假（462）签证的年度上限为1,500个，越南申请人须先参加抽签才能递交申请。"
+   },
+   "body": {
+    "vi": [
+     "Visa 462 cho người trẻ đủ điều kiện đến Úc nghỉ dưỡng và làm việc ngắn hạn. Việt Nam là một trong năm nước phải bốc thăm. Với các nước có hạn mức, đơn được mở mỗi năm chương trình vào ngày 2/7 (giờ miền Đông Úc).",
+     "Người giữ visa 462 thường làm ở nông trại, nhà hàng, du lịch, khách sạn, nhiều nơi ở vùng xa. Muốn xin visa 462 lần hai hoặc lần ba, phải làm đủ thời gian 'công việc quy định' ở khu vực được chỉ định; danh sách ngành và mã bưu điện có trên trang Home Affairs.",
+     "Visa 462 là cầu nối văn hoá chứ không phải đường tắt định cư. Đừng trả tiền cho ai hứa 'chắc chắn trúng thăm' hay 'bao đậu PR'. Tham khảo trang chính thức của Home Affairs và, nếu cần tư vấn cá nhân, gặp đại lý di trú đã đăng ký OMARA."
+    ],
+    "en": [
+     "The 462 visa lets eligible young people holiday and work short-term in Australia. Vietnam is one of five countries that must go through a ballot. For capped countries, applications open each program year on 2 July (Australian Eastern time).",
+     "462 holders often work on farms, in hospitality and tourism, many of them in regional areas. A second or third 462 visa requires a set period of 'specified work' in designated areas; the eligible industries and postcodes are on the Home Affairs website.",
+     "The 462 visa is a cultural bridge, not a shortcut to permanent residency. Never pay anyone who promises a 'guaranteed ballot win' or 'guaranteed PR'. Use the official Home Affairs pages and, for personal advice, an OMARA-registered agent."
+    ],
+    "zh": [
+     "462签证让符合条件的年轻人来澳度假并短期工作。越南是五个需要抽签的国家之一。有上限的国家每个项目年于7月2日（澳东部时间）开放申请。",
+     "462签证持有人常在农场、餐饮、旅游业工作，很多在偏远地区。申请第二或第三次462签证需在指定地区完成规定时长的“指定工作”；行业和邮编清单见内政部网站。",
+     "462签证是文化桥梁，不是移民捷径。不要付钱给承诺“保证中签”或“包拿PR”的人。请参考内政部官方页面，如需个人建议，请找OMARA注册代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "1.500 suất, có bốc thăm: chuẩn bị giấy tờ sớm và chỉ tin nguồn chính thức.",
+    "en": "1,500 places by ballot: prepare early and trust only official sources.",
+    "zh": "1,500个名额需抽签：提早准备，只信官方来源。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Hạn mức Việt Nam",
+      "en": "Vietnam cap",
+      "zh": "越南上限"
+     },
+     "value": {
+      "vi": "1.500",
+      "en": "1,500",
+      "zh": "1,500"
+     }
+    },
+    {
+     "label": {
+      "vi": "Bốc thăm",
+      "en": "Ballot",
+      "zh": "抽签"
+     },
+     "value": {
+      "vi": "Có",
+      "en": "Yes",
+      "zh": "需要"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nước phải bốc thăm",
+      "en": "Countries in ballot",
+      "zh": "需抽签国家"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mở đơn hằng năm",
+      "en": "Applications open",
+      "zh": "每年开放"
+     },
+     "value": {
+      "vi": "2/7",
+      "en": "2 July",
+      "zh": "7月2日"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Đăng ký bốc thăm",
+     "en": "Enter ballot",
+     "zh": "参加抽签"
+    },
+    {
+     "vi": "Được mời nộp",
+     "en": "Invited to apply",
+     "zh": "获邀申请"
+    },
+    {
+     "vi": "Làm việc & nghỉ",
+     "en": "Work & holiday",
+     "zh": "工作度假"
+    },
+    {
+     "vi": "Công việc quy định",
+     "en": "Specified work",
+     "zh": "指定工作"
+    }
+   ],
+   "src": [
+    "ha_whm_caps",
+    "ha_462",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-statenom",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "map",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "20.350 suất bảo lãnh bang: bang nào mở cửa cho nghề của bạn?",
+    "en": "20,350 state nomination places: which state wants your skills?",
+    "zh": "20,350个州担保名额：哪个州需要你的技能？"
+   },
+   "lede": {
+    "vi": "Home Affairs công bố tổng cộng 20.350 suất bảo lãnh bang và vùng lãnh thổ cho năm chương trình 2025-26: 12.850 suất visa 190 và 7.500 suất visa 491.",
+    "en": "Home Affairs set 20,350 state and territory nomination places for the 2025-26 program year: 12,850 for subclass 190 and 7,500 for subclass 491.",
+    "zh": "内政部公布2025-26项目年州和领地担保名额共20,350个：190签证12,850个，491签证7,500个。"
+   },
+   "body": {
+    "vi": [
+     "Victoria có nhiều suất 190 nhất (2.700), tiếp theo là NSW (2.100) và Tây Úc (2.000). Với visa vùng 491, NSW (1.500) và Tây Úc (1.400) dẫn đầu, Nam Úc có 900 suất.",
+     "Mỗi bang tự chọn nghề ưu tiên theo nhu cầu địa phương: Tây Úc cần thợ cho khai khoáng và xây dựng, Nam Úc và Tasmania chú trọng y tế, giáo dục, nông nghiệp. Đây cũng là những ngành gắn với hàng xuất khẩu sang Việt Nam như quặng sắt, than, lúa mì, nhôm.",
+     "Hạn mức 2026-27 chưa được cập nhật trên trang này tại thời điểm viết. Tiêu chí của từng bang thay đổi thường xuyên, nên hãy đọc trang di trú chính thức của bang và hỏi đại lý đã đăng ký OMARA trước khi quyết định."
+    ],
+    "en": [
+     "Victoria has the most 190 places (2,700), followed by NSW (2,100) and Western Australia (2,000). For the regional 491, NSW (1,500) and WA (1,400) lead, with South Australia on 900.",
+     "Each state picks priority occupations for local needs: WA needs workers for mining and construction, while SA and Tasmania focus on health, education and agriculture. These are also the industries behind exports to Vietnam such as iron ore, coal, wheat and aluminium.",
+     "At the time of writing the 2026-27 allocations were not yet on this page. State criteria change often, so read the state's official migration site and talk to an OMARA-registered agent before deciding."
+    ],
+    "zh": [
+     "维州的190名额最多（2,700），其次是新州（2,100）和西澳（2,000）。区域491签证方面，新州（1,500）和西澳（1,400）领先，南澳有900个。",
+     "各州根据本地需求选择优先职业：西澳需要采矿和建筑工人，南澳和塔州注重医疗、教育和农业。这些也正是对越出口铁矿石、煤炭、小麦、铝等产品背后的行业。",
+     "撰写本文时该页面尚未更新2026-27年名额。各州标准经常变化，决定前请阅读州政府官方移民网站并咨询OMARA注册代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Suất bảo lãnh chia theo bang; nghề phù hợp với kinh tế địa phương có lợi thế.",
+    "en": "Places are split by state; occupations that match the local economy have the edge.",
+    "zh": "名额按州分配；与当地经济匹配的职业更有优势。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Tổng suất 2025-26",
+      "en": "Total 2025-26",
+      "zh": "2025-26总数"
+     },
+     "value": {
+      "vi": "20.350",
+      "en": "20,350",
+      "zh": "20,350"
+     }
+    },
+    {
+     "label": {
+      "vi": "Visa 190",
+      "en": "Subclass 190",
+      "zh": "190签证"
+     },
+     "value": {
+      "vi": "12.850",
+      "en": "12,850",
+      "zh": "12,850"
+     }
+    },
+    {
+     "label": {
+      "vi": "Visa 491",
+      "en": "Subclass 491",
+      "zh": "491签证"
+     },
+     "value": {
+      "vi": "7.500",
+      "en": "7,500",
+      "zh": "7,500"
+     }
+    },
+    {
+     "label": {
+      "vi": "190 nhiều nhất: VIC",
+      "en": "Most 190: VIC",
+      "zh": "190最多：维州"
+     },
+     "value": {
+      "vi": "2.700",
+      "en": "2,700",
+      "zh": "2,700"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn bang",
+     "en": "Pick a state",
+     "zh": "选州"
+    },
+    {
+     "vi": "Đối chiếu nghề",
+     "en": "Match occupation",
+     "zh": "对照职业"
+    },
+    {
+     "vi": "Nộp EOI",
+     "en": "Lodge EOI",
+     "zh": "提交EOI"
+    },
+    {
+     "vi": "Bang đề cử",
+     "en": "State nominates",
+     "zh": "州担保"
+    }
+   ],
+   "src": [
+    "ha_alloc",
+    "ha_491",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-tourism",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "people",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "165.000 du khách Việt và 906 triệu đô: một nửa đến để thăm người thân",
+    "en": "165,000 Vietnamese visitors, A$906 million: half come to see family",
+    "zh": "16.5万越南游客、9.06亿澳元：一半为探亲"
+   },
+   "lede": {
+    "vi": "Theo Tourism Research Australia (Austrade), năm 2025 có 164.990 du khách Việt Nam đến Úc, chi tiêu tổng cộng 906,4 triệu AUD, tăng 9% so với năm trước.",
+    "en": "Tourism Research Australia (Austrade) counted 164,990 Vietnamese visitors to Australia in 2025, spending a total of A$906.4 million, up 9% on the year before.",
+    "zh": "据澳洲旅游研究局（澳贸委），2025年有164,990名越南游客赴澳，总消费9.064亿澳元，比上年增长9%。"
+   },
+   "body": {
+    "vi": [
+     "Việt Nam là thị trường khách quốc tế lớn thứ 16 của Úc. Số lượt đến giảm 5% so với 2024, nhưng chi tiêu lại tăng. 50% du khách Việt đến để thăm bạn bè và người thân, cao hơn nhiều so với mức 34% của toàn bộ khách quốc tế; 25% đi nghỉ và 13% đi học.",
+     "Chiều ngược lại, ABS cho biết số chuyến đi Việt Nam của cư dân Úc năm 2025-26 tăng 76% so với trước đại dịch (2018-19). Cộng đồng gốc Việt ở Úc chính là 'nam châm' kéo du khách hai chiều, từ đám cưới, Tết đến lễ tốt nghiệp.",
+     "Du lịch tạo việc làm trong khách sạn, nhà hàng, lữ hành và dịch vụ phiên dịch, nhiều nhất ở NSW và Victoria, hai bang khách Việt đến nhiều nhất. Lưu ý: visa du lịch không cho phép làm việc; ai muốn làm việc ở Úc cần đúng loại visa."
+    ],
+    "en": [
+     "Vietnam is Australia's 16th largest inbound market. Arrivals fell 5% on 2024, but spending rose. Half of Vietnamese visitors come to see friends and relatives, far above the 34% for all international visitors; 25% come on holiday and 13% for education.",
+     "In the other direction, the ABS says Australian residents' trips to Vietnam in 2025-26 were up 76% on pre-pandemic 2018-19. The Vietnamese-Australian community is the magnet pulling visitors both ways, for weddings, Tết and graduations.",
+     "Tourism creates jobs in hotels, restaurants, travel agencies and interpreting, most of all in NSW and Victoria, the states Vietnamese visitors go to most. Note: a visitor visa does not allow work; anyone who wants to work in Australia needs the right visa."
+    ],
+    "zh": [
+     "越南是澳洲第16大入境客源市场。到访人数比2024年减少5%，但消费上升。50%的越南游客来探亲访友，远高于全部国际游客的34%；25%度假，13%求学。",
+     "反方向看，澳洲统计局称2025-26年澳洲居民赴越旅行比疫情前（2018-19）增长76%。越南裔澳洲社区是双向游客的“磁铁”：婚礼、春节、毕业典礼。",
+     "旅游业在酒店、餐饮、旅行社和翻译服务领域创造就业，尤其在越南游客最常去的新州和维州。注意：旅游签证不允许工作，想在澳工作需持有相应签证。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Du lịch Úc–Việt chạy bằng tình thân; người đi thăm thân nhớ: visa du lịch không được đi làm.",
+    "en": "Australia–Vietnam tourism runs on family ties; visitors remember: a visitor visa means no work.",
+    "zh": "澳越旅游靠亲情驱动；探亲者请记住：旅游签证不能工作。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Du khách Việt 2025",
+      "en": "Vietnamese visitors 2025",
+      "zh": "2025越南游客"
+     },
+     "value": {
+      "vi": "164.990",
+      "en": "164,990",
+      "zh": "164,990"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tổng chi tiêu",
+      "en": "Total spend",
+      "zh": "总消费"
+     },
+     "value": {
+      "vi": "906,4 tr AUD",
+      "en": "A$906.4m",
+      "zh": "9.064亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thăm thân",
+      "en": "Visiting family",
+      "zh": "探亲访友"
+     },
+     "value": {
+      "vi": "50%",
+      "en": "50%",
+      "zh": "50%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chuyến Úc→VN so 2018-19",
+      "en": "Aus→VN trips vs 2018-19",
+      "zh": "澳赴越 vs 2018-19"
+     },
+     "value": {
+      "vi": "+76%",
+      "en": "+76%",
+      "zh": "+76%"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Cộng đồng",
+     "en": "Community",
+     "zh": "社区"
+    },
+    {
+     "vi": "Thăm thân",
+     "en": "Family visits",
+     "zh": "探亲"
+    },
+    {
+     "vi": "Chi tiêu",
+     "en": "Spending",
+     "zh": "消费"
+    },
+    {
+     "vi": "Việc làm du lịch",
+     "en": "Tourism jobs",
+     "zh": "旅游就业"
+    }
+   ],
+   "src": [
+    "tra_vn",
+    "abs_travel",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-eees",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffcd00",
+   "icon": "globe",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Hai mục tiêu lớn: vào top 10 đối tác thương mại và tăng gấp đôi đầu tư",
+    "en": "Two big goals: top-ten trading partners and double the investment",
+    "zh": "两大目标：跻身十大贸易伙伴、双向投资翻番"
+   },
+   "lede": {
+    "vi": "Chiến lược Tăng cường Gắn kết Kinh tế Úc–Việt (EEES) đặt mục tiêu hai nước trở thành 10 đối tác thương mại hàng đầu của nhau và tăng gấp đôi đầu tư hai chiều.",
+    "en": "The Australia–Vietnam Enhanced Economic Engagement Strategy aims for the two countries to become top-ten trading partners and to double two-way investment.",
+    "zh": "澳越加强经济合作战略的目标是两国互为十大贸易伙伴，并使双向投资翻番。"
+   },
+   "body": {
+    "vi": [
+     "Năm 2019, hai nước thống nhất xây dựng chiến lược này. Theo DFAT, đầu tư của Úc vào Việt Nam tập trung ở chế biến chế tạo, dịch vụ ăn uống và nông lâm thuỷ sản; còn giáo dục, du lịch và dịch vụ chuyên môn là động lực tăng trưởng.",
+     "Chương trình Aus4Skills hợp tác với chuyên gia hai nước xây dựng mô hình đào tạo nghề do doanh nghiệp dẫn dắt, trước hết trong ngành logistics. DFAT cũng ghi nhận khoảng 300.000 người Úc có gốc Việt và tiếng Việt là ngôn ngữ được nói nhiều thứ năm ở Úc.",
+     "Với người đi làm, điều này có nghĩa là kỹ năng song ngữ cộng với nghề kỹ thuật (logistics, chuỗi cung ứng, kế toán, kỹ thuật) ngày càng có giá trị. Chứng chỉ NAATI giúp chứng minh khả năng ngôn ngữ; còn lộ trình visa phải xét theo từng hồ sơ cụ thể."
+    ],
+    "en": [
+     "The two countries agreed in 2019 to develop the strategy. DFAT says Australian investment in Vietnam is concentrated in manufacturing, food services and agriculture, forestry and fisheries, while education, tourism and professional services drive growth.",
+     "The Aus4Skills program works with experts from both countries on an industry-led vocational training model, starting with logistics. DFAT also notes about 300,000 Australians of Vietnamese ancestry, and that Vietnamese is the fifth most spoken language in Australia.",
+     "For workers, it means bilingual ability plus a technical trade (logistics, supply chain, accounting, engineering) is increasingly valuable. NAATI credentials help prove language skills; visa pathways must be assessed case by case."
+    ],
+    "zh": [
+     "两国于2019年同意制定该战略。澳外交贸易部称，澳洲对越投资集中在制造业、餐饮服务及农林渔业，而教育、旅游和专业服务是增长动力。",
+     "Aus4Skills项目与两国专家合作，建立以行业为主导的职业培训模式，首先从物流业开始。澳外交贸易部还指出，约有30万澳洲人具有越南血统，越南语是澳洲第五大使用语言。",
+     "对求职者来说，双语能力加上技术专长（物流、供应链、会计、工程）越来越有价值。NAATI认证有助于证明语言能力；签证路径则需逐案评估。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Mục tiêu top 10 kéo theo nhu cầu người song ngữ có tay nghề.",
+    "en": "The top-ten goal drives demand for skilled bilingual people.",
+    "zh": "十大目标带动对双语技术人才的需求。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Mục tiêu thương mại",
+      "en": "Trade goal",
+      "zh": "贸易目标"
+     },
+     "value": {
+      "vi": "Top 10",
+      "en": "Top 10",
+      "zh": "前十"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mục tiêu đầu tư",
+      "en": "Investment goal",
+      "zh": "投资目标"
+     },
+     "value": {
+      "vi": "x2",
+      "en": "x2",
+      "zh": "翻番"
+     }
+    },
+    {
+     "label": {
+      "vi": "Người Úc gốc Việt",
+      "en": "Vietnamese-ancestry Australians",
+      "zh": "越南裔澳洲人"
+     },
+     "value": {
+      "vi": "~300.000",
+      "en": "~300,000",
+      "zh": "约30万"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tiếng Việt ở Úc",
+      "en": "Vietnamese in Australia",
+      "zh": "越南语在澳"
+     },
+     "value": {
+      "vi": "Thứ 5",
+      "en": "5th",
+      "zh": "第五"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chiến lược EEES",
+     "en": "The strategy",
+     "zh": "战略"
+    },
+    {
+     "vi": "Ngành ưu tiên",
+     "en": "Priority sectors",
+     "zh": "优先行业"
+    },
+    {
+     "vi": "Đào tạo nghề",
+     "en": "Skills training",
+     "zh": "职业培训"
+    },
+    {
+     "vi": "Việc làm song ngữ",
+     "en": "Bilingual jobs",
+     "zh": "双语岗位"
+    }
+   ],
+   "src": [
+    "dfat_eees",
+    "dfat_vn",
+    "naati"
+   ]
+  },
+  {
+   "id": "vn-trade-fruit",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "heart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Thanh long và nhãn Việt lên kệ Úc: phía sau là cả một hệ thống kiểm dịch",
+    "en": "Vietnamese dragon fruit and longan on Aussie shelves: a whole biosecurity system behind them",
+    "zh": "越南火龙果和龙眼上架澳洲：背后是一整套检疫体系"
+   },
+   "lede": {
+    "vi": "Trái cây tươi từ Việt Nam chỉ được vào Úc sau khi Bộ Nông nghiệp hoàn tất phân tích rủi ro nhập khẩu và công bố điều kiện trên hệ thống BICON.",
+    "en": "Fresh fruit from Vietnam can enter Australia only after the Department of Agriculture completes an import risk analysis and publishes conditions in its BICON system.",
+    "zh": "越南新鲜水果只有在澳洲农业部完成进口风险分析并在BICON系统公布条件后才能进入澳洲。"
+   },
+   "body": {
+    "vi": [
+     "Thanh long Việt Nam đã qua quy trình phân tích rủi ro an toàn sinh học và có báo cáo cuối cùng; với nhãn, dự thảo báo cáo được công bố ngày 10/12/2018 để lấy ý kiến, và nay nhà nhập khẩu có thể xin giấy phép theo điều kiện trên BICON.",
+     "Mỗi lô hàng phải đi qua chuỗi kiểm soát: vườn trồng đăng ký, xử lý chống côn trùng, kiểm tra trước khi xuất, rồi kiểm dịch khi đến Úc. Mục tiêu là bảo vệ ngành trồng trọt của Úc, kể cả các vườn nhãn và vải ở Queensland.",
+     "Chuỗi này tạo việc làm cho nhà nhập khẩu, nhân viên kho lạnh, logistics, kiểm dịch và bán lẻ, nhiều nơi có người Việt làm chủ. Với người tiêu dùng, nhớ quy tắc ngược lại: tự mang trái cây tươi từ Việt Nam vào Úc mà không khai báo có thể bị phạt nặng."
+    ],
+    "en": [
+     "Vietnamese dragon fruit went through a biosecurity import risk analysis with a final report; for longan, a draft report was released for consultation on 10 December 2018, and importers can now apply for permits under the BICON conditions.",
+     "Every shipment passes a chain of controls: registered orchards, pest treatment, pre-export inspection and biosecurity checks on arrival. The aim is to protect Australian growers, including the longan and lychee orchards of Queensland.",
+     "The chain creates jobs for importers, cold-storage and logistics staff, biosecurity officers and retailers, many of them Vietnamese-owned. For travellers, remember the flip side: bringing fresh fruit from Vietnam in your luggage without declaring it can bring heavy penalties."
+    ],
+    "zh": [
+     "越南火龙果已完成生物安全进口风险分析并发布最终报告；龙眼方面，草案报告于2018年12月10日发布征求意见，现在进口商可按BICON条件申请许可。",
+     "每批货物都要经过一系列管控：注册果园、虫害处理、出口前检验和到港检疫。目的是保护澳洲种植业，包括昆士兰的龙眼和荔枝果园。",
+     "这条链条为进口商、冷库和物流人员、检疫官员和零售商创造就业，很多由越南人经营。对旅客来说要记住另一面：未经申报在行李中携带越南新鲜水果入境可能面临重罚。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Trái cây Việt vào Úc qua kênh chính thức; hành khách tự mang thì phải khai báo.",
+    "en": "Vietnamese fruit enters through official channels; travellers carrying it must declare.",
+    "zh": "越南水果走正规渠道入澳；旅客携带须申报。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Dự thảo báo cáo nhãn",
+      "en": "Longan draft report",
+      "zh": "龙眼草案报告"
+     },
+     "value": {
+      "vi": "10/12/2018",
+      "en": "10 Dec 2018",
+      "zh": "2018年12月10日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hệ thống điều kiện",
+      "en": "Conditions system",
+      "zh": "条件系统"
+     },
+     "value": {
+      "vi": "BICON",
+      "en": "BICON",
+      "zh": "BICON"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thanh long",
+      "en": "Dragon fruit",
+      "zh": "火龙果"
+     },
+     "value": {
+      "vi": "Có báo cáo cuối",
+      "en": "Final report",
+      "zh": "已发最终报告"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hành khách",
+      "en": "Travellers",
+      "zh": "旅客"
+     },
+     "value": {
+      "vi": "Phải khai báo",
+      "en": "Must declare",
+      "zh": "须申报"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Phân tích rủi ro",
+     "en": "Risk analysis",
+     "zh": "风险分析"
+    },
+    {
+     "vi": "Điều kiện BICON",
+     "en": "BICON conditions",
+     "zh": "BICON条件"
+    },
+    {
+     "vi": "Giấy phép nhập",
+     "en": "Import permit",
+     "zh": "进口许可"
+    },
+    {
+     "vi": "Kệ siêu thị",
+     "en": "Store shelf",
+     "zh": "超市货架"
+    }
+   ],
+   "src": [
+    "daff_dragon",
+    "daff_longan",
+    "dfat_vn_cef"
+   ]
+  },
+  {
+   "id": "vn-trade-energy",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffd60a",
+   "icon": "spark",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Từ than đá đến chuyển dịch năng lượng: vì sao thợ điện luôn thiếu",
+    "en": "From coal to the energy transition: why electricians are always in short supply",
+    "zh": "从煤炭到能源转型：为什么电工总是紧缺"
+   },
+   "lede": {
+    "vi": "Than là mặt hàng Úc xuất sang Việt Nam lớn nhất năm 2023-24 với 3,9 tỷ AUD, theo DFAT. Nhu cầu năng lượng của Việt Nam đang tăng nhanh, và cả hai nước đều đang chuyển dịch năng lượng.",
+    "en": "Coal was Australia's biggest export to Vietnam in 2023-24 at A$3.9 billion, according to DFAT. Vietnam's energy demand is growing fast, and both countries are in the middle of an energy transition.",
+    "zh": "据澳外交贸易部，煤炭是2023-24年澳洲对越最大出口产品，达39亿澳元。越南能源需求快速增长，两国都在推进能源转型。"
+   },
+   "body": {
+    "vi": [
+     "Ngoài than, Úc còn bán sang Việt Nam quặng sắt (1,3 tỷ AUD) và nhôm (0,5 tỷ AUD), nguyên liệu cho thép, xây dựng và sản xuất thiết bị. DFAT ghi nhận nhu cầu năng lượng ngày càng lớn của Việt Nam là một động lực của quan hệ kinh tế.",
+     "Ở Úc, việc xây lưới điện, điện mặt trời, pin lưu trữ và bảo trì mỏ đều cần thợ điện và thợ viễn thông. JSA xếp nhóm nghề điện và viễn thông vào danh sách thiếu hụt kéo dài, và gần một nửa nhóm thợ lành nghề đang thiếu người năm 2026.",
+     "Thợ điện ở Úc phải có giấy phép của bang, và người có bằng nước ngoài thường cần thẩm định tay nghề rồi học bổ sung. Đây là con đường dài nhưng ổn định. Mọi quyết định visa nên bắt đầu bằng việc kiểm tra nghề trên danh sách chính thức và hỏi đại lý OMARA."
+    ],
+    "en": [
+     "Besides coal, Australia sells Vietnam iron ore (A$1.3 billion) and aluminium (A$0.5 billion), inputs for steel, construction and equipment manufacturing. DFAT notes Vietnam's growing energy demand as a driver of the economic relationship.",
+     "In Australia, building the grid, rooftop solar, batteries and mine maintenance all need electricians and telecommunications technicians. JSA lists electrotechnology and telecommunications trades among long-running shortages, and almost half of trades were in shortage in 2026.",
+     "Electricians in Australia need a state licence, and overseas-qualified workers usually need a skills assessment and gap training. It's a long road but a stable one. Any visa decision should start by checking the official occupation lists and asking an OMARA-registered agent."
+    ],
+    "zh": [
+     "除煤炭外，澳洲还向越南出口铁矿石（13亿澳元）和铝（5亿澳元），是钢铁、建筑和设备制造的原料。澳外交贸易部指出越南日益增长的能源需求是双边经济关系的驱动力。",
+     "在澳洲，电网建设、屋顶太阳能、储能电池和矿山维护都需要电工和电信技师。JSA将电工和电信技工列为长期紧缺职业，2026年近一半技工类职业紧缺。",
+     "在澳洲当电工需要州执照，持海外资质者通常需要技能评估和补充培训。这条路长但稳定。任何签证决定都应从核对官方职业清单和咨询OMARA注册代理开始。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Hàng năng lượng chảy sang Việt Nam, còn ở Úc thì thợ điện có giấy phép luôn được săn đón.",
+    "en": "Energy flows to Vietnam, while in Australia licensed electricians stay in demand.",
+    "zh": "能源产品流向越南，而在澳洲持照电工始终抢手。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Than xuất sang VN 2023-24",
+      "en": "Coal to Vietnam 2023-24",
+      "zh": "2023-24对越煤炭"
+     },
+     "value": {
+      "vi": "3,9 tỷ AUD",
+      "en": "A$3.9b",
+      "zh": "39亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Quặng sắt",
+      "en": "Iron ore",
+      "zh": "铁矿石"
+     },
+     "value": {
+      "vi": "1,3 tỷ AUD",
+      "en": "A$1.3b",
+      "zh": "13亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nhôm",
+      "en": "Aluminium",
+      "zh": "铝"
+     },
+     "value": {
+      "vi": "0,5 tỷ AUD",
+      "en": "A$0.5b",
+      "zh": "5亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thợ lành nghề thiếu 2026",
+      "en": "Trades in shortage 2026",
+      "zh": "2026技工紧缺"
+     },
+     "value": {
+      "vi": "~50%",
+      "en": "~50%",
+      "zh": "约50%"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Xuất khẩu năng lượng",
+     "en": "Energy exports",
+     "zh": "能源出口"
+    },
+    {
+     "vi": "Chuyển dịch",
+     "en": "Transition",
+     "zh": "转型"
+    },
+    {
+     "vi": "Thợ điện thiếu",
+     "en": "Electrician shortage",
+     "zh": "电工紧缺"
+    },
+    {
+     "vi": "Giấy phép bang",
+     "en": "State licence",
+     "zh": "州执照"
+    }
+   ],
+   "src": [
+    "dfat_vn_cef",
+    "dfat_eees",
+    "jsa_osl26",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-nurses",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "doc",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Điều dưỡng và thợ máy ô tô: hai ví dụ JSA dùng để giải thích vì sao thiếu người",
+    "en": "Nurses and motor mechanics: two JSA examples of why shortages happen",
+    "zh": "护士和汽车技师：JSA用来解释紧缺原因的两个例子"
+   },
+   "lede": {
+    "vi": "Trong phân tích Nguyên nhân Thiếu hụt 2026, JSA chỉ ra rằng mỗi nghề thiếu người vì một lý do khác nhau, và chọn hai ví dụ: điều dưỡng và thợ máy ô tô.",
+    "en": "In its 2026 Occupation Shortage Drivers analysis, JSA shows that each occupation is short of workers for different reasons, using two examples: registered nurses and motor mechanics.",
+    "zh": "在2026年职业紧缺原因分析中，JSA指出每个职业紧缺的原因各不相同，并以注册护士和汽车技师为例。"
+   },
+   "body": {
+    "vi": [
+     "Với thợ máy ô tô, nguyên nhân chính là đào tạo: không đủ người học nghề hoàn thành chương trình. Với điều dưỡng, nguyên nhân chính là 'độ phù hợp' của ứng viên, tức là có người nộp đơn nhưng thiếu kinh nghiệm hoặc điều kiện đăng ký, và đào tạo cũng góp phần.",
+     "Hơn 36.000 sinh viên Việt Nam đang học ở Úc (2025), là thị trường lớn thứ tư. Nhiều bạn chọn điều dưỡng, kỹ thuật, CNTT hay kế toán. Hiểu nguyên nhân thiếu hụt giúp chọn đúng: ngành thiếu vì 'độ phù hợp' thì kinh nghiệm thực tập và đăng ký hành nghề quan trọng không kém tấm bằng.",
+     "Điều dưỡng phải đăng ký với AHPRA, thợ máy cần chứng chỉ nghề được công nhận. Danh sách thiếu hụt không đồng nghĩa với cơ hội visa; mỗi visa có danh sách nghề riêng. Hãy dùng nguồn chính phủ để tìm hiểu, và đại lý OMARA để được tư vấn cá nhân."
+    ],
+    "en": [
+     "For motor mechanics, the main driver is training: not enough apprentices finishing. For registered nurses, the main driver is suitability, meaning applicants exist but lack experience or registration requirements, with training also a factor.",
+     "More than 36,000 Vietnamese students are in Australia (2025), the fourth-largest market. Many choose nursing, engineering, IT or accounting. Knowing the shortage driver helps: where the issue is suitability, placements and professional registration matter as much as the degree.",
+     "Nurses must register with AHPRA, and mechanics need a recognised trade qualification. A shortage listing doesn't equal a visa opportunity; each visa has its own occupation list. Use government sources to learn, and an OMARA-registered agent for personal advice."
+    ],
+    "zh": [
+     "汽车技师紧缺的主要原因是培训：完成学徒的人不够。注册护士的主要原因是“适配度”，即有申请人但缺乏经验或注册条件，培训也是因素之一。",
+     "在澳越南留学生超过36,000人（2025），是第四大生源市场。很多人选择护理、工程、IT或会计。了解紧缺原因有助于选择：如果问题在“适配度”，实习经验和执业注册与学位同样重要。",
+     "护士须在AHPRA注册，汽车技师需要认可的职业资格。紧缺清单不等于签证机会，每种签证都有自己的职业清单。用政府资料学习，找OMARA注册代理获取个人建议。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Biết vì sao một nghề thiếu người để chuẩn bị đúng thứ còn thiếu: bằng cấp, kinh nghiệm hay giấy phép.",
+    "en": "Know why an occupation is short so you prepare the right missing piece: qualification, experience or licence.",
+    "zh": "了解职业为何紧缺，才能补上缺的那块：学历、经验还是执照。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Sinh viên Việt 2025",
+      "en": "Vietnamese students 2025",
+      "zh": "2025越南留学生"
+     },
+     "value": {
+      "vi": "36.000+",
+      "en": "36,000+",
+      "zh": "36,000+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Xếp hạng thị trường",
+      "en": "Market rank",
+      "zh": "市场排名"
+     },
+     "value": {
+      "vi": "Thứ 4",
+      "en": "4th",
+      "zh": "第四"
+     }
+    },
+    {
+     "label": {
+      "vi": "Điều dưỡng: nguyên nhân",
+      "en": "Nurses: driver",
+      "zh": "护士：原因"
+     },
+     "value": {
+      "vi": "Độ phù hợp",
+      "en": "Suitability",
+      "zh": "适配度"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thợ máy: nguyên nhân",
+      "en": "Mechanics: driver",
+      "zh": "技师：原因"
+     },
+     "value": {
+      "vi": "Đào tạo",
+      "en": "Training",
+      "zh": "培训"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn ngành",
+     "en": "Choose a field",
+     "zh": "选专业"
+    },
+    {
+     "vi": "Học & thực tập",
+     "en": "Study & placement",
+     "zh": "学习与实习"
+    },
+    {
+     "vi": "Đăng ký nghề",
+     "en": "Registration",
+     "zh": "执业注册"
+    },
+    {
+     "vi": "Kiểm tra visa",
+     "en": "Check visa options",
+     "zh": "核查签证"
+    }
+   ],
+   "src": [
+    "jsa_osl26",
+    "dfat_vn",
+    "ahpra_reg",
+    "omara"
+   ]
+  },
   {
    "id": "vn-trade-285",
    "date": "2026-12-06",

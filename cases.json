@@ -319,6 +319,168 @@
      "gov": true
     }
    ]
+  },
+  {
+   "id": "emuwar",
+   "year": "1932",
+   "place": {
+    "vi": "Vùng Campion, Tây Úc",
+    "en": "Campion district, Western Australia",
+    "zh": "西澳坎皮恩地区"
+   },
+   "emoji": "🐦",
+   "title": {
+    "vi": "Cuộc chiến với chim emu: khi quân đội Úc thua đàn chim không biết bay",
+    "en": "The Great Emu War: when the army lost to flightless birds",
+    "zh": "鸸鹋战争：澳洲军队败给不会飞的鸟"
+   },
+   "lede": {
+    "vi": "Tháng 11/1932, chính phủ liên bang cử một đơn vị pháo binh mang súng máy Lewis đến miền tây nước Úc để giúp nông dân đối phó với hàng nghìn con emu phá hoại mùa màng.",
+    "en": "In November 1932 the federal government sent an artillery detachment with Lewis machine guns to Western Australia to help farmers deal with thousands of emus raiding their wheat.",
+    "zh": "1932年11月，联邦政府派出一支携带刘易斯机枪的炮兵分队前往西澳，帮助农民对付成千上万只毁坏麦田的鸸鹋。"
+   },
+   "body": {
+    "vi": [
+     "Sau Thế chiến I, nhiều cựu binh được cấp đất canh tác lúa mì ở vùng Campion. Đầu những năm 1930, giá lúa mì rớt mạnh trong Đại khủng hoảng, và khoảng 20.000 con emu (⚠ con số theo nguồn thứ cấp) di cư đến ăn lúa, phá hàng rào. Nông dân kiến nghị chính phủ giúp đỡ.",
+     "Bộ trưởng Quốc phòng George Pearce đồng ý cử Thiếu tá G. P. W. Meredith cùng vài binh sĩ, hai khẩu Lewis và đạn dược. Nhưng emu chạy rất nhanh, tản ra thành nhóm nhỏ và khó bắn trúng. Sau vài tuần với kết quả khiêm tốn, chiến dịch bị rút lại giữa những lời chế giễu trên báo chí và cả trong Quốc hội.",
+     "Về lâu dài, chính quyền chuyển sang chế độ trả thưởng và hàng rào chắn thú. Ngày nay emu là biểu tượng trên quốc huy Úc và được bảo vệ theo luật của từng bang. Câu chuyện thường được kể như chuyện vui, nhưng nó cũng cho thấy hoàn cảnh khó khăn của những người lính trở về làm nông thời Đại khủng hoảng."
+    ],
+    "en": [
+     "After the First World War many returned soldiers were given land to farm wheat around Campion. In the early 1930s wheat prices collapsed in the Depression, and around 20,000 migrating emus (⚠ figure from secondary sources) moved in, eating crops and breaking fences. The farmers petitioned the government for help.",
+     "Defence Minister Sir George Pearce agreed to send Major G. P. W. Meredith with a few soldiers, two Lewis guns and ammunition. But emus run fast, scatter into small groups and are hard to hit. After a few weeks of modest results, the operation was withdrawn amid ridicule in the press and in Parliament.",
+     "In the longer run, authorities turned to bounty schemes and exclusion fencing. Today the emu is on Australia's coat of arms and protected under state laws. The story is usually told for laughs, but it also shows the hardship of soldier-settler farmers during the Depression."
+    ],
+    "zh": [
+     "一战后许多退伍军人在坎皮恩一带获得土地种植小麦。1930年代初大萧条导致麦价暴跌，约两万只迁徙的鸸鹋（⚠数字来自二手资料）涌入，吃庄稼、撞坏围栏。农民向政府请愿求助。",
+     "国防部长乔治·皮尔斯同意派梅雷迪斯少校率几名士兵、两挺刘易斯机枪和弹药前往。但鸸鹋跑得快、分散成小群，很难击中。几周成效有限后，行动在报纸和议会的嘲讽声中撤回。",
+     "长远来看，当局改用赏金制度和隔离围栏。如今鸸鹋出现在澳洲国徽上，并受各州法律保护。这个故事常被当作笑谈，但也反映了大萧条时期退伍军人农民的艰辛。"
+    ]
+   },
+   "lesson": {
+    "vi": "Giải pháp 'mạnh tay' chưa chắc hiệu quả; hiểu tự nhiên và con người trong cuộc thường quan trọng hơn.",
+    "en": "A heavy-handed fix isn't always effective; understanding nature and the people involved often matters more.",
+    "zh": "强硬手段未必有效；了解自然和当事人往往更重要。"
+   },
+   "src": [
+    {
+     "t": "National Archives of Australia: Defence and Western Australian records on emu control, 1932",
+     "u": "https://www.naa.gov.au/",
+     "gov": true
+    },
+    {
+     "t": "⚠ Encyclopaedia Britannica: Emu War",
+     "u": "https://www.britannica.com/topic/Emu-War",
+     "gov": false
+    }
+   ]
+  },
+  {
+   "id": "morant",
+   "year": "1902",
+   "place": {
+    "vi": "Pretoria, Nam Phi (Chiến tranh Boer)",
+    "en": "Pretoria, South Africa (Boer War)",
+    "zh": "南非比勒陀利亚（布尔战争）"
+   },
+   "emoji": "⚖️",
+   "title": {
+    "vi": "Vụ án 'Breaker' Morant: toà án binh và cuộc tranh luận kéo dài hơn một thế kỷ",
+    "en": "The 'Breaker' Morant court martial: a debate lasting more than a century",
+    "zh": "“破坏者”莫兰特军事审判：持续一个多世纪的争论"
+   },
+   "lede": {
+    "vi": "Ngày 27/2/1902, hai trung uý người Úc Harry 'Breaker' Morant và Peter Handcock bị quân đội Anh xử bắn ở Pretoria sau khi toà án binh kết tội họ giết tù binh Boer.",
+    "en": "On 27 February 1902, two Australian lieutenants, Harry 'Breaker' Morant and Peter Handcock, were executed by the British Army in Pretoria after a court martial convicted them of killing Boer prisoners.",
+    "zh": "1902年2月27日，两名澳洲中尉哈里·“破坏者”·莫兰特和彼得·汉考克在被军事法庭判定杀害布尔战俘后，于比勒陀利亚被英军处决。"
+   },
+   "body": {
+    "vi": [
+     "Morant, Handcock và George Witton phục vụ trong đơn vị Bushveldt Carbineers do Anh lập ra. Họ bị buộc tội giết một số tù binh và một nhà truyền giáo. Các bị cáo nói họ làm theo mệnh lệnh 'không bắt tù binh' từ cấp trên, nhưng không có văn bản nào chứng minh.",
+     "Witton bị kết án chung thân, sau được thả năm 1904. Chính phủ Úc khi đó không được báo trước về bản án tử hình, điều gây phẫn nộ ở trong nước. Sau vụ này, Úc kiên quyết rằng binh sĩ của mình sẽ chỉ bị xét xử theo luật quân sự Úc, nguyên tắc được giữ trong Thế chiến I.",
+     "Vụ án trở nên nổi tiếng qua phim 'Breaker Morant' (1980). Đến nay vẫn có người vận động xin ân xá, nhưng nhiều nhà sử học nhấn mạnh rằng các nạn nhân cũng là con người có quyền được bảo vệ theo luật chiến tranh. Câu chuyện vì thế vừa là bi kịch, vừa là bài học về trách nhiệm chỉ huy."
+    ],
+    "en": [
+     "Morant, Handcock and George Witton served in the Bushveldt Carbineers, a British-raised unit. They were charged with killing several prisoners and a missionary. The accused said they were following orders from above to 'take no prisoners', but no written order was produced.",
+     "Witton was sentenced to life and released in 1904. The Australian Government was not told of the death sentences in advance, which caused anger at home. Afterwards, Australia insisted its soldiers would be tried only under Australian military law, a principle it held to in the First World War.",
+     "The case became famous through the 1980 film 'Breaker Morant'. Campaigns for a pardon continue, but many historians stress that the victims were people protected by the laws of war. So the story is both a tragedy and a lesson in command responsibility."
+    ],
+    "zh": [
+     "莫兰特、汉考克和乔治·威顿在英国组建的布什维尔德卡宾枪团服役。他们被控杀害多名战俘和一名传教士。被告称是奉上级“不留俘虏”的命令行事，但无法出示书面命令。",
+     "威顿被判终身监禁，1904年获释。澳洲政府事先未获知死刑判决，引发国内愤怒。此后澳洲坚持本国士兵只能按澳洲军法审判，这一原则在一战中得到坚持。",
+     "此案因1980年电影《Breaker Morant》而广为人知。至今仍有人争取赦免，但许多历史学家强调受害者同样受战争法保护。因此这个故事既是悲剧，也是关于指挥责任的教训。"
+    ]
+   },
+   "lesson": {
+    "vi": "'Làm theo lệnh' không xoá được trách nhiệm cá nhân, và quyền được xét xử công bằng phải áp dụng cho cả bị cáo lẫn nạn nhân.",
+    "en": "'Following orders' does not erase personal responsibility, and fair process matters for accused and victims alike.",
+    "zh": "“奉命行事”不能免除个人责任，公正程序对被告和受害者同样重要。"
+   },
+   "src": [
+    {
+     "t": "Australian War Memorial: Villains or victims? (Wartime magazine)",
+     "u": "https://www.awm.gov.au/wartime/18/villains-or-victims",
+     "gov": true
+    },
+    {
+     "t": "National Museum of Australia: Defining moments, 'Breaker' Morant executed",
+     "u": "https://www.nma.gov.au/defining-moments/resources/breaker-morant-executed",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "dismissal",
+   "year": "1975 / 2020",
+   "place": {
+    "vi": "Canberra, ACT",
+    "en": "Canberra, ACT",
+    "zh": "首都领地堪培拉"
+   },
+   "emoji": "✉️",
+   "title": {
+    "vi": "Ngày 11/11/1975: Toàn quyền bãi nhiệm Thủ tướng, và những lá thư bí mật 45 năm sau",
+    "en": "11 November 1975: the Governor-General sacks the Prime Minister, and the secret letters 45 years later",
+    "zh": "1975年11月11日：总督罢免总理，以及45年后公开的秘密信件"
+   },
+   "lede": {
+    "vi": "Ngày 11/11/1975, Toàn quyền John Kerr bãi nhiệm Thủ tướng Gough Whitlam giữa lúc Thượng viện trì hoãn thông qua ngân sách. Đây là lần duy nhất một thủ tướng liên bang Úc bị bãi nhiệm theo cách này.",
+    "en": "On 11 November 1975 Governor-General Sir John Kerr dismissed Prime Minister Gough Whitlam while the Senate was blocking the budget. It remains the only time an Australian federal prime minister has been removed this way.",
+    "zh": "1975年11月11日，总督约翰·克尔在参议院拖延通过预算之际罢免了总理高夫·惠特拉姆。这是澳洲联邦总理唯一一次以这种方式被免职。"
+   },
+   "body": {
+    "vi": [
+     "Phe đối lập do Malcolm Fraser lãnh đạo dùng đa số ở Thượng viện để trì hoãn ngân sách, đòi tổ chức bầu cử sớm. Khi bế tắc kéo dài và tiền chi tiêu của chính phủ sắp cạn, Kerr dùng quyền dự trữ của Toàn quyền, bổ nhiệm Fraser làm thủ tướng tạm quyền với điều kiện tổ chức bầu cử.",
+     "Trong cuộc bầu cử ngày 13/12/1975, liên minh của Fraser thắng lớn. Nhưng tranh cãi về việc Kerr có trao đổi trước với Hoàng gia hay không kéo dài hàng chục năm, vì thư từ giữa ông và Cung điện Buckingham bị xếp là 'thư riêng' và khoá kín.",
+     "Sử gia Jenny Hocking kiện Lưu trữ Quốc gia. Ngày 29/5/2020, Toà án Tối cao Úc phán quyết các lá thư là hồ sơ của Khối thịnh vượng chung, và ngày 14/7/2020 Lưu trữ Quốc gia công bố toàn bộ trên mạng. Thư cho thấy Kerr không báo trước cho Nữ hoàng về quyết định cụ thể, dù hai bên đã trao đổi về quyền dự trữ."
+    ],
+    "en": [
+     "The Opposition led by Malcolm Fraser used its Senate numbers to defer the budget, demanding an early election. As the deadlock dragged on and government funds neared exhaustion, Kerr used the Governor-General's reserve powers, appointing Fraser as caretaker prime minister on condition he call an election.",
+     "At the election on 13 December 1975, Fraser's Coalition won decisively. But argument over whether Kerr had consulted the Palace beforehand lasted decades, because his correspondence with Buckingham Palace was treated as 'personal' and kept closed.",
+     "Historian Jenny Hocking sued the National Archives. On 29 May 2020 the High Court ruled the letters were Commonwealth records, and on 14 July 2020 the Archives published them online in full. They show Kerr did not tell the Queen of his specific decision in advance, though the reserve powers had been discussed."
+    ],
+    "zh": [
+     "马尔科姆·弗雷泽领导的反对党利用参议院多数拖延预算，要求提前大选。僵局持续、政府资金即将耗尽之际，克尔动用总督的保留权力，任命弗雷泽为看守总理，条件是举行大选。",
+     "在1975年12月13日的大选中，弗雷泽领导的联盟大胜。但关于克尔事前是否与王室沟通的争论持续了数十年，因为他与白金汉宫的通信被列为“私人信件”而封存。",
+     "历史学家珍妮·霍金起诉国家档案馆。2020年5月29日，澳洲高等法院裁定这些信件属于联邦档案，2020年7月14日国家档案馆在网上全文公布。信件显示，克尔虽曾与王室讨论保留权力，但并未事先告知女王他的具体决定。"
+    ]
+   },
+   "lesson": {
+    "vi": "Hồ sơ công phải được công khai đúng luật; quyền tiếp cận thông tin giúp người dân hiểu lịch sử của chính mình.",
+    "en": "Public records belong to the public under the law; access to information lets citizens understand their own history.",
+    "zh": "公共档案依法属于公众；信息获取权让公民了解自己的历史。"
+   },
+   "src": [
+    {
+     "t": "National Archives of Australia: Kerr Palace letters",
+     "u": "https://www.naa.gov.au/explore-collection/kerr-palace-letters",
+     "gov": true
+    },
+    {
+     "t": "High Court of Australia: Hocking v Director-General of the National Archives of Australia [2020] HCA 19",
+     "u": "https://www.hcourt.gov.au/",
+     "gov": true
+    }
+   ]
   }
  ]
 }
