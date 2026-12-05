@@ -76,3 +76,10 @@ Xem mục `sources` trong `visa_data.json` hoặc cuối trang chart. Chart cũ:
 - `jokes.json`: light-hearted Aussie culture-shock stories (vi/en/zh).
 - Infographics: `python make_infographics.py` renders `assets/info/<card>-<lang>.png` (1080x1350) from `insights.json`.
   To refresh: update the numbers in `insights.json` from the official release, run the script, commit and push.
+
+## Update 4 (Dec 2026)
+- Visa chart: tappable visa tiles, detail view with Home Affairs-style tabs (`visa_extra.json`), animations.
+- Articles feed: `content/articles.json` (categories, stats, flow). Every article renders an automatic infographic (SVG, download PNG/SVG).
+- Lunar calendar, zodiac, compatibility and 100 Guan Yin fortune sticks (`lunar.py`, `zodiac.json`, `fortunes.json`) — entertainment only.
+- Guide + anonymous-friendly feedback form and visit counter via Google Apps Script (`apps_script/gop-y-va-thong-ke.gs`).
+  Set Streamlit secrets `FEEDBACK_URL` and `FEEDBACK_TOKEN`. Visits store no IP; feedback stores IP only with consent (APP 5 notice in app).

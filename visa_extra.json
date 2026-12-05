@@ -1,0 +1,1348 @@
+{
+ "_readme": "General summaries per visa (vi/en/zh). Check each against the Home Affairs visa page before relying on it.",
+ "visas": {
+  "500": {
+   "stay": {
+    "vi": "Đến hết khoá học, tối đa 5 năm",
+    "en": "Up to the length of your course, max 5 years",
+    "zh": "至课程结束，最长5年"
+   },
+   "work": {
+    "vi": "Tối đa 48 giờ/2 tuần khi khoá học đang diễn ra",
+    "en": "Up to 48 hours per fortnight during study periods",
+    "zh": "学期内每两周最多48小时"
+   },
+   "family": {
+    "vi": "Có thể kèm vợ/chồng và con",
+    "en": "Partner and children can be included",
+    "zh": "可携配偶和子女"
+   },
+   "pr": {
+    "vi": "Sau tốt nghiệp có thể xin 485, rồi visa tay nghề",
+    "en": "After graduating: 485, then skilled visas",
+    "zh": "毕业后可申请485，再转技术签证"
+   },
+   "steps": {
+    "vi": [
+     "Chọn khoá học và nhận CoE",
+     "Chuẩn bị tài chính, OSHC, tiếng Anh",
+     "Nộp đơn trên ImmiAccount",
+     "Khám sức khoẻ, sinh trắc học",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Choose a course and get a CoE",
+     "Arrange funds, OSHC and English",
+     "Apply in ImmiAccount",
+     "Health checks and biometrics",
+     "Get a decision"
+    ],
+    "zh": [
+     "选课程并取得CoE",
+     "准备资金、OSHC、英语",
+     "在ImmiAccount递交",
+     "体检与生物识别",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "590": {
+   "stay": {
+    "vi": "Theo visa của học sinh, thường đến khi học sinh 18 tuổi",
+    "en": "In line with the student's visa, usually until they turn 18",
+    "zh": "随学生签证，通常至学生满18岁"
+   },
+   "work": {
+    "vi": "Không được làm việc",
+    "en": "No work rights",
+    "zh": "不可工作"
+   },
+   "family": {
+    "vi": "Chỉ kèm con dưới 6 tuổi",
+    "en": "Only children under 6 can come",
+    "zh": "仅可带6岁以下子女"
+   },
+   "pr": {
+    "vi": "Không có lộ trình PR trực tiếp",
+    "en": "No direct PR pathway",
+    "zh": "无直接永居路径"
+   },
+   "steps": {
+    "vi": [
+     "Học sinh có hoặc đang xin visa 500",
+     "Chứng minh tài chính và chỗ ở",
+     "Nộp đơn",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Student holds or is applying for a 500",
+     "Show funds and accommodation",
+     "Apply",
+     "Get a decision"
+    ],
+    "zh": [
+     "学生持有或申请500",
+     "证明资金与住宿",
+     "递交申请",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "485": {
+   "stay": {
+    "vi": "Thường 2–3 năm tuỳ bằng (có thể thêm nếu học vùng regional)",
+    "en": "Usually 2–3 years depending on qualification (more for regional study)",
+    "zh": "通常2–3年，视学历而定（偏远地区学习可延长）"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Có thể kèm vợ/chồng và con",
+    "en": "Partner and children can be included",
+    "zh": "可携配偶和子女"
+   },
+   "pr": {
+    "vi": "Thời gian để lấy kinh nghiệm, xin 482/186/189/190/491",
+    "en": "Time to gain experience for 482/186/189/190/491",
+    "zh": "积累经验以申请482/186/189/190/491"
+   },
+   "steps": {
+    "vi": [
+     "Hoàn thành bằng Úc đủ điều kiện",
+     "Thi tiếng Anh",
+     "Khám sức khoẻ, AFP",
+     "Nộp đơn trong thời hạn",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Complete an eligible Australian qualification",
+     "Take an English test",
+     "Health check, AFP police check",
+     "Apply within the time limit",
+     "Get a decision"
+    ],
+    "zh": [
+     "完成符合条件的澳洲学历",
+     "参加英语考试",
+     "体检、联邦警察无犯罪证明",
+     "在时限内递交",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "482": {
+   "stay": {
+    "vi": "Tối đa 4 năm",
+    "en": "Up to 4 years",
+    "zh": "最长4年"
+   },
+   "work": {
+    "vi": "Làm cho chủ bảo lãnh, đúng nghề được đề cử",
+    "en": "Work for your sponsor in the nominated occupation",
+    "zh": "为担保雇主从事提名职业"
+   },
+   "family": {
+    "vi": "Có thể kèm gia đình",
+    "en": "Family can be included",
+    "zh": "可携家属"
+   },
+   "pr": {
+    "vi": "Sau 2 năm với chủ bảo lãnh có thể xin 186 (TRT)",
+    "en": "After 2 years with your sponsor you may apply for 186 (TRT)",
+    "zh": "为担保雇主工作2年后可申请186（TRT）"
+   },
+   "steps": {
+    "vi": [
+     "Chủ lao động được phê duyệt bảo lãnh",
+     "Chủ lao động nộp đề cử (nomination)",
+     "Bạn nộp đơn visa",
+     "Skills assessment, tiếng Anh, sức khoẻ, lý lịch",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Employer becomes an approved sponsor",
+     "Employer lodges a nomination",
+     "You lodge the visa application",
+     "Skills, English, health, character",
+     "Get a decision"
+    ],
+    "zh": [
+     "雇主获批担保资格",
+     "雇主递交提名",
+     "你递交签证申请",
+     "职业评估、英语、体检、品格",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "186": {
+   "stay": {
+    "vi": "Thường trú vĩnh viễn",
+    "en": "Permanent",
+    "zh": "永久居留"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Có thể kèm gia đình",
+    "en": "Family can be included",
+    "zh": "可携家属"
+   },
+   "pr": {
+    "vi": "Đã là PR; sau đủ điều kiện cư trú có thể xin quốc tịch",
+    "en": "This is PR; citizenship later if eligible",
+    "zh": "即永居；符合条件后可入籍"
+   },
+   "steps": {
+    "vi": [
+     "Chủ lao động được phê duyệt bảo lãnh",
+     "Chủ lao động nộp đề cử (nomination)",
+     "Bạn nộp đơn visa",
+     "Skills assessment, tiếng Anh, sức khoẻ, lý lịch",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Employer becomes an approved sponsor",
+     "Employer lodges a nomination",
+     "You lodge the visa application",
+     "Skills, English, health, character",
+     "Get a decision"
+    ],
+    "zh": [
+     "雇主获批担保资格",
+     "雇主递交提名",
+     "你递交签证申请",
+     "职业评估、英语、体检、品格",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "494": {
+   "stay": {
+    "vi": "5 năm",
+    "en": "5 years",
+    "zh": "5年"
+   },
+   "work": {
+    "vi": "Làm cho chủ bảo lãnh tại vùng regional",
+    "en": "Work for your sponsor in a regional area",
+    "zh": "在偏远地区为担保雇主工作"
+   },
+   "family": {
+    "vi": "Có thể kèm gia đình",
+    "en": "Family can be included",
+    "zh": "可携家属"
+   },
+   "pr": {
+    "vi": "Sau 3 năm đủ điều kiện có thể xin 191",
+    "en": "After 3 years meeting conditions: subclass 191",
+    "zh": "满足条件3年后可申请191"
+   },
+   "steps": {
+    "vi": [
+     "Chủ lao động được phê duyệt bảo lãnh",
+     "Chủ lao động nộp đề cử (nomination)",
+     "Bạn nộp đơn visa",
+     "Skills assessment, tiếng Anh, sức khoẻ, lý lịch",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Employer becomes an approved sponsor",
+     "Employer lodges a nomination",
+     "You lodge the visa application",
+     "Skills, English, health, character",
+     "Get a decision"
+    ],
+    "zh": [
+     "雇主获批担保资格",
+     "雇主递交提名",
+     "你递交签证申请",
+     "职业评估、英语、体检、品格",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "189": {
+   "stay": {
+    "vi": "Thường trú vĩnh viễn",
+    "en": "Permanent",
+    "zh": "永久居留"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Có thể kèm gia đình",
+    "en": "Family can be included",
+    "zh": "可携家属"
+   },
+   "pr": {
+    "vi": "Đã là PR",
+    "en": "This is PR",
+    "zh": "即永居"
+   },
+   "steps": {
+    "vi": [
+     "Skills assessment",
+     "Nộp EOI trên SkillSelect",
+     "Nhận thư mời",
+     "Nộp đơn trong 60 ngày",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Skills assessment",
+     "Lodge an EOI in SkillSelect",
+     "Receive an invitation",
+     "Apply within 60 days",
+     "Get a decision"
+    ],
+    "zh": [
+     "职业评估",
+     "在SkillSelect递交EOI",
+     "获得邀请",
+     "60天内递交",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "190": {
+   "stay": {
+    "vi": "Thường trú vĩnh viễn",
+    "en": "Permanent",
+    "zh": "永久居留"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Có thể kèm gia đình",
+    "en": "Family can be included",
+    "zh": "可携家属"
+   },
+   "pr": {
+    "vi": "Đã là PR, có cam kết với bang đề cử",
+    "en": "This is PR, with commitments to the nominating state",
+    "zh": "即永居，需履行对提名州的承诺"
+   },
+   "steps": {
+    "vi": [
+     "Skills assessment",
+     "Nộp EOI và hồ sơ cho bang",
+     "Bang đề cử, nhận thư mời",
+     "Nộp đơn trong 60 ngày",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Skills assessment",
+     "Lodge an EOI and apply to the state",
+     "State nominates, invitation issued",
+     "Apply within 60 days",
+     "Get a decision"
+    ],
+    "zh": [
+     "职业评估",
+     "递交EOI并向州申请",
+     "州提名并发邀请",
+     "60天内递交",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "491": {
+   "stay": {
+    "vi": "5 năm",
+    "en": "5 years",
+    "zh": "5年"
+   },
+   "work": {
+    "vi": "Sống, làm việc, học tập tại vùng regional",
+    "en": "Live, work and study in a regional area",
+    "zh": "在偏远地区生活、工作、学习"
+   },
+   "family": {
+    "vi": "Có thể kèm gia đình",
+    "en": "Family can be included",
+    "zh": "可携家属"
+   },
+   "pr": {
+    "vi": "Sau 3 năm đủ thu nhập và cư trú: xin 191",
+    "en": "After 3 years meeting income and residence: subclass 191",
+    "zh": "满足收入与居住要求3年后申请191"
+   },
+   "steps": {
+    "vi": [
+     "Skills assessment",
+     "Nộp EOI và hồ sơ cho bang",
+     "Bang đề cử, nhận thư mời",
+     "Nộp đơn trong 60 ngày",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Skills assessment",
+     "Lodge an EOI and apply to the state",
+     "State nominates, invitation issued",
+     "Apply within 60 days",
+     "Get a decision"
+    ],
+    "zh": [
+     "职业评估",
+     "递交EOI并向州申请",
+     "州提名并发邀请",
+     "60天内递交",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "191": {
+   "stay": {
+    "vi": "Thường trú vĩnh viễn",
+    "en": "Permanent",
+    "zh": "永久居留"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Có thể kèm gia đình",
+    "en": "Family can be included",
+    "zh": "可携家属"
+   },
+   "pr": {
+    "vi": "Đã là PR",
+    "en": "This is PR",
+    "zh": "即永居"
+   },
+   "steps": {
+    "vi": [
+     "Giữ 491/494 đủ 3 năm",
+     "Đáp ứng thu nhập tối thiểu",
+     "Nộp đơn trong Úc",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Hold a 491/494 for 3 years",
+     "Meet the income requirement",
+     "Apply in Australia",
+     "Get a decision"
+    ],
+    "zh": [
+     "持491/494满3年",
+     "满足收入要求",
+     "境内递交",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "858": {
+   "stay": {
+    "vi": "Thường trú vĩnh viễn",
+    "en": "Permanent",
+    "zh": "永久居留"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Có thể kèm gia đình",
+    "en": "Family can be included",
+    "zh": "可携家属"
+   },
+   "pr": {
+    "vi": "Đã là PR",
+    "en": "This is PR",
+    "zh": "即永居"
+   },
+   "steps": {
+    "vi": [
+     "Có thành tích quốc tế nổi bật",
+     "Nộp EOI theo chương trình",
+     "Được mời",
+     "Nộp đơn",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Have internationally recognised achievement",
+     "Lodge an EOI",
+     "Get invited",
+     "Apply",
+     "Get a decision"
+    ],
+    "zh": [
+     "具备国际公认成就",
+     "递交EOI",
+     "获得邀请",
+     "递交申请",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "820/801": {
+   "stay": {
+    "vi": "820 tạm trú đến khi có kết quả 801 (PR)",
+    "en": "820 temporary until the 801 (PR) decision",
+    "zh": "820临时，至801永居审批"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Có thể kèm con phụ thuộc",
+    "en": "Dependent children can be included",
+    "zh": "可携受抚养子女"
+   },
+   "pr": {
+    "vi": "Thường sau khoảng 2 năm xét 801",
+    "en": "801 usually assessed about 2 years later",
+    "zh": "约2年后审801"
+   },
+   "steps": {
+    "vi": [
+     "Chuẩn bị bằng chứng mối quan hệ",
+     "Người bảo lãnh đủ điều kiện",
+     "Nộp đơn kết hợp (tạm trú + PR)",
+     "Bổ sung giấy tờ khi được yêu cầu",
+     "Xét giai đoạn PR"
+    ],
+    "en": [
+     "Gather relationship evidence",
+     "Sponsor meets requirements",
+     "Lodge combined temporary + permanent application",
+     "Provide more documents if asked",
+     "Permanent stage assessed"
+    ],
+    "zh": [
+     "准备关系证据",
+     "担保人符合条件",
+     "递交合并申请（临时+永久）",
+     "按要求补件",
+     "审理永居阶段"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "309/100": {
+   "stay": {
+    "vi": "309 tạm trú đến khi có kết quả 100 (PR)",
+    "en": "309 temporary until the 100 (PR) decision",
+    "zh": "309临时，至100永居审批"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Có thể kèm con phụ thuộc",
+    "en": "Dependent children can be included",
+    "zh": "可携受抚养子女"
+   },
+   "pr": {
+    "vi": "Thường sau khoảng 2 năm xét 100",
+    "en": "100 usually assessed about 2 years later",
+    "zh": "约2年后审100"
+   },
+   "steps": {
+    "vi": [
+     "Chuẩn bị bằng chứng mối quan hệ",
+     "Người bảo lãnh đủ điều kiện",
+     "Nộp đơn kết hợp (tạm trú + PR)",
+     "Bổ sung giấy tờ khi được yêu cầu",
+     "Xét giai đoạn PR"
+    ],
+    "en": [
+     "Gather relationship evidence",
+     "Sponsor meets requirements",
+     "Lodge combined temporary + permanent application",
+     "Provide more documents if asked",
+     "Permanent stage assessed"
+    ],
+    "zh": [
+     "准备关系证据",
+     "担保人符合条件",
+     "递交合并申请（临时+永久）",
+     "按要求补件",
+     "审理永居阶段"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "300": {
+   "stay": {
+    "vi": "9–15 tháng",
+    "en": "9–15 months",
+    "zh": "9–15个月"
+   },
+   "work": {
+    "vi": "Được làm việc",
+    "en": "Work rights",
+    "zh": "可工作"
+   },
+   "family": {
+    "vi": "Có thể kèm con phụ thuộc",
+    "en": "Dependent children can be included",
+    "zh": "可携受抚养子女"
+   },
+   "pr": {
+    "vi": "Kết hôn trong thời hạn visa rồi xin 820/801",
+    "en": "Marry within the visa period, then apply for 820/801",
+    "zh": "签证期内结婚后申请820/801"
+   },
+   "steps": {
+    "vi": [
+     "Chuẩn bị bằng chứng mối quan hệ",
+     "Người bảo lãnh đủ điều kiện",
+     "Nộp đơn kết hợp (tạm trú + PR)",
+     "Bổ sung giấy tờ khi được yêu cầu",
+     "Xét giai đoạn PR"
+    ],
+    "en": [
+     "Gather relationship evidence",
+     "Sponsor meets requirements",
+     "Lodge combined temporary + permanent application",
+     "Provide more documents if asked",
+     "Permanent stage assessed"
+    ],
+    "zh": [
+     "准备关系证据",
+     "担保人符合条件",
+     "递交合并申请（临时+永久）",
+     "按要求补件",
+     "审理永居阶段"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "103/143/173": {
+   "stay": {
+    "vi": "103/143: thường trú; 173: 2 năm",
+    "en": "103/143 permanent; 173 two years",
+    "zh": "103/143永久；173为2年"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Kèm vợ/chồng của cha mẹ",
+    "en": "Parent's partner can be included",
+    "zh": "可携父母的配偶"
+   },
+   "pr": {
+    "vi": "173 có thể chuyển 143",
+    "en": "173 can move to 143",
+    "zh": "173可转143"
+   },
+   "steps": {
+    "vi": [
+     "Kiểm tra balance of family test",
+     "Có người bảo lãnh, assurance of support",
+     "Nộp đơn và xếp hàng chờ",
+     "Nộp phần phí thứ hai khi được mời",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Check the balance of family test",
+     "Sponsor and assurance of support",
+     "Apply and join the queue",
+     "Pay the second instalment when asked",
+     "Get a decision"
+    ],
+    "zh": [
+     "核对家庭平衡测试",
+     "担保人及资助保证",
+     "递交并排队",
+     "受邀时缴第二期费用",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "804/864/884": {
+   "stay": {
+    "vi": "804/864: thường trú; 884: 2 năm",
+    "en": "804/864 permanent; 884 two years",
+    "zh": "804/864永久；884为2年"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Kèm vợ/chồng của cha mẹ",
+    "en": "Parent's partner can be included",
+    "zh": "可携父母的配偶"
+   },
+   "pr": {
+    "vi": "884 có thể chuyển 864",
+    "en": "884 can move to 864",
+    "zh": "884可转864"
+   },
+   "steps": {
+    "vi": [
+     "Kiểm tra balance of family test",
+     "Có người bảo lãnh, assurance of support",
+     "Nộp đơn và xếp hàng chờ",
+     "Nộp phần phí thứ hai khi được mời",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Check the balance of family test",
+     "Sponsor and assurance of support",
+     "Apply and join the queue",
+     "Pay the second instalment when asked",
+     "Get a decision"
+    ],
+    "zh": [
+     "核对家庭平衡测试",
+     "担保人及资助保证",
+     "递交并排队",
+     "受邀时缴第二期费用",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "870": {
+   "stay": {
+    "vi": "3 hoặc 5 năm mỗi visa, tổng tối đa 10 năm",
+    "en": "3 or 5 years per visa, up to 10 years in total",
+    "zh": "每次3或5年，累计最长10年"
+   },
+   "work": {
+    "vi": "Không được làm việc",
+    "en": "No work rights",
+    "zh": "不可工作"
+   },
+   "family": {
+    "vi": "Chỉ cha mẹ (không kèm con)",
+    "en": "Parents only",
+    "zh": "仅父母"
+   },
+   "pr": {
+    "vi": "Không có lộ trình PR trực tiếp",
+    "en": "No direct PR pathway",
+    "zh": "无直接永居路径"
+   },
+   "steps": {
+    "vi": [
+     "Kiểm tra balance of family test",
+     "Có người bảo lãnh, assurance of support",
+     "Nộp đơn và xếp hàng chờ",
+     "Nộp phần phí thứ hai khi được mời",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Check the balance of family test",
+     "Sponsor and assurance of support",
+     "Apply and join the queue",
+     "Pay the second instalment when asked",
+     "Get a decision"
+    ],
+    "zh": [
+     "核对家庭平衡测试",
+     "担保人及资助保证",
+     "递交并排队",
+     "受邀时缴第二期费用",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "600": {
+   "stay": {
+    "vi": "Thường 3, 6 hoặc 12 tháng",
+    "en": "Usually 3, 6 or 12 months",
+    "zh": "通常3、6或12个月"
+   },
+   "work": {
+    "vi": "Không được làm việc",
+    "en": "No work rights",
+    "zh": "不可工作"
+   },
+   "family": {
+    "vi": "Mỗi người nộp riêng hoặc theo nhóm gia đình",
+    "en": "Each person applies, family groups possible",
+    "zh": "每人申请，可家庭同报"
+   },
+   "pr": {
+    "vi": "Không có lộ trình PR",
+    "en": "No PR pathway",
+    "zh": "无永居路径"
+   },
+   "steps": {
+    "vi": [
+     "Chọn diện (du lịch, thăm thân, công tác)",
+     "Chứng minh tài chính và ý định quay về",
+     "Nộp đơn",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Pick a stream (tourist, family, business)",
+     "Show funds and genuine visit",
+     "Apply",
+     "Get a decision"
+    ],
+    "zh": [
+     "选类别（旅游、探亲、商务）",
+     "证明资金与真实访问意图",
+     "递交申请",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "417/462": {
+   "stay": {
+    "vi": "12 tháng (có thể xin visa thứ 2, thứ 3)",
+    "en": "12 months (2nd and 3rd visas possible)",
+    "zh": "12个月（可申请第二、三签）"
+   },
+   "work": {
+    "vi": "Được làm việc, thường tối đa 6 tháng mỗi chủ",
+    "en": "Work rights, usually up to 6 months per employer",
+    "zh": "可工作，通常每个雇主最多6个月"
+   },
+   "family": {
+    "vi": "Không kèm con",
+    "en": "No dependent children",
+    "zh": "不可携子女"
+   },
+   "pr": {
+    "vi": "Không có lộ trình PR trực tiếp",
+    "en": "No direct PR pathway",
+    "zh": "无直接永居路径"
+   },
+   "steps": {
+    "vi": [
+     "Kiểm tra hộ chiếu, tuổi, điều kiện",
+     "Đăng ký/ballot nếu nước bạn yêu cầu",
+     "Nộp đơn",
+     "Làm việc vùng chỉ định để xin visa tiếp"
+    ],
+    "en": [
+     "Check passport, age and requirements",
+     "Register/ballot if your country needs it",
+     "Apply",
+     "Do specified work for a further visa"
+    ],
+    "zh": [
+     "核对护照、年龄与条件",
+     "如需，参加注册抽签",
+     "递交申请",
+     "完成指定工作以续签"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "407": {
+   "stay": {
+    "vi": "Tối đa 2 năm",
+    "en": "Up to 2 years",
+    "zh": "最长2年"
+   },
+   "work": {
+    "vi": "Tham gia chương trình đào tạo được duyệt",
+    "en": "Take part in the approved training program",
+    "zh": "参加获批的培训项目"
+   },
+   "family": {
+    "vi": "Có thể kèm gia đình",
+    "en": "Family can be included",
+    "zh": "可携家属"
+   },
+   "pr": {
+    "vi": "Không có lộ trình PR trực tiếp",
+    "en": "No direct PR pathway",
+    "zh": "无直接永居路径"
+   },
+   "steps": {
+    "vi": [
+     "Chủ lao động được phê duyệt bảo lãnh",
+     "Chủ lao động nộp đề cử (nomination)",
+     "Bạn nộp đơn visa",
+     "Skills assessment, tiếng Anh, sức khoẻ, lý lịch",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Employer becomes an approved sponsor",
+     "Employer lodges a nomination",
+     "You lodge the visa application",
+     "Skills, English, health, character",
+     "Get a decision"
+    ],
+    "zh": [
+     "雇主获批担保资格",
+     "雇主递交提名",
+     "你递交签证申请",
+     "职业评估、英语、体检、品格",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "155/157": {
+   "stay": {
+    "vi": "155 thường 5 năm; 157 3 tháng",
+    "en": "155 usually 5 years; 157 3 months",
+    "zh": "155通常5年；157为3个月"
+   },
+   "work": {
+    "vi": "Giữ nguyên quyền PR",
+    "en": "Keep your PR rights",
+    "zh": "保留永居权利"
+   },
+   "family": {
+    "vi": "Mỗi người nộp riêng",
+    "en": "Each person applies",
+    "zh": "每人分别申请"
+   },
+   "pr": {
+    "vi": "Dành cho người đã là PR",
+    "en": "For existing permanent residents",
+    "zh": "适用于现有永居者"
+   },
+   "steps": {
+    "vi": [
+     "Kiểm tra thời gian cư trú 2/5 năm",
+     "Nộp đơn",
+     "Nhận kết quả"
+    ],
+    "en": [
+     "Check 2-in-5-year residence",
+     "Apply",
+     "Get a decision"
+    ],
+    "zh": [
+     "核对5年内居住2年",
+     "递交申请",
+     "等待结果"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  },
+  "866": {
+   "stay": {
+    "vi": "Thường trú vĩnh viễn",
+    "en": "Permanent",
+    "zh": "永久居留"
+   },
+   "work": {
+    "vi": "Làm việc không giới hạn",
+    "en": "Unlimited work rights",
+    "zh": "无限制工作"
+   },
+   "family": {
+    "vi": "Có thể kèm gia đình",
+    "en": "Family can be included",
+    "zh": "可携家属"
+   },
+   "pr": {
+    "vi": "Đã là PR",
+    "en": "This is PR",
+    "zh": "即永居"
+   },
+   "steps": {
+    "vi": [
+     "Đang ở Úc hợp pháp",
+     "Nộp đơn và lời khai",
+     "Phỏng vấn",
+     "Nhận kết quả, có thể xin ART xem xét lại"
+    ],
+    "en": [
+     "Be in Australia lawfully",
+     "Lodge application and statement",
+     "Interview",
+     "Decision; ART review may be possible"
+    ],
+    "zh": [
+     "合法在澳",
+     "递交申请与陈述",
+     "面谈",
+     "获结果，可申请ART复审"
+    ]
+   },
+   "obligations": {
+    "vi": [
+     "Tuân thủ điều kiện visa và luật Úc",
+     "Báo Home Affairs khi đổi địa chỉ, hộ chiếu, tình trạng",
+     "Giữ bảo hiểm y tế nếu visa yêu cầu"
+    ],
+    "en": [
+     "Follow your visa conditions and Australian law",
+     "Tell Home Affairs about changes (address, passport, circumstances)",
+     "Keep health insurance if required"
+    ],
+    "zh": [
+     "遵守签证条件及澳洲法律",
+     "情况变化须通知内政部",
+     "按要求保持医疗保险"
+    ]
+   }
+  }
+ }
+}

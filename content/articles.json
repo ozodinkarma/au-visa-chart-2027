@@ -1,0 +1,1258 @@
+{
+ "_readme": "Articles feed (newest first). Each article must have stats (for the auto infographic) and gov sources in src (keys of sources).",
+ "categories": {
+  "econ": {
+   "vi": "Kinh tế",
+   "en": "Economy",
+   "zh": "经济"
+  },
+  "policy": {
+   "vi": "Chính sách",
+   "en": "Policy",
+   "zh": "政策"
+  },
+  "build": {
+   "vi": "Xây dựng",
+   "en": "Construction",
+   "zh": "建筑"
+  },
+  "regional": {
+   "vi": "Vùng thưa dân",
+   "en": "Regional",
+   "zh": "偏远地区"
+  },
+  "health": {
+   "vi": "Bác sĩ nông thôn",
+   "en": "Rural doctors",
+   "zh": "乡村医生"
+  },
+  "people": {
+   "vi": "Cộng đồng",
+   "en": "Communities",
+   "zh": "社区"
+  }
+ },
+ "sources": {
+  "abs_pop": {
+   "title": "ABS: National, state and territory population, March 2026",
+   "url": "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"
+  },
+  "abs_om": {
+   "title": "ABS: Overseas migration 2024-25",
+   "url": "https://www.abs.gov.au/statistics/people/population/overseas-migration/latest-release"
+  },
+  "abs_cob": {
+   "title": "ABS: Australia's population by country of birth, June 2025",
+   "url": "https://www.abs.gov.au/statistics/people/population/australias-population-country-birth/latest-release"
+  },
+  "abs_lf": {
+   "title": "ABS: Labour Force, Australia, October 2026",
+   "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"
+  },
+  "abs_cpi": {
+   "title": "ABS: Consumer Price Index, October 2026",
+   "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"
+  },
+  "rba": {
+   "title": "RBA: Statement by the Monetary Policy Board, 3 November 2026",
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html"
+  },
+  "ha_prog": {
+   "title": "Home Affairs: 2025-26 Migration Program report",
+   "url": "https://www.homeaffairs.gov.au/research-and-stats/files/report-migration-program-2025-26.pdf"
+  },
+  "ha_alloc": {
+   "title": "Home Affairs: State and territory nomination allocations",
+   "url": "https://immi.homeaffairs.gov.au/what-we-do/state-and-territory-nomination-allocations"
+  },
+  "legis_onshore": {
+   "title": "Federal Register of Legislation: F2026L01607 (onshore charge)",
+   "url": "https://www.legislation.gov.au/F2026L01607/latest/text"
+  },
+  "legis_measures1": {
+   "title": "Federal Register of Legislation: F2026L00874 (2026 measures)",
+   "url": "https://www.legislation.gov.au/F2026L00874/latest/text"
+  },
+  "ha_values": {
+   "title": "Home Affairs: Australian values",
+   "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/australian-values"
+  },
+  "ga_area": {
+   "title": "Geoscience Australia: Area of Australia",
+   "url": "https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories"
+  },
+  "aus_gov": {
+   "title": "australia.gov.au",
+   "url": "https://www.australia.gov.au/"
+  },
+  "treasury_hac": {
+   "title": "Treasury: Growing Australia's construction workforce (8 May 2024)",
+   "url": "https://ministers.treasury.gov.au/ministers/julie-collins-2022/media-releases/growing-australias-construction-workforce-build-more"
+  },
+  "tra_constr": {
+   "title": "Trades Recognition Australia: Prioritising skills assessment for construction",
+   "url": "https://www.tradesrecognitionaustralia.gov.au/node/414"
+  },
+  "tra_home": {
+   "title": "Trades Recognition Australia",
+   "url": "https://www.tradesrecognitionaustralia.gov.au/"
+  },
+  "ha_dama": {
+   "title": "Home Affairs: Designated area migration agreements",
+   "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/regional-migration/dama"
+  },
+  "ha_491": {
+   "title": "Home Affairs: Skilled Work Regional (Provisional) visa 491",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491"
+  },
+  "ha_191": {
+   "title": "Home Affairs: Permanent Residence (Skilled Regional) visa 191",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/permanent-residence-skilled-regional-191"
+  },
+  "sa_19ab": {
+   "title": "Services Australia: Restrictions and exemptions for international medical graduates",
+   "url": "https://www.servicesaustralia.gov.au/restrictions-and-exemptions-for-international-medical-graduates"
+  },
+  "health_19ab": {
+   "title": "Department of Health: Section 19AB restricted doctors",
+   "url": "https://www.health.gov.au/topics/doctors-and-specialists/what-we-do/19ab"
+  },
+  "health_dpa": {
+   "title": "Department of Health: Distribution Priority Area",
+   "url": "https://www.health.gov.au/topics/rural-health-workforce/classifications/dpa"
+  },
+  "mba_img": {
+   "title": "Medical Board of Australia: International medical graduates",
+   "url": "https://www.medicalboard.gov.au/registration/international-medical-graduates.aspx"
+  }
+ },
+ "articles": [
+  {
+   "id": "build-housing",
+   "date": "2026-12-06",
+   "cat": "build",
+   "color": "#ff9500,#ffcc00",
+   "icon": "trend",
+   "title": {
+    "vi": "Mục tiêu 1,2 triệu căn nhà: Úc cần thợ xây, người nhập cư vào từ cửa nào?",
+    "en": "1.2 million homes: Australia needs builders. Which doors are open to migrants?",
+    "zh": "120万套住房目标：澳洲急需建筑工人，移民从哪扇门进？"
+   },
+   "lede": {
+    "vi": "Hiệp định Nhà ở Quốc gia đặt mục tiêu 1,2 triệu nhà mới trong 5 năm từ 1/7/2024. Muốn xây được, Úc phải có thêm thợ, và thợ tay nghề nước ngoài là một phần lời giải.",
+    "en": "The National Housing Accord targets 1.2 million new homes over five years from 1 July 2024. Building them needs more tradespeople, and skilled migrants are part of the answer.",
+    "zh": "《国家住房协议》目标是自2024年7月1日起5年内新建120万套住房。要建成就需要更多技工，技术移民是解决方案之一。"
+   },
+   "body": {
+    "vi": [
+     "Theo Trades Recognition Australia (TRA), từ 1/7/2024 khoảng 2.600 hồ sơ thẩm định tay nghề ngành xây dựng được ưu tiên xử lý trong hai năm, và khoảng 1.900 người từ các nước có bằng tương đương được rút gọn thủ tục.",
+     "Cửa visa chính cho thợ xây là bảo lãnh chủ lao động (482, 186), vùng regional (494) hoặc đề cử của bang (190, 491). Lương bảo lãnh 482 phải đạt ít nhất CSIT 79.423 AUD từ 1/7/2026.",
+     "Điểm hay bị quên: có visa chưa đủ. Nhiều nghề như thợ điện, thợ ống nước cần giấy phép hành nghề do bang cấp. Hãy tính bước này vào kế hoạch ngay từ đầu."
+    ],
+    "en": [
+     "According to Trades Recognition Australia (TRA), from 1 July 2024 about 2,600 construction skills assessments are prioritised over two years, and about 1,900 applicants from countries with comparable qualifications get a streamlined process.",
+     "The main visa doors for builders are employer sponsorship (482, 186), regional (494) or state nomination (190, 491). A 482 salary must meet at least the CSIT of AUD 79,423 from 1 July 2026.",
+     "Often forgotten: a visa is not enough. Trades like electricians and plumbers need a state-issued licence. Build this step into your plan from day one."
+    ],
+    "zh": [
+     "据技能认证机构TRA，自2024年7月1日起两年内约2,600份建筑类职业评估获优先处理，约1,900名来自学历可比国家的申请人享受简化流程。",
+     "建筑工人的主要签证途径：雇主担保（482、186）、偏远地区（494）或州提名（190、491）。自2026年7月1日起482薪资须不低于CSIT 79,423澳元。",
+     "常被忽略：有签证还不够。电工、水管工等需州政府颁发的执照，应从一开始就纳入计划。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Nhà ở ↔ thợ xây ↔ visa: chính sách nhà ở đang kéo theo chính sách di trú.",
+    "en": "Housing ↔ trades ↔ visas: housing policy is pulling migration policy along.",
+    "zh": "住房 ↔ 技工 ↔ 签证：住房政策正带动移民政策。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Nhà mới mục tiêu",
+      "en": "New homes target",
+      "zh": "新房目标"
+     },
+     "value": {
+      "vi": "1,2 triệu",
+      "en": "1.2m",
+      "zh": "1.2m"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hồ sơ TRA ưu tiên",
+      "en": "TRA priority assessments",
+      "zh": "TRA优先评估"
+     },
+     "value": {
+      "vi": "≈2.600",
+      "en": "≈2,600",
+      "zh": "≈2,600"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hồ sơ rút gọn",
+      "en": "Streamlined",
+      "zh": "简化评估"
+     },
+     "value": {
+      "vi": "≈1.900",
+      "en": "≈1,900",
+      "zh": "≈1,900"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lương sàn CSIT",
+      "en": "CSIT floor",
+      "zh": "CSIT门槛"
+     },
+     "value": {
+      "vi": "79.423",
+      "en": "79,423",
+      "zh": "79,423"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Thẩm định TRA",
+     "en": "TRA assessment",
+     "zh": "TRA评估"
+    },
+    {
+     "vi": "Chủ bảo lãnh / bang đề cử",
+     "en": "Sponsor / state nomination",
+     "zh": "雇主担保/州提名"
+    },
+    {
+     "vi": "Nộp visa",
+     "en": "Lodge visa",
+     "zh": "递交签证"
+    },
+    {
+     "vi": "Giấy phép bang",
+     "en": "State licence",
+     "zh": "州执照"
+    }
+   ],
+   "src": [
+    "treasury_hac",
+    "tra_constr",
+    "legis_measures1"
+   ],
+   "tag": {
+    "vi": "Xây dựng",
+    "en": "Construction",
+    "zh": "建筑"
+   }
+  },
+  {
+   "id": "build-pathway",
+   "date": "2026-12-06",
+   "cat": "build",
+   "color": "#ff6b00,#ff375f",
+   "icon": "doc",
+   "title": {
+    "vi": "Thợ tay nghề muốn sang Úc: lộ trình 5 bước, từ thẩm định đến giấy phép",
+    "en": "Tradespeople heading to Australia: a 5-step path from assessment to licence",
+    "zh": "技工赴澳：从评估到执照的5步路线"
+   },
+   "lede": {
+    "vi": "Không có đường tắt, nhưng có bản đồ. Đây là trình tự thường gặp cho thợ mộc, thợ điện, thợ hàn, thợ ống nước muốn làm việc tại Úc.",
+    "en": "There's no shortcut, but there is a map. Here's the usual sequence for carpenters, electricians, welders and plumbers.",
+    "zh": "没有捷径，但有地图。以下是木工、电工、焊工、水管工的常见流程。"
+   },
+   "body": {
+    "vi": [
+     "Bước 1: kiểm tra nghề có trong danh sách phù hợp với visa mục tiêu. Bước 2: thẩm định tay nghề, thường qua TRA hoặc tổ chức được chỉ định cho nghề đó.",
+     "Bước 3: chuẩn bị tiếng Anh theo yêu cầu visa. Bước 4: chọn cửa visa. Có chủ bảo lãnh thì đi 482/186/494; không có thì tính điểm cho 189/190/491, trong đó 491 được cộng 15 điểm đề cử.",
+     "Bước 5: xin giấy phép hành nghề của bang nếu nghề yêu cầu. Thợ điện thường cần thêm bước đánh giá kỹ thuật trước khi được cấp phép đầy đủ, nên hãy hỏi cơ quan cấp phép của bang sớm."
+    ],
+    "en": [
+     "Step 1: check your occupation is on the right list for your target visa. Step 2: get a skills assessment, usually through TRA or the authority named for your occupation.",
+     "Step 3: meet the English level the visa needs. Step 4: choose a visa door. With a sponsor: 482/186/494. Without: points for 189/190/491, where 491 nomination adds 15 points.",
+     "Step 5: get a state licence if your trade needs one. Electricians usually face an extra technical assessment before a full licence, so contact the state regulator early."
+    ],
+    "zh": [
+     "第一步：确认职业在目标签证的清单上。第二步：职业评估，通常通过TRA或该职业指定机构。",
+     "第三步：达到签证要求的英语水平。第四步：选择签证途径。有雇主担保走482/186/494；没有则按189/190/491打分，491提名加15分。",
+     "第五步：如行业需要，申请州执照。电工通常需额外技术评估才能获得正式执照，请尽早联系州监管机构。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Lên kế hoạch ngược: bắt đầu từ giấy phép bang rồi lùi về thẩm định và visa.",
+    "en": "Plan backwards: start from the state licence, then work back to assessment and visa.",
+    "zh": "倒推规划：先看州执照，再回推评估和签证。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Bước",
+      "en": "Steps",
+      "zh": "步骤"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5"
+     }
+    },
+    {
+     "label": {
+      "vi": "Điểm tối thiểu",
+      "en": "Pass mark",
+      "zh": "及格分"
+     },
+     "value": {
+      "vi": "65",
+      "en": "65",
+      "zh": "65"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cộng điểm 491",
+      "en": "491 nomination",
+      "zh": "491提名"
+     },
+     "value": {
+      "vi": "+15",
+      "en": "+15",
+      "zh": "+15"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lương sàn CSIT",
+      "en": "CSIT floor",
+      "zh": "CSIT门槛"
+     },
+     "value": {
+      "vi": "79.423",
+      "en": "79,423",
+      "zh": "79,423"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Danh sách nghề",
+     "en": "Occupation list",
+     "zh": "职业清单"
+    },
+    {
+     "vi": "Thẩm định",
+     "en": "Assessment",
+     "zh": "评估"
+    },
+    {
+     "vi": "Tiếng Anh",
+     "en": "English",
+     "zh": "英语"
+    },
+    {
+     "vi": "Visa",
+     "en": "Visa",
+     "zh": "签证"
+    },
+    {
+     "vi": "Giấy phép",
+     "en": "Licence",
+     "zh": "执照"
+    }
+   ],
+   "src": [
+    "tra_home",
+    "tra_constr",
+    "legis_measures1"
+   ],
+   "tag": {
+    "vi": "Xây dựng",
+    "en": "Construction",
+    "zh": "建筑"
+   }
+  },
+  {
+   "id": "regional-491",
+   "date": "2026-12-06",
+   "cat": "regional",
+   "color": "#30b158,#0a84ff",
+   "icon": "map",
+   "title": {
+    "vi": "Về vùng thưa dân: 491 và 494 là 'đường tắt có điều kiện' lên PR",
+    "en": "Going regional: 491 and 494 are a conditional fast lane to PR",
+    "zh": "去偏远地区：491和494是有条件的永居快车道"
+   },
+   "lede": {
+    "vi": "Úc muốn người nhập cư đến nơi thiếu lao động, và đổi lại bằng điểm cộng, suất riêng và lộ trình PR qua visa 191.",
+    "en": "Australia wants migrants where workers are short, and offers extra points, dedicated places and a PR pathway through the 191 in return.",
+    "zh": "澳洲希望移民去缺工地区，并以加分、专属名额和191永居路径作为回报。"
+   },
+   "body": {
+    "vi": [
+     "Visa 491 (bang đề cử hoặc người thân bảo lãnh) và 494 (chủ lao động bảo lãnh) đều có thời hạn 5 năm và yêu cầu sống, làm việc ở vùng regional. Đề cử 491 được cộng 15 điểm, nhiều nhất trong các loại đề cử.",
+     "Năm 2025-26, Liên bang giao cho các bang 7.500 suất đề cử 491. NSW có nhiều nhất (1.500), tiếp theo là WA (1.400).",
+     "Sau 3 năm giữ 491/494 và đáp ứng điều kiện (như thu nhập với 491), người giữ visa có thể xin PR 191. Cái giá là cam kết ở lại vùng regional; cái lợi là con đường rõ ràng hơn."
+    ],
+    "en": [
+     "The 491 (state or family sponsored) and 494 (employer sponsored) both last five years and require living and working regionally. A 491 nomination adds 15 points, the most of any nomination.",
+     "For 2025-26 the Commonwealth gave states 7,500 subclass 491 places. NSW had the most (1,500), followed by WA (1,400).",
+     "After three years on a 491/494 and meeting conditions (such as income for the 491), holders can apply for the 191 PR. The price is a regional commitment; the reward is a clearer road."
+    ],
+    "zh": [
+     "491（州或亲属担保）和494（雇主担保）均为5年，要求在偏远地区生活工作。491提名加15分，是所有提名中最多的。",
+     "2025-26年度联邦给各州491名额7,500个，新州最多（1,500），其次西澳（1,400）。",
+     "持491/494满3年并满足条件（如491的收入要求）后可申请191永居。代价是承诺留在偏远地区，回报是更清晰的路径。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Vùng thưa dân ↔ điểm cộng ↔ PR: chính sách dân số và di trú gặp nhau ở regional.",
+    "en": "Regions ↔ bonus points ↔ PR: population and migration policy meet in the regions.",
+    "zh": "偏远地区 ↔ 加分 ↔ 永居：人口与移民政策在此交汇。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Suất 491 (2025-26)",
+      "en": "491 places (2025-26)",
+      "zh": "491名额"
+     },
+     "value": {
+      "vi": "7.500",
+      "en": "7,500",
+      "zh": "7,500"
+     }
+    },
+    {
+     "label": {
+      "vi": "Điểm đề cử 491",
+      "en": "491 nomination",
+      "zh": "491提名分"
+     },
+     "value": {
+      "vi": "+15",
+      "en": "+15",
+      "zh": "+15"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thời hạn visa",
+      "en": "Visa length",
+      "zh": "签证期限"
+     },
+     "value": {
+      "vi": "5 năm",
+      "en": "5 yrs",
+      "zh": "5 yrs"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lên 191 sau",
+      "en": "To 191 after",
+      "zh": "转191"
+     },
+     "value": {
+      "vi": "3 năm",
+      "en": "3 yrs",
+      "zh": "3 yrs"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "491 / 494",
+     "en": "491 / 494",
+     "zh": "491/494"
+    },
+    {
+     "vi": "Sống & làm vùng regional",
+     "en": "Live & work regionally",
+     "zh": "偏远地区生活工作"
+    },
+    {
+     "vi": "3 năm + điều kiện",
+     "en": "3 years + conditions",
+     "zh": "3年+条件"
+    },
+    {
+     "vi": "PR 191",
+     "en": "191 PR",
+     "zh": "191永居"
+    }
+   ],
+   "src": [
+    "ha_alloc",
+    "ha_491",
+    "ha_191"
+   ],
+   "tag": {
+    "vi": "Vùng thưa dân",
+    "en": "Regional",
+    "zh": "偏远地区"
+   }
+  },
+  {
+   "id": "regional-dama",
+   "date": "2026-12-06",
+   "cat": "regional",
+   "color": "#0b5d3b,#64d2ff",
+   "icon": "pin",
+   "title": {
+    "vi": "DAMA là gì? Thoả thuận lao động vùng giải thích trong 3 phút",
+    "en": "What is a DAMA? Regional labour agreements explained in 3 minutes",
+    "zh": "什么是DAMA？3分钟看懂地区劳工协议"
+   },
+   "lede": {
+    "vi": "DAMA giúp vùng thiếu lao động tuyển được người nước ngoài với điều kiện linh hoạt hơn, nhưng cá nhân không thể tự nộp.",
+    "en": "DAMAs let labour-short regions hire overseas workers on more flexible terms, but individuals can't apply directly.",
+    "zh": "DAMA让缺工地区以更灵活的条件招聘海外工人，但个人不能直接申请。"
+   },
+   "body": {
+    "vi": [
+     "DAMA là thoả thuận chính thức giữa Liên bang và một đại diện vùng (DAR), có thể là chính quyền bang/lãnh thổ hoặc tổ chức vùng.",
+     "Vùng có DAMA được tiếp cận danh sách nghề rộng hơn và có thể thương lượng một số nhân nhượng về yêu cầu visa. Đổi lại, phải chứng minh đã ưu tiên tuyển người Úc, có trần số lượng hằng năm và hỗ trợ người lao động nhập cư tại địa phương.",
+     "Người lao động phải được một chủ lao động trong vùng bảo lãnh, cho nghề có trong thoả thuận. Muốn biết vùng nào đang có DAMA và nhân nhượng cụ thể, hãy xem trang Home Affairs và trang di trú của bang."
+    ],
+    "en": [
+     "A DAMA is a formal arrangement between the Commonwealth and a designated area representative (DAR), such as a state or territory government or regional body.",
+     "DAMA regions get a wider occupation list and may negotiate some visa concessions. In return they must show Australians were recruited first, accept annual ceilings and support migrant workers locally.",
+     "Workers must be sponsored by an employer in the region, for an occupation in the agreement. For current DAMAs and concessions, check Home Affairs and the state migration site."
+    ],
+    "zh": [
+     "DAMA是联邦与地区代表（DAR，可为州/领地政府或地区机构）之间的正式协议。",
+     "有DAMA的地区可使用更广的职业清单，并可协商部分签证要求的让步。作为交换，须证明优先招聘澳洲人、接受年度上限并在当地支持移民工人。",
+     "工人须由该地区雇主为协议内职业担保。现行DAMA及具体让步请查看内政部和州移民网站。"
+    ]
+   },
+   "takeaway": {
+    "vi": "DAMA = chính quyền vùng + chủ lao động + Liên bang cùng giải bài toán thiếu người.",
+    "en": "DAMA = region + employer + Commonwealth solving worker shortages together.",
+    "zh": "DAMA = 地区 + 雇主 + 联邦共同解决缺工。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Bên ký",
+      "en": "Parties",
+      "zh": "签约方"
+     },
+     "value": {
+      "vi": "2",
+      "en": "2",
+      "zh": "2"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cá nhân tự nộp",
+      "en": "Individuals apply directly",
+      "zh": "个人直接申请"
+     },
+     "value": {
+      "vi": "✗",
+      "en": "✗",
+      "zh": "✗"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cần chủ bảo lãnh",
+      "en": "Employer sponsor needed",
+      "zh": "需雇主担保"
+     },
+     "value": {
+      "vi": "✓",
+      "en": "✓",
+      "zh": "✓"
+     }
+    },
+    {
+     "label": {
+      "vi": "Trần hằng năm",
+      "en": "Annual ceiling",
+      "zh": "年度上限"
+     },
+     "value": {
+      "vi": "✓",
+      "en": "✓",
+      "zh": "✓"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Vùng ký DAMA",
+     "en": "Region signs DAMA",
+     "zh": "地区签署DAMA"
+    },
+    {
+     "vi": "Chủ lao động được duyệt",
+     "en": "Employer endorsed",
+     "zh": "雇主获背书"
+    },
+    {
+     "vi": "Thoả thuận lao động + đề cử",
+     "en": "Labour agreement + nomination",
+     "zh": "劳工协议+提名"
+    },
+    {
+     "vi": "Visa",
+     "en": "Visa",
+     "zh": "签证"
+    }
+   ],
+   "src": [
+    "ha_dama"
+   ],
+   "tag": {
+    "vi": "Vùng thưa dân",
+    "en": "Regional",
+    "zh": "偏远地区"
+   }
+  },
+  {
+   "id": "doctor-19ab",
+   "date": "2026-12-06",
+   "cat": "health",
+   "color": "#0a84ff,#30d158",
+   "icon": "heart",
+   "title": {
+    "vi": "Bác sĩ nước ngoài về nông thôn: hiểu luật 19AB và '10 năm vùng thiếu bác sĩ'",
+    "en": "Overseas doctors in the bush: understanding section 19AB and the 10-year moratorium",
+    "zh": "海外医生下乡：读懂19AB条款与“十年禁令”"
+   },
+   "lede": {
+    "vi": "Vì sao nhiều bác sĩ nước ngoài bắt đầu sự nghiệp ở thị trấn nhỏ? Câu trả lời nằm ở Medicare và điều 19AB Luật Bảo hiểm Y tế 1973.",
+    "en": "Why do so many overseas doctors start their careers in small towns? The answer is Medicare and section 19AB of the Health Insurance Act 1973.",
+    "zh": "为何许多海外医生从小镇起步？答案在于Medicare和《1973年健康保险法》第19AB条。"
+   },
+   "body": {
+    "vi": [
+     "Điều 19AB hạn chế quyền thanh toán Medicare của bác sĩ tốt nghiệp nước ngoài (OTD) và người nước ngoài tốt nghiệp trường y được công nhận (FGAMS), nếu họ đăng ký hành nghề hoặc trở thành PR/công dân từ 1/1/1997.",
+     "Với PR và công dân, hạn chế kéo dài 10 năm kể từ khi đăng ký với hội đồng y khoa Úc. Người tạm trú luôn phải đáp ứng điều kiện 19AB. Để bệnh nhân được Medicare chi trả, bác sĩ cần miễn trừ và làm việc tại Vùng ưu tiên phân bổ (DPA) với bác sĩ đa khoa, hoặc Vùng thiếu hụt (DWS) với bác sĩ chuyên khoa.",
+     "Miễn trừ gắn với địa điểm làm việc và không áp dụng hồi tố. Nộp hồ sơ miễn trừ riêng có thể mất tới 28 ngày. Kết quả là chính sách y tế đưa bác sĩ nhập cư về nông thôn, nơi cộng đồng cần họ nhất."
+    ],
+    "en": [
+     "Section 19AB restricts Medicare billing for overseas trained doctors (OTDs) and foreign graduates of accredited medical schools (FGAMS) who registered, or became PR/citizens, on or after 1 January 1997.",
+     "For PRs and citizens the restriction runs 10 years from registration with an Australian medical board. Temporary residents must always meet 19AB. To bill Medicare, doctors need an exemption and must work in a Distribution Priority Area (DPA) for GPs or a District of Workforce Shortage (DWS) for specialists.",
+     "Exemptions are tied to the practice location and can't be backdated; an individual exemption can take up to 28 days. The upshot: health policy steers migrant doctors to rural communities that need them most."
+    ],
+    "zh": [
+     "第19AB条限制海外培训医生（OTD）和外籍认可医学院毕业生（FGAMS）的Medicare报销，适用于1997年1月1日或之后注册或成为永居/公民者。",
+     "永居和公民自在澳医学委员会注册起限制10年；临时居民须始终符合19AB。要使用Medicare，医生须获豁免并在全科医生的分配优先区（DPA）或专科医生的人力短缺区（DWS）执业。",
+     "豁免与执业地点挂钩、不可追溯；个别豁免申请最长需28天。结果是卫生政策把移民医生引向最需要他们的乡村社区。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Y tế ↔ di trú ↔ vùng nông thôn: Medicare là 'nam châm' kéo bác sĩ về nơi thiếu.",
+    "en": "Health ↔ migration ↔ rural Australia: Medicare is the magnet pulling doctors to where they're needed.",
+    "zh": "医疗 ↔ 移民 ↔ 乡村：Medicare是把医生吸引到缺医地区的磁铁。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Thời hạn hạn chế",
+      "en": "Moratorium",
+      "zh": "限制期"
+     },
+     "value": {
+      "vi": "10 năm",
+      "en": "10 yrs",
+      "zh": "10 yrs"
+     }
+    },
+    {
+     "label": {
+      "vi": "Áp dụng từ",
+      "en": "Applies from",
+      "zh": "适用自"
+     },
+     "value": {
+      "vi": "1/1/1997",
+      "en": "1/1/1997",
+      "zh": "1/1/1997"
+     }
+    },
+    {
+     "label": {
+      "vi": "Miễn trừ riêng",
+      "en": "Individual exemption",
+      "zh": "个别豁免"
+     },
+     "value": {
+      "vi": "≤ 28 ngày",
+      "en": "≤ 28 days",
+      "zh": "≤ 28 days"
+     }
+    },
+    {
+     "label": {
+      "vi": "Vùng làm việc",
+      "en": "Work area",
+      "zh": "执业区域"
+     },
+     "value": {
+      "vi": "DPA / DWS",
+      "en": "DPA / DWS",
+      "zh": "DPA / DWS"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Đăng ký Medical Board",
+     "en": "Medical Board registration",
+     "zh": "医学委员会注册"
+    },
+    {
+     "vi": "Việc làm ở DPA/DWS",
+     "en": "Job in DPA/DWS",
+     "zh": "DPA/DWS职位"
+    },
+    {
+     "vi": "Miễn trừ 19AB",
+     "en": "19AB exemption",
+     "zh": "19AB豁免"
+    },
+    {
+     "vi": "Số provider Medicare",
+     "en": "Medicare provider number",
+     "zh": "Medicare编号"
+    }
+   ],
+   "src": [
+    "sa_19ab",
+    "health_19ab",
+    "health_dpa"
+   ],
+   "tag": {
+    "vi": "Bác sĩ nông thôn",
+    "en": "Rural doctors",
+    "zh": "乡村医生"
+   }
+  },
+  {
+   "id": "doctor-process",
+   "date": "2026-12-06",
+   "cat": "health",
+   "color": "#5e5ce6,#64d2ff",
+   "icon": "check",
+   "title": {
+    "vi": "Từ bác sĩ ở Việt Nam đến phòng khám vùng quê Úc: quy trình nhập cư 4 chặng",
+    "en": "From doctor abroad to a country clinic in Australia: a 4-stage migration process",
+    "zh": "从海外医生到澳洲乡村诊所：移民流程四阶段"
+   },
+   "lede": {
+    "vi": "Bác sĩ là nghề được Úc rất cần, nhưng cũng là nghề có nhiều lớp thủ tục nhất: đăng ký hành nghề, việc làm, Medicare và visa.",
+    "en": "Doctors are in high demand, but they also face the most layers: registration, a job, Medicare and a visa.",
+    "zh": "医生是澳洲急需的职业，但手续层次也最多：注册、工作、Medicare和签证。"
+   },
+   "body": {
+    "vi": [
+     "Chặng 1, đăng ký hành nghề: bác sĩ tốt nghiệp nước ngoài đi qua một trong các lộ trình của Medical Board of Australia (ví dụ lộ trình cơ quan có thẩm quyền, chuyên khoa hoặc tiêu chuẩn qua kỳ thi AMC), tuỳ bằng cấp và nơi đào tạo.",
+     "Chặng 2, việc làm: tìm vị trí ở khu vực được phép (DPA cho bác sĩ đa khoa, DWS cho chuyên khoa) nếu cần Medicare. Chặng 3, Medicare: xin số provider và miễn trừ 19AB gắn với địa điểm làm việc.",
+     "Chặng 4, visa: thường là bảo lãnh chủ lao động (482), sau đó có thể lên PR qua 186, hoặc theo hướng regional (494 → 191). Mỗi chặng đều có cơ quan riêng, nên lập danh sách giấy tờ sớm và kiểm tra trang chính thức."
+    ],
+    "en": [
+     "Stage 1, registration: overseas-qualified doctors use one of the Medical Board of Australia pathways (for example competent authority, specialist, or standard via AMC exams), depending on qualifications and where they trained.",
+     "Stage 2, a job: find a position in an eligible area (DPA for GPs, DWS for specialists) if Medicare billing is needed. Stage 3, Medicare: get a provider number and a 19AB exemption tied to the practice.",
+     "Stage 4, visa: often employer sponsorship (482), then PR through the 186, or the regional route (494 → 191). Each stage has its own agency, so list your documents early and check official pages."
+    ],
+    "zh": [
+     "第一阶段，注册：海外医生按学历和培训地，走澳洲医学委员会的某一途径（如主管机构途径、专科途径或通过AMC考试的标准途径）。",
+     "第二阶段，工作：如需Medicare，须在合格地区（全科DPA、专科DWS）求职。第三阶段，Medicare：申请提供者编号及与执业地点挂钩的19AB豁免。",
+     "第四阶段，签证：通常为雇主担保（482），之后可经186转永居，或走偏远地区路线（494 → 191）。各阶段机构不同，请尽早准备材料清单并查看官方页面。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Bác sĩ nhập cư cần đi song song 4 'đường ray': y khoa, việc làm, Medicare, visa.",
+    "en": "Migrant doctors run on four parallel tracks: medical, job, Medicare, visa.",
+    "zh": "移民医生需四线并行：医学、工作、Medicare、签证。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Chặng",
+      "en": "Stages",
+      "zh": "阶段"
+     },
+     "value": {
+      "vi": "4",
+      "en": "4",
+      "zh": "4"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hạn chế 19AB",
+      "en": "19AB moratorium",
+      "zh": "19AB限制"
+     },
+     "value": {
+      "vi": "10 năm",
+      "en": "10 yrs",
+      "zh": "10 yrs"
+     }
+    },
+    {
+     "label": {
+      "vi": "Visa thường gặp",
+      "en": "Common visa",
+      "zh": "常见签证"
+     },
+     "value": {
+      "vi": "482",
+      "en": "482",
+      "zh": "482"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lên PR",
+      "en": "To PR",
+      "zh": "转永居"
+     },
+     "value": {
+      "vi": "186 / 191",
+      "en": "186 / 191",
+      "zh": "186 / 191"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Medical Board",
+     "en": "Medical Board",
+     "zh": "医学委员会"
+    },
+    {
+     "vi": "Việc làm DPA/DWS",
+     "en": "DPA/DWS job",
+     "zh": "DPA/DWS职位"
+    },
+    {
+     "vi": "Medicare + 19AB",
+     "en": "Medicare + 19AB",
+     "zh": "Medicare+19AB"
+    },
+    {
+     "vi": "Visa 482 → PR",
+     "en": "Visa 482 → PR",
+     "zh": "482签证→永居"
+    }
+   ],
+   "src": [
+    "mba_img",
+    "sa_19ab",
+    "health_dpa"
+   ],
+   "tag": {
+    "vi": "Bác sĩ nông thôn",
+    "en": "Rural doctors",
+    "zh": "乡村医生"
+   }
+  },
+  {
+   "id": "rates",
+   "tag": {
+    "vi": "Kinh tế × Di trú",
+    "en": "Economy × Migration",
+    "zh": "经济 × 移民"
+   },
+   "color": "#ff3b30,#ff9500",
+   "icon": "trend",
+   "title": {
+    "vi": "Lãi suất 4,85%: người nhập cư đứng ở đâu trong cuộc chiến lạm phát?",
+    "en": "Rates at 4.85%: where do migrants stand in the inflation fight?",
+    "zh": "利率4.85%：移民在抗通胀之战中处于什么位置？"
+   },
+   "lede": {
+    "vi": "RBA tăng lãi suất lên 4,85% ngày 3/11/2026. Với người mới đến, đây không chỉ là con số vĩ mô: nó chạm vào tiền thuê nhà, việc làm và cả chính sách visa.",
+    "en": "The RBA lifted the cash rate to 4.85% on 3 November 2026. For newcomers it is not just a macro number: it reaches rent, jobs and visa policy.",
+    "zh": "澳储行于2026年11月3日将现金利率上调至4.85%。对新移民而言，这不只是宏观数字，它关系到房租、工作乃至签证政策。"
+   },
+   "body": {
+    "vi": [
+     "Lạm phát chung 12 tháng đến 10/2026 là 4,9%, lạm phát lõi (trimmed mean) 3,8%, vẫn trên mục tiêu 2–3%. RBA nêu nguyên nhân: giá nhiên liệu, năng lực sản xuất trong nước căng hơn dự kiến và đầu tư AI đẩy giá hàng công nghệ.",
+     "Tiền thuê nhà tăng 3,5% trong năm. Người nhập cư mới, phần lớn là người thuê nhà, cảm nhận rõ nhất. Đây cũng là lý do chính trị khiến chính phủ chú ý tới số người nhập cư ròng (NOM), hiện khoảng 292.100 người trong 12 tháng đến 3/2026.",
+     "Mắt xích tiếp theo: khi lãi suất cao, doanh nghiệp tuyển chậm lại, tỷ lệ thất nghiệp lên 4,9% (10/2026). Với visa bảo lãnh 482/186, mức lương sàn CSIT 79.423 AUD và nhu cầu tuyển dụng thực tế là hai yếu tố cần theo dõi cùng lúc."
+    ],
+    "en": [
+     "Headline inflation was 4.9% over the 12 months to October 2026 and trimmed mean 3.8%, still above the 2–3% target. The RBA points to fuel prices, tighter domestic capacity and AI investment pushing up technology prices.",
+     "Rents rose 3.5% over the year. New migrants, most of whom rent, feel this first. It is also why politics watches net overseas migration (NOM), around 292,100 in the 12 months to March 2026.",
+     "The next link: with high rates, hiring slows and unemployment rose to 4.9% (October 2026). For sponsored visas 482/186, watch the CSIT floor of AUD 79,423 and real hiring demand together."
+    ],
+    "zh": [
+     "截至2026年10月的12个月，总体通胀为4.9%，截尾均值通胀3.8%，仍高于2–3%目标。澳储行指出燃油价格、国内产能偏紧以及AI投资推高科技产品价格。",
+     "房租一年上涨3.5%。多数新移民租房，感受最直接。这也是政界关注净海外移民（NOM）的原因，截至2026年3月的12个月约为292,100人。",
+     "下一环：高利率使招聘放缓，失业率升至4.9%（2026年10月）。对于482/186雇主担保签证，应同时关注CSIT最低薪资79,423澳元和实际招聘需求。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Kinh tế hạ nhiệt → tuyển dụng chậm → hồ sơ bảo lãnh cần chuẩn bị kỹ hơn.",
+    "en": "Cooling economy → slower hiring → sponsored applications need stronger preparation.",
+    "zh": "经济降温 → 招聘放缓 → 担保申请需更充分准备。"
+   },
+   "src": [
+    "rba",
+    "abs_cpi",
+    "abs_lf",
+    "abs_pop"
+   ],
+   "date": "2026-12-05",
+   "cat": "econ",
+   "stats": [
+    {
+     "label": {
+      "vi": "Lãi suất RBA",
+      "en": "RBA cash rate",
+      "zh": "澳储行利率"
+     },
+     "value": {
+      "vi": "4,85%",
+      "en": "4.85%",
+      "zh": "4.85%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lạm phát CPI",
+      "en": "CPI inflation",
+      "zh": "CPI通胀"
+     },
+     "value": {
+      "vi": "4,9%",
+      "en": "4.9%",
+      "zh": "4.9%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thất nghiệp",
+      "en": "Unemployment",
+      "zh": "失业率"
+     },
+     "value": {
+      "vi": "4,9%",
+      "en": "4.9%",
+      "zh": "4.9%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Giá thuê nhà",
+      "en": "Rents",
+      "zh": "房租"
+     },
+     "value": {
+      "vi": "+3,5%",
+      "en": "+3.5%",
+      "zh": "+3.5%"
+     }
+    }
+   ],
+   "flow": []
+  },
+  {
+   "id": "states",
+   "tag": {
+    "vi": "Chính trị × Bang",
+    "en": "Politics × States",
+    "zh": "政治 × 各州"
+   },
+   "color": "#34c759,#0a84ff",
+   "icon": "map",
+   "title": {
+    "vi": "Bản đồ di dân 2026: WA tăng nhanh nhất, Victoria và NSW hút nhiều người nhất",
+    "en": "Migration map 2026: WA grows fastest, Victoria and NSW draw the most people",
+    "zh": "2026移民地图：西澳增长最快，维州和新州吸引人数最多"
+   },
+   "lede": {
+    "vi": "Số liệu ABS cho thấy di dân không chia đều. Mỗi bang dùng suất đề cử 190/491 như một công cụ chính sách để kéo người về nơi thiếu lao động.",
+    "en": "ABS data shows migration is not spread evenly. Each state uses its 190/491 nomination places as a policy tool to pull people to where workers are short.",
+    "zh": "ABS数据显示移民分布并不均衡。各州把190/491提名名额当作政策工具，把人吸引到缺工地区。"
+   },
+   "body": {
+    "vi": [
+     "Trong 12 tháng đến 3/2026, NSW nhận ròng 84.573 người nhập cư, Victoria 81.732, Queensland 55.217. Tây Úc có tốc độ tăng dân số cao nhất cả nước, 2,1%.",
+     "Năm 2025-26, Liên bang giao cho các bang 12.850 suất đề cử 190 và 7.500 suất 491. Victoria có nhiều suất 190 nhất (2.700), NSW có nhiều suất 491 nhất (1.500). Các bang nhỏ như Tasmania, NT, ACT có số suất cao so với dân số.",
+     "Ý nghĩa với người nộp hồ sơ: chọn bang không chỉ là chọn nơi sống. Danh sách nghề, điều kiện cư trú và suất đề cử của từng bang thay đổi theo năm, nên hãy xem trang di trú chính thức của bang trước khi quyết định."
+    ],
+    "en": [
+     "In the 12 months to March 2026, NSW gained 84,573 net overseas migrants, Victoria 81,732 and Queensland 55,217. Western Australia had the fastest population growth, 2.1%.",
+     "For 2025-26 the Commonwealth gave states 12,850 subclass 190 and 7,500 subclass 491 nomination places. Victoria had the most 190 places (2,700), NSW the most 491 places (1,500). Smaller jurisdictions like Tasmania, NT and ACT have high allocations for their size.",
+     "What it means: choosing a state is not only choosing where to live. Each state's occupation lists, residence rules and places change every year, so check the official state migration site first."
+    ],
+    "zh": [
+     "截至2026年3月的12个月，新州净海外移民84,573人，维州81,732人，昆州55,217人。西澳人口增速全国最高，为2.1%。",
+     "2025-26年度，联邦给各州190类提名12,850个、491类7,500个。维州190名额最多（2,700），新州491名额最多（1,500）。塔州、北领地、首都领地按人口计名额较高。",
+     "启示：选州不只是选住处。各州的职业清单、居住要求和名额每年变化，决定前请先查看州政府官方移民网站。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Di dân là chính sách của cả Liên bang lẫn bang: con số trên bản đồ phản ánh lựa chọn chính trị.",
+    "en": "Migration is both federal and state policy: the map reflects political choices.",
+    "zh": "移民是联邦与州共同的政策：地图上的数字反映政治选择。"
+   },
+   "src": [
+    "abs_pop",
+    "ha_alloc"
+   ],
+   "date": "2026-12-05",
+   "cat": "regional",
+   "stats": [
+    {
+     "label": {
+      "vi": "NSW",
+      "en": "NSW",
+      "zh": "NSW"
+     },
+     "value": {
+      "vi": "84.573",
+      "en": "84,573",
+      "zh": "84,573"
+     }
+    },
+    {
+     "label": {
+      "vi": "VIC",
+      "en": "VIC",
+      "zh": "VIC"
+     },
+     "value": {
+      "vi": "81.732",
+      "en": "81,732",
+      "zh": "81,732"
+     }
+    },
+    {
+     "label": {
+      "vi": "QLD",
+      "en": "QLD",
+      "zh": "QLD"
+     },
+     "value": {
+      "vi": "55.217",
+      "en": "55,217",
+      "zh": "55,217"
+     }
+    },
+    {
+     "label": {
+      "vi": "WA tăng dân số",
+      "en": "WA growth",
+      "zh": "西澳增长"
+     },
+     "value": {
+      "vi": "2,1%",
+      "en": "2.1%",
+      "zh": "2.1%"
+     }
+    }
+   ],
+   "flow": []
+  },
+  {
+   "id": "policy",
+   "tag": {
+    "vi": "Chính sách di trú",
+    "en": "Migration policy",
+    "zh": "移民政策"
+   },
+   "color": "#5856d6,#af52de",
+   "icon": "doc",
+   "title": {
+    "vi": "Phí 1.500 AUD khi nộp trong Úc: Canberra muốn quản lý dòng 'visa nối visa'",
+    "en": "AUD 1,500 onshore charge: Canberra moves to manage 'visa hopping'",
+    "zh": "境内递交加收1,500澳元：堪培拉着手管理“签证跳转”"
+   },
+   "lede": {
+    "vi": "Từ 28/11/2026, nhiều visa nộp trong Úc phải trả thêm 1.500 AUD. Đây là phần nối giữa chính trị nhà ở, ngân sách và chiến lược di trú.",
+    "en": "From 28 November 2026 many visas lodged in Australia carry an extra AUD 1,500. It links housing politics, the budget and migration strategy.",
+    "zh": "自2026年11月28日起，许多在澳境内递交的签证需额外支付1,500澳元。这连接着住房政治、财政预算和移民战略。"
+   },
+   "body": {
+    "vi": [
+     "Theo văn bản F2026L01607, phụ phí áp dụng cho các visa như 500, 590, 485, 820/801 và 804/864/884 khi nộp trong Úc, có miễn trừ cho một số nhóm (ví dụ du học sinh ASEAN visa 500, ELICOS, Thái Bình Dương).",
+     "Từ 1/7/2026 phí visa chính cũng tăng mạnh (F2026L00874). Thông điệp chính trị khá rõ: giảm việc chuyển liên tiếp từ visa tạm trú này sang visa tạm trú khác, đồng thời tăng thu ngân sách.",
+     "Với du học sinh và người tốt nghiệp, chi phí lập kế hoạch nay quan trọng hơn: nên tính tổng phí cả lộ trình (500 → 485 → PR) thay vì từng visa riêng lẻ. Dùng thẻ Phí chính phủ để ước tính."
+    ],
+    "en": [
+     "Under F2026L01607 the surcharge applies to visas such as 500, 590, 485, 820/801 and 804/864/884 lodged in Australia, with exemptions for some groups (for example ASEAN 500 students, ELICOS and Pacific nationals).",
+     "Base visa charges also rose sharply from 1 July 2026 (F2026L00874). The political message is clear: discourage chains of temporary visas and raise revenue.",
+     "For students and graduates, planning costs matters more now: price the whole pathway (500 → 485 → PR) instead of one visa at a time. Use the Government fees tile to estimate."
+    ],
+    "zh": [
+     "根据F2026L01607，附加费适用于在澳境内递交的500、590、485、820/801和804/864/884等签证，部分群体可豁免（如东盟500学生、ELICOS和太平洋岛国公民）。",
+     "自2026年7月1日起基本签证费也大幅上涨（F2026L00874）。政治信号明确：抑制连续转换临时签证，同时增加财政收入。",
+     "对学生和毕业生而言，规划成本更重要：应计算整条路径（500 → 485 → 永居）的总费用，而非单个签证。可用“政府费用”估算。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Chính sách phí là công cụ điều tiết: lên kế hoạch cả lộ trình, không chỉ một visa.",
+    "en": "Fees are a steering tool: plan the whole pathway, not one visa.",
+    "zh": "收费是调控工具：规划整条路径，而非单个签证。"
+   },
+   "src": [
+    "legis_onshore",
+    "legis_measures1"
+   ],
+   "date": "2026-12-05",
+   "cat": "policy",
+   "stats": [
+    {
+     "label": {
+      "vi": "Phụ phí nộp trong Úc",
+      "en": "Onshore charge",
+      "zh": "境内附加费"
+     },
+     "value": {
+      "vi": "1.500 AUD",
+      "en": "AUD 1,500",
+      "zh": "AUD 1,500"
+     }
+    },
+    {
+     "label": {
+      "vi": "Áp dụng từ",
+      "en": "From",
+      "zh": "生效"
+     },
+     "value": {
+      "vi": "28/11/2026",
+      "en": "28/11/2026",
+      "zh": "28/11/2026"
+     }
+    },
+    {
+     "label": {
+      "vi": "Phí 500 (cơ bản)",
+      "en": "500 base fee",
+      "zh": "500基本费"
+     },
+     "value": {
+      "vi": "2.500 AUD",
+      "en": "AUD 2,500",
+      "zh": "AUD 2,500"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tăng phí 1/7/2026",
+      "en": "Fee rise 1/7/2026",
+      "zh": "2026/7/1涨幅"
+     },
+     "value": {
+      "vi": "~25%",
+      "en": "~25%",
+      "zh": "~25%"
+     }
+    }
+   ],
+   "flow": []
+  },
+  {
+   "id": "people",
+   "tag": {
+    "vi": "Con người × Cộng đồng",
+    "en": "People × Communities",
+    "zh": "人 × 社区"
+   },
+   "color": "#ff9f0a,#ffd60a",
+   "icon": "people",
+   "title": {
+    "vi": "Cứ 3 người ở Úc có 1 người sinh ra ở nước ngoài: cộng đồng Việt và Hoa ở đâu?",
+    "en": "One in three Australians was born overseas: where do Vietnamese and Chinese communities fit?",
+    "zh": "每3个澳洲居民就有1人在海外出生：越南和华人社区处在什么位置？"
+   },
+   "lede": {
+    "vi": "32% cư dân Úc sinh ra ở nước ngoài (6/2025). Di dân không chỉ là con số hồ sơ: đó là những cộng đồng góp phần định hình kinh tế và chính trị.",
+    "en": "32% of Australian residents were born overseas (June 2025). Migration is not just case numbers: it is communities shaping the economy and politics.",
+    "zh": "32%的澳洲居民在海外出生（2025年6月）。移民不只是案件数量，而是塑造经济与政治的社区。"
+   },
+   "body": {
+    "vi": [
+     "Khoảng 8,83 triệu người sinh ở nước ngoài. Đông nhất là Ấn Độ (971.020) và Anh (970.950), tiếp theo Trung Quốc (731.540). Người sinh tại Việt Nam là 326.630, khoảng 1,2% dân số.",
+     "Trong Chương trình Di trú 2025-26 (185.000 suất), công dân Trung Quốc nhận 20.931 suất, Việt Nam 5.676 suất. Dòng tay nghề chiếm 71,5%, trong đó bảo lãnh chủ lao động 44.022 suất.",
+     "Vòng tròn khép kín: cộng đồng lớn tạo mạng lưới việc làm và doanh nghiệp, doanh nghiệp tạo nhu cầu bảo lãnh, và nhu cầu này lại phụ thuộc vào lãi suất và chính sách của Canberra."
+    ],
+    "en": [
+     "About 8.83 million residents were born overseas. India (971,020) and England (970,950) lead, followed by China (731,540). People born in Vietnam number 326,630, about 1.2% of the population.",
+     "In the 2025-26 Migration Program (185,000 places), Chinese citizens received 20,931 places and Vietnamese 5,676. The Skill stream was 71.5%, including 44,022 employer sponsored places.",
+     "The loop closes: large communities build job and business networks, businesses create sponsorship demand, and that demand depends on interest rates and Canberra's policy."
+    ],
+    "zh": [
+     "约883万居民在海外出生。印度（971,020）和英格兰（970,950）居前，其次是中国（731,540）。越南出生者326,630人，约占人口1.2%。",
+     "在2025-26年度移民计划（185,000个名额）中，中国公民获得20,931个，越南公民5,676个。技术类占71.5%，其中雇主担保44,022个。",
+     "形成闭环：大型社区建立就业与商业网络，企业产生担保需求，而这种需求又取决于利率和堪培拉的政策。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Người nhập cư là trung tâm của vòng xoay: kinh tế ↔ chính sách ↔ cộng đồng.",
+    "en": "Migrants sit at the centre of the loop: economy ↔ policy ↔ community.",
+    "zh": "移民处于循环中心：经济 ↔ 政策 ↔ 社区。"
+   },
+   "src": [
+    "abs_cob",
+    "ha_prog"
+   ],
+   "date": "2026-12-05",
+   "cat": "people",
+   "stats": [
+    {
+     "label": {
+      "vi": "Sinh ra ở nước ngoài",
+      "en": "Born overseas",
+      "zh": "海外出生"
+     },
+     "value": {
+      "vi": "32%",
+      "en": "32%",
+      "zh": "32%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Sinh tại Việt Nam",
+      "en": "Born in Vietnam",
+      "zh": "越南出生"
+     },
+     "value": {
+      "vi": "326.630",
+      "en": "326,630",
+      "zh": "326,630"
+     }
+    },
+    {
+     "label": {
+      "vi": "Sinh tại Trung Quốc",
+      "en": "Born in China",
+      "zh": "中国出生"
+     },
+     "value": {
+      "vi": "731.540",
+      "en": "731,540",
+      "zh": "731,540"
+     }
+    },
+    {
+     "label": {
+      "vi": "PR 2025-26",
+      "en": "PR places 2025-26",
+      "zh": "2025-26永居"
+     },
+     "value": {
+      "vi": "185.000",
+      "en": "185,000",
+      "zh": "185,000"
+     }
+    }
+   ],
+   "flow": []
+  }
+ ]
+}

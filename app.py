@@ -146,6 +146,45 @@ U.update({
  "xs_am": ("Âm keo (hai sấp): thử lắc lại nhé", "Both down: shake again", "阴筊（双阴）：请重新摇签"),
  "xs_cuoi": ("Tiếu keo (hai ngửa): thần cười, hỏi lại cho rõ 😄", "Both up (laughing blocks): ask more clearly 😄", "笑筊（双阳）：神明笑了，再问清楚 😄"),
  "xs_verse": ("Thơ quẻ", "Verse", "签诗"), "xs_mean": ("Luận giải", "Interpretation", "解签"),
+ "all_visas": ("Tất cả visa", "All visas", "全部签证"), "next_visa": ("Visa tiếp", "Next visa", "下一个"),
+ "stay": ("Thời hạn", "Length of stay", "停留期限"), "work": ("Làm việc", "Work", "工作"), "family": ("Gia đình", "Family", "家属"), "pr": ("Lộ trình", "Pathway", "路径"),
+ "tab_ov": ("Tổng quan", "Overview", "概览"), "tab_el": ("Điều kiện", "Eligibility", "资格"), "tab_st": ("Các bước", "Step by step", "步骤"),
+ "tab_ob": ("Nghĩa vụ", "Obligations", "义务"), "tab_src": ("Nguồn", "Sources", "来源"),
+ "vx_note": ("Tóm tắt chung để dễ hiểu. Luôn đối chiếu trang visa của Home Affairs trước khi nộp.", "Plain-language summary. Always check the Home Affairs visa page before applying.", "通俗摘要。申请前请核对内政部签证页面。"),
+ "t_guide": ("Hướng dẫn", "Guide", "使用指南"), "t_fb": ("Góp ý", "Feedback", "意见反馈"),
+ "g_hi": ("Xin chào bạn!", "Hello!", "您好！"),
+ "g_from": ("Nhóm sinh viên Luật và Công nghệ tại Úc", "A group of law and technology students in Australia", "澳洲法律与科技专业学生团队"),
+ "g_body": (["Cảm ơn bạn đã ghé thăm Visa Úc 2027. Chúng mình là một nhóm sinh viên Luật và Công nghệ tại Úc, làm ứng dụng này để mọi người dễ tìm hiểu hệ thống visa Úc bằng tiếng Việt, tiếng Anh và tiếng Trung.",
+             "Ứng dụng chỉ cung cấp thông tin chung, lấy từ các trang chính phủ Úc. Đây không phải tư vấn di trú. Khi cần hỗ trợ hồ sơ, bạn hãy liên hệ đại lý di trú đã đăng ký (MARN) hoặc luật sư.",
+             "Mọi ý kiến của bạn, dù nhỏ, đều giúp chúng mình làm app tốt hơn. Rất mong nhận được góp ý của bạn!"],
+            ["Thank you for visiting Visa Úc 2027. We are a group of law and technology students in Australia who built this app to make the Australian visa system easier to understand in Vietnamese, English and Chinese.",
+             "The app gives general information from Australian government sources. It is not migration advice. For help with an application, contact a registered migration agent (MARN) or a lawyer.",
+             "Every piece of feedback, big or small, helps us improve. We'd love to hear from you!"],
+            ["感谢您访问 Visa Úc 2027。我们是一群在澳洲学习法律与科技的学生，开发这个应用，帮助大家用越南语、英语和中文了解澳洲签证制度。",
+             "本应用仅提供来自澳洲政府网站的一般信息，不构成移民建议。如需办理申请，请联系注册移民代理（MARN）或律师。",
+             "您的每一条意见都能帮助我们改进，期待您的反馈！"]),
+ "g_how": ("Cách dùng nhanh", "Quick start", "快速上手"),
+ "g_steps": ([("check", "Tự đánh giá: kéo thanh trượt, xem điểm và visa có thể phù hợp."), ("chart", "Visa chart: bấm vào từng ô visa để xem điều kiện, các bước, phí."),
+              ("cost", "Phí chính phủ: chọn lộ trình để cộng tổng phí."), ("data", "Dữ liệu di dân: biểu đồ và infographic để tải, chia sẻ."),
+              ("spark", "Tin & phân tích: bài viết mới về kinh tế, chính sách, di trú."), ("install", "Cài lên điện thoại để dùng như app.")],
+             [("check", "Self-check: drag the sliders to see points and visas that may suit."), ("chart", "Visa chart: tap any visa tile for criteria, steps and fees."),
+              ("cost", "Government fees: pick a pathway to add up costs."), ("data", "Migration data: charts and infographics to download and share."),
+              ("spark", "Stories: new articles on economy, policy and migration."), ("install", "Install it on your phone like an app.")],
+             [("check", "自评：拖动滑块，查看分数和可能适合的签证。"), ("chart", "签证一览：点击签证卡片查看条件、步骤、费用。"),
+              ("cost", "政府费用：选择路径计算总费用。"), ("data", "移民数据：图表与信息图可下载分享。"),
+              ("spark", "资讯分析：经济、政策、移民最新文章。"), ("install", "安装到手机像应用一样使用。")]),
+ "g_cta": ("✍️ Gửi góp ý", "✍️ Send feedback", "✍️ 提交意见"),
+ "fb_name": ("Tên (không bắt buộc, có thể ẩn danh)", "Name (optional, you can stay anonymous)", "姓名（选填，可匿名）"), "fb_email": ("Email (không bắt buộc)", "Email (optional)", "电子邮箱（选填）"),
+ "fb_phone": ("Số điện thoại (không bắt buộc)", "Phone (optional)", "电话（选填）"), "fb_msg": ("Góp ý của bạn", "Your feedback", "您的意见"),
+ "fb_rate": ("Bạn đánh giá app thế nào?", "How would you rate the app?", "您给本应用打几分？"),
+ "fb_consent": ("Tôi đồng ý cho nhóm lưu thông tin trên (kể cả địa chỉ IP) để đọc góp ý và liên hệ lại nếu cần.", "I agree the team may store the details above (including my IP address) to read my feedback and contact me if needed.", "我同意团队保存上述信息（包括IP地址），用于阅读意见并在需要时联系我。"),
+ "fb_send": ("Gửi góp ý", "Send", "提交"), "fb_ok": ("Cảm ơn bạn! Góp ý đã được gửi. 💙", "Thank you! Your feedback was sent. 💙", "谢谢！意见已提交。💙"),
+ "fb_need": ("Vui lòng viết góp ý. Nếu bạn để lại tên, email hoặc số điện thoại, hãy đánh dấu ô đồng ý.", "Please write your feedback. If you leave a name, email or phone, tick the consent box.", "请填写意见。如留下姓名、邮箱或电话，请勾选同意。"),
+ "fb_off": ("Mục góp ý đang được kết nối, bạn quay lại sau nhé.", "Feedback is being connected; please try again later.", "反馈功能正在连接中，请稍后再试。"),
+ "fb_err": ("Chưa gửi được, bạn thử lại sau nhé.", "Couldn't send, please try again later.", "提交失败，请稍后再试。"),
+ "fb_priv": ("**Thông báo quyền riêng tư (theo Nguyên tắc Quyền riêng tư Úc – APP 5).** Chúng mình chỉ thu thập thông tin bạn tự nhập ở trên, và chỉ lưu địa chỉ IP khi bạn đánh dấu đồng ý, để đọc góp ý, chống spam và liên hệ lại nếu bạn muốn. Email và số điện thoại là tuỳ chọn; bạn có thể góp ý ẩn danh. Thông tin được lưu trong Google Sheet riêng của nhóm, không bán hay chia sẻ cho bên thứ ba. Bạn có thể yêu cầu xem, sửa hoặc xoá thông tin bằng cách gửi góp ý mới. Thống kê lượt truy cập chỉ đếm số lượt, ngôn ngữ và trang, không lưu IP hay danh tính.",
+             "**Privacy notice (Australian Privacy Principles – APP 5).** We only collect what you type above, plus your IP address only if you tick the consent box, to read your feedback, prevent spam and reply if you want. Email and phone are optional; you can stay anonymous. Data is kept in the team's private Google Sheet and is never sold or shared. Ask us any time to see, correct or delete it by sending new feedback. Visit statistics only count visits, language and page; no IP or identity is stored.",
+             "**隐私声明（澳洲隐私原则 APP 5）。** 我们只收集您在上方填写的信息，仅在您勾选同意时保存IP地址，用于阅读意见、防止垃圾信息并按您意愿回复。邮箱和电话为选填，您可匿名反馈。数据保存在团队私有的Google表格中，不出售也不分享。您可随时通过新反馈要求查看、更正或删除。访问统计只计次数、语言和页面，不保存IP或身份。"),
  "t_tuvi": ("Tử vi & Lịch vạn sự", "Lunar calendar & zodiac", "黄历与生肖"),
  "tv_ent": ("🎎 Mục giải trí và văn hoá dân gian. Không liên quan, không ảnh hưởng tới kết quả xét visa hay thông tin di trú trong app.",
             "🎎 Entertainment and folk culture only. It has nothing to do with, and no effect on, visa outcomes or the migration information in this app.",
@@ -219,8 +258,49 @@ INS = json.loads((HERE / "insights.json").read_text(encoding="utf-8"))
 FORT = {f["no"]: f for f in json.loads((HERE / "fortunes.json").read_text(encoding="utf-8"))["items"]}
 ZOD = json.loads((HERE / "zodiac.json").read_text(encoding="utf-8"))["animals"]
 JOKES = json.loads((HERE / "jokes.json").read_text(encoding="utf-8"))["items"]
-ISRC = INS["sources"]
+ARTS = json.loads((HERE / "content" / "articles.json").read_text(encoding="utf-8"))
+ISRC = {**INS["sources"], **ARTS["sources"]}
 APP_URL = "https://visa-uc-2027-test.streamlit.app"
+
+
+def _secret(k):
+    try:
+        return st.secrets.get(k)
+    except Exception:
+        return None
+
+
+def _post(payload, timeout=6):
+    import urllib.request
+    url, tok = _secret("FEEDBACK_URL"), _secret("FEEDBACK_TOKEN")
+    if not url or not tok:
+        return None
+    req = urllib.request.Request(url, data=json.dumps({**payload, "token": tok}).encode(), headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read().decode()[:20]
+    except Exception:
+        return "error"
+
+
+def _client_ip():
+    try:
+        h = st.context.headers
+        return (h.get("X-Forwarded-For") or "").split(",")[0].strip() or st.context.ip_address or ""
+    except Exception:
+        return ""
+
+
+if not st.session_state.get("_visit_sent"):
+    st.session_state["_visit_sent"] = True
+    import threading
+    try:
+        _ua = st.context.headers.get("User-Agent", "")
+        _dev = "mobile" if any(x in _ua for x in ("iPhone", "Android", "Mobile")) else "desktop"
+    except Exception:
+        _dev = ""
+    _pl = {"type": "visit", "page": st.session_state.get("page", "home"), "lang": st.session_state.get("lang", "vi"), "ua": _dev}
+    threading.Thread(target=_post, args=(_pl, 8), daemon=True).start()
 
 # ---------------------------------------------------------------- style
 st.markdown("""<style>
@@ -288,6 +368,25 @@ div[data-testid="stAlert"]{border-radius:14px}
 .story .lede{font-size:18px;font-weight:600;color:#000}.take{background:linear-gradient(160deg,#fff4e0,#ffe8c2);border-radius:16px;padding:12px 14px;font-weight:600;color:#7a4b00;margin:10px 0}
 .joke{border-radius:24px;padding:22px 22px 18px;background:linear-gradient(160deg,#fff,#f7f2ff);color:#1c1c1e;margin:8px 0;box-shadow:0 8px 20px rgba(88,86,214,.08)}
 .joke .em{font-size:46px;line-height:1}.joke h3{margin:8px 0 6px;font-size:21px;font-weight:800}.joke p{font-size:16.5px;line-height:1.55;margin:0}
+.st-key-vgrid button{border:0!important;color:#fff!important;border-radius:22px!important;min-height:132px!important;text-align:left!important;justify-content:flex-start!important;align-items:flex-start!important;padding:14px 16px!important;
+ box-shadow:0 8px 18px rgba(0,0,0,.12);transition:transform .18s cubic-bezier(.3,1.6,.5,1),box-shadow .18s;animation:pop .45s cubic-bezier(.2,1.4,.4,1) both}
+.st-key-vgrid button:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 14px 28px rgba(0,0,0,.18)}.st-key-vgrid button:active{transform:scale(.96)}
+.st-key-vgrid button p{color:#fff!important;margin:0 0 4px!important;font-size:13px!important;line-height:1.3}.st-key-vgrid button p strong{font-size:30px;font-weight:800;letter-spacing:-.02em}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes slide{from{opacity:0;transform:translateX(22px)}to{opacity:1;transform:none}}
+.vhero{border-radius:28px;color:#fff;padding:22px 22px 18px;margin:6px 0 12px;animation:pop .5s cubic-bezier(.2,1.4,.4,1) both;box-shadow:0 14px 30px rgba(0,0,0,.15)}
+.vsc{font-size:64px;font-weight:800;letter-spacing:-.03em;line-height:1}.vnm{font-size:22px;font-weight:700;margin-top:4px}.vsub{opacity:.85;font-size:14px}
+.vchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.vchips span{background:rgba(255,255,255,.2);border-radius:999px;padding:4px 10px;font-size:12px;font-weight:600}
+.qgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:10px}@media (min-width:820px){.qgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.q{background:#fff;border-radius:18px;padding:12px 14px;animation:pop .5s both}.q:nth-child(2){animation-delay:.06s}.q:nth-child(3){animation-delay:.12s}.q:nth-child(4){animation-delay:.18s}
+.q b{font-size:22px}.q span{display:block;font-size:11px;font-weight:700;color:#8e8e93;text-transform:uppercase;letter-spacing:.05em;margin-top:4px}.q div{font-size:14px;font-weight:600;margin-top:2px}
+div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
+.crit{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:14px;padding:10px 12px;margin:6px 0;animation:slide .4s both}.crit span{flex:none;width:24px;height:24px;border-radius:50%;background:#0a84ff;color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700}
+.chg{background:#fff4e0;border-radius:14px;padding:10px 12px;margin:6px 0;color:#7a4b00}
+.steps{position:relative;margin:6px 0 6px 12px;border-left:3px solid #d1d1d6;padding-left:18px}.stp{position:relative;margin:0 0 14px;animation:slide .4s both}.stp i{position:absolute;left:-33px;top:0;width:26px;height:26px;border-radius:50%;background:#30b158;color:#fff;font-style:normal;font-weight:700;font-size:13px;display:grid;place-items:center}
+.stp div{background:#fff;border-radius:14px;padding:10px 12px;font-weight:600}
+.cta{display:block;text-align:center;background:linear-gradient(160deg,#ff375f,#ff9f0a);color:#fff!important;text-decoration:none!important;font-weight:700;font-size:17px;border-radius:16px;padding:14px;margin:10px 0;animation:pop .5s both}
+.infog svg{width:100%;height:auto;border-radius:24px;box-shadow:0 12px 26px rgba(0,0,0,.15);animation:pop .5s both}
 .tv{border-radius:26px;color:#fff;padding:20px 22px;margin:8px 0 12px;text-align:center}.tvd{font-size:96px;font-weight:800;line-height:1}.tvm{font-size:15px;opacity:.9;margin:4px 0 12px}
 .tvc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.tvc span{background:rgba(255,255,255,.18);border-radius:12px;padding:6px 10px;font-size:13px}.tvb{margin-top:12px;font-weight:700;font-size:16px}
 .mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:6px 0}.mh{text-align:center;font-size:12px;color:#8e8e93;font-weight:600}
@@ -296,7 +395,7 @@ div[data-testid="stAlert"]{border-radius:14px}
 .state{background:#fff;border-radius:20px;padding:14px 16px;margin:6px 0}
 @media (prefers-color-scheme: dark){.stApp{background:#000!important}.card,.vcard,.ring div,div[data-testid="stExpander"],div[data-testid="stMetric"],.gauge,.stat div,.fact,.art,.story,.state,div[data-testid="stSlider"]{background:#1c1c1e!important;color:#fff!important}
 .gauge .dial div{background:#1c1c1e}.card li,.vcard ul,.art .p{color:#d1d1d6}.app{color:#fff!important}.ltitle,.vcard .fee,.big,.story .lede{color:#fff}.vcard .fee{background:#2c2c2e}.dock{background:rgba(44,44,46,.7)}
-.chip{background:#0a2a55;color:#9cc4ff}.vcard .new li{color:#ff9f80}.joke{background:linear-gradient(160deg,#1c1c1e,#251f3a);color:#fff}.mc{background:#1c1c1e}.mc.g{background:#3a2a10}.take{background:#3a2a10;color:#ffd38a}}
+.chip{background:#0a2a55;color:#9cc4ff}.vcard .new li{color:#ff9f80}.joke{background:linear-gradient(160deg,#1c1c1e,#251f3a);color:#fff}.mc{background:#1c1c1e}.q,.crit,.stp div{background:#1c1c1e!important;color:#fff}.chg{background:#3a2a10;color:#ffd38a}.mc.g{background:#3a2a10}.take{background:#3a2a10;color:#ffd38a}}
 </style>""", unsafe_allow_html=True)
 
 # ---------------------------------------------------------------- header
@@ -349,6 +448,57 @@ const u={json.dumps(url)},t={json.dumps(text)};document.getElementById('b').oncl
 try{{await navigator.clipboard.writeText(u);document.getElementById('b').innerText='✓ '+u}}catch(e){{prompt('Link',u)}}}}</script>""", height=50)
 
 
+def article_svg(a, lng):
+    """Auto infographic (540x675 SVG) from an article's stats + flow."""
+    c1, c2 = a["color"].split(",")
+    T = lambda d: esc(d[lng] if isinstance(d, dict) else d)
+    import textwrap
+    tw = 16 if lng == "zh" else 30
+    lines = textwrap.wrap(T(a["title"]), tw)[:4] if lng != "zh" else [T(a["title"])[i:i + tw] for i in range(0, len(T(a["title"])), tw)][:4]
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 675" width="540" height="675" font-family="-apple-system,Segoe UI,Be Vietnam Pro,Noto Sans SC,sans-serif">',
+           f'<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient></defs>',
+           '<rect width="540" height="675" rx="28" fill="url(#g)"/><circle cx="500" cy="40" r="140" fill="#fff" opacity=".08"/>',
+           f'<rect x="32" y="30" rx="14" width="{24 + 8 * len(T(a["tag"]))}" height="28" fill="#fff" opacity=".2"/><text x="44" y="49" fill="#fff" font-size="14" font-weight="700">{T(a["tag"])}</text>']
+    for i, ln in enumerate(lines):
+        out.append(f'<text x="32" y="{100 + i * 34}" fill="#fff" font-size="27" font-weight="800">{ln}</text>')
+    y0 = 110 + len(lines) * 34
+    for i, sv in enumerate(a.get("stats", [])[:4]):
+        x = 32 + (i % 2) * 244; y = y0 + (i // 2) * 104
+        out.append(f'<rect x="{x}" y="{y}" width="232" height="92" rx="18" fill="#fff" opacity=".16"/>'
+                   f'<text x="{x + 16}" y="{y + 46}" fill="#fff" font-size="30" font-weight="800">{T(sv["value"])}</text>'
+                   f'<text x="{x + 16}" y="{y + 74}" fill="#fff" opacity=".88" font-size="13">{T(sv["label"])}</text>')
+    yf = y0 + 2 * 104 + 18
+    fl = a.get("flow", [])
+    if fl:
+        n = len(fl); w = (476 - (n - 1) * 10) / n
+        for i, f in enumerate(fl):
+            x = 32 + i * (w + 10)
+            out.append(f'<rect x="{x:.0f}" y="{yf}" width="{w:.0f}" height="78" rx="14" fill="#000" opacity=".18"/>'
+                       f'<circle cx="{x + 18:.0f}" cy="{yf + 18}" r="11" fill="#fff"/><text x="{x + 18:.0f}" y="{yf + 23}" text-anchor="middle" font-size="12" font-weight="800" fill="{c1}">{i + 1}</text>')
+            words = textwrap.wrap(T(f), 14 if lng != "zh" else 7)[:3] if lng != "zh" else [T(f)[j:j + 7] for j in range(0, len(T(f)), 7)][:3]
+            for j, wd in enumerate(words):
+                out.append(f'<text x="{x + 10:.0f}" y="{yf + 46 + j * 14}" fill="#fff" font-size="11.5" font-weight="600">{wd}</text>')
+    else:
+        tk = textwrap.wrap(T(a["takeaway"]), 52 if lng != "zh" else 26)[:3]
+        out.append(f'<rect x="32" y="{yf}" width="476" height="{30 + 20 * len(tk)}" rx="16" fill="#fff" opacity=".16"/>')
+        for j, ln in enumerate(tk):
+            out.append(f'<text x="48" y="{yf + 28 + j * 20}" fill="#fff" font-size="14" font-weight="600">{ln}</text>')
+    src = "; ".join(ISRC[k]["title"].split(":")[0] for k in a["src"] if k in ISRC)
+    out.append(f'<line x1="32" y1="600" x2="508" y2="600" stroke="#fff" opacity=".3"/><text x="32" y="622" fill="#fff" font-size="13" font-weight="700">visa-uc-2027-test.streamlit.app · {esc(a.get("date", ""))}</text>'
+               f'<text x="32" y="642" fill="#fff" opacity=".85" font-size="10.5">{esc(u("src"))}: {esc(src[:90])}</text>'
+               f'<text x="32" y="658" fill="#fff" opacity=".85" font-size="10.5">{esc(u("g_from"))}</text></svg>')
+    return "".join(out)
+
+
+def svg_png_button(svgtxt, fname, key):
+    import base64
+    b64 = base64.b64encode(svgtxt.encode()).decode()
+    _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html
+    _frame(f"""<button id="b" style="width:100%;height:42px;border:0;border-radius:14px;background:#1c1c1e;color:#fff;font:600 15px -apple-system,Segoe UI,sans-serif;cursor:pointer">⬇ PNG</button>
+<script>document.getElementById('b').onclick=()=>{{const i=new Image();i.onload=()=>{{const c=document.createElement('canvas');c.width=1080;c.height=1350;const x=c.getContext('2d');x.drawImage(i,0,0,1080,1350);
+const a=document.createElement('a');a.download={json.dumps(fname)};a.href=c.toDataURL('image/png');document.body.appendChild(a);a.click();}};i.src='data:image/svg+xml;base64,{b64}';}}</script>""", height=50)
+
+
 def title(key, icon=None):
     st.markdown(f'<div class="ltitle">{esc(u(key))}</div>', unsafe_allow_html=True)
 
@@ -368,7 +518,7 @@ fmt = lambda tb: (lambda k: tb[k][I])
 TILES = {  # key: (icon, label key, gradient)
  "check": ("check", "t_check", "#0a84ff,#64d2ff"), "chart": ("chart", "t_chart", "#5e5ce6,#bf5af2"), "points": ("points", "t_points", "#ff375f,#ff6482"),
  "cost": ("cost", "t_cost", "#30b158,#63e6be"), "data": ("data", "t_data", "#0a3d91,#2f7df6"), "aus": ("aus", "t_aus", "#ff9f0a,#ffd60a"),
- "articles": ("spark", "t_articles", "#1c1c1e,#48484a"), "jokes": ("smile", "t_jokes", "#af52de,#ff6bd6"), "tuvi": ("moon", "t_tuvi", "#8a1c1c,#d4a017"), "news": ("news", "t_news", "#ff453a,#ff9f0a"),
+ "articles": ("spark", "t_articles", "#1c1c1e,#48484a"), "jokes": ("smile", "t_jokes", "#af52de,#ff6bd6"), "tuvi": ("moon", "t_tuvi", "#8a1c1c,#d4a017"), "guide": ("flag", "t_guide", "#0a84ff,#5e5ce6"), "gopy": ("heart", "t_fb", "#ff375f,#ff9f0a"), "news": ("news", "t_news", "#ff453a,#ff9f0a"),
  "naati": ("naati", "t_naati", "#ff9500,#ffb340"), "agent": ("agent", "t_agent", "#0b5d3b,#30b158"), "install": ("install", "t_install", "#636366,#aeaeb2"),
 }
 
@@ -381,9 +531,10 @@ def icon_link(k):
 
 # ---------------------------------------------------------------- pages
 if page == "home":
-    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "aus", "jokes", "tuvi", "news", "install"])):
+    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "aus", "jokes", "tuvi", "news"]), ("sec_help", ["guide", "gopy", "install"])):
         st.markdown(f'<div class="sect">{esc(u(sec))}</div><div class="spring">' + "".join(icon_link(k) for k in keys) + "</div>", unsafe_allow_html=True)
-    a = INS["articles"][0]
+    st.markdown(f'<a class="cta" style="background:linear-gradient(160deg,#0a84ff,#5e5ce6)" href="?page=guide&lang={lang}" target="_self">👋 {esc(u("g_hi"))} · {esc(u("t_guide"))} · {esc(u("t_fb"))}</a>', unsafe_allow_html=True)
+    a = ARTS["articles"][0]
     st.markdown(f'<a class="art" href="?page=articles&lang={lang}&a={a["id"]}" target="_self"><span class="top" style="background:linear-gradient(160deg,{a["color"]})"><span class="tg">{esc(loc(a["tag"]))}</span><span class="h">{esc(loc(a["title"]))}</span></span><span class="p">{esc(loc(a["lede"]))}</span></a>', unsafe_allow_html=True)
     st.warning(loc(meta["disclaimer"]))
 
@@ -465,26 +616,64 @@ elif page == "check":
 
 elif page == "chart":
     title("t_chart")
+    VX = json.loads((HERE / "visa_extra.json").read_text(encoding="utf-8"))["visas"]
+    GCOL = ["#0a84ff,#64d2ff", "#30b158,#63e6be", "#5e5ce6,#bf5af2", "#ff9f0a,#ffd60a", "#ff375f,#ff6482", "#0b5d3b,#30b158", "#636366,#aeaeb2", "#8a1c1c,#d4a017", "#1c1c1e,#48484a"]
     groups = list(dict.fromkeys(loc(v["group"]) for v in data["visas"]))
-    pick = st.pills(u("filter"), groups, selection_mode="multi", default=groups)
-    q = st.text_input(u("search"), label_visibility="collapsed", placeholder=u("search")).lower().strip()
-    shown = [v for v in data["visas"] if loc(v["group"]) in (pick or []) and not (q and q not in json.dumps(v, ensure_ascii=False).lower())]
-    cols = st.columns(2)
-    for i, v in enumerate(shown):
+    gcol = {g: GCOL[i % len(GCOL)] for i, g in enumerate(groups)}
+    by = {v["subclass"]: v for v in data["visas"]}
+    sel = st.session_state.get("vsel")
+    if sel and sel in by:
+        v = by[sel]; x = VX.get(sel, {}); g = loc(v["group"])
+        ids = [vv["subclass"] for vv in data["visas"]]; i = ids.index(sel)
+        c1, c2, c3 = st.columns([1, 2, 1])
+        if c1.button("‹ " + u("all_visas"), key="vback"):
+            st.session_state["vsel"] = None; st.rerun()
+        if c3.button(u("next_visa") + " ›", key="vnext"):
+            st.session_state["vsel"] = ids[(i + 1) % len(ids)]; st.rerun()
         fee = f"{v['vac']:,} AUD" if v["vac"] else u("check")
-        warn = " ⚠" if v["sch1_verify"] == "check" else ""
-        crit = "".join(f"<li>{esc(x)}</li>" for x in loc(v["key_criteria"]))
-        chg = "".join(f"<li>{esc(x)}</li>" for x in loc(v["changes"]))
-        with cols[i % 2]:
-            st.markdown(f"""<div class="vcard"><span class="fee">{esc(fee)}</span><span class="sc">{esc(v['subclass'])}</span> <b>{esc(v['name_en'])}</b><br>
-<span class="meta">{esc(loc(v['name']))} · {esc(loc(v['type']))} · Sch 1: {esc(loc(v['sch1']))}{warn}</span><br>
-<span class="chip">{esc(loc(v['group']))}</span><span class="chip">{esc(loc(v['location']))}</span>
-<div class="small">{esc(loc(v['vac_note']))}</div><b>{esc(u('crit'))}</b><ul>{crit}</ul>{f'<b>{esc(u("chg"))}</b><ul class="new">{chg}</ul>' if chg else ''}</div>""", unsafe_allow_html=True)
-            st.caption(f"{u('src')}: " + src_links(v["src"]))
-    st.caption(u("warn_mark"))
-    st.subheader(u("thr"))
-    for t in data["thresholds_2026_27"].values():
-        st.markdown(f"**{t['value']:,}** · {loc(t['label'])}" + ("" if t["verify"] == "ok" else " ⚠") + f"  \n<span class='small'>{src_links(t['src'])}</span>", unsafe_allow_html=True)
+        st.markdown(f"""<div class="vhero" style="background:linear-gradient(160deg,{gcol[g]})"><div class="vsc">{esc(v['subclass'])}</div>
+<div class="vnm">{esc(v['name_en'])}</div><div class="vsub">{esc(loc(v['name']))}</div>
+<div class="vchips"><span>{esc(g)}</span><span>{esc(loc(v['type']))}</span><span>{esc(loc(v['location']))}</span><span>💳 {esc(fee)}</span></div></div>""", unsafe_allow_html=True)
+        if x:
+            st.markdown('<div class="qgrid">' + "".join(f'<div class="q"><b>{ic}</b><span>{esc(u(k))}</span><div>{esc(loc(x[k]))}</div></div>'
+                        for ic, k in (("⏳", "stay"), ("💼", "work"), ("👨‍👩‍👧", "family"), ("🏠", "pr"))) + "</div>", unsafe_allow_html=True)
+        t1, t2, t3, t4, t5 = st.tabs([u("tab_ov"), u("tab_el"), u("tab_st"), u("tab_ob"), u("tab_src")])
+        with t1:
+            st.markdown(f"**Schedule 1:** {loc(v['sch1'])}" + (" ⚠" if v["sch1_verify"] == "check" else ""))
+            if loc(v["vac_note"]): st.caption(loc(v["vac_note"]))
+            if loc(v["changes"]):
+                st.markdown(f"**{u('chg')}**")
+                st.markdown("".join(f'<div class="chg">🆕 {esc(c)}</div>' for c in loc(v["changes"])), unsafe_allow_html=True)
+        with t2:
+            st.markdown("".join(f'<div class="crit"><span>{j + 1}</span>{esc(c)}</div>' for j, c in enumerate(loc(v["key_criteria"]))), unsafe_allow_html=True)
+            st.markdown(f'<a href="?page=check&lang={lang}" target="_self">→ {esc(u("t_check"))}</a>', unsafe_allow_html=True)
+        with t3:
+            if x:
+                st.markdown('<div class="steps">' + "".join(f'<div class="stp"><i>{j + 1}</i><div>{esc(sv)}</div></div>' for j, sv in enumerate(loc(x["steps"]))) + "</div>", unsafe_allow_html=True)
+        with t4:
+            if x:
+                st.markdown("".join(f"- {o}\n" for o in loc(x["obligations"])))
+        with t5:
+            st.markdown(src_links(v["src"]))
+        st.caption(u("vx_note"))
+    else:
+        pick = st.pills(u("filter"), groups, selection_mode="multi", default=groups, format_func=lambda g: f"{g} · {sum(loc(v['group']) == g for v in data['visas'])}")
+        q = st.text_input(u("search"), label_visibility="collapsed", placeholder="🔎 " + u("search")).lower().strip()
+        shown = [v for v in data["visas"] if loc(v["group"]) in (pick or []) and not (q and q not in json.dumps(v, ensure_ascii=False).lower())]
+        css = "".join(f'.st-key-vt_{re.sub(r"[^0-9a-z]", "_", v["subclass"])} button{{background:linear-gradient(160deg,{gcol[loc(v["group"])]})!important}}' for v in shown)
+        st.markdown(f"<style>{css}</style>", unsafe_allow_html=True)
+        with st.container(key="vgrid"):
+            cols = st.columns(3)
+            for j, v in enumerate(shown):
+                with cols[j % 3]:
+                    with st.container(key="vt_" + re.sub(r"[^0-9a-z]", "_", v["subclass"])):
+                        lab = f"**{v['subclass']}**\n\n{loc(v['name'])}\n\n{(str(format(v['vac'], ',')) + ' AUD') if v['vac'] else ''}"
+                        if st.button(lab, key="vb_" + v["subclass"], width="stretch"):
+                            st.session_state["vsel"] = v["subclass"]; st.rerun()
+        st.caption(u("warn_mark"))
+        st.subheader(u("thr"))
+        for t in data["thresholds_2026_27"].values():
+            st.markdown(f"**{t['value']:,}** · {loc(t['label'])}" + ("" if t["verify"] == "ok" else " ⚠") + f"  \n<span class='small'>{src_links(t['src'])}</span>", unsafe_allow_html=True)
 
 elif page == "points":
     title("t_points")
@@ -591,19 +780,41 @@ elif page == "aus":
 
 elif page == "articles":
     title("t_articles")
-    arts = INS["articles"]
-    cur = st.query_params.get("a")
-    st.markdown('<div class="agrid">' + "".join(
-        f'<a class="art" href="?page=articles&lang={lang}&a={a["id"]}" target="_self"><span class="top" style="background:linear-gradient(160deg,{a["color"]})"><span class="tg">{svg(a["icon"], 16, "#fff")} {esc(loc(a["tag"]))}</span><span class="h">{esc(loc(a["title"]))}</span></span><span class="p">{esc(loc(a["lede"]))}</span></a>'
-        for a in arts) + "</div>", unsafe_allow_html=True)
-    ids = [a["id"] for a in arts]
-    pick = st.segmented_control(u("read"), ids, default=cur if cur in ids else ids[0], format_func=lambda i: next(loc(a["tag"]) for a in arts if a["id"] == i), label_visibility="collapsed") or ids[0]
-    a = next(x for x in arts if x["id"] == pick)
-    paras = "".join(f"<p>{esc(x)}</p>" for x in loc(a["body"]))
-    st.markdown(f'<div class="story"><h2 style="margin-bottom:4px">{esc(loc(a["title"]))}</h2><p class="lede">{esc(loc(a["lede"]))}</p>{paras}<div class="take">💡 {esc(u("key"))}: {esc(loc(a["takeaway"]))}</div></div>', unsafe_allow_html=True)
-    st.caption(f"{u('src')}: " + isrc(a["src"]))
-    share_row(f"articles&a={a['id']}", loc(a["title"]), a["id"])
-    st.caption(u("ai_note"))
+    arts = ARTS["articles"]; CAT = ARTS["categories"]
+    cats = ["all"] + list(CAT)
+    cf = st.pills(u("filter"), cats, default="all", format_func=lambda c: u("j_all") if c == "all" else f"{loc(CAT[c])} · {sum(x['cat'] == c for x in arts)}", label_visibility="collapsed") or "all"
+    feed = [x for x in arts if cf == "all" or x["cat"] == cf]
+    cur = st.session_state.get("asel") or st.query_params.get("a")
+    ids = [x["id"] for x in arts]
+    if cur in ids:
+        a = next(x for x in arts if x["id"] == cur)
+        if st.button("‹ " + u("t_articles"), key="aback"):
+            st.session_state["asel"] = None
+            if "a" in st.query_params: del st.query_params["a"]
+            st.rerun()
+        c1, c2 = st.columns([3, 2])
+        with c1:
+            paras = "".join(f"<p>{esc(x)}</p>" for x in loc(a["body"]))
+            st.markdown(f'<div class="story"><div class="small" style="margin-top:12px">{esc(loc(a["tag"]))} · {esc(a.get("date", ""))}</div><h2 style="margin:2px 0 4px">{esc(loc(a["title"]))}</h2><p class="lede">{esc(loc(a["lede"]))}</p>{paras}<div class="take">💡 {esc(u("key"))}: {esc(loc(a["takeaway"]))}</div></div>', unsafe_allow_html=True)
+            st.caption(f"{u('src')}: " + isrc(a["src"]))
+        with c2:
+            sv = article_svg(a, lang)
+            st.markdown(f'<div class="infog">{sv}</div>', unsafe_allow_html=True)
+            d1, d2 = st.columns(2)
+            with d1:
+                svg_png_button(sv, f"visa-uc-2027-{a['id']}-{lang}.png", a["id"])
+            d2.download_button("⬇ SVG", sv.encode(), file_name=f"visa-uc-2027-{a['id']}-{lang}.svg", mime="image/svg+xml", width="stretch", key="svg_" + a["id"])
+        share_row(f"articles&a={a['id']}", loc(a["title"]), a["id"])
+        st.caption(u("ai_note"))
+    else:
+        cols = st.columns(2)
+        for j, x in enumerate(feed):
+            with cols[j % 2]:
+                with st.container(key=f"ac_{j}"):
+                    st.markdown(f'<div class="art"><span class="top" style="background:linear-gradient(160deg,{x["color"]})"><span class="tg">{svg(x["icon"], 16, "#fff")} {esc(loc(x["tag"]))} · {esc(x.get("date", ""))}</span><span class="h">{esc(loc(x["title"]))}</span></span><span class="p">{esc(loc(x["lede"]))}</span></div>', unsafe_allow_html=True)
+                    if st.button(u("read") + " →", key=f"ar_{x['id']}", width="stretch"):
+                        st.session_state["asel"] = x["id"]; st.rerun()
+        st.caption(u("ai_note"))
 
 elif page == "jokes":
     title("t_jokes")
@@ -725,6 +936,41 @@ elif page == "tuvi":
         else:
             st.info(u("tv_m_ok"))
         st.caption(u("tv_ent"))
+
+elif page == "guide":
+    title("t_guide")
+    st.markdown(f'<div class="story"><h2 style="margin-bottom:2px">{esc(u("g_hi"))} 👋</h2><div class="small" style="margin-bottom:10px">— {esc(u("g_from"))}</div>' +
+                "".join(f"<p>{esc(x)}</p>" for x in u("g_body")) + "</div>", unsafe_allow_html=True)
+    st.markdown(f"### {u('g_how')}")
+    st.markdown('<div class="steps">' + "".join(f'<div class="stp"><i>{j + 1}</i><div>{svg(ic, 18)} {esc(t)}</div></div>' for j, (ic, t) in enumerate(u("g_steps"))) + "</div>", unsafe_allow_html=True)
+    st.markdown(f'<a class="cta" href="?page=gopy&lang={lang}" target="_self">{esc(u("g_cta"))}</a>', unsafe_allow_html=True)
+
+elif page == "gopy":
+    title("t_fb")
+    if not (_secret("FEEDBACK_URL") and _secret("FEEDBACK_TOKEN")):
+        st.info(u("fb_off"))
+    with st.form("fb", clear_on_submit=True):
+        name = st.text_input(u("fb_name"), max_chars=80)
+        c1, c2 = st.columns(2)
+        email = c1.text_input(u("fb_email"), max_chars=120); phone = c2.text_input(u("fb_phone"), max_chars=30)
+        rating = st.feedback("stars", key="fb_stars")
+        msg = st.text_area(u("fb_msg"), max_chars=3000, height=140)
+        consent = st.checkbox(u("fb_consent"))
+        sent = st.form_submit_button(u("fb_send"), type="primary", width="stretch")
+    if sent:
+        has_pi = bool(name.strip() or email.strip() or phone.strip())
+        if not msg.strip() or (has_pi and not consent):
+            st.error(u("fb_need"))
+        else:
+            r = _post({"type": "feedback", "name": name, "email": email, "phone": phone, "rating": (rating + 1) if rating is not None else "",
+                       "message": msg, "lang": lang, "ip": _client_ip() if consent else "", "consent": bool(consent)})
+            if r is None:
+                st.warning(u("fb_off"))
+            elif r.startswith("ok"):
+                st.success(u("fb_ok")); st.balloons()
+            else:
+                st.error(u("fb_err"))
+    st.caption(u("fb_priv"))
 
 elif page == "naati":
     title("t_naati")
