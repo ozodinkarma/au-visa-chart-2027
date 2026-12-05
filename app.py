@@ -397,9 +397,8 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .mc{background:#fff;border-radius:12px;padding:6px 4px;text-align:center;min-height:52px}.mc b{display:block;font-size:16px}.mc span{font-size:11px;color:#8e8e93}.mc.out{background:transparent}
 .mc.g{background:#fff4e0}.mc.g b:after{content:" ☀️";font-size:9px}.mc.first span{color:#b3261e;font-weight:700}.mc.sel{outline:2px solid #b3261e}
 .state{background:#fff;border-radius:20px;padding:14px 16px;margin:6px 0}
-@media (prefers-color-scheme: dark){.stApp{background:#000!important}.card,.vcard,.ring div,div[data-testid="stExpander"],div[data-testid="stMetric"],.gauge,.stat div,.fact,.art,.story,.state,div[data-testid="stSlider"]{background:#1c1c1e!important;color:#fff!important}
-.gauge .dial div{background:#1c1c1e}.card li,.vcard ul,.art .p{color:#d1d1d6}.app{color:#fff!important}.ltitle,.vcard .fee,.big,.story .lede{color:#fff}.vcard .fee{background:#2c2c2e}.dock{background:rgba(44,44,46,.7)}
-.chip{background:#0a2a55;color:#9cc4ff}.vcard .new li{color:#ff9f80}.joke{background:linear-gradient(160deg,#1c1c1e,#251f3a);color:#fff}.mc{background:#1c1c1e}.q,.crit,.stp div{background:#1c1c1e!important;color:#fff}.chg{background:#3a2a10;color:#ffd38a}.mc.g{background:#3a2a10}.take{background:#3a2a10;color:#ffd38a}}
+:root{color-scheme:light}
+.stApp,.stApp p,.stApp li,.stApp label,.stApp span,.stApp h1,.stApp h2,.stApp h3{color-scheme:light}
 </style>""", unsafe_allow_html=True)
 
 # ---------------------------------------------------------------- header
