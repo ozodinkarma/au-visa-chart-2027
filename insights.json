@@ -1,0 +1,137 @@
+{
+ "_readme": "Australia facts, migration data and articles. Update numbers here only from government sources, then run: python make_infographics.py (re-renders assets/info/*.png).",
+ "as_at": "2026-12-05",
+ "sources": {
+  "abs_pop": {"title": "ABS: National, state and territory population, March 2026", "url": "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"},
+  "abs_om": {"title": "ABS: Overseas migration 2024-25", "url": "https://www.abs.gov.au/statistics/people/population/overseas-migration/latest-release"},
+  "abs_cob": {"title": "ABS: Australia's population by country of birth, June 2025", "url": "https://www.abs.gov.au/statistics/people/population/australias-population-country-birth/latest-release"},
+  "abs_lf": {"title": "ABS: Labour Force, Australia, October 2026", "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release"},
+  "abs_cpi": {"title": "ABS: Consumer Price Index, October 2026", "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"},
+  "rba": {"title": "RBA: Statement by the Monetary Policy Board, 3 November 2026", "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html"},
+  "ha_prog": {"title": "Home Affairs: 2025-26 Migration Program report", "url": "https://www.homeaffairs.gov.au/research-and-stats/files/report-migration-program-2025-26.pdf"},
+  "ha_alloc": {"title": "Home Affairs: State and territory nomination allocations", "url": "https://immi.homeaffairs.gov.au/what-we-do/state-and-territory-nomination-allocations"},
+  "legis_onshore": {"title": "Federal Register of Legislation: F2026L01607 (onshore charge)", "url": "https://www.legislation.gov.au/F2026L01607/latest/text"},
+  "legis_measures1": {"title": "Federal Register of Legislation: F2026L00874 (2026 measures)", "url": "https://www.legislation.gov.au/F2026L00874/latest/text"},
+  "ha_values": {"title": "Home Affairs: Australian values", "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/australian-values"},
+  "ga_area": {"title": "Geoscience Australia: Area of Australia", "url": "https://www.ga.gov.au/scientific-topics/national-location-information/dimensions/area-of-australia-states-and-territories"},
+  "aus_gov": {"title": "australia.gov.au", "url": "https://www.australia.gov.au/"}
+ },
+ "kpi": {
+  "population": {"value": 27921200, "date": "31/03/2026", "src": "abs_pop"},
+  "pop_growth": {"value": 1.4, "date": "12m to 03/2026", "src": "abs_pop"},
+  "nom": {"value": 292100, "date": "12m to 03/2026", "src": "abs_pop"},
+  "natural": {"value": 100600, "date": "12m to 03/2026", "src": "abs_pop"},
+  "arrivals": {"value": 557500, "date": "12m to 03/2026", "src": "abs_pop"},
+  "departures": {"value": 265400, "date": "12m to 03/2026", "src": "abs_pop"},
+  "overseas_born_pct": {"value": 32.0, "date": "30/06/2025", "src": "abs_cob"},
+  "overseas_born": {"value": 8833710, "date": "30/06/2025", "src": "abs_cob"},
+  "cash_rate": {"value": 4.85, "date": "03/11/2026", "src": "rba"},
+  "cpi": {"value": 4.9, "date": "12m to 10/2026", "src": "abs_cpi"},
+  "trimmed_mean": {"value": 3.8, "date": "12m to 10/2026", "src": "abs_cpi"},
+  "rents": {"value": 3.5, "date": "12m to 10/2026", "src": "abs_cpi"},
+  "unemployment": {"value": 4.9, "date": "10/2026", "src": "abs_lf"},
+  "participation": {"value": 66.6, "date": "10/2026", "src": "abs_lf"},
+  "program_2526": {"value": 185000, "date": "2025-26", "src": "ha_prog"},
+  "skill_2526": {"value": 132222, "date": "2025-26", "src": "ha_prog"},
+  "family_2526": {"value": 52522, "date": "2025-26", "src": "ha_prog"},
+  "employer_2526": {"value": 44022, "date": "2025-26", "src": "ha_prog"},
+  "state_nom_2526": {"value": 33000, "date": "2025-26", "src": "ha_prog"}
+ },
+ "states": [
+  {"code": "NSW", "name": {"vi": "New South Wales", "en": "New South Wales", "zh": "新南威尔士"}, "capital": "Sydney", "pop_k": 8670.1, "growth": 1.1, "nom": 84573, "a190": 2100, "a491": 1500, "url": "https://www.nsw.gov.au/visas-and-migration"},
+  {"code": "VIC", "name": {"vi": "Victoria", "en": "Victoria", "zh": "维多利亚"}, "capital": "Melbourne", "pop_k": 7154.2, "growth": 1.6, "nom": 81732, "a190": 2700, "a491": 700, "url": "https://liveinmelbourne.vic.gov.au/migrate"},
+  {"code": "QLD", "name": {"vi": "Queensland", "en": "Queensland", "zh": "昆士兰"}, "capital": "Brisbane", "pop_k": 5739.5, "growth": 1.6, "nom": 55217, "a190": 1850, "a491": 750, "url": "https://migration.qld.gov.au/"},
+  {"code": "WA", "name": {"vi": "Western Australia", "en": "Western Australia", "zh": "西澳"}, "capital": "Perth", "pop_k": 3096.2, "growth": 2.1, "nom": 41531, "a190": 2000, "a491": 1400, "url": "https://migration.wa.gov.au/"},
+  {"code": "SA", "name": {"vi": "South Australia", "en": "South Australia", "zh": "南澳"}, "capital": "Adelaide", "pop_k": 1916.8, "growth": 1.0, "nom": 17406, "a190": 1350, "a491": 900, "url": "https://migration.sa.gov.au/"},
+  {"code": "TAS", "name": {"vi": "Tasmania", "en": "Tasmania", "zh": "塔斯马尼亚"}, "capital": "Hobart", "pop_k": 580.7, "growth": 0.6, "nom": 3247, "a190": 1200, "a491": 650, "url": "https://www.migration.tas.gov.au/"},
+  {"code": "ACT", "name": {"vi": "Lãnh thổ Thủ đô (ACT)", "en": "Australian Capital Territory", "zh": "首都领地"}, "capital": "Canberra", "pop_k": 489.7, "growth": 1.3, "nom": 4816, "a190": 800, "a491": 800, "url": "https://www.act.gov.au/migration"},
+  {"code": "NT", "name": {"vi": "Lãnh thổ Bắc Úc (NT)", "en": "Northern Territory", "zh": "北领地"}, "capital": "Darwin", "pop_k": 268.9, "growth": 1.5, "nom": 3585, "a190": 850, "a491": 800, "url": "https://theterritory.com.au/migrate"}
+ ],
+ "states_src": ["abs_pop", "ha_alloc"],
+ "alloc_year": "2025-26",
+ "countries_of_birth": [
+  {"c": {"vi": "Ấn Độ", "en": "India", "zh": "印度"}, "n": 971020},
+  {"c": {"vi": "Anh", "en": "England", "zh": "英格兰"}, "n": 970950},
+  {"c": {"vi": "Trung Quốc", "en": "China", "zh": "中国"}, "n": 731540},
+  {"c": {"vi": "New Zealand", "en": "New Zealand", "zh": "新西兰"}, "n": 637680},
+  {"c": {"vi": "Philippines", "en": "Philippines", "zh": "菲律宾"}, "n": 412530},
+  {"c": {"vi": "Việt Nam", "en": "Vietnam", "zh": "越南"}, "n": 326630}
+ ],
+ "program_citizenship_2526": [
+  {"c": {"vi": "Ấn Độ", "en": "India", "zh": "印度"}, "n": 43633},
+  {"c": {"vi": "Trung Quốc", "en": "China", "zh": "中国"}, "n": 20931},
+  {"c": {"vi": "Philippines", "en": "Philippines", "zh": "菲律宾"}, "n": 11379},
+  {"c": {"vi": "Anh", "en": "United Kingdom", "zh": "英国"}, "n": 11127},
+  {"c": {"vi": "Nepal", "en": "Nepal", "zh": "尼泊尔"}, "n": 10945},
+  {"c": {"vi": "Pakistan", "en": "Pakistan", "zh": "巴基斯坦"}, "n": 10129},
+  {"c": {"vi": "Sri Lanka", "en": "Sri Lanka", "zh": "斯里兰卡"}, "n": 7812},
+  {"c": {"vi": "Việt Nam", "en": "Vietnam", "zh": "越南"}, "n": 5676}
+ ],
+ "arrivals_by_visa_2425": [
+  {"g": {"vi": "Du học", "en": "Students", "zh": "学生"}, "arr": 156.7, "dep": 48.6},
+  {"g": {"vi": "Thường trú (PR)", "en": "Permanent visas", "zh": "永居签证"}, "arr": 88.2, "dep": 18.6},
+  {"g": {"vi": "Công dân Úc", "en": "Australian citizens", "zh": "澳洲公民"}, "arr": 64.1, "dep": 81.5},
+  {"g": {"vi": "Công dân NZ (444)", "en": "NZ citizens (444)", "zh": "新西兰公民（444）"}, "arr": 53.0, "dep": 14.7},
+  {"g": {"vi": "Tay nghề tạm trú", "en": "Temporary skilled", "zh": "临时技术"}, "arr": 45.8, "dep": 10.1}
+ ],
+ "facts": [
+  {"icon": "pin", "k": {"vi": "Thủ đô", "en": "Capital", "zh": "首都"}, "v": {"vi": "Canberra (ACT)", "en": "Canberra (ACT)", "zh": "堪培拉（ACT）"}, "src": "aus_gov"},
+  {"icon": "map", "k": {"vi": "Bang và lãnh thổ", "en": "States and territories", "zh": "州与领地"}, "v": {"vi": "6 bang, 2 lãnh thổ lớn", "en": "6 states, 2 mainland territories", "zh": "6个州、2个本土领地"}, "src": "aus_gov"},
+  {"icon": "area", "k": {"vi": "Diện tích", "en": "Area", "zh": "面积"}, "v": {"vi": "≈ 7,69 triệu km², lớn thứ 6 thế giới", "en": "≈ 7.69 million km², 6th largest country", "zh": "约769万平方公里，世界第六"}, "src": "ga_area"},
+  {"icon": "people", "k": {"vi": "Dân số", "en": "Population", "zh": "人口"}, "v": {"vi": "27,92 triệu (3/2026)", "en": "27.92 million (Mar 2026)", "zh": "2792万（2026年3月）"}, "src": "abs_pop"},
+  {"icon": "globe", "k": {"vi": "Sinh ra ở nước ngoài", "en": "Born overseas", "zh": "海外出生"}, "v": {"vi": "32% dân số (6/2025)", "en": "32% of residents (Jun 2025)", "zh": "占居民32%（2025年6月）"}, "src": "abs_cob"},
+  {"icon": "flag", "k": {"vi": "Thể chế", "en": "System of government", "zh": "政体"}, "v": {"vi": "Quân chủ lập hiến, dân chủ nghị viện liên bang", "en": "Constitutional monarchy, federal parliamentary democracy", "zh": "君主立宪、联邦议会民主制"}, "src": "aus_gov"},
+  {"icon": "heart", "k": {"vi": "Giá trị Úc", "en": "Australian values", "zh": "澳洲价值观"}, "v": {"vi": "Tự do, tôn trọng, bình đẳng, pháp quyền. Người xin nhiều visa phải ký cam kết giá trị Úc.", "en": "Freedom, respect, equality, rule of law. Many visa applicants sign the Australian Values Statement.", "zh": "自由、尊重、平等、法治。许多签证申请人须签署澳洲价值观声明。"}, "src": "ha_values"},
+  {"icon": "coin", "k": {"vi": "Đơn vị tiền", "en": "Currency", "zh": "货币"}, "v": {"vi": "Đô la Úc (AUD)", "en": "Australian dollar (AUD)", "zh": "澳元（AUD）"}, "src": "rba"}
+ ],
+ "articles": [
+  {
+   "id": "rates", "tag": {"vi": "Kinh tế × Di trú", "en": "Economy × Migration", "zh": "经济 × 移民"}, "color": "#ff3b30,#ff9500", "icon": "trend",
+   "title": {"vi": "Lãi suất 4,85%: người nhập cư đứng ở đâu trong cuộc chiến lạm phát?", "en": "Rates at 4.85%: where do migrants stand in the inflation fight?", "zh": "利率4.85%：移民在抗通胀之战中处于什么位置？"},
+   "lede": {"vi": "RBA tăng lãi suất lên 4,85% ngày 3/11/2026. Với người mới đến, đây không chỉ là con số vĩ mô: nó chạm vào tiền thuê nhà, việc làm và cả chính sách visa.", "en": "The RBA lifted the cash rate to 4.85% on 3 November 2026. For newcomers it is not just a macro number: it reaches rent, jobs and visa policy.", "zh": "澳储行于2026年11月3日将现金利率上调至4.85%。对新移民而言，这不只是宏观数字，它关系到房租、工作乃至签证政策。"},
+   "body": {
+    "vi": ["Lạm phát chung 12 tháng đến 10/2026 là 4,9%, lạm phát lõi (trimmed mean) 3,8%, vẫn trên mục tiêu 2–3%. RBA nêu nguyên nhân: giá nhiên liệu, năng lực sản xuất trong nước căng hơn dự kiến và đầu tư AI đẩy giá hàng công nghệ.", "Tiền thuê nhà tăng 3,5% trong năm. Người nhập cư mới, phần lớn là người thuê nhà, cảm nhận rõ nhất. Đây cũng là lý do chính trị khiến chính phủ chú ý tới số người nhập cư ròng (NOM), hiện khoảng 292.100 người trong 12 tháng đến 3/2026.", "Mắt xích tiếp theo: khi lãi suất cao, doanh nghiệp tuyển chậm lại, tỷ lệ thất nghiệp lên 4,9% (10/2026). Với visa bảo lãnh 482/186, mức lương sàn CSIT 79.423 AUD và nhu cầu tuyển dụng thực tế là hai yếu tố cần theo dõi cùng lúc."],
+    "en": ["Headline inflation was 4.9% over the 12 months to October 2026 and trimmed mean 3.8%, still above the 2–3% target. The RBA points to fuel prices, tighter domestic capacity and AI investment pushing up technology prices.", "Rents rose 3.5% over the year. New migrants, most of whom rent, feel this first. It is also why politics watches net overseas migration (NOM), around 292,100 in the 12 months to March 2026.", "The next link: with high rates, hiring slows and unemployment rose to 4.9% (October 2026). For sponsored visas 482/186, watch the CSIT floor of AUD 79,423 and real hiring demand together."],
+    "zh": ["截至2026年10月的12个月，总体通胀为4.9%，截尾均值通胀3.8%，仍高于2–3%目标。澳储行指出燃油价格、国内产能偏紧以及AI投资推高科技产品价格。", "房租一年上涨3.5%。多数新移民租房，感受最直接。这也是政界关注净海外移民（NOM）的原因，截至2026年3月的12个月约为292,100人。", "下一环：高利率使招聘放缓，失业率升至4.9%（2026年10月）。对于482/186雇主担保签证，应同时关注CSIT最低薪资79,423澳元和实际招聘需求。"]
+   },
+   "takeaway": {"vi": "Kinh tế hạ nhiệt → tuyển dụng chậm → hồ sơ bảo lãnh cần chuẩn bị kỹ hơn.", "en": "Cooling economy → slower hiring → sponsored applications need stronger preparation.", "zh": "经济降温 → 招聘放缓 → 担保申请需更充分准备。"},
+   "src": ["rba", "abs_cpi", "abs_lf", "abs_pop"]
+  },
+  {
+   "id": "states", "tag": {"vi": "Chính trị × Bang", "en": "Politics × States", "zh": "政治 × 各州"}, "color": "#34c759,#0a84ff", "icon": "map",
+   "title": {"vi": "Bản đồ di dân 2026: WA tăng nhanh nhất, Victoria và NSW hút nhiều người nhất", "en": "Migration map 2026: WA grows fastest, Victoria and NSW draw the most people", "zh": "2026移民地图：西澳增长最快，维州和新州吸引人数最多"},
+   "lede": {"vi": "Số liệu ABS cho thấy di dân không chia đều. Mỗi bang dùng suất đề cử 190/491 như một công cụ chính sách để kéo người về nơi thiếu lao động.", "en": "ABS data shows migration is not spread evenly. Each state uses its 190/491 nomination places as a policy tool to pull people to where workers are short.", "zh": "ABS数据显示移民分布并不均衡。各州把190/491提名名额当作政策工具，把人吸引到缺工地区。"},
+   "body": {
+    "vi": ["Trong 12 tháng đến 3/2026, NSW nhận ròng 84.573 người nhập cư, Victoria 81.732, Queensland 55.217. Tây Úc có tốc độ tăng dân số cao nhất cả nước, 2,1%.", "Năm 2025-26, Liên bang giao cho các bang 12.850 suất đề cử 190 và 7.500 suất 491. Victoria có nhiều suất 190 nhất (2.700), NSW có nhiều suất 491 nhất (1.500). Các bang nhỏ như Tasmania, NT, ACT có số suất cao so với dân số.", "Ý nghĩa với người nộp hồ sơ: chọn bang không chỉ là chọn nơi sống. Danh sách nghề, điều kiện cư trú và suất đề cử của từng bang thay đổi theo năm, nên hãy xem trang di trú chính thức của bang trước khi quyết định."],
+    "en": ["In the 12 months to March 2026, NSW gained 84,573 net overseas migrants, Victoria 81,732 and Queensland 55,217. Western Australia had the fastest population growth, 2.1%.", "For 2025-26 the Commonwealth gave states 12,850 subclass 190 and 7,500 subclass 491 nomination places. Victoria had the most 190 places (2,700), NSW the most 491 places (1,500). Smaller jurisdictions like Tasmania, NT and ACT have high allocations for their size.", "What it means: choosing a state is not only choosing where to live. Each state's occupation lists, residence rules and places change every year, so check the official state migration site first."],
+    "zh": ["截至2026年3月的12个月，新州净海外移民84,573人，维州81,732人，昆州55,217人。西澳人口增速全国最高，为2.1%。", "2025-26年度，联邦给各州190类提名12,850个、491类7,500个。维州190名额最多（2,700），新州491名额最多（1,500）。塔州、北领地、首都领地按人口计名额较高。", "启示：选州不只是选住处。各州的职业清单、居住要求和名额每年变化，决定前请先查看州政府官方移民网站。"]
+   },
+   "takeaway": {"vi": "Di dân là chính sách của cả Liên bang lẫn bang: con số trên bản đồ phản ánh lựa chọn chính trị.", "en": "Migration is both federal and state policy: the map reflects political choices.", "zh": "移民是联邦与州共同的政策：地图上的数字反映政治选择。"},
+   "src": ["abs_pop", "ha_alloc"]
+  },
+  {
+   "id": "policy", "tag": {"vi": "Chính sách di trú", "en": "Migration policy", "zh": "移民政策"}, "color": "#5856d6,#af52de", "icon": "doc",
+   "title": {"vi": "Phí 1.500 AUD khi nộp trong Úc: Canberra muốn quản lý dòng 'visa nối visa'", "en": "AUD 1,500 onshore charge: Canberra moves to manage 'visa hopping'", "zh": "境内递交加收1,500澳元：堪培拉着手管理“签证跳转”"},
+   "lede": {"vi": "Từ 28/11/2026, nhiều visa nộp trong Úc phải trả thêm 1.500 AUD. Đây là phần nối giữa chính trị nhà ở, ngân sách và chiến lược di trú.", "en": "From 28 November 2026 many visas lodged in Australia carry an extra AUD 1,500. It links housing politics, the budget and migration strategy.", "zh": "自2026年11月28日起，许多在澳境内递交的签证需额外支付1,500澳元。这连接着住房政治、财政预算和移民战略。"},
+   "body": {
+    "vi": ["Theo văn bản F2026L01607, phụ phí áp dụng cho các visa như 500, 590, 485, 820/801 và 804/864/884 khi nộp trong Úc, có miễn trừ cho một số nhóm (ví dụ du học sinh ASEAN visa 500, ELICOS, Thái Bình Dương).", "Từ 1/7/2026 phí visa chính cũng tăng mạnh (F2026L00874). Thông điệp chính trị khá rõ: giảm việc chuyển liên tiếp từ visa tạm trú này sang visa tạm trú khác, đồng thời tăng thu ngân sách.", "Với du học sinh và người tốt nghiệp, chi phí lập kế hoạch nay quan trọng hơn: nên tính tổng phí cả lộ trình (500 → 485 → PR) thay vì từng visa riêng lẻ. Dùng thẻ Phí chính phủ để ước tính."],
+    "en": ["Under F2026L01607 the surcharge applies to visas such as 500, 590, 485, 820/801 and 804/864/884 lodged in Australia, with exemptions for some groups (for example ASEAN 500 students, ELICOS and Pacific nationals).", "Base visa charges also rose sharply from 1 July 2026 (F2026L00874). The political message is clear: discourage chains of temporary visas and raise revenue.", "For students and graduates, planning costs matters more now: price the whole pathway (500 → 485 → PR) instead of one visa at a time. Use the Government fees tile to estimate."],
+    "zh": ["根据F2026L01607，附加费适用于在澳境内递交的500、590、485、820/801和804/864/884等签证，部分群体可豁免（如东盟500学生、ELICOS和太平洋岛国公民）。", "自2026年7月1日起基本签证费也大幅上涨（F2026L00874）。政治信号明确：抑制连续转换临时签证，同时增加财政收入。", "对学生和毕业生而言，规划成本更重要：应计算整条路径（500 → 485 → 永居）的总费用，而非单个签证。可用“政府费用”估算。"]
+   },
+   "takeaway": {"vi": "Chính sách phí là công cụ điều tiết: lên kế hoạch cả lộ trình, không chỉ một visa.", "en": "Fees are a steering tool: plan the whole pathway, not one visa.", "zh": "收费是调控工具：规划整条路径，而非单个签证。"},
+   "src": ["legis_onshore", "legis_measures1"]
+  },
+  {
+   "id": "people", "tag": {"vi": "Con người × Cộng đồng", "en": "People × Communities", "zh": "人 × 社区"}, "color": "#ff9f0a,#ffd60a", "icon": "people",
+   "title": {"vi": "Cứ 3 người ở Úc có 1 người sinh ra ở nước ngoài: cộng đồng Việt và Hoa ở đâu?", "en": "One in three Australians was born overseas: where do Vietnamese and Chinese communities fit?", "zh": "每3个澳洲居民就有1人在海外出生：越南和华人社区处在什么位置？"},
+   "lede": {"vi": "32% cư dân Úc sinh ra ở nước ngoài (6/2025). Di dân không chỉ là con số hồ sơ: đó là những cộng đồng góp phần định hình kinh tế và chính trị.", "en": "32% of Australian residents were born overseas (June 2025). Migration is not just case numbers: it is communities shaping the economy and politics.", "zh": "32%的澳洲居民在海外出生（2025年6月）。移民不只是案件数量，而是塑造经济与政治的社区。"},
+   "body": {
+    "vi": ["Khoảng 8,83 triệu người sinh ở nước ngoài. Đông nhất là Ấn Độ (971.020) và Anh (970.950), tiếp theo Trung Quốc (731.540). Người sinh tại Việt Nam là 326.630, khoảng 1,2% dân số.", "Trong Chương trình Di trú 2025-26 (185.000 suất), công dân Trung Quốc nhận 20.931 suất, Việt Nam 5.676 suất. Dòng tay nghề chiếm 71,5%, trong đó bảo lãnh chủ lao động 44.022 suất.", "Vòng tròn khép kín: cộng đồng lớn tạo mạng lưới việc làm và doanh nghiệp, doanh nghiệp tạo nhu cầu bảo lãnh, và nhu cầu này lại phụ thuộc vào lãi suất và chính sách của Canberra."],
+    "en": ["About 8.83 million residents were born overseas. India (971,020) and England (970,950) lead, followed by China (731,540). People born in Vietnam number 326,630, about 1.2% of the population.", "In the 2025-26 Migration Program (185,000 places), Chinese citizens received 20,931 places and Vietnamese 5,676. The Skill stream was 71.5%, including 44,022 employer sponsored places.", "The loop closes: large communities build job and business networks, businesses create sponsorship demand, and that demand depends on interest rates and Canberra's policy."],
+    "zh": ["约883万居民在海外出生。印度（971,020）和英格兰（970,950）居前，其次是中国（731,540）。越南出生者326,630人，约占人口1.2%。", "在2025-26年度移民计划（185,000个名额）中，中国公民获得20,931个，越南公民5,676个。技术类占71.5%，其中雇主担保44,022个。", "形成闭环：大型社区建立就业与商业网络，企业产生担保需求，而这种需求又取决于利率和堪培拉的政策。"]
+   },
+   "takeaway": {"vi": "Người nhập cư là trung tâm của vòng xoay: kinh tế ↔ chính sách ↔ cộng đồng.", "en": "Migrants sit at the centre of the loop: economy ↔ policy ↔ community.", "zh": "移民处于循环中心：经济 ↔ 政策 ↔ 社区。"},
+   "src": ["abs_cob", "ha_prog"]
+  }
+ ]
+}

@@ -13,7 +13,7 @@ import streamlit as st
 from engine import Profile, assess, load_data, points_breakdown, status_label, LIKELY, MAYBE
 
 HERE = Path(__file__).parent
-st.set_page_config(page_title="Visa Úc 2027", page_icon="🦘", layout="centered")
+st.set_page_config(page_title="Visa Úc 2027", page_icon="🦘", layout="wide")
 data = load_data()
 meta = data["meta"]
 SRC = data["sources"]
@@ -137,6 +137,37 @@ U = {
  "install_cap": ("Biến link thành app trên Android và iPhone. Lưu ảnh để gửi cho người khác.", "Turn this link into an app on Android and iPhone. Save the image to share.", "在安卓和iPhone上把链接变成应用。可保存图片分享。"),
  "sys": ("Thay đổi của hệ thống", "System-wide changes", "制度性变化"), "srcs": ("Nguồn chính phủ", "Government sources", "政府来源"),
 }
+U.update({
+ "t_aus": ("Khám phá nước Úc", "Discover Australia", "认识澳洲"), "t_data": ("Dữ liệu di dân", "Migration data", "移民数据"),
+ "t_articles": ("Tin & phân tích", "Stories & analysis", "资讯与分析"), "t_jokes": ("Chuyện cười kiểu Úc", "Aussie culture laughs", "澳式笑话"),
+ "t_news": ("Thay đổi luật", "Law changes", "法规变化"),
+ "sec_tools": ("Công cụ", "Tools", "工具"), "sec_explore": ("Khám phá", "Explore", "探索"), "sec_help": ("Hỗ trợ", "Help", "帮助"),
+ "live": ("Điểm ước tính (cập nhật khi bạn kéo)", "Estimated points (updates as you drag)", "估算分数（拖动即更新）"),
+ "pass": ("Đạt ngưỡng tối thiểu 65", "Meets the 65 minimum", "达到65分最低线"), "below": ("Còn thiếu {n} điểm so với 65", "{n} points short of 65", "距65分还差{n}分"),
+ "pt_note": ("Ngưỡng 65 là mức tối thiểu để nộp EOI; điểm mời thực tế thường cao hơn và thay đổi theo từng vòng.", "65 is the minimum to lodge an EOI; real invitation scores are often higher and change each round.", "65分只是递交EOI的最低线；实际邀请分数通常更高且每轮不同。"),
+ "sal_vs": ("So với ngưỡng lương", "Against salary thresholds", "与薪资门槛比较"),
+ "show_res": ("Xem visa có thể phù hợp", "Show visas that may suit", "查看可能适合的签证"),
+ "cmp": ("So sánh phí nhiều visa", "Compare fees across visas", "比较多个签证费用"),
+ "path": ("Lộ trình mẫu", "Sample pathway", "示例路径"),
+ "kpi_title": ("Số liệu chính", "Key figures", "关键数字"),
+ "metric": ("Chỉ số", "Metric", "指标"), "m_nom": ("Di dân ròng", "Net overseas migration", "净海外移民"), "m_growth": ("Tăng dân số %", "Population growth %", "人口增长%"),
+ "m_190": ("Suất 190", "190 places", "190名额"), "m_491": ("Suất 491", "491 places", "491名额"), "m_pop": ("Dân số (nghìn)", "Population ('000)", "人口（千）"),
+ "gallery": ("Infographic để tải và chia sẻ", "Infographics to download and share", "可下载分享的信息图"),
+ "dl": ("Tải ảnh", "Download", "下载"), "share": ("Chia sẻ", "Share", "分享"), "copy": ("Sao chép link", "Copy link", "复制链接"),
+ "state_pick": ("Chọn bang / lãnh thổ", "Choose a state / territory", "选择州/领地"),
+ "state_site": ("Trang di trú chính thức của bang", "Official state migration site", "州政府官方移民网站"),
+ "capital": ("Thủ phủ", "Capital", "首府"), "upd": ("Cập nhật", "Updated", "更新"),
+ "update_note": ("Số liệu lấy từ ABS, RBA và Home Affairs; được cập nhật khi cơ quan chính phủ công bố số mới.", "Figures come from ABS, RBA and Home Affairs and are refreshed when new official releases come out.", "数据来自ABS、澳储行和内政部，政府发布新数据后更新。"),
+ "facts": ("Nước Úc trong 1 phút", "Australia in one minute", "一分钟了解澳洲"),
+ "loop": ("Vòng liên kết", "How it connects", "相互关联"),
+ "loop_e": ("Kinh tế", "Economy", "经济"), "loop_p": ("Chính sách", "Policy", "政策"), "loop_c": ("Cộng đồng", "Community", "社区"), "loop_m": ("Người nhập cư", "Migrants", "移民"),
+ "read": ("Đọc bài", "Read", "阅读"), "key": ("Điểm mấu chốt", "Key takeaway", "要点"),
+ "ai_note": ("Bài viết do app tự tổng hợp từ số liệu chính phủ, chỉ mang tính thông tin chung.", "Articles are synthesised by the app from government data and are general information only.", "文章由本应用根据政府数据整理，仅为一般信息。"),
+ "j_all": ("Tất cả", "All", "全部"), "j_lang": ("Tiếng lóng", "Slang", "俚语"), "j_life": ("Đời sống", "Daily life", "生活"), "j_nature": ("Thiên nhiên", "Nature", "自然"), "j_politics": ("Công dân", "Civic life", "公民生活"),
+ "j_next": ("🎲 Chuyện khác", "🎲 Another one", "🎲 再来一个"), "j_tip": ("Mẹo hoà nhập", "Settling-in tip", "融入小贴士"),
+ "j_rate": ("Bạn thấy buồn cười không?", "Did it make you laugh?", "好笑吗？"), "j_thanks": ("Cảm ơn! 😄", "Thanks! 😄", "谢谢！😄"),
+ "j_count": ("Bạn đã đọc {a}/{b} chuyện", "You've read {a}/{b} stories", "已读 {a}/{b} 个故事"),
+})
 LANGS = {"vi": "Tiếng Việt", "en": "English", "zh": "中文"}
 qp = st.query_params
 if qp.get("lang") in ("vi", "en", "zh") and "lang_from_qp" not in st.session_state:
@@ -148,80 +179,140 @@ I = {"vi": 0, "en": 1, "zh": 2}[lang]
 u = lambda k: U[k][I]
 loc = lambda x: x[lang] if isinstance(x, dict) else x
 
+
+import random
+import altair as alt
+from icons import svg
+
+INS = json.loads((HERE / "insights.json").read_text(encoding="utf-8"))
+JOKES = json.loads((HERE / "jokes.json").read_text(encoding="utf-8"))["items"]
+ISRC = INS["sources"]
+APP_URL = "https://visa-uc-2027-test.streamlit.app"
+
 # ---------------------------------------------------------------- style
 st.markdown("""<style>
-/* iOS look: system font, grouped inset lists, large titles, springboard icons, phone frame on desktop */
 html,body,[class*="css"],.stApp{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue","Be Vietnam Pro","Noto Sans SC",sans-serif!important}
 .stApp{background:#f2f2f7}
 header[data-testid="stHeader"]{background:transparent}
-.block-container{max-width:430px!important;padding:14px 16px 40px!important}
-@media (min-width:700px){.sbar{display:flex!important}.block-container{margin-top:28px;border:12px solid #111;border-radius:52px;background:#f2f2f7;box-shadow:0 30px 60px rgba(0,0,0,.25),inset 0 0 0 2px #333;min-height:860px;position:relative}
-.block-container:before{content:"";position:absolute;top:10px;left:50%;transform:translateX(-50%);width:120px;height:32px;background:#111;border-radius:20px;z-index:5}}
-.sbar{display:none;justify-content:space-between;font-weight:600;font-size:15px;color:#000;padding:2px 12px 8px}
+.block-container{max-width:480px!important;padding:14px 16px 40px!important}
+@media (min-width:820px){.block-container{max-width:1180px!important;padding:24px 40px 60px!important}
+ .spring{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:26px 18px!important}.dock{display:none!important}
+ .hero{padding:34px 36px 28px!important}.hero h1{font-size:40px!important}.hero p{font-size:16px!important}.kpis{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+ .ltitle{font-size:42px!important}.agrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.fgrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+@media (min-width:1200px){.agrid{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
 h1,h2,h3{letter-spacing:-.02em}
-.ltitle{font-size:34px;font-weight:800;letter-spacing:-.03em;margin:6px 0 2px;color:#000}
-.hero{background:linear-gradient(160deg,#0a3d91 0%,#1e66d0 55%,#3f8cff 100%);color:#fff;border-radius:22px;padding:18px 18px 14px;margin:6px 0 16px;position:relative;overflow:hidden;box-shadow:0 10px 24px rgba(10,61,145,.25)}
+.ltitle{font-size:34px;font-weight:800;letter-spacing:-.03em;margin:6px 0 6px;color:#000}
+.sect{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:#8e8e93;margin:14px 2px 8px}
+.hero{background:linear-gradient(160deg,#0a3d91 0%,#1e66d0 55%,#3f8cff 100%);color:#fff;border-radius:24px;padding:18px 18px 14px;margin:6px 0 14px;position:relative;overflow:hidden;box-shadow:0 10px 24px rgba(10,61,145,.22)}
+.hero:after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.08)}
 .hero h1{color:#fff;font-size:26px;margin:0 0 2px;line-height:1.1;font-weight:800}.hero p{margin:0;color:#dce8ff;font-size:13px}
-.hero .stamp{position:absolute;right:14px;top:14px;background:rgba(255,255,255,.18);color:#fff;border-radius:999px;padding:3px 10px;font-weight:600;font-size:11px}
-.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
-.kpi{background:rgba(255,255,255,.16);border-radius:14px;padding:8px 10px;backdrop-filter:blur(6px)}.kpi b{display:block;font-size:17px;color:#fff}.kpi span{font-size:10.5px;color:#dce8ff;line-height:1.25;display:block}
-.spring{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 10px;margin:8px 0 18px}
-.app{display:flex;flex-direction:column;align-items:center;text-decoration:none!important;color:#000!important;gap:6px}
-.app .ic{width:62px;height:62px;border-radius:15px;display:grid;place-items:center;font-size:30px;box-shadow:0 4px 10px rgba(0,0,0,.15);color:#fff}
-.app span{font-size:11.5px;text-align:center;line-height:1.2;font-weight:500}
-.dock{background:rgba(255,255,255,.7);backdrop-filter:blur(12px);border-radius:28px;padding:12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:8px 0}
-div[data-testid="stExpander"]{background:#fff;border:none!important;border-radius:14px;box-shadow:none;margin-bottom:10px}
+.hero .stamp{position:absolute;right:14px;top:14px;background:rgba(255,255,255,.18);color:#fff;border-radius:999px;padding:3px 10px;font-weight:600;font-size:11px;z-index:1}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px;position:relative;z-index:1}
+.kpi{background:rgba(255,255,255,.14);border-radius:14px;padding:8px 10px}.kpi b{display:block;font-size:17px;color:#fff}.kpi span{font-size:10.5px;color:#dce8ff;line-height:1.25;display:block}
+.kpi.x{display:none}@media (min-width:820px){.kpi.x{display:block}}
+.spring{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 10px;margin:4px 0 10px}
+.app{display:flex;flex-direction:column;align-items:center;text-decoration:none!important;color:#1c1c1e!important;gap:7px;transition:transform .15s}
+.app:hover{transform:translateY(-3px)}
+.app .ic{width:66px;height:66px;border-radius:17px;display:grid;place-items:center;color:#fff;position:relative;box-shadow:0 6px 14px rgba(0,0,0,.12)}
+.app .ic:before{content:"";position:absolute;inset:0;border-radius:17px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,0) 55%);pointer-events:none}
+.app span{font-size:12px;text-align:center;line-height:1.2;font-weight:500}
+.dock{background:rgba(255,255,255,.72);backdrop-filter:blur(14px);border-radius:28px;padding:12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0}
+.dock .app span{display:none}
+div[data-testid="stExpander"]{background:#fff;border:none!important;border-radius:16px;margin-bottom:10px}
 div[data-testid="stExpander"] summary{font-weight:600;font-size:16px}
-div[data-testid="stForm"]{border:none;padding:0}
-div[data-testid="stButton"] button,div[data-testid="stFormSubmitButton"] button,a[data-testid="stLinkButton"]{border-radius:14px!important;min-height:48px;font-weight:600}
-div[data-testid="stFormSubmitButton"] button{background:#007aff!important;border-color:#007aff!important;color:#fff!important;font-size:17px}
-.stTextInput input,.stNumberInput input,div[data-baseweb="select"]>div{border-radius:12px!important;background:#fff!important}
-.card{border-radius:16px;padding:14px 16px;margin:10px 0;background:#fff;color:#000;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+div[data-testid="stButton"] button,a[data-testid="stLinkButton"],div[data-testid="stDownloadButton"] button{border-radius:14px!important;min-height:44px;font-weight:600}
+.stTextInput input,div[data-baseweb="select"]>div{border-radius:12px!important;background:#fff!important}
+div[data-testid="stSlider"]{background:#fff;border-radius:14px;padding:8px 14px 2px}
+.card{border-radius:18px;padding:14px 16px;margin:10px 0;background:#fff;color:#000}
 .card h4{margin:0 0 6px;font-size:16px;font-weight:700}.card ul{margin:4px 0 0 16px;padding:0}.card li{margin:3px 0;font-size:14px;color:#3a3a3c}
 .card.ok{border-left:5px solid #34c759}.card.maybe{border-left:5px solid #ff9f0a}.card.no{border-left:5px solid #c7c7cc;opacity:.85}
 .badge{display:inline-block;border-radius:999px;padding:2px 9px;font-size:11.5px;font-weight:700;margin-left:6px;vertical-align:middle}
 .b-ok{background:#34c759;color:#fff}.b-maybe{background:#ff9f0a;color:#fff}.b-no{background:#c7c7cc;color:#fff}
 .ring{display:flex;gap:10px;margin:6px 0 4px}.ring div{flex:1;background:#fff;border-radius:16px;padding:10px;text-align:center}.ring b{display:block;font-size:26px;font-weight:800}.ring span{font-size:11.5px;color:#6b6b70}
-.vcard{border-radius:16px;padding:14px 16px;margin:10px 0;background:#fff;color:#000}
+.gauge{background:#fff;border-radius:22px;padding:16px 18px;margin:6px 0 12px;display:flex;gap:16px;align-items:center;position:sticky;top:8px;z-index:10;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.gauge .dial{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;flex:none}
+.gauge .dial div{width:72px;height:72px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:28px;font-weight:800}
+.gauge .txt b{font-size:16px}.gauge .txt div{font-size:13px;color:#6b6b70}
+.segs{display:flex;height:10px;border-radius:6px;overflow:hidden;margin-top:8px;background:#f2f2f7}.segs i{display:block;height:100%}
+.vcard{border-radius:18px;padding:14px 16px;margin:10px 0;background:#fff;color:#000}
 .vcard .sc{font-size:22px;font-weight:800;color:#007aff}.vcard .fee{float:right;font-weight:700;font-size:16px;color:#000;background:#f2f2f7;border-radius:10px;padding:2px 8px}
 .vcard .meta{color:#6b6b70;font-size:13px}.vcard .new li{color:#c93400}.vcard ul{margin:4px 0 6px 16px;padding:0;font-size:14px}
 .chip{display:inline-block;background:#e9f1ff;color:#0a58ca;border-radius:999px;padding:2px 9px;font-size:12px;margin:4px 4px 2px 0}
 .small{font-size:12.5px;color:#6b6b70}.big{font-size:38px;font-weight:800;color:#000;letter-spacing:-.02em}
 div[data-testid="stMetric"]{background:#fff;border-radius:16px;padding:10px 12px}
 div[data-testid="stAlert"]{border-radius:14px}
-@media (prefers-color-scheme: dark){.stApp,.block-container{background:#000!important}.card,.vcard,.ring div,div[data-testid="stExpander"],div[data-testid="stMetric"]{background:#1c1c1e!important;color:#fff!important}
-.card li,.vcard ul{color:#d1d1d6}.app{color:#fff!important}.ltitle,.sbar,.vcard .fee,.big{color:#fff}.vcard .fee{background:#2c2c2e}.dock{background:rgba(44,44,46,.7)}.chip{background:#0a2a55;color:#9cc4ff}.vcard .new li{color:#ff9f80}}
+.stat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:6px 0 10px}@media (min-width:820px){.stat{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stat div{background:#fff;border-radius:18px;padding:12px 14px}.stat b{display:block;font-size:26px;font-weight:800;letter-spacing:-.02em}.stat span{font-size:12px;color:#6b6b70}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:6px 0 12px}
+.fact{background:#fff;border-radius:18px;padding:14px;color:#1c1c1e}.fact .g{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:#fff;background:linear-gradient(160deg,#0a84ff,#5ac8fa);margin-bottom:8px}
+.fact b{display:block;font-size:12px;color:#8e8e93;font-weight:600;text-transform:uppercase;letter-spacing:.04em}.fact div.v{font-size:15px;font-weight:600;margin-top:2px}
+.agrid{display:grid;grid-template-columns:1fr;gap:12px;margin:6px 0 14px}
+.art{border-radius:22px;overflow:hidden;background:#fff;color:#1c1c1e;text-decoration:none!important;display:block;transition:transform .15s}.art:hover{transform:translateY(-3px)}
+.art .top{padding:16px;color:#fff;min-height:120px;display:flex;flex-direction:column;justify-content:space-between}
+.art .tg{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;opacity:.92;display:flex;gap:6px;align-items:center}.art .h{display:block;font-size:19px;line-height:1.25;margin:10px 0 0;color:#fff;font-weight:800}
+.art .p{display:block;padding:12px 16px 14px;margin:0;font-size:13.5px;color:#3a3a3c;line-height:1.45}
+.story{background:#fff;border-radius:22px;padding:6px 20px 18px;margin:8px 0;font-size:16px;line-height:1.6;color:#1c1c1e}
+.story .lede{font-size:18px;font-weight:600;color:#000}.take{background:linear-gradient(160deg,#fff4e0,#ffe8c2);border-radius:16px;padding:12px 14px;font-weight:600;color:#7a4b00;margin:10px 0}
+.joke{border-radius:24px;padding:22px 22px 18px;background:linear-gradient(160deg,#fff,#f7f2ff);color:#1c1c1e;margin:8px 0;box-shadow:0 8px 20px rgba(88,86,214,.08)}
+.joke .em{font-size:46px;line-height:1}.joke h3{margin:8px 0 6px;font-size:21px;font-weight:800}.joke p{font-size:16.5px;line-height:1.55;margin:0}
+.state{background:#fff;border-radius:20px;padding:14px 16px;margin:6px 0}
+@media (prefers-color-scheme: dark){.stApp{background:#000!important}.card,.vcard,.ring div,div[data-testid="stExpander"],div[data-testid="stMetric"],.gauge,.stat div,.fact,.art,.story,.state,div[data-testid="stSlider"]{background:#1c1c1e!important;color:#fff!important}
+.gauge .dial div{background:#1c1c1e}.card li,.vcard ul,.art .p{color:#d1d1d6}.app{color:#fff!important}.ltitle,.vcard .fee,.big,.story .lede{color:#fff}.vcard .fee{background:#2c2c2e}.dock{background:rgba(44,44,46,.7)}
+.chip{background:#0a2a55;color:#9cc4ff}.vcard .new li{color:#ff9f80}.joke{background:linear-gradient(160deg,#1c1c1e,#251f3a);color:#fff}.take{background:#3a2a10;color:#ffd38a}}
 </style>""", unsafe_allow_html=True)
 
 # ---------------------------------------------------------------- header
-st.markdown('<div class="sbar"><span>9:41</span><span>📶 🔋</span></div>', unsafe_allow_html=True)
+page = st.session_state.get("page", "home")
 c1, c2 = st.columns([1, 2])
 with c2:
-    if hasattr(st, "segmented_control"):
-        new_lang = st.segmented_control("Language", list(LANGS), default=lang, format_func=LANGS.get, label_visibility="collapsed") or lang
-    else:
-        new_lang = st.radio("Language", list(LANGS), index=list(LANGS).index(lang), format_func=LANGS.get, horizontal=True, label_visibility="collapsed")
+    new_lang = st.segmented_control("Language", list(LANGS), default=lang, format_func=LANGS.get, label_visibility="collapsed") or lang
     if new_lang != lang:
         st.session_state["lang"] = new_lang
         if st.query_params.get("lang"): st.query_params["lang"] = new_lang
         st.rerun()
-page = st.session_state.get("page", "home")
 with c1:
     if page != "home" and st.button("‹ " + u("home").replace("🏠 ", "")):
         st.session_state["page"] = "home"; st.session_state["_qp_page"] = "home"; st.query_params.clear(); st.rerun()
 
 T = {k: v["value"] for k, v in data["thresholds_2026_27"].items()}
-st.markdown(f"""<div class="hero"><span class="stamp">{esc(meta['as_at'])}</span><h1>🦘 {esc(u('app'))}</h1><p>{esc(u('tag'))}</p>
-<div class="kpis"><div class="kpi"><b>{T['CSIT']:,}</b><span>CSIT · 482 Core / 186</span></div><div class="kpi"><b>{T['SSIT']:,}</b><span>SSIT · 482 Specialist</span></div>
-<div class="kpi"><b>{T['POINTS_PASS']}</b><span>{esc(u('points'))} · 189/190/491</span></div></div></div>""", unsafe_allow_html=True)
+KP = {k: v["value"] for k, v in INS["kpi"].items()}
+num = lambda x, d=0: (f"{x:,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".") if lang == "vi" else f"{x:,.{d}f}")
+if page == "home":
+    st.markdown(f"""<div class="hero"><span class="stamp">{esc(meta['as_at'])}</span><h1>{esc(u('app'))}</h1><p>{esc(u('tag'))}</p>
+<div class="kpis"><div class="kpi"><b>{num(T['CSIT'])}</b><span>CSIT · 482 Core / 186</span></div><div class="kpi"><b>{num(T['SSIT'])}</b><span>SSIT · 482 Specialist</span></div>
+<div class="kpi"><b>{T['POINTS_PASS']}</b><span>{esc(u('points'))} · 189/190/491</span></div>
+<div class="kpi x"><b>{num(KP['population']/1e6, 2)}M</b><span>{esc(u('m_pop').split(' (')[0])}</span></div><div class="kpi x"><b>{num(KP['nom'])}</b><span>NOM</span></div>
+<div class="kpi x"><b>{num(KP['cash_rate'], 2)}%</b><span>RBA</span></div></div></div>""", unsafe_allow_html=True)
 
 
-def go(p):
-    st.session_state["page"] = p
+def src_links(keys, pool=None):
+    pool = pool or SRC
+    return " · ".join(f"[{esc(pool[k]['title'].split(':')[0])}]({pool[k]['url']})" for k in keys if k in pool)
 
 
-def src_links(keys):
-    return " · ".join(f"[{esc(SRC[k]['title'].split(':')[0])}]({SRC[k]['url']})" for k in keys if k in SRC)
+def isrc(keys):
+    return " · ".join(f"[{esc(ISRC[k]['title'])}]({ISRC[k]['url']})" for k in keys if k in ISRC)
+
+
+def share_row(path, text, key):
+    """Download is handled by caller; this shows share options for a link to the app page."""
+    from urllib.parse import quote
+    url = f"{APP_URL}/?page={path}&lang={lang}"
+    q, t = quote(url, safe=""), quote(text, safe="")
+    cols = st.columns(4)
+    cols[0].link_button("Facebook", f"https://www.facebook.com/sharer/sharer.php?u={q}", width="stretch")
+    cols[1].link_button("X", f"https://twitter.com/intent/tweet?url={q}&text={t}", width="stretch")
+    cols[2].link_button("LinkedIn", f"https://www.linkedin.com/sharing/share-offsite/?url={q}", width="stretch")
+    cols[3].link_button("WhatsApp", f"https://wa.me/?text={t}%20{q}", width="stretch")
+    _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html
+    _frame(f"""<button id="b" style="width:100%;height:42px;border:0;border-radius:14px;background:#007aff;color:#fff;font:600 15px -apple-system,Segoe UI,sans-serif;cursor:pointer">
+{esc(u('share'))} / {esc(u('copy'))}</button><script>
+const u={json.dumps(url)},t={json.dumps(text)};document.getElementById('b').onclick=async()=>{{try{{if(navigator.share){{await navigator.share({{title:t,url:u}});return}}}}catch(e){{}}
+try{{await navigator.clipboard.writeText(u);document.getElementById('b').innerText='✓ '+u}}catch(e){{prompt('Link',u)}}}}</script>""", height=50)
+
+
+def title(key, icon=None):
+    st.markdown(f'<div class="ltitle">{esc(u(key))}</div>', unsafe_allow_html=True)
 
 
 ENG = {"none": ("Chưa có", "None", "无"), "functional": ("Functional (IELTS ~4.5)",) * 3, "vocational": ("Vocational (IELTS 5)",) * 3,
@@ -236,71 +327,87 @@ PARTNER = {"single_or_partner_citizen_pr": ("Độc thân, hoặc vợ/chồng l
            "partner_competent_english": ("Vợ/chồng chỉ có Competent English", "Partner has Competent English only", "配偶仅有Competent英语"), "none": ("Khác", "Other", "其他")}
 fmt = lambda tb: (lambda k: tb[k][I])
 
+TILES = {  # key: (icon, label key, gradient)
+ "check": ("check", "t_check", "#0a84ff,#64d2ff"), "chart": ("chart", "t_chart", "#5e5ce6,#bf5af2"), "points": ("points", "t_points", "#ff375f,#ff6482"),
+ "cost": ("cost", "t_cost", "#30b158,#63e6be"), "data": ("data", "t_data", "#0a3d91,#2f7df6"), "aus": ("aus", "t_aus", "#ff9f0a,#ffd60a"),
+ "articles": ("spark", "t_articles", "#1c1c1e,#48484a"), "jokes": ("smile", "t_jokes", "#af52de,#ff6bd6"), "news": ("news", "t_news", "#ff453a,#ff9f0a"),
+ "naati": ("naati", "t_naati", "#ff9500,#ffb340"), "agent": ("agent", "t_agent", "#0b5d3b,#30b158"), "install": ("install", "t_install", "#636366,#aeaeb2"),
+}
+
+
+def icon_link(k):
+    ic, lab, g = TILES[k]
+    return (f'<a class="app" href="?page={k}&lang={lang}" target="_self"><div class="ic" style="background:linear-gradient(160deg,{g})">{svg(ic, 30, "#fff", 1.9)}</div>'
+            f'<span>{esc(u(lab))}</span></a>')
+
+
 # ---------------------------------------------------------------- pages
 if page == "home":
-    tiles = [("check", "🧭", "t_check", "#007aff,#5ac8fa"), ("chart", "📘", "t_chart", "#5856d6,#af52de"), ("points", "🎯", "t_points", "#ff2d55,#ff6482"),
-             ("cost", "💳", "t_cost", "#34c759,#30d158"), ("naati", "🌐", "t_naati", "#ff9500,#ffcc00"), ("agent", "🧑‍💼", "t_agent", "#0a3d91,#1e66d0"),
-             ("install", "📲", "t_install", "#8e8e93,#c7c7cc"), ("news", "📰", "t_news", "#ff3b30,#ff6961")]
-    icon = lambda k, e, t, g: (f'<a class="app" href="?page={k}&lang={lang}" target="_self"><div class="ic" style="background:linear-gradient(160deg,{g})">{e}</div>'
-                               f'<span>{esc(u(t))}</span></a>')
-    st.markdown('<div class="spring">' + "".join(icon(*t) for t in tiles) + '</div>', unsafe_allow_html=True)
-    st.markdown('<div class="dock">' + "".join(icon(*t) for t in (tiles[0], tiles[1], tiles[5], tiles[4])) + '</div>', unsafe_allow_html=True)
+    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "aus", "jokes", "news", "install"])):
+        st.markdown(f'<div class="sect">{esc(u(sec))}</div><div class="spring">' + "".join(icon_link(k) for k in keys) + "</div>", unsafe_allow_html=True)
+    a = INS["articles"][0]
+    st.markdown(f'<a class="art" href="?page=articles&lang={lang}&a={a["id"]}" target="_self"><span class="top" style="background:linear-gradient(160deg,{a["color"]})"><span class="tg">{esc(loc(a["tag"]))}</span><span class="h">{esc(loc(a["title"]))}</span></span><span class="p">{esc(loc(a["lede"]))}</span></a>', unsafe_allow_html=True)
     st.warning(loc(meta["disclaimer"]))
 
 elif page == "check":
-    st.markdown(f'<div class="ltitle">{esc(u("t_check"))}</div>', unsafe_allow_html=True)
-    with st.form("profile"):
-        with st.expander("① " + u("s1"), expanded=True):
-            c1, c2 = st.columns(2)
-            age = c1.number_input(u("age"), 16, 90, 30)
-            onshore = c2.radio(u("where"), ["off", "on"], format_func=u, horizontal=True) == "on"
-            current_visa = st.selectbox(u("cur_visa"), list(VISA), format_func=fmt(VISA))
-            c1, c2 = st.columns(2)
-            english = c1.selectbox(u("eng"), list(ENG), index=3, format_func=fmt(ENG))
-            education = c2.selectbox(u("edu"), list(EDU), index=1, format_func=fmt(EDU))
-        with st.expander("② " + u("s2")):
-            aus_study_req = st.toggle(u("asr")); aus_qual_recent = st.toggle(u("recent")); regional_study = st.toggle(u("regional"))
-            specialist_education = st.toggle(u("spec")); professional_year = st.toggle(u("py")); community_language = st.toggle(u("ccl"))
-            wants_to_study = st.toggle(u("wants")); c1, c2 = st.columns(2); has_coe = c1.toggle(u("coe")); funds_for_study = c2.toggle(u("funds"))
-        with st.expander("③ " + u("s3")):
-            c1, c2 = st.columns(2)
-            overseas_exp = c1.number_input(u("oexp"), 0, 40, 0); aus_exp = c2.number_input(u("aexp"), 0, 40, 0)
-            skills_assessment = st.toggle(u("sa"))
-            st.caption(u("occ_hint"))
-            c1, c2 = st.columns(2)
-            occ_mltssl = c1.toggle(u("mltssl")); occ_state = c2.toggle(u("state")); occ_regional = c1.toggle(u("reglist")); occ_csol = c2.toggle(u("csol"))
-            partner_points = st.selectbox(u("pstat"), list(PARTNER), format_func=fmt(PARTNER))
-        with st.expander("④ " + u("s4")):
-            job_offer = st.toggle(u("offer"))
-            c1, c2 = st.columns(2)
-            offer_salary = c1.number_input(u("salary"), 0, 1_000_000, 0, step=1000); years_482 = c2.number_input(u("y482"), 0.0, 10.0, 0.0, step=0.5)
-            offer_regional = st.toggle(u("offreg"))
-        with st.expander("⑤ " + u("s5")):
-            partner_aus = st.toggle(u("paus")); rel_12m = st.toggle(u("rel12")); engaged = st.toggle(u("engaged"))
-            child_aus = st.toggle(u("child")); bof = st.toggle(u("bof")); pension = st.toggle(u("pension"))
-        with st.expander("⑥ " + u("s6")):
-            exceptional = st.toggle(u("except")); whm = st.toggle(u("whm"))
-        agree = st.checkbox(u("agree"))
-        submitted = st.form_submit_button("✨ " + u("submit"), type="primary", use_container_width=True)
-    if submitted:
-        if not agree:
-            st.error(u("need_agree")); st.session_state["saved_profile"] = None
-        else:
-            st.session_state["saved_profile"] = Profile(
-                age=age, onshore=onshore, current_visa=current_visa, english=english, education=education,
-                aus_study_req=aus_study_req, aus_qual_recent=aus_qual_recent, regional_study=regional_study,
-                specialist_education=specialist_education, professional_year=professional_year, community_language=community_language,
-                skills_assessment=skills_assessment, occ_mltssl=occ_mltssl, occ_state_list=occ_state, occ_regional_list=occ_regional, occ_csol=occ_csol,
-                overseas_exp_years=overseas_exp, aus_exp_years=aus_exp, job_offer=job_offer, offer_salary=offer_salary, offer_regional=offer_regional,
-                years_with_sponsor_on_482=years_482, partner_points=partner_points, partner_is_aus_citizen_pr=partner_aus,
-                in_relationship_12m_or_married=rel_12m, engaged_to_aus_citizen_pr=engaged, child_settled_in_aus=child_aus,
-                balance_of_family=bof, age_pension_age=pension, wants_to_study=wants_to_study, has_coe=has_coe, funds_for_study=funds_for_study,
-                exceptional_achievement=exceptional, whm_eligible_passport=whm)
-    p = st.session_state.get("saved_profile")
-    if p:
+    title("t_check")
+    gauge_slot = st.empty()
+    with st.expander("① " + u("s1"), expanded=True):
+        age = st.slider(u("age"), 16, 70, 30)
+        onshore = st.segmented_control(u("where"), ["off", "on"], default="off", format_func=u) == "on"
+        current_visa = st.selectbox(u("cur_visa"), list(VISA), format_func=fmt(VISA))
+        english = st.select_slider(u("eng"), list(ENG), value="competent", format_func=fmt(ENG))
+        education = st.pills(u("edu"), list(EDU), default="bachelor_or_masters", format_func=fmt(EDU)) or "none"
+    with st.expander("② " + u("s2")):
+        c1, c2 = st.columns(2)
+        aus_study_req = c1.toggle(u("asr")); aus_qual_recent = c2.toggle(u("recent")); regional_study = c1.toggle(u("regional"))
+        specialist_education = c2.toggle(u("spec")); professional_year = c1.toggle(u("py")); community_language = c2.toggle(u("ccl"))
+        wants_to_study = c1.toggle(u("wants")); has_coe = c2.toggle(u("coe")); funds_for_study = c1.toggle(u("funds"))
+    with st.expander("③ " + u("s3"), expanded=True):
+        overseas_exp = st.slider(u("oexp"), 0, 15, 0); aus_exp = st.slider(u("aexp"), 0, 15, 0)
+        skills_assessment = st.toggle(u("sa"))
+        st.caption(u("occ_hint"))
+        occs = st.pills(u("occ_hint"), ["mltssl", "state", "reglist", "csol"], selection_mode="multi", format_func=u, label_visibility="collapsed") or []
+        partner_points = st.selectbox(u("pstat"), list(PARTNER), format_func=fmt(PARTNER))
+    with st.expander("④ " + u("s4")):
+        job_offer = st.toggle(u("offer"))
+        offer_salary = st.slider(u("salary"), 0, 250_000, 0, step=1_000, format="$%d")
+        if offer_salary:
+            pct = min(100, 100 * offer_salary / T["SSIT"])
+            st.markdown(f"""<div class="small">{esc(u('sal_vs'))}</div><div class="segs" style="height:14px;position:relative"><i style="width:{pct:.1f}%;background:{'#34c759' if offer_salary >= T['CSIT'] else '#ff9f0a'}"></i></div>
+<div class="small" style="display:flex;justify-content:space-between"><span>CSIT {num(T['CSIT'])} {'✓' if offer_salary >= T['CSIT'] else '✗'}</span><span>SSIT {num(T['SSIT'])} {'✓' if offer_salary >= T['SSIT'] else '✗'}</span></div>""", unsafe_allow_html=True)
+        years_482 = st.slider(u("y482"), 0.0, 6.0, 0.0, step=0.5)
+        offer_regional = st.toggle(u("offreg"))
+    with st.expander("⑤ " + u("s5")):
+        c1, c2 = st.columns(2)
+        partner_aus = c1.toggle(u("paus")); rel_12m = c2.toggle(u("rel12")); engaged = c1.toggle(u("engaged"))
+        child_aus = c2.toggle(u("child")); bof = c1.toggle(u("bof")); pension = c2.toggle(u("pension"))
+    with st.expander("⑥ " + u("s6")):
+        exceptional = st.toggle(u("except")); whm = st.toggle(u("whm"))
+    p = Profile(
+        age=age, onshore=onshore, current_visa=current_visa, english=english, education=education,
+        aus_study_req=aus_study_req, aus_qual_recent=aus_qual_recent, regional_study=regional_study,
+        specialist_education=specialist_education, professional_year=professional_year, community_language=community_language,
+        skills_assessment=skills_assessment, occ_mltssl="mltssl" in occs, occ_state_list="state" in occs, occ_regional_list="reglist" in occs, occ_csol="csol" in occs,
+        overseas_exp_years=overseas_exp, aus_exp_years=aus_exp, job_offer=job_offer, offer_salary=offer_salary, offer_regional=offer_regional,
+        years_with_sponsor_on_482=years_482, partner_points=partner_points, partner_is_aus_citizen_pr=partner_aus,
+        in_relationship_12m_or_married=rel_12m, engaged_to_aus_citizen_pr=engaged, child_settled_in_aus=child_aus,
+        balance_of_family=bof, age_pension_age=pension, wants_to_study=wants_to_study, has_coe=has_coe, funds_for_study=funds_for_study,
+        exceptional_achievement=exceptional, whm_eligible_passport=whm)
+    pts = points_breakdown(p, data, "189", lang)
+    items = list(pts.items()); total = items[-1][1]; parts = [(k, v) for k, v in items[:-1] if isinstance(v, (int, float)) and v > 0]
+    passm = T["POINTS_PASS"]; col = "#34c759" if total >= passm else ("#ff9f0a" if total >= passm - 15 else "#ff375f")
+    pal = ["#0a84ff", "#30b158", "#ff9f0a", "#bf5af2", "#ff375f", "#64d2ff", "#ffd60a", "#8e8e93", "#5e5ce6", "#ff6482"]
+    segs = "".join(f'<i title="{esc(k)}: {v}" style="width:{100*v/max(total, 100):.1f}%;background:{pal[i % len(pal)]}"></i>' for i, (k, v) in enumerate(parts))
+    status = u("pass") if total >= passm else u("below").format(n=passm - total)
+    gauge_slot.markdown(f"""<div class="gauge"><div class="dial" style="background:conic-gradient({col} 0 {min(100, total)}%,#e5e5ea {min(100, total)}% 100%)"><div>{total}</div></div>
+<div class="txt" style="flex:1"><b>{esc(u('live'))}</b><div>{esc(status)}</div><div class="segs">{segs}</div></div></div>""", unsafe_allow_html=True)
+    with st.expander("🎯 " + u("pts_detail")):
+        st.dataframe(pd.DataFrame({u("points"): pts}), width="stretch")
+        st.caption(u("pt_note"))
+    agree = st.checkbox(u("agree"))
+    if agree:
         res = assess(p, data, lang)
-        pts = points_breakdown(p, data, "189", lang)
-        total = list(pts.values())[-1]
         n_ok = sum(r.status == LIKELY for r in res); n_maybe = sum(r.status == MAYBE for r in res)
         st.markdown(f'<div class="ring"><div><b style="color:#34c759">{n_ok}</b><span>{esc(status_label(LIKELY, lang))}</span></div>'
                     f'<div><b style="color:#ff9f0a">{n_maybe}</b><span>{esc(status_label(MAYBE, lang))}</span></div>'
@@ -308,95 +415,199 @@ elif page == "check":
         st.subheader(u("results"))
         by_sc = {v["subclass"]: v for v in data["visas"]}
         cls = {LIKELY: ("ok", "b-ok"), MAYBE: ("maybe", "b-maybe")}
-        for r in res:
+        cols = st.columns(2)
+        for i, r in enumerate(res):
             c, b = cls.get(r.status, ("no", "b-no"))
             v = by_sc.get(r.subclass); name = loc(v["name"]) if v else r.name
-            items = "".join(f"<li>✓ {esc(x)}</li>" for x in r.reasons) + "".join(f"<li>• {esc(x)}</li>" for x in r.gaps)
-            st.markdown(f'<div class="card {c}"><h4>{esc(r.subclass)} · {esc(name)}<span class="badge {b}">{esc(status_label(r.status, lang))}</span></h4><ul>{items}</ul></div>', unsafe_allow_html=True)
-        with st.expander("🎯 " + u("pts_detail")):
-            st.dataframe(pd.DataFrame({u("points"): pts}), use_container_width=True)
+            li = "".join(f"<li>✓ {esc(x)}</li>" for x in r.reasons) + "".join(f"<li>• {esc(x)}</li>" for x in r.gaps)
+            cols[i % 2].markdown(f'<div class="card {c}"><h4>{esc(r.subclass)} · {esc(name)}<span class="badge {b}">{esc(status_label(r.status, lang))}</span></h4><ul>{li}</ul></div>', unsafe_allow_html=True)
         st.info(u("next"))
+    else:
+        st.caption(u("need_agree"))
 
 elif page == "chart":
-    st.markdown(f'<div class="ltitle">{esc(u("t_chart"))}</div>', unsafe_allow_html=True)
+    title("t_chart")
     groups = list(dict.fromkeys(loc(v["group"]) for v in data["visas"]))
-    pick = st.pills(u("filter"), groups, selection_mode="multi", default=groups) if hasattr(st, "pills") else st.multiselect(u("filter"), groups, default=groups)
+    pick = st.pills(u("filter"), groups, selection_mode="multi", default=groups)
     q = st.text_input(u("search"), label_visibility="collapsed", placeholder=u("search")).lower().strip()
-    for v in data["visas"]:
-        if loc(v["group"]) not in (pick or []) or (q and q not in json.dumps(v, ensure_ascii=False).lower()):
-            continue
+    shown = [v for v in data["visas"] if loc(v["group"]) in (pick or []) and not (q and q not in json.dumps(v, ensure_ascii=False).lower())]
+    cols = st.columns(2)
+    for i, v in enumerate(shown):
         fee = f"{v['vac']:,} AUD" if v["vac"] else u("check")
         warn = " ⚠" if v["sch1_verify"] == "check" else ""
         crit = "".join(f"<li>{esc(x)}</li>" for x in loc(v["key_criteria"]))
         chg = "".join(f"<li>{esc(x)}</li>" for x in loc(v["changes"]))
-        st.markdown(f"""<div class="vcard"><span class="fee">{esc(fee)}</span><span class="sc">{esc(v['subclass'])}</span> <b>{esc(v['name_en'])}</b><br>
+        with cols[i % 2]:
+            st.markdown(f"""<div class="vcard"><span class="fee">{esc(fee)}</span><span class="sc">{esc(v['subclass'])}</span> <b>{esc(v['name_en'])}</b><br>
 <span class="meta">{esc(loc(v['name']))} · {esc(loc(v['type']))} · Sch 1: {esc(loc(v['sch1']))}{warn}</span><br>
 <span class="chip">{esc(loc(v['group']))}</span><span class="chip">{esc(loc(v['location']))}</span>
 <div class="small">{esc(loc(v['vac_note']))}</div><b>{esc(u('crit'))}</b><ul>{crit}</ul>{f'<b>{esc(u("chg"))}</b><ul class="new">{chg}</ul>' if chg else ''}</div>""", unsafe_allow_html=True)
-        st.caption(f"{u('src')}: " + src_links(v["src"]))
+            st.caption(f"{u('src')}: " + src_links(v["src"]))
     st.caption(u("warn_mark"))
     st.subheader(u("thr"))
     for t in data["thresholds_2026_27"].values():
         st.markdown(f"**{t['value']:,}** · {loc(t['label'])}" + ("" if t["verify"] == "ok" else " ⚠") + f"  \n<span class='small'>{src_links(t['src'])}</span>", unsafe_allow_html=True)
 
 elif page == "points":
-    st.markdown(f'<div class="ltitle">{esc(u("t_points"))}</div>', unsafe_allow_html=True)
+    title("t_points")
     P = data["points_test_schedule_6D"]
     st.info(loc(P["note"]))
     y = u("years")
-    def table(title, rows):
-        st.markdown(f"**{title}**")
-        st.dataframe(pd.DataFrame(rows, columns=["", u("points")]), hide_index=True, use_container_width=True)
-    c1, c2 = st.columns(2)
+    def table(ttl, rows):
+        st.markdown(f"**{ttl}**")
+        st.dataframe(pd.DataFrame(rows, columns=["", u("points")]), hide_index=True, width="stretch")
+    c1, c2, c3 = st.columns(3)
     with c1:
         table(u("p_age"), [[f"{a}–{b}", p] for a, b, p in P["age"]])
         table(u("p_eng"), [["Competent", 0], ["Proficient", 10], ["Superior", 20]])
-        table(u("p_edu"), [[EDU["doctorate"][I], 20], [EDU["bachelor_or_masters"][I], 15], [EDU["diploma_or_trade"][I], 10]])
     with c2:
         table(u("p_emp_o"), [[f"{u('lt')} 3 {y}", 0], [f"3–4 {y}", 5], [f"5–7 {y}", 10], [f"8–10 {y}", 15]])
         table(u("p_emp_a"), [[f"1–2 {y}", 5], [f"3–4 {y}", 10], [f"5–7 {y}", 15], [f"8–10 {y}", 20]])
         st.caption(u("p_cap"))
+    with c3:
+        table(u("p_edu"), [[EDU["doctorate"][I], 20], [EDU["bachelor_or_masters"][I], 15], [EDU["diploma_or_trade"][I], 10]])
         table(u("p_nom"), [["190", 5], ["491", 15]])
     table(u("p_partner"), [[PARTNER["single_or_partner_citizen_pr"][I], 10], [PARTNER["skilled_partner"][I], 10], [PARTNER["partner_competent_english"][I], 5]])
     table(u("p_other"), [["Specialist education (STEM)", 10], ["Australian study", 5], ["Professional Year", 5], ["NAATI CCL", 5], [u("regional"), 5]])
-    st.caption(u("calc") + "  ·  " + src_links(P["src"]))
+
+    st.markdown(f'<a href="?page=check&lang={lang}" target="_self">→ {esc(u("calc"))}</a>  ·  ' + src_links(P["src"]), unsafe_allow_html=True)
 
 elif page == "cost":
-    st.markdown(f'<div class="ltitle">{esc(u("t_cost"))}</div>', unsafe_allow_html=True)
+    title("t_cost")
     ON = {"500", "590", "485", "820/801", "804/864/884"}
-    opts = [v for v in data["visas"]]
-    v = st.selectbox(u("cost_pick"), opts, format_func=lambda v: f"{v['subclass']} · {loc(v['name'])}")
+    priced = [v for v in data["visas"] if v["vac"]]
+    by = {v["subclass"]: v for v in priced}
     on = st.toggle(u("cost_on"), value=False)
-    if v["vac"]:
-        sur = 1500 if (on and v["subclass"] in ON) else 0
-        c1, c2 = st.columns(2)
-        c1.metric(u("cost_base"), f"{v['vac']:,} AUD"); c2.metric(u("cost_sur"), f"{sur:,} AUD")
-        st.markdown(f"<div class='small'>{esc(u('cost_total'))}</div><div class='big'>{v['vac'] + sur:,} AUD</div>", unsafe_allow_html=True)
-        if loc(v["vac_note"]):
-            st.caption(loc(v["vac_note"]))
-    else:
-        st.warning(u("cost_na"))
+    st.markdown(f"**{u('path')}**")
+    path = st.pills(u("cmp"), list(by), selection_mode="multi", default=[s for s in ("500", "485", "190") if s in by], label_visibility="collapsed") or []
+    if path:
+        rows = [{"visa": s, "base": by[s]["vac"], "sur": 1500 if (on and s in ON) else 0} for s in path]
+        df = pd.DataFrame(rows)
+        long = df.melt("visa", ["base", "sur"], var_name="part", value_name="AUD")
+        long["part"] = long["part"].map({"base": u("cost_base"), "sur": u("cost_sur")})
+        ch = alt.Chart(long).mark_bar(cornerRadiusEnd=6, size=26).encode(
+            y=alt.Y("visa:N", sort=path, title=None), x=alt.X("AUD:Q", stack=True, title="AUD"),
+            color=alt.Color("part:N", scale=alt.Scale(range=["#0a84ff", "#ff9f0a"]), legend=alt.Legend(orient="bottom", title=None)),
+            tooltip=["visa", "part", alt.Tooltip("AUD:Q", format=",")]).properties(height=alt.Step(44))
+        st.altair_chart(ch, width="stretch")
+        tot = int(df["base"].sum() + df["sur"].sum())
+        st.markdown(f"<div class='small'>{esc(u('cost_total'))} · {' → '.join(path)}</div><div class='big'>{num(tot)} AUD</div>", unsafe_allow_html=True)
+        for s in path:
+            if loc(by[s]["vac_note"]):
+                st.caption(f"{s}: {loc(by[s]['vac_note'])}")
     st.info(u("cost_note"))
-    st.link_button(u("estimator"), SRC["ha_estimator"]["url"], use_container_width=True)
+    st.link_button(u("estimator"), SRC["ha_estimator"]["url"], width="stretch")
     st.caption(f"{u('src')}: " + src_links(["legis_measures1", "legis_onshore", "ha_pricing"]))
 
+elif page == "data":
+    title("t_data")
+    st.markdown(f"""<div class="stat"><div><b>{num(KP['population']/1e6, 2)}M</b><span>{esc(u('m_pop').split(' (')[0])} · 03/2026</span></div>
+<div><b>{num(KP['nom'])}</b><span>{esc(u('m_nom'))}</span></div><div><b>{num(KP['overseas_born_pct'], 0)}%</b><span>{esc(loc(INS['facts'][4]['k']))} · 06/2025</span></div>
+<div><b>{num(KP['program_2526'])}</b><span>Migration Program 2025-26</span></div></div>""", unsafe_allow_html=True)
+    MET = {"nom": u("m_nom"), "growth": u("m_growth"), "a190": u("m_190"), "a491": u("m_491"), "pop_k": u("m_pop")}
+    m = st.segmented_control(u("metric"), list(MET), default="nom", format_func=MET.get) or "nom"
+    sdf = pd.DataFrame([{"state": s["code"], "name": loc(s["name"]), **{k: s[k] for k in MET}} for s in INS["states"]])
+    sel = alt.selection_point(fields=["state"], on="pointerover", empty=False)
+    ch = alt.Chart(sdf).mark_bar(cornerRadiusEnd=8).encode(
+        y=alt.Y("state:N", sort="-x", title=None), x=alt.X(f"{m}:Q", title=MET[m]),
+        color=alt.condition(sel, alt.value("#ff9f0a"), alt.value("#0a84ff")),
+        tooltip=["name", alt.Tooltip(f"{m}:Q", title=MET[m], format=",")]).add_params(sel).properties(height=320)
+    st.altair_chart(ch, width="stretch")
+    st.caption(isrc(INS["states_src"]) + f" · 190/491: {INS['alloc_year']}")
+    st.markdown(f"### {u('gallery')}")
+    cards = ["pop", "states", "alloc", "born", "program", "econ", "arrivals"]
+    cols = st.columns(3)
+    for i, cdk in enumerate(cards):
+        f = HERE / "assets" / "info" / f"{cdk}-{lang}.png"
+        if f.exists():
+            with cols[i % 3]:
+                st.image(str(f), width="stretch")
+                st.download_button(f"⬇ {u('dl')}", f.read_bytes(), file_name=f"visa-uc-2027-{cdk}-{lang}.png", mime="image/png", key=f"dl_{cdk}", width="stretch")
+    st.markdown(f"**{u('share')}**")
+    share_row("data", u("t_data") + " · " + u("app"), "data")
+    st.caption(u("update_note") + " " + isrc(["abs_pop", "abs_om", "abs_cob", "ha_prog", "ha_alloc", "rba", "abs_cpi", "abs_lf"]))
+
+elif page == "aus":
+    title("t_aus")
+    st.markdown(f"**{u('facts')}**")
+    st.markdown('<div class="fgrid">' + "".join(
+        f'<div class="fact"><div class="g">{svg(f["icon"], 22, "#fff")}</div><b>{esc(loc(f["k"]))}</b><div class="v">{esc(loc(f["v"]))}</div></div>' for f in INS["facts"]) + "</div>", unsafe_allow_html=True)
+    st.caption(isrc(sorted({f["src"] for f in INS["facts"]})))
+    st.markdown(f"### {u('state_pick')}")
+    codes = [s["code"] for s in INS["states"]]
+    sc = st.segmented_control(u("state_pick"), codes, default="VIC", label_visibility="collapsed") or "VIC"
+    s = next(x for x in INS["states"] if x["code"] == sc)
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric(u("m_pop"), num(s["pop_k"], 1), f"+{num(s['growth'], 1)}%")
+    c2.metric(u("m_nom"), num(s["nom"])); c3.metric(u("m_190"), num(s["a190"])); c4.metric(u("m_491"), num(s["a491"]))
+    st.markdown(f'<div class="state"><b style="font-size:20px">{esc(loc(s["name"]))}</b><div class="small">{esc(u("capital"))}: {esc(s["capital"])}</div></div>', unsafe_allow_html=True)
+    st.link_button(f"↗ {u('state_site')}", s["url"], width="stretch")
+    st.caption(isrc(INS["states_src"]))
+    st.markdown(f"### {u('loop')}")
+    st.markdown(f"""<svg viewBox="0 0 360 230" style="width:100%;max-width:560px;display:block;margin:auto" font-family="-apple-system,Be Vietnam Pro,Noto Sans SC,sans-serif">
+<g fill="none" stroke="#c7c7cc" stroke-width="2"><path d="M180 40 L70 180 L290 180 Z"/></g>
+<circle cx="180" cy="40" r="32" fill="#0a84ff"/><circle cx="70" cy="180" r="32" fill="#30b158"/><circle cx="290" cy="180" r="32" fill="#bf5af2"/><circle cx="180" cy="130" r="40" fill="#ff9f0a"/>
+<g fill="#fff" font-size="12" font-weight="700" text-anchor="middle"><text x="180" y="44">{esc(u('loop_e'))}</text><text x="70" y="184">{esc(u('loop_p'))}</text><text x="290" y="184">{esc(u('loop_c'))}</text><text x="180" y="134">{esc(u('loop_m'))}</text></g>
+<g fill="#8e8e93" font-size="10" text-anchor="middle"><text x="110" y="100">{num(KP['cash_rate'], 2)}% · {num(KP['unemployment'], 1)}%</text><text x="180" y="222">{num(KP['program_2526'])} PR · 2025-26</text><text x="255" y="100">{num(KP['overseas_born_pct'], 0)}% born overseas</text></g></svg>""", unsafe_allow_html=True)
+    st.markdown(f'<a href="?page=articles&lang={lang}" target="_self">→ {esc(u("t_articles"))}</a>', unsafe_allow_html=True)
+
+elif page == "articles":
+    title("t_articles")
+    arts = INS["articles"]
+    cur = st.query_params.get("a")
+    st.markdown('<div class="agrid">' + "".join(
+        f'<a class="art" href="?page=articles&lang={lang}&a={a["id"]}" target="_self"><span class="top" style="background:linear-gradient(160deg,{a["color"]})"><span class="tg">{svg(a["icon"], 16, "#fff")} {esc(loc(a["tag"]))}</span><span class="h">{esc(loc(a["title"]))}</span></span><span class="p">{esc(loc(a["lede"]))}</span></a>'
+        for a in arts) + "</div>", unsafe_allow_html=True)
+    ids = [a["id"] for a in arts]
+    pick = st.segmented_control(u("read"), ids, default=cur if cur in ids else ids[0], format_func=lambda i: next(loc(a["tag"]) for a in arts if a["id"] == i), label_visibility="collapsed") or ids[0]
+    a = next(x for x in arts if x["id"] == pick)
+    paras = "".join(f"<p>{esc(x)}</p>" for x in loc(a["body"]))
+    st.markdown(f'<div class="story"><h2 style="margin-bottom:4px">{esc(loc(a["title"]))}</h2><p class="lede">{esc(loc(a["lede"]))}</p>{paras}<div class="take">💡 {esc(u("key"))}: {esc(loc(a["takeaway"]))}</div></div>', unsafe_allow_html=True)
+    st.caption(f"{u('src')}: " + isrc(a["src"]))
+    share_row(f"articles&a={a['id']}", loc(a["title"]), a["id"])
+    st.caption(u("ai_note"))
+
+elif page == "jokes":
+    title("t_jokes")
+    TOP = {"all": u("j_all"), "lang": u("j_lang"), "life": u("j_life"), "nature": u("j_nature"), "politics": u("j_politics")}
+    tp = st.pills(u("filter"), list(TOP), default="all", format_func=TOP.get, label_visibility="collapsed") or "all"
+    pool = [j for j in JOKES if tp == "all" or j["topic"] == tp]
+    seen = st.session_state.setdefault("jseen", set())
+    idx = st.session_state.get("jidx", 0) % len(pool)
+    if st.button(u("j_next"), type="primary", width="stretch"):
+        choices = [i for i in range(len(pool)) if i != idx] or [0]
+        idx = random.choice(choices); st.session_state["jidx"] = idx
+    j = pool[idx]; seen.add(j["title"]["en"])
+    st.markdown(f'<div class="joke"><div class="em">{j["emoji"]}</div><h3>{esc(loc(j["title"]))}</h3><p>{esc(loc(j["joke"]))}</p></div>', unsafe_allow_html=True)
+    with st.expander("💡 " + u("j_tip")):
+        st.write(loc(j["tip"]))
+    fb = st.feedback("faces", key=f"fb_{j['title']['en']}")
+    if fb is not None:
+        st.toast(u("j_thanks"))
+    st.progress(len(seen) / len(JOKES), text=u("j_count").format(a=len(seen), b=len(JOKES)))
+    with st.expander("📚 " + u("j_all")):
+        for x in pool:
+            st.markdown(f"**{x['emoji']} {loc(x['title'])}**  \n{loc(x['joke'])}  \n<span class='small'>💡 {esc(loc(x['tip']))}</span>", unsafe_allow_html=True)
+
 elif page == "naati":
-    st.markdown(f'<div class="ltitle">{esc(u("t_naati"))}</div>', unsafe_allow_html=True)
+    title("t_naati")
     st.markdown(u("naati_intro"))
     st.markdown("**" + u("naati_docs") + "**")
-    st.markdown("\n".join("- " + x for x in u("naati_list")))
+    docs = st.pills(u("naati_docs"), u("naati_list"), selection_mode="multi", label_visibility="collapsed") or []
+    if docs:
+        st.success(f"✓ {len(docs)} / {len(u('naati_list'))}")
     st.markdown(u("naati_how"))
-    st.link_button("🌐 " + u("naati_btn"), SRC["naati"]["url"], type="primary", use_container_width=True)
+    st.link_button("🌐 " + u("naati_btn"), SRC["naati"]["url"], type="primary", width="stretch")
     st.success(u("naati_ccl"))
 
 elif page == "agent":
-    st.markdown(f'<div class="ltitle">{esc(u("t_agent"))}</div>', unsafe_allow_html=True)
+    title("t_agent")
     st.markdown(u("ag_intro"))
     st.markdown("**" + u("ag_check") + "**")
     marn = st.text_input(u("ag_marn"), max_chars=7).strip()
     if marn:
         st.success(u("ag_ok")) if re.fullmatch(r"\d{7}", marn) else st.error(u("ag_bad"))
-    st.link_button("🔎 " + u("ag_btn"), SRC["omara"]["url"], type="primary", use_container_width=True)
+    st.link_button("🔎 " + u("ag_btn"), SRC["omara"]["url"], type="primary", width="stretch")
     st.markdown("### " + u("ag_partners"))
     agents = []
     try:
@@ -415,21 +626,26 @@ elif page == "agent":
     st.caption(u("ag_disc"))
 
 elif page == "install":
-    st.markdown(f'<div class="ltitle">{esc(u("t_install"))}</div>', unsafe_allow_html=True)
+    title("t_install")
     st.caption(u("install_cap"))
     img = HERE / "assets" / f"huong-dan-cai-app-{lang}.png"
     if img.exists():
-        st.image(str(img), use_container_width=True)
-        st.download_button("⬇ PNG", img.read_bytes(), file_name=img.name, mime="image/png")
+        c1, _ = st.columns([1, 1])
+        c1.image(str(img), width="stretch")
+        c1.download_button("⬇ PNG", img.read_bytes(), file_name=img.name, mime="image/png")
+    share_row("install", u("app"), "install")
 
 elif page == "news":
-    st.markdown(f'<div class="ltitle">{esc(u("t_news"))}</div>', unsafe_allow_html=True)
+    title("t_news")
     st.markdown("**" + u("sys") + "**")
     for c in data["system_changes"]:
-        st.markdown(f"- **{loc(c['topic'])}**: {loc(c['text'])}" + ("" if c["verify"] == "ok" else " ⚠") + (f"  \n  <span class='small'>{src_links(c['src'])}</span>" if c.get("src") else ""), unsafe_allow_html=True)
-    st.markdown("**" + u("srcs") + "**")
-    for s in SRC.values():
-        st.markdown(f"- [{s['title']}]({s['url']})")
+        with st.expander(loc(c["topic"]) + ("" if c["verify"] == "ok" else " ⚠")):
+            st.write(loc(c["text"]))
+            if c.get("src"):
+                st.caption(src_links(c["src"]))
+    with st.expander(u("srcs")):
+        for s in SRC.values():
+            st.markdown(f"- [{s['title']}]({s['url']})")
 
 st.divider()
 st.caption(f"{u('as_at')} {meta['as_at']} · {loc(meta['disclaimer'])}")

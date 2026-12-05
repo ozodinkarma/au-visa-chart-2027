@@ -68,3 +68,11 @@ Lộ trình gợi ý:
 ## Nguồn chính
 
 Xem mục `sources` trong `visa_data.json` hoặc cuối trang chart. Chart cũ: `visa-chart-final-all-schedule-1-and-2-requirement.pdf` (VU, khoảng 2019–2020).
+
+## Update 3 (Dec 2026): data, stories, culture
+- Wide desktop layout (no phone frame); original minimalist SVG icons in `icons.py`.
+- Self-check uses sliders and a live points gauge.
+- `insights.json`: Australia facts, federal/state migration data (ABS, RBA, Home Affairs) and trilingual articles.
+- `jokes.json`: light-hearted Aussie culture-shock stories (vi/en/zh).
+- Infographics: `python make_infographics.py` renders `assets/info/<card>-<lang>.png` (1080x1350) from `insights.json`.
+  To refresh: update the numbers in `insights.json` from the official release, run the script, commit and push.
