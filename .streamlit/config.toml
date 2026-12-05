@@ -1,17 +1,17 @@
 [theme]
-primaryColor = "#007aff"
+primaryColor = "#ff5a36"
 font = "sans serif"
 
 [theme.light]
-primaryColor = "#007aff"
-backgroundColor = "#f2f2f7"
+primaryColor = "#ff5a36"
+backgroundColor = "#f5f4f0"
 secondaryBackgroundColor = "#ffffff"
-textColor = "#000000"
+textColor = "#141414"
 
 [theme.dark]
-primaryColor = "#0a84ff"
-backgroundColor = "#000000"
-secondaryBackgroundColor = "#1c1c1e"
+primaryColor = "#ff5a36"
+backgroundColor = "#0d0d0d"
+secondaryBackgroundColor = "#1a1a1a"
 textColor = "#f2f2f7"
 
 [client]

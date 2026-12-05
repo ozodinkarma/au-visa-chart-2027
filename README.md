@@ -88,3 +88,7 @@ Xem mục `sources` trong `visa_data.json` hoặc cuối trang chart. Chart cũ:
 - App name shown at the top: `APP_NAME` in app.py (now "Southern Compass").
 - Driving mode (toggle "🚗"): browser speech recognition (free, no key) listens for section names; `assistant.local_command()` maps them to pages and builds a spoken answer from the app's own data; the reply is read aloud with gTTS. Commands: "visa 482", "đọc bài viết", "chuyện cười", "lịch hôm nay", "xin xăm", "tiếp theo", "đọc tiếp", "nhắc lại", "tắt nghe".
 - "💬 Hỏi AI" floating chat + free-form voice questions use Google Gemini Flash-Lite (free tier), grounded only in app content. Needs Streamlit secret `GEMINI_API_KEY` (optional `GEMINI_MODEL`). Without a key, section commands still work.
+
+## Update 6 (2026-12-06)
+- Redesign "minimal + curious": paper/ink palette, accent #ff5a36, neutral icon tiles with peeking hint dots, compass hero with a daily "?" teaser, flags-only language switch.
+- jokes.json: 30 longer original stories with scene/props; `joke_svg()` draws a line-art illustration. The daily task adds 30 per day until 1000.
