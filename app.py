@@ -911,7 +911,7 @@ export default function(component){
     if(W.on){ W.on=false; stopRec(); try{W.audio.pause()}catch(e){} if(window.speechSynthesis) speechSynthesis.cancel(); W.speaking=false; W.state=''; W.ui(); return; }
     W.on=true; try{ W.audio.src=W.d.silent; const p=W.audio.play(); if(p && p.catch) p.catch(()=>{}); }catch(e){}
     if(SR){ try{ const r0=new SR(); r0.lang=W.d.lang; r0.onend=()=>{}; r0.start(); r0.abort(); }catch(e){} }
-    W.state=W.d.l.think; W.ui(); W.send('heard', '__start__␞'+Date.now());
+    W.state=W.d.l.think; W.ui(); let g0='__start__'; try{ if(localStorage.getItem('sc_greet')) g0='__resume__'; localStorage.setItem('sc_greet','1'); }catch(e){} W.send('heard', g0+'␞'+Date.now());
   };
   W.ui();
   if(data.id && data.id!==W.last){ W.last=data.id; if(data.off){ W.on=false; } W.say(data); }
@@ -945,7 +945,7 @@ if st.toggle("🚗 " + VL["drive"], key="drive"):
         if heard and heard != st.session_state.get("v_seen"):
             st.session_state["v_seen"] = heard
             txt = heard.split("␞")[0].strip()
-            voice_reply(run_cmd(txt, True, "v_hist"), "" if txt == "__start__" else txt)
+            voice_reply(run_cmd(txt, True, "v_hist"), "" if txt in ("__start__", "__resume__") else txt)
             st.rerun()
         if vs.get("heard") or vs.get("text"):
             st.markdown(f'<div class="vlog">{"<b>" + esc(VL["you"]) + ":</b> " + esc(vs["heard"]) + "<br>" if vs.get("heard") else ""}<b>{esc(VL["app"])}:</b> {esc(vs.get("text", ""))}</div>', unsafe_allow_html=True)

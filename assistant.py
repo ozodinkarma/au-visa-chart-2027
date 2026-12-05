@@ -51,7 +51,7 @@ KW = [
 L = {
     "vi": {"open": "Đã mở mục {t}.", "hands": "Mục này cần chạm để nhập. Hãy làm khi đã dừng xe an toàn.", "screen": "Chi tiết hiện trên màn hình, bạn xem khi đã dừng xe nhé.",
            "help": "Bạn có thể nói: trang chủ, visa 482, chi phí, tính điểm, số liệu, đọc bài viết, tin mới, nước Úc, chuyện cười, lịch hôm nay, xin xăm, tiếp theo, đọc tiếp, nhắc lại, hoặc tắt nghe.",
-           "hello": "Chế độ lái xe đã bật. Tôi sẽ đọc cho bạn nghe, bạn chỉ cần nói tên mục. ", "bye": "Đã tắt chế độ nghe. Lái xe an toàn nhé.",
+           "hello": "Xin chào, tôi có thể giúp gì cho bạn hôm nay?", "bye": "Đã tắt chế độ nghe. Lái xe an toàn nhé.",
            "nokey": "Tôi chưa hiểu câu này. ", "visas": "Có {n} loại visa. Hãy nói số visa, ví dụ visa 482 hoặc visa 190, để nghe tóm tắt.",
            "visa": "Visa {sc}, {nm}. Nhóm {g}, loại {ty}. Thời hạn: {stay}. Làm việc: {work}. Đường lên thường trú: {pr}. Lệ phí chính: {fee}. Điều kiện chính: {crit}. Nói visa khác để nghe visa tiếp theo.",
            "art": "Bài viết: {t}. {l} Điểm mấu chốt: {k} Nói đọc tiếp để nghe toàn bài, hoặc bài khác.", "artfull": "{t}. {b} Điểm mấu chốt: {k}",
@@ -71,7 +71,7 @@ L = {
                      "home": "Trang chủ gồm công cụ, khám phá và hỗ trợ."}},
     "en": {"open": "Opened {t}.", "hands": "This section needs typing or tapping. Please use it once you've parked safely.", "screen": "Details are on screen; have a look once you've stopped.",
            "help": "You can say: home, visa 482, cost, points, data, read articles, news, Australia, jokes, today's calendar, fortune stick, next, read more, repeat, or stop listening.",
-           "hello": "Driving mode is on. I'll read things out; just say a section name. ", "bye": "Listening is off. Drive safely.",
+           "hello": "Hello, how can I help you today?", "bye": "Listening is off. Drive safely.",
            "nokey": "Sorry, I didn't catch a section there. ", "visas": "There are {n} visa types. Say a visa number, like visa 482 or visa 190, to hear a summary.",
            "visa": "Visa {sc}, {nm}. Group {g}, {ty}. Stay: {stay}. Work: {work}. Path to permanent residence: {pr}. Main fee: {fee}. Key criteria: {crit}. Say next visa to hear the next one.",
            "art": "Article: {t}. {l} Key takeaway: {k} Say read more for the full article, or another.", "artfull": "{t}. {b} Key takeaway: {k}",
@@ -90,7 +90,7 @@ L = {
                      "home": "Home has tools, explore and help."}},
     "zh": {"open": "已打开{t}。", "hands": "此栏目需要输入或点击，请在安全停车后使用。", "screen": "详细内容在屏幕上，请停车后查看。",
            "help": "你可以说：主页、签证482、费用、积分、数据、读文章、新闻、澳洲、笑话、今天黄历、求签、下一个、继续读、重复，或关闭。",
-           "hello": "驾驶模式已开启。我会为你朗读，只需说出栏目名称。", "bye": "已关闭收听。祝你行车安全。",
+           "hello": "你好，今天有什么可以帮你？", "bye": "已关闭收听。祝你行车安全。",
            "nokey": "抱歉，没听出是哪个栏目。", "visas": "共有{n}类签证。请说签证编号，例如签证482或签证190，听取摘要。",
            "visa": "签证{sc}，{nm}。类别：{g}，{ty}。停留：{stay}。工作：{work}。永居途径：{pr}。主申请费：{fee}。主要条件：{crit}。说下一个可听下一类签证。",
            "art": "文章：{t}。{l} 要点：{k} 说继续读可听全文，或说下一个。", "artfull": "{t}。{b} 要点：{k}",
@@ -122,7 +122,7 @@ CMD = {"stop", "help", "next", "more", "repeat", "xam"}
 def is_question(text):
     """True for a free-form question that only names a section in passing (no visa number, no command)."""
     f, num, hits = match(text)
-    if num or any(h in CMD for h in hits) or text == "__start__":
+    if num or any(h in CMD for h in hits) or text in ("__start__", "__resume__"):
         return False
     return any(w in f" {f}" for w in QWORDS)
 
@@ -133,7 +133,9 @@ def local_command(text, lang, ctx, state):
     loc = lambda x: x.get(lang, "") if isinstance(x, dict) else (x or "")
     u = ctx["u"]
     if text == "__start__":
-        return {"say": T["hello"] + T["help"], "go": None, "set": {}}
+        return {"say": T["hello"], "go": None, "set": {}}
+    if text == "__resume__":  # greeting is spoken only the first time on this device
+        return {"say": "", "go": None, "set": {}}
     f, num, hits = match(text)
     page = state.get("page", "home")
     by = {v["subclass"]: v for v in ctx["data"]["visas"]}
