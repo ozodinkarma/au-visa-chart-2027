@@ -207,7 +207,7 @@ U.update({
  "tv_m_bad": ("Lục xung: dân gian bảo hay 'cãi nhau', nhưng tình cảm thật mới quan trọng 😉", "Clash: folklore says you'll bicker, but real feelings matter more 😉", "六冲：民间说爱拌嘴，但真感情更重要 😉"),
  "tv_m_ok": ("Bình hoà: không xung không hợp, tuỳ hai bạn vun đắp 🙂", "Neutral: no clash, no special bond, it's up to you 🙂", "平和：不冲不合，看你们经营 🙂"),
  "t_aus": ("Khám phá nước Úc", "Discover Australia", "认识澳洲"), "t_data": ("Dữ liệu di dân", "Migration data", "移民数据"),
- "t_articles": ("Tin & phân tích", "Stories & analysis", "资讯与分析"), "t_jokes": ("Chuyện cười kiểu Úc", "Aussie culture laughs", "澳式笑话"),
+ "t_articles": ("Tin & phân tích", "Stories & analysis", "资讯与分析"), "t_jokes": ("Chuyện cười kiểu Úc", "Aussie culture laughs", "澳式笑话"), "t_games": ("Trò chơi", "Mini games", "小游戏"),
  "t_news": ("Thay đổi luật", "Law changes", "法规变化"),
  "sec_tools": ("Công cụ", "Tools", "工具"), "sec_explore": ("Khám phá", "Explore", "探索"), "sec_help": ("Hỗ trợ", "Help", "帮助"),
  "live": ("Điểm ước tính (cập nhật khi bạn kéo)", "Estimated points (updates as you drag)", "估算分数（拖动即更新）"),
@@ -734,12 +734,12 @@ TILES = {  # key: (icon, label key, gradient)
  "check": ("check", "t_check", "#0a84ff,#64d2ff"), "chart": ("chart", "t_chart", "#5e5ce6,#bf5af2"), "points": ("points", "t_points", "#ff375f,#ff6482"),
  "cost": ("cost", "t_cost", "#30b158,#63e6be"), "data": ("data", "t_data", "#0a3d91,#2f7df6"), "aus": ("aus", "t_aus", "#ff9f0a,#ffd60a"),
  "articles": ("spark", "t_articles", "#1c1c1e,#48484a"), "jokes": ("smile", "t_jokes", "#af52de,#ff6bd6"), "tuvi": ("moon", "t_tuvi", "#8a1c1c,#d4a017"), "guide": ("flag", "t_guide", "#0a84ff,#5e5ce6"), "gopy": ("heart", "t_fb", "#ff375f,#ff9f0a"), "news": ("news", "t_news", "#ff453a,#ff9f0a"),
- "naati": ("naati", "t_naati", "#ff9500,#ffb340"), "agent": ("agent", "t_agent", "#0b5d3b,#30b158"), "install": ("install", "t_install", "#636366,#aeaeb2"),
+ "naati": ("naati", "t_naati", "#ff9500,#ffb340"), "agent": ("agent", "t_agent", "#0b5d3b,#30b158"), "install": ("install", "t_install", "#636366,#aeaeb2"), "games": ("game", "t_games", "#30b158,#ffd60a"),
 }
 
 
 HINT = {"check": "2’", "chart": str(len(data["visas"])), "points": "65", "cost": "$", "naati": "文", "agent": "✓", "data": "%", "aus": "★",
-        "articles": "new", "jokes": "?!", "tuvi": "☯", "news": "!", "guide": "hi", "gopy": "♥", "install": "+"}
+        "articles": "new", "jokes": "?!", "tuvi": "☯", "news": "!", "guide": "hi", "gopy": "♥", "install": "+", "games": "▶"}
 
 
 def icon_link(k):
@@ -974,7 +974,7 @@ def joke_svg(j):
 
 # ---------------------------------------------------------------- pages
 if page == "home":
-    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "aus", "jokes", "tuvi", "news"]), ("sec_help", ["guide", "gopy", "install"])):
+    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "aus", "jokes", "games", "tuvi", "news"]), ("sec_help", ["guide", "gopy", "install"])):
         st.markdown(f'<div class="sect">{esc(u(sec))}</div><div class="spring">' + "".join(icon_link(k) for k in keys) + "</div>", unsafe_allow_html=True)
     st.markdown(f'<a class="cta" style="background:linear-gradient(160deg,#0a84ff,#5e5ce6)" href="?page=guide&lang={lang}" target="_self">👋 {esc(u("g_hi"))} · {esc(u("t_guide"))} · {esc(u("t_fb"))}</a>', unsafe_allow_html=True)
     a = ARTS["articles"][0]
@@ -1482,6 +1482,14 @@ elif page == "agent":
 <div class="small">{esc(u('ag_serv'))}: {esc(', '.join(a.get('services', [])))}</div><div class="small">{esc(u('ag_fee'))}: {esc(a.get('fee_note','—'))}</div>
 <div class="small">{esc(u('ag_ver'))} {esc(a.get('verified_on','—'))}</div></div>""", unsafe_allow_html=True)
     st.caption(u("ag_disc"))
+
+elif page == "games":
+    title("t_games")
+    _g = (Path(__file__).parent / "games.html").read_text(encoding="utf-8")
+    _g = _g.replace("window.__LANG__", json.dumps(lang))
+    _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html
+    _frame(_g, height=760)
+    st.caption({"vi": "Đang lái xe thì đừng chơi nhé. Kỷ lục chỉ lưu trên máy bạn.", "en": "Please don't play while driving. Best scores stay on your device.", "zh": "开车时请勿游戏。最高分只保存在你的设备上。"}[lang])
 
 elif page == "install":
     title("t_install")

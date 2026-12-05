@@ -92,3 +92,7 @@ Xem mục `sources` trong `visa_data.json` hoặc cuối trang chart. Chart cũ:
 ## Update 6 (2026-12-06)
 - Redesign "minimal + curious": paper/ink palette, accent #ff5a36, neutral icon tiles with peeking hint dots, compass hero with a daily "?" teaser, flags-only language switch.
 - jokes.json: 30 longer original stories with scene/props; `joke_svg()` draws a line-art illustration. The daily task adds 30 per day until 1000.
+
+## Update 7
+- Xin xăm: 100 quẻ có phần dịch thơ thất ngôn tứ tuyệt và thầy giảng bằng lục bát (giữ nguyên câu trích Hán Việt). Giọng đọc nam trầm chung (edge-tts vi-VN-NamMinhNeural, chậm, thấp, ngắt nhịp theo vần), dự phòng gTTS.
+- Trò chơi (games.html): rắn săn trái rừng, vẹt mào vỗ cánh, kangaroo vượt đồi. Tự làm, miễn phí, không quảng cáo, kỷ lục lưu trên máy.

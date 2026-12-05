@@ -11,7 +11,7 @@ import unicodedata
 from datetime import date
 
 VERSION = 2
-PAGES = ["home", "check", "chart", "points", "cost", "naati", "agent", "data", "articles", "aus", "jokes", "tuvi", "news", "guide", "gopy", "install"]
+PAGES = ["home", "check", "chart", "points", "cost", "naati", "agent", "data", "articles", "aus", "jokes", "tuvi", "news", "guide", "gopy", "install", "games"]
 
 
 def fold(s):
@@ -36,6 +36,7 @@ KW = [
     ("news", ["thay doi", "tin moi", "cap nhat", "tin tuc", "news", "changes", "update", "新闻", "变化", "更新"]),
     ("aus", ["nuoc uc", "ve uc", "thong tin uc", "bang nao", "australia", "澳洲", "澳大利亚"]),
     ("jokes", ["chuyen cuoi", "buon cuoi", "hai huoc", "van hoa", "joke", "funny", "laugh", "笑话", "搞笑"]),
+    ("games", ["tro choi", "choi game", "game", "ran san moi", "con ran", "vet mao", "kangaroo nhay", "play a game", "snake", "游戏", "贪吃蛇"]),
     ("tuvi", ["tu vi", "lich van su", "am lich", "lich", "ngay tot", "hoang dao", "con giap", "horoscope", "calendar", "lunar", "黄历", "农历", "生肖"]),
     ("naati", ["naati", "phien dich", "dich thuat", "translator", "interpreter", "翻译"]),
     ("agent", ["dai ly", "agent", "mara", "omara", "luat su", "lawyer", "代理", "律师"]),
@@ -64,7 +65,7 @@ L = {
            "short": {"naati": "NAATI là cơ quan cấp chứng chỉ phiên dịch và biên dịch. Trên màn hình có đường dẫn tới trang chính thức.",
                      "agent": "Mục đại lý giúp bạn kiểm tra số MARN của đại lý di trú đã đăng ký với OMARA.",
                      "guide": "Lời chào từ nhóm sinh viên Luật và Công nghệ tại Úc, cùng hướng dẫn dùng app.",
-                     "gopy": "Mục góp ý cho phép bạn gửi ý kiến, có thể ẩn danh.", "install": "Mục này hướng dẫn cài app lên màn hình điện thoại.",
+                     "gopy": "Mục góp ý cho phép bạn gửi ý kiến, có thể ẩn danh.", "install": "Mục này hướng dẫn cài app lên màn hình điện thoại.", "games": "Mục trò chơi có rắn săn trái rừng, vẹt mào vỗ cánh và kangaroo vượt đồi. Khi đang lái xe xin đừng chơi nhé.",
                      "home": "Trang chủ gồm công cụ, khám phá và hỗ trợ."}},
     "en": {"open": "Opened {t}.", "hands": "This section needs typing or tapping. Please use it once you've parked safely.", "screen": "Details are on screen; have a look once you've stopped.",
            "help": "You can say: home, visa 482, cost, points, data, read articles, news, Australia, jokes, today's calendar, fortune stick, next, read more, repeat, or stop listening.",
@@ -83,7 +84,7 @@ L = {
            "short": {"naati": "NAATI certifies translators and interpreters. The official link is on screen.",
                      "agent": "The agent page lets you check a migration agent's MARN with OMARA.",
                      "guide": "A welcome from the law and technology student team, with tips on using the app.",
-                     "gopy": "The feedback page lets you send comments, anonymously if you like.", "install": "This page shows how to add the app to your home screen.",
+                     "gopy": "The feedback page lets you send comments, anonymously if you like.", "install": "This page shows how to add the app to your home screen.", "games": "The games page has a bush tucker snake, a cockatoo flap and a roo hill run. Please don't play while driving.",
                      "home": "Home has tools, explore and help."}},
     "zh": {"open": "已打开{t}。", "hands": "此栏目需要输入或点击，请在安全停车后使用。", "screen": "详细内容在屏幕上，请停车后查看。",
            "help": "你可以说：主页、签证482、费用、积分、数据、读文章、新闻、澳洲、笑话、今天黄历、求签、下一个、继续读、重复，或关闭。",
@@ -100,7 +101,7 @@ L = {
            "xam": "你抽到第{n}签，{rank}。{verse} 解说：{mean} 说继续读听解签，或再来一个。仅供娱乐。",
            "tv_good": "黄道吉日", "tv_bad": "黑道日",
            "short": {"naati": "NAATI是笔译和口译认证机构，屏幕上有官方链接。", "agent": "代理页面可在OMARA核查移民代理的MARN。",
-                     "guide": "来自澳洲法律与科技学生团队的问候和使用说明。", "gopy": "反馈页面可匿名提交意见。", "install": "此页面介绍如何把应用添加到主屏幕。",
+                     "guide": "来自澳洲法律与科技学生团队的问候和使用说明。", "gopy": "反馈页面可匿名提交意见。", "install": "此页面介绍如何把应用添加到主屏幕。", "games": "游戏页面有丛林贪吃蛇、凤头鹦鹉飞飞和袋鼠闯山丘。开车时请不要玩。",
                      "home": "主页包括工具、探索和帮助。"}},
 }
 
@@ -235,7 +236,7 @@ def build_context(lang, ctx):
     loc = lambda x: x.get(lang, "") if isinstance(x, dict) else (x or "")
     out = ["APP SECTIONS (id: what it has): home: menu; check: self-check questionnaire; chart: list of 22 visa groups with criteria, steps, obligations; points: points calculator; "
            "cost: cost of each pathway; naati: NAATI info; agent: MARN check of registered agents; data: migration data infographics; articles: daily articles; aus: facts about Australia and states; "
-           "jokes: Aussie culture-shock jokes; tuvi: lunar calendar, horoscope, fortune sticks (entertainment only); news: system changes; guide: welcome guide; gopy: feedback form; install: add to home screen.",
+           "jokes: Aussie culture-shock jokes; tuvi: lunar calendar, horoscope, fortune sticks (entertainment only); news: system changes; guide: welcome guide; gopy: feedback form; install: add to home screen; games: three free original mini-games (snake, cockatoo flap, kangaroo platformer).",
            "", "DISCLAIMER: " + loc(ctx["data"]["meta"]["disclaimer"]), "", "THRESHOLDS 2026-27:"]
     for t in ctx["data"]["thresholds_2026_27"].values():
         out.append(f"- {loc(t['label'])}: {t['value']:,}")
