@@ -1507,6 +1507,8 @@ elif page == "games":
     st.markdown("<style>.st-key-aichat{display:none!important}</style>", unsafe_allow_html=True)
     _g = (Path(__file__).parent / "games.html").read_text(encoding="utf-8")
     _g = _g.replace("window.__LANG__", json.dumps(lang))
+    _ex = "".join("<script>" + _p.read_text(encoding="utf-8") + "</script>\n" for _p in sorted((Path(__file__).parent / "games").glob("*.js")))
+    _g = _g.replace("<!--EXTRA-->", "<script>window.EXTRA=[];</script>\n" + _ex)
     _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html
     _frame(_g, height=760)
     st.caption({"vi": "Đang lái xe thì đừng chơi nhé. Kỷ lục chỉ lưu trên máy bạn.", "en": "Please don't play while driving. Best scores stay on your device.", "zh": "开车时请勿游戏。最高分只保存在你的设备上。"}[lang])

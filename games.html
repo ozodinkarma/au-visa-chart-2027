@@ -5,8 +5,8 @@
 @media (prefers-color-scheme:dark){:root{--paper:#0d0d0d;--card:#1a1a1a;--ink:#f2f0ea;--mute:#8a8780;--line:#2a2a2a;--sky:#141c22}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:transparent;color:var(--ink);font:15px -apple-system,"Be Vietnam Pro",Segoe UI,sans-serif;user-select:none;-webkit-user-select:none}
-.tabs{display:flex;gap:8px;margin:2px 0 10px;flex-wrap:wrap}
-.tabs button{flex:1;min-width:100px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 8px;font:600 14px inherit;cursor:pointer}
+.tabs{display:flex;gap:8px;margin:2px 0 10px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;scroll-snap-type:x proximity}.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;scroll-snap-align:start;white-space:nowrap;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 8px;font:600 14px inherit;cursor:pointer}
 .tabs button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .stage{position:relative;max-width:420px;margin:0 auto}
 canvas{display:block;width:100%;aspect-ratio:3/4;background:var(--card);border:1px solid var(--line);border-radius:18px;touch-action:none}
@@ -16,6 +16,7 @@ canvas{display:block;width:100%;aspect-ratio:3/4;background:var(--card);border:1
 .ov h2{margin:0;font-size:24px;letter-spacing:-.02em}.ov p{margin:0;color:var(--mute);max-width:280px;line-height:1.45}
 .ov .go{margin-top:8px;background:var(--acc);color:#fff;border:0;border-radius:999px;padding:10px 22px;font:700 15px inherit}
 .pad{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:12px;pointer-events:none}
+.pad.below{position:static;margin-top:10px}.pad.below button{background:var(--card)}
 .pad.roo{justify-content:flex-start;padding:0 12px}.pad.roo button:nth-child(2){margin-right:auto}.pad.roo button:nth-child(3){width:84px}
 .pad button{pointer-events:auto;width:68px;height:58px;border-radius:18px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);color:var(--ink);font:700 22px inherit;touch-action:none;-webkit-touch-callout:none}
 .pad button:active{background:var(--ink);color:var(--paper)}
@@ -30,6 +31,7 @@ canvas{display:block;width:100%;aspect-ratio:3/4;background:var(--card);border:1
 <div class="pad" id="pad"></div>
 </div>
 <div class="note" id="note"></div>
+<!--EXTRA-->
 <script>
 const LANG=(new URLSearchParams(location.search).get("lang"))||window.__LANG__||"vi";
 const T={
@@ -161,10 +163,10 @@ function Roo(){const g={name:"roo",running:false},GY=H-70,LEN=3600;
  g.hold={l:false,r:false};g.key=k=>{if(k==" "||k=="ArrowUp"||k=="w")g.jump()};g.tap=null;
  g.pad=[["◀",null,"l"],["▶",null,"r"],["⤒",()=>g.jump()]];g.intro=T.rooP;return g}
 
-const GAMES={snake:Snake,bird:Bird,roo:Roo};
+const GAMES={snake:Snake,bird:Bird,roo:Roo};const EXT=window.EXTRA||[];EXT.forEach(e=>{GAMES[e.id]=()=>{const g=e.make();g.name=e.id;g.intro=e.intro[LANG]||e.intro.en;return g};T[e.id]=e.title[LANG]||e.title.en});
 function pick(name){if(game)game.running=false;game=GAMES[name]();game.reset();game.hud();
  document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("on",b.dataset.g==name));
- const pad=$("pad");pad.innerHTML="";pad.className="pad "+name;game.pad.forEach(([lab,fn,hold])=>{const b=document.createElement("button");b.textContent=lab;
+ const pad=$("pad");pad.innerHTML="";pad.className="pad "+name+(game.padBelow?" below":"");game.pad.forEach(([lab,fn,hold])=>{const b=document.createElement("button");b.textContent=lab;
   if(hold){b.addEventListener("pointerdown",e=>{e.preventDefault();try{b.setPointerCapture(e.pointerId)}catch(_){}game.hold[hold]=true});["pointerup","pointercancel","lostpointercapture"].forEach(t=>b.addEventListener(t,()=>{game.hold[hold]=false}))}
   else b.addEventListener("pointerdown",e=>{e.preventDefault();fn()});pad.appendChild(b)});
  overlay(T[name],game.intro,T.play)}
@@ -179,8 +181,9 @@ function zone(e){const r=cv.getBoundingClientRect(),f=(e.clientX-r.left)/r.width
 function zsync(){if(!game||!game.hold)return;const v=[...zp.values()];game.hold.zl=v.includes("l");game.hold.zr=v.includes("r")}
 cv.addEventListener("pointerdown",e=>{e.preventDefault();ts={x:e.clientX,y:e.clientY};if(!game||!game.running)return;
  if(game.name=="roo"){const z=zone(e);try{cv.setPointerCapture(e.pointerId)}catch(_){}if(z=="j")game.jump();else{zp.set(e.pointerId,z);zsync()}return}
- if(game.tap)game.tap()});
+ if(game.tap){const r=cv.getBoundingClientRect();game.tap((e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height)}});
 ["pointerup","pointercancel"].forEach(t=>cv.addEventListener(t,e=>{if(zp.delete(e.pointerId))zsync()}));
+cv.addEventListener("pointermove",e=>{if(game&&game.running&&game.drag&&e.buttons|e.pointerType=="touch"){const r=cv.getBoundingClientRect();game.drag((e.clientX-r.left)*W/r.width)}});
 cv.addEventListener("pointerup",e=>{if(!ts||!game||!game.swipe)return;const dx=e.clientX-ts.x,dy=e.clientY-ts.y;if(Math.hypot(dx,dy)>18)game.swipe(dx,dy);ts=null});
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",pal);
 $("note").textContent=T.note;pick("snake");loop();
