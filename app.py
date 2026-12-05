@@ -789,8 +789,10 @@ def icon_link(k):
 
 # ---------------------------------------------------------------- voice driving mode + AI chat
 import assistant as _asst
-if getattr(_asst, "VERSION", 0) < 2:  # Streamlit Cloud may keep an older module in memory after a push
+_amt = (HERE / "assistant.py").stat().st_mtime
+if getattr(_asst, "_MTIME", None) != _amt:  # Streamlit Cloud keeps the old module in memory after a push: reload when the file changes
     _asst = importlib.reload(_asst)
+    _asst._MTIME = _amt
 VXG = json.loads((HERE / "visa_extra.json").read_text(encoding="utf-8"))["visas"]
 ACTX = dict(u=u, data=data, VX=VXG, ARTS=ARTS, INS=INS, JOKES=JOKES, FORT=FORT, lunar=lunar, KP=KP, T=T)
 GKEY = _secret("GEMINI_API_KEY")
