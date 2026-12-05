@@ -229,9 +229,397 @@
   "daff_dragon": {
    "title": "Department of Agriculture: Dragon fruit from Vietnam (biosecurity import risk analysis)",
    "url": "https://www.agriculture.gov.au/biosecurity-trade/policy/risk-analysis/plant/dragon-fruit-from-vietnam"
+  },
+  "jsa_osl25": {
+   "title": "Jobs and Skills Australia: 2025 Occupation Shortage List",
+   "url": "https://www.jobsandskills.gov.au/news/shortages-ease-gaps-persist-2025-occupation-shortage-list"
+  },
+  "dewr_osl26": {
+   "title": "Minister for Employment: occupations in shortage continue to drop (2026)",
+   "url": "https://ministers.dewr.gov.au/rishworth/occupations-shortage-continue-drop"
+  },
+  "austrade_tour": {
+   "title": "Austrade: Australia-Vietnam tourism partnership bearing fruit (1 Nov 2024)",
+   "url": "https://www.austrade.gov.au/en/news-and-analysis/media-centre/media-releases/australia-vietnam-tourism-partnership-bearing-fruit"
+  },
+  "dfat_saes_vn": {
+   "title": "DFAT: Invested, Southeast Asia Economic Strategy to 2040, Vietnam country profile and action plan",
+   "url": "https://dfat.gov.au/countries-economies-and-regions/southeast-asia/invested-australias-southeast-asia-economic-strategy-2040/appendixes/vietnam-country-profile-and-action-plan"
+  },
+  "austrade_mets": {
+   "title": "Austrade: Vietnam and Australia partner for greener mining solutions",
+   "url": "https://austrade.gov.au/en/news-and-analysis/analysis/vietnam-and-australia-partner-for-greener-mining-solutions"
+  },
+  "sa_sid": {
+   "title": "Study Australia: New skilled worker visa in Australia (23 Jan 2025)",
+   "url": "https://studyaustralia.gov.au/en/tools-and-resources/news/new-skilled-worker-visa-in-australia"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-mets",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#8e8e93",
+   "icon": "area",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Mỏ xanh hơn: công nghệ khai khoáng Úc và đất hiếm Việt Nam",
+    "en": "Greener mining: Australian mining tech meets Vietnam's rare earths",
+    "zh": "更绿色的采矿：澳洲矿业技术遇上越南稀土"
+   },
+   "lede": {
+    "vi": "Austrade cho biết Việt Nam có trữ lượng đất hiếm lớn thứ hai thế giới, ước tính 22 triệu tấn, và đã dẫn tám doanh nghiệp Úc đến triển lãm Mining Vietnam tháng 5/2024.",
+    "en": "Austrade says Vietnam holds the world's second-largest rare earth reserves, estimated at 22 million tonnes, and it led eight Australian companies to Mining Vietnam in May 2024.",
+    "zh": "澳贸委称越南拥有全球第二大稀土储量，估计2,200万吨，并于2024年5月带领八家澳洲企业参加越南矿业展。"
+   },
+   "body": {
+    "vi": [
+     "Theo Austrade, Việt Nam ưu tiên chế biến sâu thay vì xuất khoáng sản thô, và cần giải pháp giảm phát thải, quản lý nước mỏ, biến chất thải mỏ thành vật liệu xây dựng, nâng cao tay nghề và thực hành ESG. Thế mạnh của Úc nằm ở công nghệ chế biến khoáng sản, thiết bị kỹ thuật cao và dịch vụ kỹ thuật.",
+     "Các dự án được nêu tên cho thấy dòng người đi cùng dòng vốn: mỏ vonfram Núi Pháo được quản lý bởi các giám đốc và kỹ thuật viên người Úc. Ngược lại, kỹ sư Việt Nam học ở Úc mang chuẩn an toàn và môi trường của Úc về nước.",
+     "Ở Úc, kỹ thuật là một trong những lĩnh vực thiếu hụt kéo dài theo JSA. Kỹ sư mỏ, kỹ sư luyện kim, địa chất và kỹ thuật viên chế biến đều cần thẩm định tay nghề trước khi xin visa tay nghề. Hãy kiểm tra danh sách nghề chính thức của visa bạn quan tâm."
+    ],
+    "en": [
+     "According to Austrade, Vietnam favours downstream processing over exporting raw concentrate, and wants solutions for emissions reduction, mine water management, turning mine waste into building materials, workforce upskilling and ESG. Australia's strengths lie in mineral processing technology, advanced equipment and engineering services.",
+     "The projects Austrade names show people moving with capital: the Nui Phao tungsten operation is managed by Australian executives and technicians. In the other direction, Vietnamese engineers trained in Australia take Australian safety and environmental standards home.",
+     "In Australia, engineering is one of JSA's long-running shortage areas. Mining engineers, metallurgists, geologists and processing technicians all need a skills assessment before a skilled visa. Check the official occupation list for the visa you're interested in."
+    ],
+    "zh": [
+     "据澳贸委，越南倾向深加工而非出口原矿，需要减排、矿井水管理、尾矿制建材、员工技能提升和ESG方面的解决方案。澳洲的优势在于矿物加工技术、先进设备和工程服务。",
+     "澳贸委列举的项目显示人随资本流动：Nui Phao钨矿由澳洲管理人员和技术人员管理。反过来，在澳洲受训的越南工程师把澳洲的安全与环保标准带回国。",
+     "在澳洲，工程是JSA认定的长期紧缺领域之一。采矿工程师、冶金师、地质学家和选矿技术员申请技术签证前都需技能评估。请核对你关注的签证的官方职业清单。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Khoáng sản thiết yếu kéo theo nhu cầu kỹ sư và kỹ thuật viên ở cả hai nước.",
+    "en": "Critical minerals pull demand for engineers and technicians in both countries.",
+    "zh": "关键矿产带动两国对工程师和技术员的需求。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Đất hiếm Việt Nam",
+      "en": "Vietnam rare earths",
+      "zh": "越南稀土"
+     },
+     "value": {
+      "vi": "~22 triệu tấn",
+      "en": "~22m tonnes",
+      "zh": "约2,200万吨"
+     }
+    },
+    {
+     "label": {
+      "vi": "Xếp hạng trữ lượng",
+      "en": "Reserve ranking",
+      "zh": "储量排名"
+     },
+     "value": {
+      "vi": "Thứ 2 thế giới",
+      "en": "2nd in world",
+      "zh": "全球第二"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đoàn DN Úc 2024",
+      "en": "Aus firms, 2024 mission",
+      "zh": "2024澳企代表团"
+     },
+     "value": {
+      "vi": "8",
+      "en": "8",
+      "zh": "8家"
+     }
+    },
+    {
+     "label": {
+      "vi": "Than xuất 2023-24",
+      "en": "Coal exports 2023-24",
+      "zh": "2023-24煤炭出口"
+     },
+     "value": {
+      "vi": "3,9 tỷ AUD",
+      "en": "A$3.9b",
+      "zh": "39亿澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Trữ lượng khoáng",
+     "en": "Mineral reserves",
+     "zh": "矿产储量"
+    },
+    {
+     "vi": "Chế biến sâu",
+     "en": "Downstream processing",
+     "zh": "深加工"
+    },
+    {
+     "vi": "Công nghệ Úc",
+     "en": "Australian tech",
+     "zh": "澳洲技术"
+    },
+    {
+     "vi": "Kỹ sư hai nước",
+     "en": "Engineers both ways",
+     "zh": "两国工程师"
+    }
+   ],
+   "src": [
+    "austrade_mets",
+    "dfat_vn_cef",
+    "jsa_osl26"
+   ]
+  },
+  {
+   "id": "vn-trade-sid",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "doc",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa Skills in Demand: doanh nghiệp Úc làm ăn với Việt Nam tuyển người thế nào?",
+    "en": "Skills in Demand visa: how Australian firms trading with Vietnam hire",
+    "zh": "技能需求签证：与越南有业务的澳洲企业如何招人"
+   },
+   "lede": {
+    "vi": "Visa Skills in Demand (subclass 482) thay thế visa TSS từ ngày 7/12/2024, có ba luồng: Kỹ năng Cốt lõi, Kỹ năng Chuyên môn và Thỏa thuận Lao động, theo Study Australia.",
+    "en": "The Skills in Demand visa (subclass 482) replaced the TSS visa on 7 December 2024, with three streams: Core Skills, Specialist Skills and Labour Agreement, according to Study Australia.",
+    "zh": "据Study Australia，技能需求签证（482类）于2024年12月7日取代TSS签证，分为核心技能、专业技能和劳工协议三个类别。"
+   },
+   "body": {
+    "vi": [
+     "Visa có thời hạn tối đa bốn năm và có thể mở đường đến thường trú. Doanh nghiệp phải bảo lãnh và trả lương không thấp hơn ngưỡng thu nhập: từ 1/7/2026, ngưỡng Kỹ năng Cốt lõi là 79.423 AUD và ngưỡng Kỹ năng Chuyên môn là 146.576 AUD (xem trang Visa trong ứng dụng).",
+     "Các công ty xuất nhập khẩu, logistics, giáo dục và kỹ thuật làm ăn với Việt Nam thường cần người hiểu cả hai thị trường: kế toán, chuyên viên chuỗi cung ứng, kỹ sư, quản lý dự án. Nhưng kỹ năng ngôn ngữ thôi chưa đủ; nghề phải nằm trong danh sách nghề áp dụng cho luồng visa và ứng viên phải đáp ứng yêu cầu kinh nghiệm, tiếng Anh, thẩm định.",
+     "Đây là thông tin chung, không phải tư vấn di trú cá nhân. Điều kiện cụ thể nằm trong Luật Di trú 1958 và các văn bản hướng dẫn; mỗi hồ sơ khác nhau. Doanh nghiệp và ứng viên nên làm việc với đại lý di trú đăng ký với OMARA hoặc luật sư."
+    ],
+    "en": [
+     "The visa lasts up to four years and may provide a pathway to permanent residence. Employers must sponsor and pay at least the income threshold: from 1 July 2026 the Core Skills threshold is A$79,423 and the Specialist Skills threshold is A$146,576 (see the Visa section of this app).",
+     "Import-export, logistics, education and engineering firms that trade with Vietnam often need people who understand both markets: accountants, supply-chain specialists, engineers and project managers. But language skills alone aren't enough; the occupation must be on the list for the stream, and the candidate must meet experience, English and assessment requirements.",
+     "This is general information, not personal migration advice. The specific criteria are in the Migration Act 1958 and its instruments, and every case is different. Employers and candidates should work with an OMARA-registered migration agent or a lawyer."
+    ],
+    "zh": [
+     "该签证最长四年，可能提供通往永居的路径。雇主须担保并支付不低于收入门槛的工资：自2026年7月1日起，核心技能门槛为79,423澳元，专业技能门槛为146,576澳元（见本应用签证页面）。",
+     "与越南有贸易往来的进出口、物流、教育和工程企业，常需要懂两国市场的人才：会计、供应链专员、工程师和项目经理。但仅有语言能力不够；职业须在该类别的清单上，申请人还须满足经验、英语和评估要求。",
+     "以上为一般信息，不是个人移民建议。具体条件见《1958年移民法》及相关法律文书，每个案件不同。雇主和申请人应咨询OMARA注册移民代理或律师。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Doanh nghiệp làm ăn với Việt Nam cần người hai thị trường, nhưng visa vẫn theo danh sách nghề và ngưỡng lương.",
+    "en": "Firms trading with Vietnam want bicultural staff, but the visa still follows occupation lists and salary thresholds.",
+    "zh": "与越南做生意的企业需要双文化人才，但签证仍取决于职业清单和薪资门槛。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Bắt đầu",
+      "en": "Started",
+      "zh": "启用"
+     },
+     "value": {
+      "vi": "7/12/2024",
+      "en": "7 Dec 2024",
+      "zh": "2024年12月7日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thời hạn tối đa",
+      "en": "Maximum stay",
+      "zh": "最长期限"
+     },
+     "value": {
+      "vi": "4 năm",
+      "en": "4 years",
+      "zh": "4年"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngưỡng Cốt lõi (7/2026)",
+      "en": "Core Skills threshold (Jul 2026)",
+      "zh": "核心技能门槛（2026.7）"
+     },
+     "value": {
+      "vi": "79.423 AUD",
+      "en": "A$79,423",
+      "zh": "79,423澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngưỡng Chuyên môn",
+      "en": "Specialist threshold",
+      "zh": "专业技能门槛"
+     },
+     "value": {
+      "vi": "146.576 AUD",
+      "en": "A$146,576",
+      "zh": "146,576澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Doanh nghiệp bảo lãnh",
+     "en": "Employer sponsors",
+     "zh": "雇主担保"
+    },
+    {
+     "vi": "Đề cử vị trí",
+     "en": "Nomination",
+     "zh": "职位提名"
+    },
+    {
+     "vi": "Nộp visa",
+     "en": "Visa application",
+     "zh": "递交签证"
+    },
+    {
+     "vi": "Có thể lên PR",
+     "en": "Possible PR pathway",
+     "zh": "可能转永居"
+    }
+   ],
+   "src": [
+    "sa_sid",
+    "jsa_osl26",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-tech",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "chart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Ngành công nghệ hạ nhiệt: khi IT rời danh sách thiếu hụt",
+    "en": "Tech cools down: when IT leaves the shortage list",
+    "zh": "科技行业降温：当IT退出紧缺清单"
+   },
+   "lede": {
+    "vi": "Theo Bộ trưởng Việc làm, khoảng một nửa số nghề không còn thiếu hụt năm 2026 thuộc y tế, kỹ thuật, khoa học và công nghệ thông tin. Với nhiều sinh viên IT người Việt, đây là tín hiệu cần đọc kỹ.",
+    "en": "The Employment Minister says about half of the occupations that left shortage in 2026 were in health, engineering, science and ICT roles. For many Vietnamese IT students, that's a signal worth reading carefully.",
+    "zh": "据就业部长，2026年退出紧缺的职业中约一半属于医疗、工程、科学和信息通信技术岗位。对许多越南IT学生来说，这是值得细读的信号。"
+   },
+   "body": {
+    "vi": [
+     "Kinh tế số vẫn là ưu tiên chung: DFAT nêu các hành động như Biên bản ghi nhớ về Kinh tế số và chương trình Landing Pads của Austrade cho doanh nghiệp công nghệ. Nhưng trong thị trường lao động Úc, nhiều nghề ICT đã chuyển từ thiếu hụt sang cân bằng; JSA nhận định ở nhóm kỹ thuật và quản lý, nhà tuyển dụng chủ yếu than phiền về kỹ năng làm việc và kinh nghiệm, không phải số lượng ứng viên.",
+     "⚠ Theo Hiệp hội Máy tính Úc (ACS, nguồn phi chính phủ), chỉ còn sáu nghề công nghệ thiếu hụt trong danh sách 2026. Hãy đối chiếu với dữ liệu gốc của JSA trước khi dùng con số này.",
+     "Bài học cho người học và người tính đường di trú: chọn ngành theo nhu cầu thật, không theo tin đồn. Kết hợp IT với một ngành đang thiếu, như y tế, năng lượng hay logistics, có thể giúp bạn nổi bật. Và luôn kiểm tra danh sách nghề chính thức tại thời điểm nộp hồ sơ."
+    ],
+    "en": [
+     "The digital economy is still a shared priority: DFAT lists actions such as a Digital Economy MOU and Austrade Landing Pads for tech companies. But in Australia's labour market, many ICT occupations have moved from shortage to balance; JSA says that in engineering, science and management, employers mostly report gaps in employability skills and experience rather than too few applicants.",
+     "⚠ According to the Australian Computer Society (ACS, a non-government source), only six tech occupations are in shortage on the 2026 list. Check JSA's original data before relying on that figure.",
+     "The lesson for students and anyone weighing migration: choose a field by real demand, not rumour. Pairing IT with a sector still in shortage, such as health, energy or logistics, can help you stand out. And always check the official occupation lists at the time you apply."
+    ],
+    "zh": [
+     "数字经济仍是两国共同重点：澳外交贸易部列出了数字经济谅解备忘录和澳贸委科技企业Landing Pads等举措。但在澳洲劳动力市场，许多ICT职业已从紧缺转为平衡；JSA指出在工程、科学和管理领域，雇主主要反映的是就业技能和经验不足，而非申请人太少。",
+     "⚠ 据澳大利亚计算机协会（ACS，非政府来源），2026年清单上只有六个科技职业紧缺。使用该数字前请核对JSA原始数据。",
+     "给学生和考虑移民者的启示：按真实需求而非传言选专业。把IT与医疗、能源或物流等仍紧缺的行业结合，有助于脱颖而出。递交申请时务必核对官方职业清单。"
+    ]
+   },
+   "takeaway": {
+    "vi": "IT vẫn quan trọng, nhưng ghép IT với một ngành đang thiếu sẽ mạnh hơn.",
+    "en": "IT still matters, but IT plus a sector in shortage is stronger.",
+    "zh": "IT仍然重要，但IT加上紧缺行业更有竞争力。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Tỷ lệ thiếu hụt 2026",
+      "en": "Shortage share 2026",
+      "zh": "2026紧缺比例"
+     },
+     "value": {
+      "vi": "27%",
+      "en": "27%",
+      "zh": "27%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đỉnh năm 2023",
+      "en": "2023 peak",
+      "zh": "2023年峰值"
+     },
+     "value": {
+      "vi": "36%",
+      "en": "36%",
+      "zh": "36%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nghề tay nghề bậc 3",
+      "en": "Skill Level 3 jobs",
+      "zh": "技能三级职业"
+     },
+     "value": {
+      "vi": "49% → 42%",
+      "en": "49% → 42%",
+      "zh": "49% → 42%"
+     }
+    },
+    {
+     "label": {
+      "vi": "⚠ Nghề công nghệ thiếu (ACS)",
+      "en": "⚠ Tech jobs short (ACS)",
+      "zh": "⚠ 科技紧缺（ACS）"
+     },
+     "value": {
+      "vi": "6",
+      "en": "6",
+      "zh": "6个"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Kinh tế số Úc–Việt",
+     "en": "Digital economy ties",
+     "zh": "澳越数字经济"
+    },
+    {
+     "vi": "ICT hết thiếu",
+     "en": "ICT out of shortage",
+     "zh": "ICT退出紧缺"
+    },
+    {
+     "vi": "Ghép ngành",
+     "en": "Pair with a shortage sector",
+     "zh": "结合紧缺行业"
+    },
+    {
+     "vi": "Kiểm tra danh sách",
+     "en": "Check official lists",
+     "zh": "核对官方清单"
+    }
+   ],
+   "src": [
+    "dewr_osl26",
+    "jsa_osl26",
+    "jsa_osl25",
+    "dfat_saes_vn"
+   ]
+  },
   {
    "id": "vn-trade-osl2026",
    "date": "2026-12-06",

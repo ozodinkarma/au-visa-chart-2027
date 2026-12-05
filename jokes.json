@@ -2,6 +2,206 @@
  "_readme": "Original culture-shock stories (vi/en/zh), written for this app. Keep them kind: laugh with Australia, never at a group of people. Fields: emoji, topic (lang/life/nature/politics/work/food), scene (beach/outback/home/office/shop/bbq/school/road/sport), props (3 emoji for the illustration), title, joke (paragraphs split by \\n), tip. Goal: 1000 stories, added in daily batches.",
  "items": [
   {
+   "emoji": "🚘",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🚘",
+    "🌧️",
+    "↪️"
+   ],
+   "title": {
+    "vi": "Xi nhan bằng cần gạt nước",
+    "en": "Indicating with the wipers",
+    "zh": "用雨刷打转向灯"
+   },
+   "joke": {
+    "vi": "Anh Tuấn lái xe mười năm ở Sài Gòn, tay lái lụa có tiếng. Sang Úc, xe tay lái nghịch, cần xi nhan nằm bên phải, cần gạt nước nằm bên trái, ngược hẳn thói quen.\nTuần đầu, cứ đến ngã rẽ là kính xe lại được lau sạch bong. Trời nắng chang chang, cần gạt quẹt qua quẹt lại, người đi bộ nhìn anh như nhìn ảo thuật gia.\nĐến ngày thi bằng lái, trời đổ mưa to. Giám khảo bảo: \"Bật gạt nước lên.\" Anh Tuấn tự tin bật... xi nhan trái. Giám khảo thở dài: \"Ít nhất anh cũng rất đều đặn.\"",
+    "en": "Tuan drove for ten years in Saigon and was famous for his smooth hands. In Australia the steering wheel is on the right, the indicator stalk is on the right and the wipers are on the left: the exact opposite of his muscle memory.\nIn his first week, every corner came with a freshly cleaned windscreen. Blazing sunshine, wipers swishing back and forth, pedestrians staring at him like a street magician.\nOn the day of his driving test it poured. The examiner said: \"Turn your wipers on.\" Tuan confidently switched on... the left indicator. The examiner sighed: \"Well, at least you're consistent.\"",
+    "zh": "阿俊在西贡开了十年车，手法出了名的稳。到了澳洲，方向盘在右边，转向灯拨杆在右，雨刷在左，和他的肌肉记忆正好相反。\n第一周，每到一个路口挡风玻璃就被擦得锃亮。烈日当空，雨刷来回摆动，路人看他像看街头魔术师。\n路考那天下起大雨。考官说：“把雨刷打开。”阿俊自信地打开了……左转向灯。考官叹了口气：“至少你很有一致性。”"
+   },
+   "tip": {
+    "vi": "Úc lái xe bên trái đường. Trước khi thi, hãy luyện tập trên đúng loại xe và tìm hiểu luật của bang (mỗi bang có cơ quan cấp bằng riêng).",
+    "en": "Australia drives on the left. Practise in the car you'll test in, and check your state's licensing rules (each state has its own licensing agency).",
+    "zh": "澳洲靠左行驶。考试前请用考试车辆多加练习，并了解所在州的驾照规定（各州有各自的驾照机构）。"
+   }
+  },
+  {
+   "emoji": "😐",
+   "topic": "lang",
+   "scene": "office",
+   "props": [
+    "😐",
+    "📊",
+    "🏆"
+   ],
+   "title": {
+    "vi": "\"Not bad\" nghĩa là xuất sắc",
+    "en": "\"Not bad\" means brilliant",
+    "zh": "“Not bad”就是超棒"
+   },
+   "joke": {
+    "vi": "Chị Mai thức ba đêm làm bản báo cáo đầu tiên ở công ty mới. Sếp đọc xong, gật gù: \"Not bad.\"\nChị về nhà buồn rầu, định viết lại từ đầu. Chồng chị hỏi đồng nghiệp người Úc, được giải thích rằng \"not bad\" của người Úc nghĩa là rất tốt, còn \"not too bad at all\" thì gần như được thăng chức.\nHôm sau, chị Mai tự tin hẳn. Sếp hỏi bữa trưa chị nấu có ngon không, chị đáp: \"Not bad.\" Sếp nếm thử một miếng gỏi cuốn, ngẩng lên nghiêm túc: \"Mai, this is not bad at ALL.\" Cả văn phòng hiểu đó là lời khen cao nhất năm.",
+    "en": "Mai stayed up three nights writing her first report at her new job. Her boss read it and nodded: \"Not bad.\"\nShe went home crushed, ready to rewrite the whole thing. Her husband asked an Aussie colleague, who explained that an Australian \"not bad\" means very good, and \"not too bad at all\" is practically a promotion.\nThe next day Mai was a new woman. When her boss asked whether the lunch she'd cooked was any good, she said: \"Not bad.\" He tried one of her rice-paper rolls, looked up seriously and said: \"Mai, this is not bad at ALL.\" The whole office knew it was the highest praise of the year.",
+    "zh": "阿梅熬了三个通宵写完新公司的第一份报告。老板看完点点头：“Not bad。”\n她回家很沮丧，打算全部重写。丈夫问了一位澳洲同事，对方解释说澳洲人的“not bad”就是很好，“not too bad at all”几乎等于升职。\n第二天阿梅信心十足。老板问她自己做的午餐好不好吃，她答：“Not bad。”老板尝了一口春卷，认真地抬头说：“Mai，this is not bad at ALL。”全办公室都明白这是年度最高评价。"
+   },
+   "tip": {
+    "vi": "Người Úc thường khen kiểu giảm nhẹ (understatement). Nếu không chắc, cứ hỏi lại lịch sự: \"Is there anything you'd like me to change?\"",
+    "en": "Australians often praise by understatement. If you're unsure, ask politely: \"Is there anything you'd like me to change?\"",
+    "zh": "澳洲人常用轻描淡写的方式称赞。不确定时可以礼貌地问：“Is there anything you'd like me to change?”"
+   }
+  },
+  {
+   "emoji": "💊",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "💊",
+    "🩺",
+    "😷"
+   ],
+   "title": {
+    "vi": "Bác sĩ chỉ kê... nghỉ ngơi",
+    "en": "The doctor prescribed... rest",
+    "zh": "医生开的药方是……休息"
+   },
+   "joke": {
+    "vi": "Mẹ chị Thảo bị cảm, sốt nhẹ. Bà yêu cầu đi bác sĩ ngay để \"chích một mũi cho nhanh khỏi\". Chị Thảo đặt lịch với bác sĩ gia đình (GP) gần nhà.\nBác sĩ khám kỹ, hỏi han nhẹ nhàng, rồi kết luận: \"Cảm siêu vi thôi. Bà uống nhiều nước, nghỉ ngơi, dùng thuốc hạ sốt nếu cần. Nếu ba ngày không đỡ thì quay lại.\" Bà nghe chị dịch xong thì nhìn bác sĩ đầy nghi ngờ: \"Thế thuốc đâu?\"\nVề nhà, bà nấu nồi cháo hành, xông lá chanh, đắp chăn kín mít. Ba ngày sau bà khỏi hẳn, và tuyên bố với cả xóm: \"Bác sĩ Úc giỏi lắm, nhưng công lớn là nồi cháo của tôi.\"",
+    "en": "Thao's mum caught a cold with a mild fever. She demanded to see a doctor immediately for \"an injection to get it over with\". Thao booked her in with the local GP.\nThe doctor examined her carefully, asked gentle questions and concluded: \"It's just a virus. Plenty of fluids, rest, and something for the fever if you need it. If you're not better in three days, come back.\" When Thao translated, her mum eyed the doctor suspiciously: \"So where's the medicine?\"\nAt home she made a pot of rice porridge with spring onion, did a steam with lemon leaves and buried herself under blankets. Three days later she was fully recovered, and announced to the whole street: \"Australian doctors are very good, but the real credit goes to my porridge.\"",
+    "zh": "阿草的妈妈感冒了，有点低烧。她要求马上看医生，“打一针好得快”。阿草给她预约了附近的家庭医生（GP）。\n医生仔细检查，温和地问诊，然后说：“只是病毒感染。多喝水，多休息，需要时吃点退烧药。三天不好再来。”阿草翻译完，妈妈怀疑地看着医生：“那药呢？”\n回家后她煮了一锅葱花粥，用柠檬叶熏蒸，裹紧被子。三天后完全康复，她向整条街宣布：“澳洲医生很厉害，但最大的功劳是我的粥。”"
+   },
+   "tip": {
+    "vi": "Bác sĩ ở Úc không kê kháng sinh cho cảm siêu vi. Cần tư vấn sức khỏe 24/7, gọi healthdirect 1800 022 222; cấp cứu gọi 000.",
+    "en": "Australian doctors don't prescribe antibiotics for viral colds. For 24/7 health advice call healthdirect on 1800 022 222; in an emergency call 000.",
+    "zh": "澳洲医生不会为病毒性感冒开抗生素。24小时健康咨询请拨打 healthdirect 1800 022 222；紧急情况请拨打000。"
+   }
+  },
+  {
+   "emoji": "🦜",
+   "topic": "nature",
+   "scene": "home",
+   "props": [
+    "🦜",
+    "🪴",
+    "🔩"
+   ],
+   "title": {
+    "vi": "Băng nhóm vẹt trên ban công",
+    "en": "The cockatoo gang on the balcony",
+    "zh": "阳台上的凤头鹦鹉帮"
+   },
+   "joke": {
+    "vi": "Chị Yến trồng một hàng chậu rau thơm trên ban công căn hộ ở Sydney. Một sáng, năm chú vẹt mào trắng đáp xuống, nghiêng đầu nhìn chị như những thanh tra xây dựng.\nChị đuổi, chúng bay đi, mười phút sau quay lại, kéo theo bạn bè. Đến trưa, rau húng biến mất, hai cái kẹp phơi đồ bị bẻ gãy, và lớp gỗ trên lan can có thêm hoa văn mới do mỏ vẹt khắc.\nChị Yến gọi chồng về xem hiện trường. Một chú vẹt đứng trên lan can, nhìn thẳng vào anh và hét một tiếng to như còi xe. Chồng chị lùi lại: \"Em ơi, anh nghĩ mình mới là người thuê nhà ở đây.\"",
+    "en": "Yen grew a row of herb pots on her Sydney apartment balcony. One morning five sulphur-crested cockatoos landed and tilted their heads at her like building inspectors.\nShe shooed them off; ten minutes later they were back with friends. By noon the Thai basil had vanished, two clothes pegs were snapped in half and the wooden railing had a new pattern carved by beaks.\nYen called her husband home to inspect the scene. One cockatoo stood on the railing, looked him dead in the eye and screeched like a car horn. Her husband backed away: \"Honey, I think we're the tenants here.\"",
+    "zh": "阿燕在悉尼公寓的阳台上种了一排香草盆栽。一天早上，五只葵花凤头鹦鹉落下来，歪着头看她，像一群建筑检查员。\n她把它们赶走，十分钟后它们带着朋友回来了。到中午，九层塔不见了，两个衣夹被咬断，木栏杆上多了鸟喙刻出的新花纹。\n阿燕叫丈夫回来查看现场。一只鹦鹉站在栏杆上，直视着他，发出汽车喇叭般的尖叫。丈夫后退一步：“老婆，我觉得我们才是租客。”"
+   },
+   "tip": {
+    "vi": "Vẹt mào trắng là động vật hoang dã được bảo vệ. Đừng cho chim hoang ăn; che chắn chậu cây bằng lưới thay vì xua đuổi gây hại.",
+    "en": "Sulphur-crested cockatoos are protected wildlife. Don't feed wild birds; protect pots with netting rather than anything that could harm them.",
+    "zh": "葵花凤头鹦鹉是受保护的野生动物。不要喂食野鸟；可以用网罩保护盆栽，不要使用会伤害它们的方法。"
+   }
+  },
+  {
+   "emoji": "📱",
+   "topic": "nature",
+   "scene": "outback",
+   "props": [
+    "📱",
+    "🐦",
+    "🌲"
+   ],
+   "title": {
+    "vi": "Con chim bắt chước nhạc chuông",
+    "en": "The bird with my ringtone",
+    "zh": "会模仿手机铃声的鸟"
+   },
+   "joke": {
+    "vi": "Anh Long đi cắm trại trong rừng ở Victoria để tránh xa điện thoại. Vừa dựng lều xong, anh nghe nhạc chuông quen thuộc vang lên trong bụi cây.\nAnh lục khắp ba lô, điện thoại vẫn tắt nguồn. Tiếng chuông lại vang lên, lần này kèm theo tiếng màn trập máy ảnh và tiếng còi xe báo động. Anh rón rén lại gần, thấy một con chim đuôi dài như chiếc đàn hạc đang biểu diễn say sưa.\nĐó là chim lia (lyrebird), nghệ sĩ bắt chước giỏi nhất rừng Úc. Anh Long ngồi nghe một lúc rồi thở dài: \"Đi trốn công việc ba trăm cây số, cuối cùng vẫn bị một con chim gọi điện.\"",
+    "en": "Long went camping in the Victorian bush to get away from his phone. As soon as the tent was up, he heard his familiar ringtone coming from the bushes.\nHe tore through his backpack: the phone was switched off. The ringtone came again, this time followed by a camera shutter and a car alarm. He crept closer and found a bird with a tail like a harp, giving a passionate performance.\nIt was a lyrebird, the finest mimic in the Australian forest. Long listened for a while, then sighed: \"I drove three hundred kilometres to escape work, and I still got a call from a bird.\"",
+    "zh": "阿龙去维州的丛林露营，想远离手机。帐篷刚搭好，他就听到灌木丛里传来熟悉的手机铃声。\n他翻遍背包，手机明明关着机。铃声又响了，这次还跟着相机快门声和汽车警报声。他悄悄走近，看到一只尾巴像竖琴的鸟正在尽情表演。\n那是琴鸟，澳洲森林里最厉害的模仿家。阿龙听了一会儿，叹气道：“开了三百公里逃避工作，结果还是接到了一只鸟的电话。”"
+   },
+   "tip": {
+    "vi": "Chim lia sống ở rừng miền đông nam nước Úc và có thể bắt chước nhiều loại âm thanh. Hãy giữ khoảng cách và không cho động vật hoang dã ăn.",
+    "en": "Lyrebirds live in the forests of south-eastern Australia and can mimic a huge range of sounds. Keep your distance and never feed wildlife.",
+    "zh": "琴鸟生活在澳洲东南部的森林，能模仿各种声音。请保持距离，不要喂食野生动物。"
+   }
+  },
+  {
+   "emoji": "🤫",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🤫",
+    "🚆",
+    "📞"
+   ],
+   "title": {
+    "vi": "Toa tàu im lặng",
+    "en": "The quiet carriage",
+    "zh": "安静车厢"
+   },
+   "joke": {
+    "vi": "Cô Vy bắt tàu đi làm ở Sydney. Hôm đầu tiên, cô bước vào một toa tàu yên tĩnh lạ thường. Không ai nói chuyện, không ai nghe điện thoại, chỉ có tiếng lật sách sột soạt.\nĐúng lúc đó, mẹ cô ở Việt Nam gọi video. Cô bắt máy theo phản xạ: \"A lô, mẹ ơi!\" Ba mươi cái đầu quay lại cùng lúc. Một bác lớn tuổi lặng lẽ chỉ lên tấm biển \"Quiet Carriage\".\nCô Vy đỏ mặt, gõ tin nhắn cho mẹ: \"Con đang ở toa im lặng.\" Mẹ nhắn lại ngay: \"Toa im lặng là gì? Mẹ gọi lại nhé!\" Và điện thoại lại reo, lần này là nhạc chuông \"Bèo dạt mây trôi\", to hết cỡ.",
+    "en": "Vy takes the train to work in Sydney. On her first day she stepped into a strangely silent carriage. Nobody talking, nobody on the phone, just the soft rustle of pages.\nAt that exact moment her mum in Vietnam video-called. She answered on reflex: \"Hello, Mum!\" Thirty heads turned at once. An older man silently pointed at the sign: \"Quiet Carriage\".\nVy blushed and texted her mum: \"I'm in the quiet carriage.\" Her mum replied instantly: \"What's a quiet carriage? I'll call you back!\" And the phone rang again, this time with a Vietnamese folk-song ringtone at full volume.",
+    "zh": "阿薇每天坐火车去悉尼上班。第一天，她走进一节出奇安静的车厢。没人说话，没人打电话，只有翻书的沙沙声。\n就在这时，越南的妈妈打来视频电话。她下意识接起：“喂，妈！”三十个脑袋同时转过来。一位老先生默默指了指“安静车厢”的牌子。\n阿薇红着脸给妈妈发消息：“我在安静车厢。”妈妈秒回：“什么是安静车厢？我再打给你！”电话又响了，这次是音量开到最大的越南民歌铃声。"
+   },
+   "tip": {
+    "vi": "Một số tàu ở NSW và các bang khác có toa im lặng: hạ giọng, không gọi điện, tắt âm thanh thiết bị. Tìm biển báo trên cửa toa.",
+    "en": "Some trains in NSW and other states have quiet carriages: keep voices low, no phone calls, and mute your devices. Look for the sign on the carriage door.",
+    "zh": "新州和其他州的部分列车设有安静车厢：小声说话、不打电话、设备静音。请留意车厢门上的标志。"
+   }
+  },
+  {
+   "emoji": "🍚",
+   "topic": "food",
+   "scene": "home",
+   "props": [
+    "🍚",
+    "🔌",
+    "⏰"
+   ],
+   "title": {
+    "vi": "Nồi cơm điện không bao giờ ngủ",
+    "en": "The rice cooker that never sleeps",
+    "zh": "永不休息的电饭煲"
+   },
+   "joke": {
+    "vi": "Jack, bạn cùng nhà người Úc của anh Toàn, để ý một điều lạ: cái nồi cơm điện trong bếp lúc nào cũng sáng đèn \"Keep Warm\". Sáng, trưa, tối, nửa đêm, đèn vẫn sáng.\nMột tối, Jack nghiêm túc hỏi: \"Mate, is that thing... alive?\" Anh Toàn giải thích: nhà người Việt lúc nào cũng phải có cơm, ai đói thì xới, khách đến thì có ngay. Jack gật gù, nửa tin nửa ngờ.\nMột tháng sau, Jack đi làm về lúc mười một giờ đêm, đói mềm. Anh mở nồi, xới bát cơm nóng, rưới nước mắm, chan trứng ốp la. Ăn xong, Jack ôm cái nồi cơm điện và tuyên bố: \"I take it back. This is the most loyal flatmate I've ever had.\"",
+    "en": "Jack, Toan's Aussie flatmate, noticed something odd: the rice cooker in the kitchen always had its \"Keep Warm\" light on. Morning, noon, evening, midnight, the light was on.\nOne night Jack asked seriously: \"Mate, is that thing... alive?\" Toan explained that a Vietnamese home always has rice ready: whoever's hungry serves themselves, and if guests drop by there's food straight away. Jack nodded, not quite convinced.\nA month later Jack came home from work at 11 pm, starving. He opened the cooker, scooped a bowl of hot rice, added fish sauce and a fried egg. When he finished he hugged the rice cooker and declared: \"I take it back. This is the most loyal flatmate I've ever had.\"",
+    "zh": "阿全的澳洲室友杰克发现一件怪事：厨房的电饭煲“保温”灯永远亮着。早上、中午、晚上、半夜，灯都亮着。\n一天晚上，杰克认真地问：“伙计，那东西……是活的吗？”阿全解释说越南人家里随时都要有饭，谁饿了就自己盛，客人来了马上有得吃。杰克点点头，半信半疑。\n一个月后，杰克晚上十一点下班回家，饿坏了。他打开电饭煲盛了一碗热饭，淋上鱼露，加个煎蛋。吃完他抱着电饭煲宣布：“我收回之前的话。这是我遇到过最忠诚的室友。”"
+   },
+   "tip": {
+    "vi": "Cơm để ấm quá lâu có thể kém an toàn. Cơ quan an toàn thực phẩm khuyên làm nguội nhanh cơm thừa, cất tủ lạnh và hâm nóng kỹ trước khi ăn.",
+    "en": "Rice kept warm for too long can become unsafe. Food safety agencies advise cooling leftover rice quickly, refrigerating it and reheating it thoroughly.",
+    "zh": "米饭保温太久可能不安全。食品安全机构建议剩饭迅速冷却、冷藏，食用前彻底加热。"
+   }
+  },
+  {
+   "emoji": "💳",
+   "topic": "politics",
+   "scene": "office",
+   "props": [
+    "💳",
+    "🟩",
+    "🏥"
+   ],
+   "title": {
+    "vi": "Thẻ xanh không phải thẻ xanh",
+    "en": "The green card that isn't",
+    "zh": "不是绿卡的绿卡"
+   },
+   "joke": {
+    "vi": "Anh Đạt nhận được thẻ Medicare màu xanh lá qua bưu điện. Anh chụp ảnh gửi vào nhóm chat gia đình: \"Cả nhà ơi, con có thẻ xanh rồi!\"\nChỉ trong năm phút, nhóm chat nổ tung. Bác cả hỏi khi nào bảo lãnh cả họ sang. Cô út hỏi có cần mua vé máy bay luôn không. Bà nội đã kịp đặt mâm cỗ ăn mừng.\nAnh Đạt vội gõ thêm: \"Không phải thẻ xanh kiểu Mỹ đâu, đây là thẻ y tế!\" Nhóm chat im lặng mười giây. Rồi bà nội nhắn: \"Thôi kệ, cỗ đặt rồi. Mừng con được đi khám bệnh miễn phí.\"",
+    "en": "Dat received his green Medicare card in the mail. He snapped a photo and posted it in the family group chat: \"Everyone, I've got my green card!\"\nWithin five minutes the chat exploded. His eldest uncle asked when he'd sponsor the whole clan. His youngest aunt asked whether to book flights. Grandma had already ordered a celebration feast.\nDat quickly typed: \"Not an American green card, it's a health card!\" The chat went silent for ten seconds. Then Grandma wrote: \"Never mind, the feast is ordered. Congratulations on your free doctor visits.\"",
+    "zh": "阿达收到了邮寄来的绿色Medicare卡。他拍照发到家族群：“大家好，我拿到绿卡了！”\n五分钟内群里炸了。大伯问什么时候担保全家过去，小姑问要不要马上订机票，奶奶已经订好了庆祝宴席。\n阿达赶紧补充：“不是美国那种绿卡，是医疗卡！”群里沉默了十秒。然后奶奶发消息：“算了，宴席都订了。恭喜你看病免费。”"
+   },
+   "tip": {
+    "vi": "Thẻ Medicare là thẻ y tế công, không phải thị thực hay thường trú. Quyền dùng Medicare tùy loại thị thực; về thị thực và bảo lãnh, hãy hỏi đại lý di trú đăng ký với OMARA.",
+    "en": "A Medicare card is a public health card, not a visa or permanent residence. Eligibility depends on your visa; for visas and sponsorship, ask an OMARA-registered migration agent.",
+    "zh": "Medicare卡是公共医疗卡，不是签证或永居身份。能否使用取决于签证类型；签证和担保问题请咨询OMARA注册的移民代理。"
+   }
+  },
+  {
    "emoji": "🛒",
    "topic": "life",
    "scene": "shop",
