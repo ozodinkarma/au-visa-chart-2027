@@ -145,7 +145,7 @@ U.update({
  "xs_thanh": ("Thánh keo (một sấp một ngửa): quẻ được chấp nhận ✨", "Holy answer (one up, one down): the stick is accepted ✨", "圣筊（一阴一阳）：此签成立 ✨"),
  "xs_am": ("Âm keo (hai sấp): thử lắc lại nhé", "Both down: shake again", "阴筊（双阴）：请重新摇签"),
  "xs_cuoi": ("Tiếu keo (hai ngửa): thần cười, hỏi lại cho rõ 😄", "Both up (laughing blocks): ask more clearly 😄", "笑筊（双阳）：神明笑了，再问清楚 😄"),
- "xs_verse": ("Thơ quẻ", "Verse", "签诗"), "xs_mean": ("Luận giải", "Interpretation", "解签"),
+ "xs_verse": ("Thơ quẻ (dịch nghĩa)", "Verse", "签诗"), "xs_giai": ("Thầy giảng quẻ", "Commentary", "解签"), "xs_mean": ("Luận giải", "Interpretation", "解签"),
  "all_visas": ("Tất cả visa", "All visas", "全部签证"), "next_visa": ("Visa tiếp", "Next visa", "下一个"),
  "stay": ("Thời hạn", "Length of stay", "停留期限"), "work": ("Làm việc", "Work", "工作"), "family": ("Gia đình", "Family", "家属"), "pr": ("Lộ trình", "Pathway", "路径"),
  "tab_ov": ("Tổng quan", "Overview", "概览"), "tab_el": ("Điều kiện", "Eligibility", "资格"), "tab_st": ("Các bước", "Step by step", "步骤"),
@@ -391,6 +391,8 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .stp div{background:#fff;border-radius:14px;padding:10px 12px;font-weight:600}
 .cta{display:block;text-align:center;background:linear-gradient(160deg,#ff375f,#ff9f0a);color:#fff!important;text-decoration:none!important;font-weight:700;font-size:17px;border-radius:16px;padding:14px;margin:10px 0;animation:pop .5s both}
 .infog svg{width:100%;height:auto;border-radius:24px;box-shadow:0 12px 26px rgba(0,0,0,.15);animation:pop .5s both}
+.giai{background:linear-gradient(180deg,#fbf3e0,#f3e3bf);border:1px solid #e0c98f;border-radius:18px;padding:16px 18px;margin:10px 0;color:#4a3410;font-size:16.5px;line-height:1.75;font-family:"Noto Serif",Georgia,serif;animation:pop .5s both}
+.giai .gh{font-weight:800;font-size:15px;color:#8a1c1c;margin-bottom:6px;font-family:-apple-system,"Be Vietnam Pro",sans-serif}
 .tv{border-radius:26px;color:#fff;padding:20px 22px;margin:8px 0 12px;text-align:center}.tvd{font-size:96px;font-weight:800;line-height:1}.tvm{font-size:15px;opacity:.9;margin:4px 0 12px}
 .tvc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.tvc span{background:rgba(255,255,255,.18);border-radius:12px;padding:6px 10px;font-size:13px}.tvb{margin-top:12px;font-weight:700;font-size:16px}
 .mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:6px 0}.mh{text-align:center;font-size:12px;color:#8e8e93;font-weight:600}
@@ -406,7 +408,7 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .gauge .dial div{background:#1c1c1e!important;color:#f2f2f7}.segs{background:#2c2c2e}
 .vcard .fee{background:#2c2c2e;color:#f2f2f7}.chip{background:#0a2a55!important;color:#9cc4ff!important}.vcard .new li{color:#ff9f80!important}
 .joke{background:linear-gradient(160deg,#1c1c1e,#251f3a)!important;color:#f2f2f7}.take{background:#3a2a10!important;color:#ffd38a!important}.chg{background:#3a2a10!important;color:#ffd38a!important}
-.mc.g{background:#3a2a10!important}.mc.out{background:transparent!important}.sect{color:#8e8e93}
+.mc.g{background:#3a2a10!important}.giai{background:linear-gradient(180deg,#2a2112,#1f180c)!important;color:#f3e3bf!important;border-color:#5a4520!important}.giai .gh{color:#ffb4a8!important}.mc.out{background:transparent!important}.sect{color:#8e8e93}
 .stTextInput input,div[data-baseweb="select"]>div{background:#1c1c1e!important;color:#f2f2f7!important}
 }
 </style>""", unsafe_allow_html=True)
@@ -929,7 +931,11 @@ elif page == "tuvi":
             mean = loc(f.get("meaning", {})) or f.get("meaning", {}).get("vi", "")
             if mean:
                 st.markdown(f'<div class="take">🔮 {esc(u("xs_mean"))}: {esc(mean)}</div>', unsafe_allow_html=True)
-                speak(f"{u('xs_no')} {n}. {loc(f.get('rank', {}))}. {loc(f.get('verse', {}))} {mean}", f"sp_x{n}")
+            giai = loc(f.get("giai", {}))
+            if giai:
+                st.markdown(f'<div class="giai"><div class="gh">📜 {esc(u("xs_giai"))}</div>{esc(giai)}</div>', unsafe_allow_html=True)
+            if mean or giai:
+                speak(f"{u('xs_no')} {n}. {loc(f.get('rank', {}))}. {loc(f.get('verse', {}))} {giai or mean}", f"sp_x{n}")
             else:
                 st.caption(u("xs_soon"))
             if st.button(u("xs_keo"), width="stretch"):
