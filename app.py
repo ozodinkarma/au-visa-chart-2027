@@ -393,6 +393,11 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .cta{display:block;text-align:center;background:linear-gradient(160deg,#ff375f,#ff9f0a);color:#fff!important;text-decoration:none!important;font-weight:700;font-size:17px;border-radius:16px;padding:14px;margin:10px 0;animation:pop .5s both}
 .infog svg{width:100%;height:auto;border-radius:24px;box-shadow:0 12px 26px rgba(0,0,0,.15);animation:pop .5s both}
 .giai{background:linear-gradient(180deg,#fbf3e0,#f3e3bf);border:1px solid #e0c98f;border-radius:18px;padding:16px 18px;margin:10px 0;color:#4a3410;font-size:16.5px;line-height:1.75;font-family:"Noto Serif",Georgia,serif;animation:pop .5s both}
+.poem{text-align:center;font-family:"Noto Serif",Georgia,serif;font-size:18px;line-height:1.9;margin:12px 0;padding:14px 10px;border-top:1px solid var(--line,#e6e3dc);border-bottom:1px solid var(--line,#e6e3dc)}
+.poem .gh{font:700 12px -apple-system,"Be Vietnam Pro",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8a8780;margin-bottom:6px}
+.giai .kq{font-style:italic;text-align:center;opacity:.85;margin:2px 0 8px}
+.giai .lb{text-align:center}
+.giai .lb:nth-of-type(odd){padding-right:1.4em}
 .giai .gh{font-weight:800;font-size:15px;color:#8a1c1c;margin-bottom:6px;font-family:-apple-system,"Be Vietnam Pro",sans-serif}
 .tv{border-radius:26px;color:#fff;padding:20px 22px;margin:8px 0 12px;text-align:center}.tvd{font-size:96px;font-weight:800;line-height:1}.tvm{font-size:15px;opacity:.9;margin:4px 0 12px}
 .tvc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.tvc span{background:rgba(255,255,255,.18);border-radius:12px;padding:6px 10px;font-size:13px}.tvb{margin-top:12px;font-weight:700;font-size:16px}
@@ -621,7 +626,63 @@ def _tts(text, lng, slow):
     return buf.getvalue()
 
 
-def speak(text, key):
+POEM_VOICE = "vi-VN-NamMinhNeural"  # generic Microsoft neural male voice; slowed and lowered, not modelled on any real person
+
+
+def poem_speech(verse, giai="", head=""):
+    """Turn the poem and verse commentary into text with natural pauses: a comma at the caesura,
+    a full stop at each line end, and a lingering '…' after the rhyme-carrying lines."""
+    import re as _re
+
+    def clean(line):
+        return _re.sub(r"[,.;:!?“”\"…]", "", line).split()
+
+    out = [head] if head else []
+    lines = [l.strip() for l in (verse or "").split("\n") if l.strip()]
+    for i, l in enumerate(lines):
+        w = clean(l)
+        if len(w) == 7:
+            t = " ".join(w[:4]) + ", " + " ".join(w[4:])
+        else:
+            t = " ".join(w)
+        out.append(t + ("…" if i in (0, 1, 3) else "."))
+    for l in (giai or "").split("\n"):
+        l = l.strip()
+        if not l:
+            continue
+        if l.startswith("»"):
+            out.append("Lời xưa chép rằng: " + " ".join(clean(l[1:])) + ".")
+            continue
+        w = clean(l)
+        if len(w) == 8:
+            out.append(" ".join(w[:4]) + ", " + " ".join(w[4:]) + ".")
+        elif len(w) == 6:
+            out.append(" ".join(w) + "…")
+        else:
+            out.append(" ".join(w) + ".")
+    return " ".join(out)
+
+
+@st.cache_data(show_spinner=False, max_entries=200)
+def _tts_poem(text, slow):
+    """Deep, unhurried male narration for the fortune poems (edge-tts). Raises if the service is unreachable."""
+    import asyncio
+    import io
+    import edge_tts
+    buf = io.BytesIO()
+
+    async def run():
+        c = edge_tts.Communicate(text[:4500], POEM_VOICE, rate="-28%" if slow else "-15%", pitch="-10Hz")
+        async for ch in c.stream():
+            if ch.get("type") == "audio":
+                buf.write(ch["data"])
+    asyncio.run(run())
+    if not buf.getvalue():
+        raise RuntimeError("empty audio")
+    return buf.getvalue()
+
+
+def speak(text, key, poem=False):
     """Read aloud: MP3 made on the server (works on every phone); falls back to the browser voice if that fails."""
     lab = {"vi": ("🔊 Đọc to", "🐢 Đọc chậm", "Đang tạo giọng đọc…", "Chưa tạo được giọng đọc trên máy chủ, thử giọng của điện thoại:"),
            "en": ("🔊 Read aloud", "🐢 Read slowly", "Preparing audio…", "Couldn't make audio on the server; try your phone's voice:"),
@@ -635,7 +696,14 @@ def speak(text, key):
     if mode:
         try:
             with st.spinner(lab[2]):
-                audio = _tts(text, lang, mode == "s")
+                audio = None
+                if poem and lang == "vi":
+                    try:
+                        audio = _tts_poem(text, mode == "s")
+                    except Exception:
+                        audio = None
+                if audio is None:
+                    audio = _tts(text, lang, mode == "s")
             st.audio(audio, format="audio/mp3", autoplay=True)
         except Exception:
             st.caption(lab[3])
@@ -1273,15 +1341,28 @@ elif page == "tuvi":
 <div style="font-family:'Noto Serif TC','Noto Sans SC',serif;font-size:24px;line-height:1.7;letter-spacing:.12em;color:inherit">{han}</div>
 {f'<div class="small" style="margin-top:6px">📜 {esc(f["story"])}</div>' if f.get("story") else ""}</div>''', unsafe_allow_html=True)
             if loc(f.get("verse", {})):
-                st.markdown(f"**{u('xs_verse')}**  \n" + loc(f["verse"]))
+                vv = loc(f["verse"])
+                if "\n" in vv:
+                    st.markdown(f'<div class="poem"><div class="gh">{esc(u("xs_verse"))}</div>' + "<br>".join(esc(x) for x in vv.split("\n")) + "</div>", unsafe_allow_html=True)
+                else:
+                    st.markdown(f"**{u('xs_verse')}**  \n" + vv)
             mean = loc(f.get("meaning", {})) or f.get("meaning", {}).get("vi", "")
             if mean:
                 st.markdown(f'<div class="take">🔮 {esc(u("xs_mean"))}: {esc(mean)}</div>', unsafe_allow_html=True)
             giai = loc(f.get("giai", {}))
             if giai:
-                st.markdown(f'<div class="giai"><div class="gh">📜 {esc(u("xs_giai"))}</div>{esc(giai)}</div>', unsafe_allow_html=True)
+                gl = []
+                for x in giai.split("\n"):
+                    if x.startswith("»"):
+                        gl.append(f'<div class="kq">“{esc(x[1:].strip())}”</div>')
+                    else:
+                        gl.append(f'<div class="lb">{esc(x)}</div>')
+                st.markdown(f'<div class="giai"><div class="gh">📜 {esc(u("xs_giai"))}</div>{"".join(gl)}</div>', unsafe_allow_html=True)
             if mean or giai:
-                speak(f"{u('xs_no')} {n}. {loc(f.get('rank', {}))}. {loc(f.get('verse', {}))} {giai or mean}", f"sp_x{n}")
+                if lang == "vi" and "\n" in loc(f.get("verse", {})):
+                    speak(poem_speech(loc(f["verse"]), giai, f"Quẻ số {n}. {loc(f.get('rank', {}))}."), f"sp_x{n}", poem=True)
+                else:
+                    speak(f"{u('xs_no')} {n}. {loc(f.get('rank', {}))}. {loc(f.get('verse', {}))} {giai or mean}", f"sp_x{n}")
             else:
                 st.caption(u("xs_soon"))
             if st.button(u("xs_keo"), width="stretch"):

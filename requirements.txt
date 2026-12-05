@@ -2,3 +2,4 @@ streamlit>=1.68
 pandas>=2.0
 gTTS>=2.5
 google-genai>=1.0
+edge-tts>=7.0
