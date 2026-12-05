@@ -514,20 +514,38 @@ def svg_png_button(svgtxt, fname, key):
 const a=document.createElement('a');a.download={json.dumps(fname)};a.href=c.toDataURL('image/png');document.body.appendChild(a);a.click();}};i.src='data:image/svg+xml;base64,{b64}';}}</script>""", height=50)
 
 
+@st.cache_data(show_spinner=False, max_entries=300)
+def _tts(text, lng, slow):
+    import io
+    from gtts import gTTS
+    buf = io.BytesIO()
+    gTTS(text[:4500], lang={"vi": "vi", "en": "en", "zh": "zh-CN"}[lng], tld="com.au" if lng == "en" else "com", slow=slow).write_to_fp(buf)
+    return buf.getvalue()
+
+
 def speak(text, key):
-    """Read-aloud button using the phone/browser's built-in voice (Web Speech API)."""
-    voice = {"vi": "vi-VN", "en": "en-AU", "zh": "zh-CN"}[lang]
-    lab = {"vi": ("🔊 Đọc to", "⏹ Dừng"), "en": ("🔊 Read aloud", "⏹ Stop"), "zh": ("🔊 朗读", "⏹ 停止")}[lang]
-    _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html
-    _frame(f"""<style>body{{margin:0}}button{{height:46px;border:0;border-radius:14px;font:700 16px -apple-system,Segoe UI,sans-serif;cursor:pointer;padding:0 16px}}
-#p{{background:#ff9f0a;color:#1c1c1e;flex:1}}#s{{background:#e5e5ea;color:#1c1c1e}}#r{{background:#e5e5ea;color:#1c1c1e}}</style>
-<div style="display:flex;gap:8px"><button id="p">{lab[0]}</button><button id="r">🐢</button><button id="s">{lab[1]}</button></div>
-<script>const T={json.dumps(text)},L={json.dumps(voice)};let rate=0.9;const ss=window.speechSynthesis||(window.parent&&window.parent.speechSynthesis);
-function go(){{if(!ss){{alert('Thiết bị chưa hỗ trợ đọc to');return}}ss.cancel();const parts=T.match(/[^.!?。！？\n]+[.!?。！？]?/g)||[T];
-const vs=ss.getVoices();const v=vs.find(x=>x.lang&&x.lang.replace('_','-').toLowerCase().startsWith(L.slice(0,2)));
-parts.forEach(t=>{{const m=new SpeechSynthesisUtterance(t.trim());m.lang=L;m.rate=rate;if(v)m.voice=v;ss.speak(m)}})}}
-document.getElementById('p').onclick=go;document.getElementById('s').onclick=()=>ss&&ss.cancel();
-document.getElementById('r').onclick=()=>{{rate=rate>0.8?0.7:0.9;document.getElementById('r').innerText=rate<0.8?'🐇':'🐢';go()}};</script>""", height=52)
+    """Read aloud: MP3 made on the server (works on every phone); falls back to the browser voice if that fails."""
+    lab = {"vi": ("🔊 Đọc to", "🐢 Đọc chậm", "Đang tạo giọng đọc…", "Chưa tạo được giọng đọc trên máy chủ, thử giọng của điện thoại:"),
+           "en": ("🔊 Read aloud", "🐢 Read slowly", "Preparing audio…", "Couldn't make audio on the server; try your phone's voice:"),
+           "zh": ("🔊 朗读", "🐢 慢速朗读", "正在生成语音…", "服务器语音生成失败，试试手机自带语音：")}[lang]
+    c1, c2 = st.columns(2)
+    mode = None
+    if c1.button(lab[0], key=f"{key}_n", width="stretch"):
+        mode = "n"
+    if c2.button(lab[1], key=f"{key}_s", width="stretch"):
+        mode = "s"
+    if mode:
+        try:
+            with st.spinner(lab[2]):
+                audio = _tts(text, lang, mode == "s")
+            st.audio(audio, format="audio/mp3", autoplay=True)
+        except Exception:
+            st.caption(lab[3])
+            voice = {"vi": "vi-VN", "en": "en-AU", "zh": "zh-CN"}[lang]
+            st.html(f"""<button id="{key}_b" style="height:44px;border:0;border-radius:14px;background:#ff9f0a;font:700 15px sans-serif;padding:0 16px">{lab[0]}</button>
+<script>(function(){{const b=document.getElementById({json.dumps(key + "_b")});if(!b)return;b.onclick=function(){{const s=window.speechSynthesis;if(!s)return;s.cancel();
+const u=new SpeechSynthesisUtterance({json.dumps(text[:3000])});u.lang={json.dumps(voice)};u.rate={0.7 if mode == "s" else 0.95};s.speak(u);}};}})();</script>""",
+                    unsafe_allow_javascript=True)
 
 
 def title(key, icon=None):
