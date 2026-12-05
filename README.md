@@ -17,6 +17,14 @@ App: https://visa-uc-2027-test.streamlit.app
 | `build_chart.py` | Sinh `visa_chart_2027.html` (bảng chart tĩnh) từ JSON. |
 | `visa_chart_2027.html` | Bảng visa chart, mở bằng trình duyệt. |
 
+## Đại lý đối tác (thẻ Đại lý MARA)
+
+Sửa file `agents.json`: chỉ thêm đại lý **đã đồng ý** được hiển thị và đã kiểm tra MARN trên OMARA. Mỗi mục gồm `name`, `marn` (7 chữ số), `business`, `phone`, `email`, `website`, `languages`, `services`, `fee_note` (do đại lý cung cấp), `verified_on`. App bỏ qua mục có MARN sai định dạng.
+
+## Nguồn
+
+Chỉ trích dẫn nguồn chính phủ: Federal Register of Legislation, Home Affairs, ART, Study Australia, OMARA, NAATI. Mục nào chưa đối chiếu được với nguồn chính phủ được đánh dấu ⚠.
+
 ## Ngôn ngữ
 
 Cả công cụ Streamlit và trang chart đều có nút chuyển **Tiếng Việt / English / 中文** ở đầu trang. Nội dung trong `visa_data.json` có dạng `{"vi": ..., "en": ..., "zh": ...}`; khi sửa một mục, nhớ sửa cả 3 ngôn ngữ. Bản tiếng Trung là chữ giản thể, do máy dịch: nên nhờ người bản ngữ đọc lại trước khi cho khách dùng.

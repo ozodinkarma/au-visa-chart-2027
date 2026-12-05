@@ -49,7 +49,8 @@
    },
    "verify": "ok",
    "src": [
-    "hallwilcox"
+    "legis_measures1",
+    "ha_salary"
    ]
   },
   "SSIT": {
@@ -61,7 +62,8 @@
    },
    "verify": "ok",
    "src": [
-    "hallwilcox"
+    "legis_measures1",
+    "ha_salary"
    ]
   },
   "TSMIT": {
@@ -73,7 +75,8 @@
    },
    "verify": "ok",
    "src": [
-    "hallwilcox"
+    "legis_measures1",
+    "ha_salary"
    ]
   },
   "POINTS_PASS": {
@@ -85,8 +88,7 @@
    },
    "verify": "ok",
    "src": [
-    "provisa",
-    "migratio"
+    "ha_points"
    ]
   },
   "SKILLED_AGE": {
@@ -98,7 +100,7 @@
    },
    "verify": "ok",
    "src": [
-    "homeaffairs"
+    "ha_points"
    ]
   },
   "GRAD_AGE": {
@@ -110,7 +112,7 @@
    },
    "verify": "check",
    "src": [
-    "homeaffairs"
+    "ha_listing"
    ]
   },
   "STUDENT_FUNDS": {
@@ -122,7 +124,7 @@
    },
    "verify": "check",
    "src": [
-    "homeaffairs"
+    "ha_listing"
    ]
   }
  },
@@ -233,54 +235,122 @@
    "491": 15
   },
   "src": [
-   "provisa",
-   "homeaffairs"
+   "ha_points",
+   "legis_regs"
   ]
  },
  "sources": {
-  "hallwilcox": {
-   "title": "Hall & Wilcox, Higher migration salary thresholds and visa fees from 1 July 2026",
-   "url": "https://hallandwilcox.com.au/news/higher-migration-salary-thresholds-and-visa-fees-from-1-july-2026-what-employers-need-to-know/"
+  "legis_measures1": {
+   "title": "Federal Register of Legislation: Home Affairs Legislation Amendment (2026 Measures No. 1) Regulations 2026 (F2026L00874), Explanatory Statement",
+   "url": "https://www.legislation.gov.au/F2026L00874/asmade/2026-06-30/es/original/pdf"
   },
-  "aml_fees": {
-   "title": "Australian Migration Lawyers, Visa fee increases from 1 July 2026",
-   "url": "https://www.australianmigrationlawyers.com.au/news-and-updates/australian-visa-fee-increases-from-1-july-2026-full-breakdown"
+  "legis_onshore": {
+   "title": "Federal Register of Legislation: Migration Amendment (Onshore Application Charge and Other Measures) Regulations 2026 (F2026L01607)",
+   "url": "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/es/original/pdf"
   },
-  "sol_fees": {
-   "title": "SOL Migration, Australia visa fees July 2026",
-   "url": "https://www.solmigration.com/blog/australia-visa-fees-july-2026/"
+  "legis_regs": {
+   "title": "Federal Register of Legislation: Migration Regulations 1994",
+   "url": "https://www.legislation.gov.au/Series/F1996B03551"
   },
-  "migratio": {
-   "title": "Migratio, Australia's 2026 migration changes (as at 28/11/2026)",
-   "url": "https://migratio.com.au/blog/australia-migration-changes-2026"
+  "ha_salary": {
+   "title": "Home Affairs: Salary requirements to nominate a worker",
+   "url": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
   },
-  "provisa": {
-   "title": "ProVisa, 189/190/491 points test 2026",
-   "url": "https://www.provisa.com.au/blog/australia-skilled-migration-189-190-491-update-2026"
+  "ha_pricing": {
+   "title": "Home Affairs: Visa fees and charges",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing"
   },
-  "studyaus": {
-   "title": "Study Australia, Student visa changes October 2026",
-   "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-changes-october-2026"
+  "ha_estimator": {
+   "title": "Home Affairs: Visa Pricing Estimator",
+   "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator"
   },
-  "baker_budget": {
-   "title": "Baker McKenzie, Budget 2026–27 migration reforms",
-   "url": "https://www.bakermckenzie.com/en/insight/publications/2026/05/australia-budget-bites-new-migration-and-education-reforms"
-  },
-  "smartmove": {
-   "title": "Smart Move Australia, National Innovation visa",
-   "url": "https://www.smartmoveaustralia.gov.au/visa-pathways/national-innovation-visa"
-  },
-  "homeaffairs": {
-   "title": "Home Affairs, Visa listing (immi.homeaffairs.gov.au)",
+  "ha_listing": {
+   "title": "Home Affairs: Visa listing",
    "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing"
   },
-  "legislation": {
-   "title": "Migration Regulations 1994 (current compilation)",
-   "url": "https://www.legislation.gov.au/F1996B03551/latest/text"
+  "ha_points": {
+   "title": "Home Affairs: Points table (subclass 189)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table"
   },
-  "old_chart": {
-   "title": "Old visa chart (Victoria University, c. 2019–2020) in the project folder",
-   "url": "visa-chart-final-all-schedule-1-and-2-requirement.pdf"
+  "ha_189": {
+   "title": "Home Affairs: Skilled Independent visa (subclass 189)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+  },
+  "ha_planning": {
+   "title": "Home Affairs: Permanent Migration Program planning levels",
+   "url": "https://immi.homeaffairs.gov.au/what-we-do/migration-program-planning-levels"
+  },
+  "ha_482core": {
+   "title": "Home Affairs: Skills in Demand visa (subclass 482) Core Skills stream",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream"
+  },
+  "ha_482spec": {
+   "title": "Home Affairs: Skills in Demand visa (subclass 482) Specialist Skills stream",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/specialist-skills-stream"
+  },
+  "ha_186": {
+   "title": "Home Affairs: Employer Nomination Scheme (subclass 186) Direct Entry stream",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/direct-entry-stream"
+  },
+  "ha_500": {
+   "title": "Home Affairs: Student visa (subclass 500)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  },
+  "studyaus": {
+   "title": "Study Australia (Australian Government): Student visa changes October 2026",
+   "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-changes-october-2026"
+  },
+  "ha_820": {
+   "title": "Home Affairs: Partner visa (subclass 820)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-onshore/temporary-820"
+  },
+  "ha_143": {
+   "title": "Home Affairs: Contributory Parent visa (subclass 143)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/contributory-parent-143"
+  },
+  "ha_155": {
+   "title": "Home Affairs: Resident Return visa (subclasses 155 and 157)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/resident-return-visa-155-157"
+  },
+  "ha_niv": {
+   "title": "Home Affairs: National Innovation visa (subclass 858)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/national-innovation-visa-858"
+  },
+  "ha_600": {
+   "title": "Home Affairs: Visitor visa (subclass 600) Tourist stream",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+  },
+  "ha_whm": {
+   "title": "Home Affairs: Working Holiday Maker visa application rules are changing (Nov 2026)",
+   "url": "https://www.homeaffairs.gov.au/News-subsite/Pages/2026-Nov/working-holiday-maker-visa-application-rules-are-changing.aspx"
+  },
+  "ha_whm_rules": {
+   "title": "Home Affairs: Changes to WHM visa application rules (subclasses 417 and 462)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462"
+  },
+  "ha_407": {
+   "title": "Home Affairs: Changes to Training visa application rules (subclass 407)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-training-visa-407-application-rules"
+  },
+  "ha_dir123": {
+   "title": "Home Affairs: Ministerial Direction No. 123",
+   "url": "https://immi.homeaffairs.gov.au/support-subsite/files/ministerial-direction-123.pdf"
+  },
+  "art_fees": {
+   "title": "Administrative Review Tribunal: Fees",
+   "url": "https://www.art.gov.au/help-and-resources/fees"
+  },
+  "minister_npc": {
+   "title": "Minister for Home Affairs: National Press Club speech, 17 Sep 2026",
+   "url": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/speech-national-press-club-17092026.aspx"
+  },
+  "omara": {
+   "title": "OMARA: Search the Register of Migration Agents",
+   "url": "https://portal.mara.gov.au/search-the-register-of-migration-agents/"
+  },
+  "naati": {
+   "title": "NAATI Online Directory",
+   "url": "https://directory.naati.com.au/"
   }
  },
  "visas": [
@@ -315,9 +385,9 @@
    "sch1_verify": "ok",
    "vac": 2500,
    "vac_note": {
-    "vi": "2.050 cho ELICOS/non-award và công dân Thái Bình Dương, Timor-Leste, ASEAN; +1.500 nếu nộp onshore (từ 28/11/2026, có miễn trừ)",
-    "en": "2,050 for ELICOS/non-award and Pacific, Timor-Leste, ASEAN citizens; +1,500 if lodged onshore (from 28 Nov 2026, exemptions apply)",
-    "zh": "ELICOS/非学历课程及太平洋岛国、东帝汶、东盟公民为2,050；境内递交另加1,500（自2026年11月28日起，有豁免）"
+    "vi": "2.050 cho hộ chiếu ASEAN (có Việt Nam), ELICOS/non-award; +1.500 nếu nộp trong Úc từ 28/11/2026 (hộ chiếu ASEAN, ELICOS/non-award được miễn)",
+    "en": "2,050 for ASEAN passports (incl. Vietnam) and ELICOS/non-award; +1,500 if lodged in Australia from 28 Nov 2026 (ASEAN passports, ELICOS/non-award exempt)",
+    "zh": "东盟护照（含越南）及ELICOS/非学历课程为2,050；自2026年11月28日境内递交另加1,500（东盟护照、ELICOS/非学历课程豁免）"
    },
    "key_criteria": {
     "vi": [
@@ -360,9 +430,10 @@
     ]
    },
    "src": [
+    "ha_500",
     "studyaus",
-    "migratio",
-    "aml_fees"
+    "legis_measures1",
+    "legis_onshore"
    ]
   },
   {
@@ -427,7 +498,7 @@
    },
    "src": [
     "studyaus",
-    "migratio"
+    "legis_onshore"
    ]
   },
   {
@@ -507,8 +578,8 @@
    },
    "src": [
     "studyaus",
-    "migratio",
-    "sol_fees"
+    "legis_onshore",
+    "ha_pricing"
    ]
   },
   {
@@ -573,26 +644,24 @@
     "vi": [
      "Thay TSS (short-term/medium-term) từ 7/12/2024; bỏ danh sách STSOL/MLTSSL cho 482, dùng CSOL",
      "Giờ đi tìm chủ mới tối đa 180 ngày một lần, tổng 365 ngày",
-     "Mọi stream đều có lộ trình lên PR 186 (TRT)",
-     "Direction 121 (19/9/2026) về ưu tiên xử lý"
+     "Mọi stream đều có lộ trình lên PR 186 (TRT)"
     ],
     "en": [
      "Replaced TSS (short/medium-term) from 7 Dec 2024; uses CSOL instead of STSOL/MLTSSL",
      "Up to 180 days at a time (365 total) to find a new sponsor",
-     "All streams have a pathway to PR via 186 (TRT)",
-     "Direction 121 (19 Sep 2026) on processing priority"
+     "All streams have a pathway to PR via 186 (TRT)"
     ],
     "zh": [
      "自2024年12月7日取代TSS（短期/中期）；改用CSOL",
      "每次最多180天（累计365天）寻找新雇主",
-     "所有类别均可经186（TRT）转永居",
-     "第121号部长指令（2026年9月19日）规定审理优先级"
+     "所有类别均可经186（TRT）转永居"
     ]
    },
    "src": [
-    "hallwilcox",
-    "aml_fees",
-    "migratio"
+    "ha_482core",
+    "ha_482spec",
+    "legis_measures1",
+    "ha_salary"
    ]
   },
   {
@@ -619,11 +688,11 @@
     "zh": "境内或境外"
    },
    "sch1": {
-    "vi": "1114C (Class EN)",
-    "en": "1114C (Class EN)",
-    "zh": "1114C (Class EN)"
+    "vi": "1114B (Class EN)",
+    "en": "1114B (Class EN)",
+    "zh": "1114B (Class EN)"
    },
-   "sch1_verify": "check",
+   "sch1_verify": "ok",
    "vac": 6140,
    "vac_note": {
     "vi": "Phí đề cử 540",
@@ -652,22 +721,18 @@
    },
    "changes": {
     "vi": [
-     "Ngưỡng lương nay là CSIT thay TSMIT",
-     "Direction 122 (19/9/2026) ưu tiên xử lý"
+     "Ngưỡng lương nay là CSIT thay TSMIT"
     ],
     "en": [
-     "Salary threshold is now CSIT instead of TSMIT",
-     "Direction 122 (19 Sep 2026) on processing priority"
+     "Salary threshold is now CSIT instead of TSMIT"
     ],
     "zh": [
-     "薪资门槛改为CSIT（不再是TSMIT）",
-     "第122号部长指令（2026年9月19日）规定审理优先级"
+     "薪资门槛改为CSIT（不再是TSMIT）"
     ]
    },
    "src": [
-    "hallwilcox",
-    "aml_fees",
-    "migratio"
+    "ha_186",
+    "legis_measures1"
    ]
   },
   {
@@ -737,7 +802,8 @@
     ]
    },
    "src": [
-    "hallwilcox"
+    "legis_measures1",
+    "ha_listing"
    ]
   },
   {
@@ -810,8 +876,9 @@
     ]
    },
    "src": [
-    "aml_fees",
-    "provisa"
+    "ha_189",
+    "ha_points",
+    "ha_pricing"
    ]
   },
   {
@@ -872,8 +939,9 @@
     "zh": []
    },
    "src": [
-    "aml_fees",
-    "provisa"
+    "ha_points",
+    "ha_pricing",
+    "ha_listing"
    ]
   },
   {
@@ -934,7 +1002,9 @@
     "zh": []
    },
    "src": [
-    "sol_fees"
+    "ha_points",
+    "ha_pricing",
+    "ha_listing"
    ]
   },
   {
@@ -995,7 +1065,8 @@
     "zh": []
    },
    "src": [
-    "sol_fees"
+    "ha_pricing",
+    "ha_listing"
    ]
   },
   {
@@ -1068,7 +1139,7 @@
     ]
    },
    "src": [
-    "smartmove"
+    "ha_niv"
    ]
   },
   {
@@ -1141,9 +1212,9 @@
     ]
    },
    "src": [
-    "aml_fees",
-    "migratio",
-    "old_chart"
+    "ha_820",
+    "legis_onshore",
+    "ha_pricing"
    ]
   },
   {
@@ -1207,8 +1278,8 @@
     ]
    },
    "src": [
-    "aml_fees",
-    "old_chart"
+    "ha_pricing",
+    "ha_listing"
    ]
   },
   {
@@ -1269,7 +1340,7 @@
     "zh": []
    },
    "src": [
-    "homeaffairs"
+    "ha_listing"
    ]
   },
   {
@@ -1333,8 +1404,8 @@
     "zh": []
    },
    "src": [
-    "old_chart",
-    "homeaffairs"
+    "ha_143",
+    "ha_estimator"
    ]
   },
   {
@@ -1401,8 +1472,8 @@
     ]
    },
    "src": [
-    "old_chart",
-    "migratio"
+    "legis_onshore",
+    "ha_listing"
    ]
   },
   {
@@ -1463,7 +1534,7 @@
     "zh": []
    },
    "src": [
-    "homeaffairs"
+    "ha_listing"
    ]
   },
   {
@@ -1520,17 +1591,17 @@
    },
    "changes": {
     "vi": [
-     "Từ 28/11/2026: điều kiện 8503 (No Further Stay) bắt buộc với 600, 601, 651"
+     "Điều kiện 8503 (No Further Stay) được áp dụng rộng hơn cho visa du lịch từ 28/11/2026 (cần kiểm tra)"
     ],
     "en": [
-     "From 28 Nov 2026: condition 8503 (No Further Stay) mandatory for 600, 601, 651"
+     "Condition 8503 (No Further Stay) applied more widely to visitor visas from 28 Nov 2026 (to verify)"
     ],
     "zh": [
-     "自2026年11月28日起：600、601、651强制附加8503（不得续签）条件"
+     "自2026年11月28日起更广泛地对访客签证附加8503（不得续签）条件（待核实）"
     ]
    },
    "src": [
-    "migratio"
+    "ha_600"
    ]
   },
   {
@@ -1564,9 +1635,9 @@
    "sch1_verify": "check",
    "vac": 840,
    "vac_note": {
-    "vi": "Lần 2 và 3: 1.000",
-    "en": "2nd and 3rd visas: 1,000",
-    "zh": "二签和三签：1,000"
+    "vi": "Lần 2 và 3: 1.000; hộ chiếu Thái Bình Dương: 690",
+    "en": "2nd/3rd visa: 1,000; Pacific passports: 690",
+    "zh": "二签/三签：1,000；太平洋护照：690"
    },
    "key_criteria": {
     "vi": [
@@ -1587,21 +1658,25 @@
    },
    "changes": {
     "vi": [
-     "Từ 28/11/2026: visa lần 2, 3 phải đăng ký (25 AUD) và bốc thăm; lần 2 cần 4 tháng specified work (trước là 3)",
-     "Hồ sơ đáp ứng luật cũ nộp trước 28/2/2027 được xét theo luật cũ"
+     "Từ 1/12/2026 mở đăng ký cho visa lần 2, 3; từ 1/3/2027 phải đăng ký, được chọn và có thư mời mới được nộp (hộ chiếu Anh được miễn)",
+     "Visa lần 2: specified work tăng từ 88 lên 120 ngày từ 1/3/2027; visa lần 3 không đổi",
+     "Chuyển tiếp: hoàn thành specified work và nộp hồ sơ hợp lệ trước 28/2/2027 thì vẫn nộp trực tiếp"
     ],
     "en": [
-     "From 28 Nov 2026: 2nd and 3rd visas need registration (AUD 25) and a ballot; 2nd visa needs 4 months' specified work (was 3)",
-     "Applications meeting old rules lodged by 28 Feb 2027 are assessed under the old rules"
+     "Registration for 2nd/3rd visas opens 1 Dec 2026; from 1 Mar 2027 registration, selection and invitation are required (UK passports exempt)",
+     "2nd visa: specified work rises from 88 to 120 days from 1 Mar 2027; 3rd visa unchanged",
+     "Transitional: complete specified work and lodge a valid application by 28 Feb 2027 to apply directly"
     ],
     "zh": [
-     "自2026年11月28日起：二签和三签须登记（25澳元）并抽签；二签需4个月指定工作（原为3个月）",
-     "2027年2月28日前递交且符合旧规则的申请按旧规则审理"
+     "二签/三签登记自2026年12月1日开放；自2027年3月1日起须登记、被抽中并获邀请才能递交（英国护照豁免）",
+     "二签：指定工作自2027年3月1日起由88天增至120天；三签不变",
+     "过渡：2027年2月28日前完成指定工作并递交有效申请，仍可直接申请"
     ]
    },
    "src": [
-    "migratio",
-    "aml_fees"
+    "ha_whm",
+    "ha_whm_rules",
+    "legis_measures1"
    ]
   },
   {
@@ -1662,7 +1737,7 @@
     ]
    },
    "src": [
-    "migratio"
+    "ha_407"
    ]
   },
   {
@@ -1723,8 +1798,8 @@
     ]
    },
    "src": [
-    "sol_fees",
-    "old_chart"
+    "ha_155",
+    "legis_measures1"
    ]
   },
   {
@@ -1778,20 +1853,21 @@
    },
    "changes": {
     "vi": [
-     "Xem xét lại tại ART: phí nộp trước 1.863,50 từ 1/11/2026 (hoàn lại nếu thắng)",
-     "Từ 1/11/2026 không cấp BVB cho người xin bảo hộ"
+     "Xem xét lại tại ART: phí nộp trước 1.863,50 cho hồ sơ từ 1/11/2026, không giảm hoặc miễn",
+     "Không cấp Bridging visa B cho người xin bảo hộ từ 1/11/2026 (cần kiểm tra)"
     ],
     "en": [
-     "ART review: upfront fee 1,863.50 from 1 Nov 2026 (refunded if successful)",
-     "From 1 Nov 2026 no BVB for protection applicants"
+     "ART review: upfront fee 1,863.50 for applications from 1 Nov 2026, cannot be reduced or waived",
+     "No Bridging visa B for protection applicants from 1 Nov 2026 (to verify)"
     ],
     "zh": [
-     "ART复审：自2026年11月1日预付费用1,863.50（胜诉退还）",
-     "自2026年11月1日起不向保护签证申请人发放BVB"
+     "ART复审：自2026年11月1日起预付1,863.50，不可减免",
+     "自2026年11月1日起不向保护签证申请人发放BVB（待核实）"
     ]
    },
    "src": [
-    "migratio"
+    "art_fees",
+    "ha_listing"
    ]
   }
  ],
@@ -1803,11 +1879,14 @@
     "zh": "仲裁庭"
    },
    "text": {
-    "vi": "Administrative Review Tribunal (ART) thay AAT từ 14/10/2024 (Administrative Review Tribunal Act 2024). Tài liệu cũ nhắc AAT/MRD cần đọc thành ART.",
-    "en": "The Administrative Review Tribunal (ART) replaced the AAT from 14 Oct 2024 (Administrative Review Tribunal Act 2024). Read older references to AAT/MRD as ART.",
-    "zh": "自2024年10月14日起行政复审仲裁庭（ART）取代AAT（《2024年行政复审仲裁庭法》）。旧资料中的AAT/MRD应理解为ART。"
+    "vi": "Administrative Review Tribunal (ART) thay AAT từ 14/10/2024. Phí xem xét lại hồ sơ di trú: 3.727 AUD (có thể giảm 50% nếu khó khăn tài chính); hồ sơ bảo hộ: 1.863,50 AUD.",
+    "en": "The Administrative Review Tribunal (ART) replaced the AAT from 14 Oct 2024. Migration review fee: AUD 3,727 (50% reduction for financial hardship); protection review: AUD 1,863.50.",
+    "zh": "自2024年10月14日起行政复审仲裁庭（ART）取代AAT。移民复审费：3,727澳元（经济困难可减半）；保护签证复审：1,863.50澳元。"
    },
-   "verify": "ok"
+   "verify": "ok",
+   "src": [
+    "art_fees"
+   ]
   },
   {
    "topic": {
@@ -1822,7 +1901,7 @@
    },
    "verify": "ok",
    "src": [
-    "migratio"
+    "ha_dir123"
    ]
   },
   {
@@ -1836,9 +1915,9 @@
     "en": "Permanent Migration Program 2026–27: 185,000 places, 132,240 in the Skill stream, priority to people already in Australia.",
     "zh": "2026–27年度永久移民计划：185,000个名额，技术类132,240个，优先境内申请人。"
    },
-   "verify": "ok",
+   "verify": "check",
    "src": [
-    "baker_budget"
+    "ha_planning"
    ]
   },
   {
@@ -1852,7 +1931,8 @@
     "en": "Closed or no longer open to new applicants: 457 (replaced by 482), 187 RSMS, 188 Business Innovation & Investment, 489, 887 (only for 489/495 holders).",
     "zh": "已关闭或不再接受新申请：457（由482取代）、187 RSMS、188商业创新与投资、489、887（仅限489/495持有人）。"
    },
-   "verify": "check"
+   "verify": "check",
+   "src": []
   },
   {
    "topic": {
@@ -1865,10 +1945,8 @@
     "en": "Amendments to the Code of Conduct for migration agents (2021) are announced, no instrument yet.",
     "zh": "已宣布修订移民代理行为守则（2021），尚无法规。"
    },
-   "verify": "ok",
-   "src": [
-    "migratio"
-   ]
+   "verify": "check",
+   "src": []
   },
   {
    "topic": {
@@ -1883,8 +1961,8 @@
    },
    "verify": "ok",
    "src": [
-    "provisa",
-    "migratio"
+    "minister_npc",
+    "ha_points"
    ]
   }
  ]

@@ -1,0 +1,4 @@
+{
+  "_readme": "Danh sách đại lý đối tác hiển thị trong thẻ 'Đại lý MARA'. CHỈ thêm đại lý đã đồng ý được hiển thị và đã kiểm tra MARN trên OMARA (https://portal.mara.gov.au/search-the-register-of-migration-agents/). Mỗi mục: name, marn (7 chữ số), business, phone, email, website, languages, services, fee_note (do đại lý tự cung cấp), verified_on (ngày bạn kiểm tra trên OMARA).",
+  "agents": []
+}
