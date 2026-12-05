@@ -1,0 +1,41 @@
+{
+ "_readme": "Truyện tranh: original 4-panel comic strips written for this app (vi/en/zh). Own recurring characters only: roo (Roo the kangaroo), kiki (Kiki the cockatoo), and the Vietnamese newcomer family ba (dad), me (mum), be (Bin, the kid), noi (grandma), em (baby). Never copy or imitate third-party characters. Each item: id, title{}, panels:[4 x {scene, chars[<=3], who (index of speaker in chars), props[], say{vi,en,zh}}], moral{}. Scenes: home, beach, bbq, park, shop, school, road, night. Props: bins, flags, magpie, tub, compost, heart, helmet (on ba), baby (in me's arms). Keep lines short (about 80 characters). Newest strips go at the end.",
+ "items": [
+  {"id": "three-bins",
+   "title": {"vi": "Ba cái thùng rác", "en": "Three bins", "zh": "三个垃圾桶"},
+   "panels": [
+    {"scene": "home", "chars": ["be", "ba"], "who": 0, "props": ["bins"], "say": {"vi": "Ba ơi, vỏ chuối bỏ thùng nào? Có tới ba cái lận!", "en": "Dad, which bin for the banana peel? There are three!", "zh": "爸爸，香蕉皮扔哪个桶？有三个呢！"}},
+    {"scene": "home", "chars": ["roo", "be"], "who": 0, "props": ["bins"], "say": {"vi": "Nắp vàng là tái chế, nắp xanh là rác vườn, nắp đỏ là rác thường. Mỗi hội đồng hơi khác nhau nha!", "en": "Yellow lid is recycling, green is garden, red is general. Each council is a bit different!", "zh": "黄盖回收，绿盖园林，红盖普通垃圾。各市政府略有不同哦！"}},
+    {"scene": "home", "chars": ["ba", "kiki"], "who": 0, "props": ["bins"], "say": {"vi": "Vậy vỏ chuối là... rác vườn? Hay rác thường? Ba hoa mắt rồi.", "en": "So the peel is... garden? Or general? I'm seeing colours.", "zh": "那香蕉皮是……园林？还是普通？我眼都花了。"}},
+    {"scene": "park", "chars": ["noi", "roo"], "who": 0, "props": ["compost"], "say": {"vi": "Bà ủ phân hết từ sáng rồi. Khỏi thùng nào cả, rau bà tốt um!", "en": "I composted it all this morning. No bin needed, and my veggies love it!", "zh": "奶奶一早就全堆肥了。不用桶，菜长得可好了！"}}
+   ],
+   "moral": {"vi": "Xem hướng dẫn phân loại rác trên trang hội đồng địa phương; ủ phân tại nhà còn giảm rác hơn nữa.", "en": "Check your local council's bin guide; home composting cuts waste even more.", "zh": "查看当地市政府的垃圾分类指南；家庭堆肥能进一步减少垃圾。"}},
+  {"id": "between-flags",
+   "title": {"vi": "Giữa hai lá cờ", "en": "Between the flags", "zh": "两面旗之间"},
+   "panels": [
+    {"scene": "beach", "chars": ["be", "ba"], "who": 0, "say": {"vi": "Ba ơi, con bơi ra chỗ sóng to kia nha!", "en": "Dad, I'm swimming out to the big waves!", "zh": "爸爸，我要游到大浪那边去！"}},
+    {"scene": "beach", "chars": ["kiki", "be"], "who": 0, "props": ["flags"], "say": {"vi": "Khoan! Chỉ bơi giữa hai lá cờ đỏ vàng, chỗ có cứu hộ canh.", "en": "Wait! Only swim between the red and yellow flags, where lifesavers watch.", "zh": "等等！只能在有救生员看守的红黄旗之间游泳。"}},
+    {"scene": "beach", "chars": ["ba", "kiki"], "who": 0, "props": ["flags"], "say": {"vi": "Hiểu rồi. Có cờ là an toàn. Ba nhớ kỹ rồi!", "en": "Got it. Flags mean safe. I'll remember that!", "zh": "明白了。有旗就安全。爸爸记住了！"}},
+    {"scene": "home", "chars": ["ba", "me"], "who": 1, "props": ["tub"], "say": {"vi": "Anh cắm hai lá cờ quanh bồn tắm làm gì vậy?!", "en": "Why have you put two flags around the bathtub?!", "zh": "你在浴缸两边插两面旗干什么？！"}}
+   ],
+   "moral": {"vi": "Ở biển Úc, luôn bơi giữa hai lá cờ đỏ vàng. Ở nhà thì... cứ trông trẻ nhỏ khi tắm là đủ.", "en": "At Aussie beaches, always swim between the red and yellow flags. At home, just supervise little ones in the bath.", "zh": "在澳洲海滩，务必在红黄旗之间游泳。在家里嘛……看好洗澡的小朋友就够了。"}},
+  {"id": "helmet-eyes",
+   "title": {"vi": "Đôi mắt sau gáy", "en": "Eyes on the back of the head", "zh": "后脑勺的眼睛"},
+   "panels": [
+    {"scene": "park", "chars": ["ba", "kiki"], "who": 1, "props": ["magpie"], "say": {"vi": "Tháng Chín rồi, mùa chim ác là bảo vệ tổ. Cẩn thận bị sà xuống đó!", "en": "It's September, magpie nesting season. Watch out for swooping!", "zh": "九月了，喜鹊护巢季。小心被俯冲！"}},
+    {"scene": "home", "chars": ["ba", "be"], "who": 1, "props": ["helmet"], "say": {"vi": "Con vẽ hai con mắt sau mũ cho ba. Chim tưởng ba đang nhìn nó!", "en": "I drew two eyes on the back of your helmet. The bird will think you're watching!", "zh": "我在你头盔后面画了两只眼睛。鸟会以为你在看它！"}},
+    {"scene": "road", "chars": ["ba"], "who": 0, "props": ["helmet", "magpie"], "say": {"vi": "Ha! Nó bay đi rồi. Khoa học Việt Nam!", "en": "Ha! It flew off. Vietnamese science!", "zh": "哈！它飞走了。越南科学！"}},
+    {"scene": "park", "chars": ["roo", "ba"], "who": 0, "props": ["helmet"], "say": {"vi": "Ối! Ai đang nhìn tôi chằm chằm từ sau lưng vậy?!", "en": "Yikes! Who's staring at me from behind?!", "zh": "哎呀！谁在背后盯着我看？！"}}
+   ],
+   "moral": {"vi": "Mùa chim ác là (khoảng tháng 8–11): đội mũ, đi đường khác, dắt xe qua khu có tổ. Đừng ném đá hay chọc tổ chim.", "en": "Magpie season (about Aug–Nov): wear a hat or helmet, take another route, walk your bike past nests. Never throw things at the birds.", "zh": "喜鹊季（约8–11月）：戴帽子或头盔、绕道、推车经过鸟巢附近。不要向鸟扔东西。"}},
+  {"id": "first-word",
+   "title": {"vi": "Tiếng đầu tiên", "en": "First word", "zh": "第一个词"},
+   "panels": [
+    {"scene": "park", "chars": ["roo", "noi"], "who": 0, "say": {"vi": "Chào kiểu Úc là: G'day mate!", "en": "The Aussie hello is: G'day mate!", "zh": "澳洲式打招呼是：G'day mate！"}},
+    {"scene": "home", "chars": ["noi", "em"], "who": 0, "say": {"vi": "G'day mate! G'day mate! Bà tập cả ngày cho cháu nghe nè.", "en": "G'day mate! G'day mate! Grandma's practising all day for you.", "zh": "G'day mate！G'day mate！奶奶练了一整天给你听。"}},
+    {"scene": "home", "chars": ["ba", "me"], "who": 0, "props": ["baby"], "say": {"vi": "Con ơi, nói 'Ba' đi. Ba... Ba...", "en": "Sweetie, say 'Dad'. Da... Da...", "zh": "宝贝，叫“爸爸”。爸……爸……"}},
+    {"scene": "home", "chars": ["ba", "me", "kiki"], "who": 1, "props": ["baby", "heart"], "say": {"vi": "Em bé: \"Mate!\" ... Anh ơi, con mình thành người Úc trước cả anh rồi!", "en": "Baby: \"Mate!\" ... Darling, our baby went Aussie before you did!", "zh": "宝宝：“Mate！”……老公，咱宝宝比你先变成澳洲人了！"}}
+   ],
+   "moral": {"vi": "Trẻ học hai ngôn ngữ cùng lúc là chuyện tốt. Cứ nói tiếng Việt ở nhà, tiếng Anh con sẽ học ở ngoài.", "en": "Raising a bilingual child is a gift. Keep speaking Vietnamese at home; English will come from outside.", "zh": "让孩子同时学两种语言是好事。在家坚持说越南语，英语孩子会在外面学到。"}}
+ ]
+}

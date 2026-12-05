@@ -207,7 +207,7 @@ U.update({
  "tv_m_bad": ("Lục xung: dân gian bảo hay 'cãi nhau', nhưng tình cảm thật mới quan trọng 😉", "Clash: folklore says you'll bicker, but real feelings matter more 😉", "六冲：民间说爱拌嘴，但真感情更重要 😉"),
  "tv_m_ok": ("Bình hoà: không xung không hợp, tuỳ hai bạn vun đắp 🙂", "Neutral: no clash, no special bond, it's up to you 🙂", "平和：不冲不合，看你们经营 🙂"),
  "t_aus": ("Khám phá nước Úc", "Discover Australia", "认识澳洲"), "t_data": ("Dữ liệu di dân", "Migration data", "移民数据"),
- "t_articles": ("Tin & phân tích", "Stories & analysis", "资讯与分析"), "t_jokes": ("Chuyện cười kiểu Úc", "Aussie culture laughs", "澳式笑话"), "t_games": ("Trò chơi", "Mini games", "小游戏"), "t_cases": ("Kỳ án nước Úc", "Australia's strange cases", "澳洲奇案"), "c_lesson": ("Bài học", "Lesson", "启示"), "c_src": ("Nguồn hồ sơ", "Records", "资料来源"), "c_note": ("Tóm tắt từ hồ sơ toà án, điều tra tử vong và lưu trữ công khai. Viết với sự tôn trọng người trong cuộc.", "Summarised from public court, coroner and archive records, written with respect for those involved.", "根据公开的法院、死因研讯和档案记录整理，尊重当事人。"),
+ "t_articles": ("Tin & phân tích", "Stories & analysis", "资讯与分析"), "t_jokes": ("Chuyện cười kiểu Úc", "Aussie culture laughs", "澳式笑话"), "t_games": ("Trò chơi", "Mini games", "小游戏"), "t_cases": ("Kỳ án nước Úc", "Australia's strange cases", "澳洲奇案"), "t_comics": ("Truyện tranh", "Comics", "漫画"), "cm_moral": ("Bài học nhỏ", "Little lesson", "小启示"), "cm_note": ("Truyện tranh tự vẽ về chuyện định cư ở Úc, với Roo, Kiki và gia đình bé Bin.", "Original comic strips about settling in Australia, with Roo, Kiki and Bin's family.", "原创漫画：讲述在澳洲安家的故事，主角是袋鼠Roo、凤头鹦鹉琪琪和小斌一家。"), "c_lesson": ("Bài học", "Lesson", "启示"), "c_src": ("Nguồn hồ sơ", "Records", "资料来源"), "c_note": ("Tóm tắt từ hồ sơ toà án, điều tra tử vong và lưu trữ công khai. Viết với sự tôn trọng người trong cuộc.", "Summarised from public court, coroner and archive records, written with respect for those involved.", "根据公开的法院、死因研讯和档案记录整理，尊重当事人。"),
  "t_news": ("Thay đổi luật", "Law changes", "法规变化"),
  "sec_tools": ("Công cụ", "Tools", "工具"), "sec_explore": ("Khám phá", "Explore", "探索"), "sec_help": ("Hỗ trợ", "Help", "帮助"),
  "live": ("Điểm ước tính (cập nhật khi bạn kéo)", "Estimated points (updates as you drag)", "估算分数（拖动即更新）"),
@@ -738,12 +738,12 @@ TILES = {  # key: (icon, label key, gradient)
  "check": ("check", "t_check", "#0a84ff,#64d2ff"), "chart": ("chart", "t_chart", "#5e5ce6,#bf5af2"), "points": ("points", "t_points", "#ff375f,#ff6482"),
  "cost": ("cost", "t_cost", "#30b158,#63e6be"), "data": ("data", "t_data", "#0a3d91,#2f7df6"), "aus": ("aus", "t_aus", "#ff9f0a,#ffd60a"),
  "articles": ("spark", "t_articles", "#1c1c1e,#48484a"), "jokes": ("smile", "t_jokes", "#af52de,#ff6bd6"), "tuvi": ("moon", "t_tuvi", "#8a1c1c,#d4a017"), "guide": ("flag", "t_guide", "#0a84ff,#5e5ce6"), "gopy": ("heart", "t_fb", "#ff375f,#ff9f0a"), "news": ("news", "t_news", "#ff453a,#ff9f0a"),
- "naati": ("naati", "t_naati", "#ff9500,#ffb340"), "agent": ("agent", "t_agent", "#0b5d3b,#30b158"), "install": ("install", "t_install", "#636366,#aeaeb2"), "games": ("game", "t_games", "#30b158,#ffd60a"), "cases": ("case", "t_cases", "#3a3a3c,#8a8780"),
+ "naati": ("naati", "t_naati", "#ff9500,#ffb340"), "agent": ("agent", "t_agent", "#0b5d3b,#30b158"), "install": ("install", "t_install", "#636366,#aeaeb2"), "games": ("game", "t_games", "#30b158,#ffd60a"), "cases": ("case", "t_cases", "#3a3a3c,#8a8780"), "comics": ("comic", "t_comics", "#ff5a36,#ffcc00"),
 }
 
 
 HINT = {"check": "2’", "chart": str(len(data["visas"])), "points": "65", "cost": "$", "naati": "文", "agent": "✓", "data": "%", "aus": "★",
-        "articles": "new", "jokes": "?!", "tuvi": "☯", "news": "!", "guide": "hi", "gopy": "♥", "install": "+", "games": "▶", "cases": str(len(json.load(open(Path(__file__).parent / "cases.json", encoding="utf-8"))["items"]))}
+        "articles": "new", "jokes": "?!", "tuvi": "☯", "news": "!", "guide": "hi", "gopy": "♥", "install": "+", "games": "▶", "cases": str(len(json.load(open(Path(__file__).parent / "cases.json", encoding="utf-8"))["items"])), "comics": str(len(json.load(open(Path(__file__).parent / "comics.json", encoding="utf-8"))["items"]))}
 
 
 def icon_link(k):
@@ -978,7 +978,7 @@ def joke_svg(j):
 
 # ---------------------------------------------------------------- pages
 if page == "home":
-    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "cases", "aus", "jokes", "games", "tuvi", "news"]), ("sec_help", ["guide", "gopy", "install"])):
+    for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "cases", "aus", "jokes", "comics", "games", "tuvi", "news"]), ("sec_help", ["guide", "gopy", "install"])):
         st.markdown(f'<div class="sect">{esc(u(sec))}</div><div class="spring">' + "".join(icon_link(k) for k in keys) + "</div>", unsafe_allow_html=True)
     st.markdown(f'<a class="cta" style="background:linear-gradient(160deg,#0a84ff,#5e5ce6)" href="?page=guide&lang={lang}" target="_self">👋 {esc(u("g_hi"))} · {esc(u("t_guide"))} · {esc(u("t_fb"))}</a>', unsafe_allow_html=True)
     a = ARTS["articles"][0]
@@ -1501,6 +1501,17 @@ elif page == "cases":
             st.markdown(f'<div class="take">⚖️ {esc(u("c_lesson"))}: {esc(loc(c.get("lesson", {})))}</div>', unsafe_allow_html=True)
             st.markdown(f"**{u('c_src')}**  \n" + "  \n".join(("" if sx.get("gov") else "⚠ ") + f"[{sx['t']}]({sx['u']})" for sx in c.get("src", [])))
             speak(loc(c["title"]) + ". " + loc(c["lede"]) + " " + " ".join(paras) + " " + u("c_lesson") + ": " + loc(c.get("lesson", {})), f"sp_case{ci}")
+
+elif page == "comics":
+    title("t_comics")
+    st.caption(u("cm_note"))
+    import comics_svg as _cm
+    COMICS = json.load(open(Path(__file__).parent / "comics.json", encoding="utf-8"))["items"]
+    st.markdown("<style>.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:640px}.ctitle{font-weight:800;font-size:1.1rem;margin:18px 0 8px}"
+                ".cmoral{max-width:640px;margin:8px 0 4px;color:var(--mute,#8a8780);font-size:.92rem}</style>", unsafe_allow_html=True)
+    for ki, cm in enumerate(reversed(COMICS)):
+        st.markdown(f'<div class="ctitle">{esc(loc(cm["title"]))}</div><div class="cgrid">' + "".join(_cm.panel(pn, lang, pi) for pi, pn in enumerate(cm["panels"][:4])) + "</div>"
+                    f'<div class="cmoral">💡 {esc(u("cm_moral"))}: {esc(loc(cm.get("moral", {})))}</div>', unsafe_allow_html=True)
 
 elif page == "games":
     title("t_games")
