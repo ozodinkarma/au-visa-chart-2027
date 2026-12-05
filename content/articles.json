@@ -124,9 +124,1258 @@
   "mba_img": {
    "title": "Medical Board of Australia: International medical graduates",
    "url": "https://www.medicalboard.gov.au/registration/international-medical-graduates.aspx"
+  },
+  "ha_npc": {
+   "title": "Minister for Home Affairs: Speech, National Press Club (17 Sep 2026)",
+   "url": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/speech-national-press-club-17092026.aspx"
+  },
+  "ha_reform": {
+   "title": "Minister for Home Affairs: Migration reform to end rorts and bring in the skills Australia needs (17 Sep 2026)",
+   "url": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/migration-reform-end-rorts-bring-skills-australia-needs-strong-economy.aspx"
+  },
+  "ha_points": {
+   "title": "Home Affairs: Points table (subclass 189)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table"
+  },
+  "ha_417sw": {
+   "title": "Home Affairs: Specified work for Working Holiday visa (subclass 417)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work"
+  },
+  "health_mmm": {
+   "title": "Department of Health: Modified Monash Model fact sheet",
+   "url": "https://www.health.gov.au/sites/default/files/2025-07/modified-monash-model-fact-sheet.pdf"
+  },
+  "ahpra_esp": {
+   "title": "Ahpra / Medical Board: Expedited Specialist pathway summary report, July 2026",
+   "url": "https://www.ahpra.gov.au/documents/default.aspx?record=WD26%2F36289&dbid=AP&chksum=IETdx8KeOuyKhDcjmBI9Ew%3D%3D"
+  },
+  "mba_esp": {
+   "title": "Medical Board of Australia: Expedited Specialist pathway",
+   "url": "https://www.medicalboard.gov.au/Registration/International-Medical-Graduates/Expedited-specialist-pathway"
+  },
+  "health_butler": {
+   "title": "Minister for Health: Strengthening Medicare, more doctors and larger Medicare payments for dozens of communities",
+   "url": "https://www.health.gov.au/ministers/the-hon-mark-butler-mp/media/strengthening-medicare-more-doctors-and-larger-medicare-payments-for-dozens-of-communities"
+  },
+  "ha_485fam": {
+   "title": "Home Affairs: Changes to Temporary Graduate visa (subclass 485) family member rules",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-temporary-graduate-visa-subclass-485-family-member-rules"
+  },
+  "legis_m1_2026": {
+   "title": "Federal Register of Legislation: Migration Amendment (2026 Measures No. 1) Regulations 2026 (F2026L01448), Explanatory Statement",
+   "url": "https://www.legislation.gov.au/F2026L01448/asmade/2026-10-31/es/original/pdf"
+  },
+  "art_fees": {
+   "title": "Administrative Review Tribunal: Fees",
+   "url": "https://www.art.gov.au/help-and-resources/fees"
   }
  },
  "articles": [
+  {
+   "id": "build-dir119",
+   "date": "2026-12-06",
+   "cat": "build",
+   "color": "#ff5a36,#ff9500",
+   "icon": "trend",
+   "title": {
+    "vi": "Thợ xây được 'đi làn ưu tiên': Direction 119 sẽ xếp ngành xây dựng lên đầu hàng",
+    "en": "Construction moves to the fast lane: Direction 119 to put builders near the front of the queue",
+    "zh": "建筑业进入快车道：第119号部长指令将优先处理建筑类签证"
+   },
+   "lede": {
+    "vi": "Ngày 17/9/2026, Bộ trưởng Nội vụ Tony Burke cho biết Ministerial Direction 119 về thứ tự xử lý hồ sơ sẽ được cập nhật, và danh sách ưu tiên sẽ có thêm xây dựng, nông nghiệp, thủy sản, tài nguyên và giáo dục.",
+    "en": "On 17 September 2026 Home Affairs Minister Tony Burke said Ministerial Direction 119 on processing order will be updated, with construction, agriculture, fisheries, resources and teaching added to the priority list.",
+    "zh": "2026年9月17日，内政部长Tony Burke表示将更新关于审理顺序的第119号部长指令，优先名单将新增建筑、农业、渔业、资源和教育。"
+   },
+   "body": {
+    "vi": [
+     "Trong bài phát biểu tại National Press Club, ông Burke nói số lao động ngành xây dựng nhập cư đã tăng gấp ba, từ 4.500 lên gần 15.000 người trong năm tài chính vừa qua. Direction 119 cũng sẽ được tách ra để chương trình thường trú và tạm trú có quy tắc xử lý riêng.",
+     "Ưu tiên xử lý không phải là 'nới điều kiện'. Người nộp vẫn phải đáp ứng đầy đủ tiêu chí của visa: thẩm định tay nghề, tiếng Anh, sức khỏe, nhân thân. Điều thay đổi là hồ sơ thuộc ngành được ưu tiên sẽ được xếp lên trước khi cán bộ phân bổ công việc.",
+     "Đến đầu tháng 12/2026, chính phủ chưa công bố ngày áp dụng văn bản mới. Người lao động và chủ doanh nghiệp xây dựng nên chuẩn bị hồ sơ đầy đủ ngay từ bây giờ, vì khi được xếp trước, hồ sơ thiếu giấy tờ vẫn sẽ bị chậm."
+    ],
+    "en": [
+     "In his National Press Club speech, Mr Burke said the number of migrant construction workers had tripled, from 4,500 to just under 15,000 last financial year. Direction 119 will also be split so the permanent and temporary programs get their own processing rules.",
+     "Priority processing is not 'easier criteria'. Applicants still have to meet every visa requirement: skills assessment, English, health and character. What changes is that files in priority sectors move up when case officers allocate work.",
+     "As of early December 2026 the government had not announced a start date for the new direction. Workers and construction employers should prepare complete applications now, because an incomplete file is still slow even when it is near the front."
+    ],
+    "zh": [
+     "Burke在国家新闻俱乐部演讲中说，建筑业移民工人数量增加了两倍，从4,500人增至上一财年的近15,000人。第119号指令还将拆分，使永久和临时项目各有审理规则。",
+     "优先审理不等于“放宽条件”。申请人仍须满足全部签证要求：职业评估、英语、健康和品行。变化在于优先行业的申请会在分配案件时排在前面。",
+     "截至2026年12月初，政府尚未公布新指令的生效日期。建筑工人和雇主应现在就把材料准备齐全，因为材料不全的申请即使排在前面也会被耽误。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Ưu tiên xử lý giúp hồ sơ nhanh hơn, không giúp hồ sơ dễ hơn: chuẩn bị đủ giấy tờ vẫn là chìa khóa.",
+    "en": "Priority makes a file faster, not easier: a complete application is still the key.",
+    "zh": "优先审理让申请更快，而不是更容易：材料齐全仍是关键。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Thợ xây nhập cư trước đây",
+      "en": "Migrant builders before",
+      "zh": "以前建筑移民"
+     },
+     "value": {
+      "vi": "4.500",
+      "en": "4,500",
+      "zh": "4,500"
+     }
+    },
+    {
+     "label": {
+      "vi": "Năm tài chính vừa qua",
+      "en": "Last financial year",
+      "zh": "上一财年"
+     },
+     "value": {
+      "vi": "≈15.000",
+      "en": "≈15,000",
+      "zh": "≈15,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mức tăng",
+      "en": "Increase",
+      "zh": "增幅"
+     },
+     "value": {
+      "vi": "×3",
+      "en": "×3",
+      "zh": "×3"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngành thêm vào ưu tiên",
+      "en": "Sectors added",
+      "zh": "新增优先行业"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Ngành ưu tiên",
+     "en": "Priority sector",
+     "zh": "优先行业"
+    },
+    {
+     "vi": "Hồ sơ đầy đủ",
+     "en": "Complete file",
+     "zh": "材料齐全"
+    },
+    {
+     "vi": "Xếp trước",
+     "en": "Moved up",
+     "zh": "排在前面"
+    },
+    {
+     "vi": "Xét tiêu chí",
+     "en": "Criteria assessed",
+     "zh": "审核标准"
+    }
+   ],
+   "src": [
+    "ha_npc",
+    "ha_reform"
+   ],
+   "tag": {
+    "vi": "Xây dựng",
+    "en": "Construction",
+    "zh": "建筑"
+   }
+  },
+  {
+   "id": "build-points-trade",
+   "date": "2026-12-06",
+   "cat": "build",
+   "color": "#ffcc00,#ff9500",
+   "icon": "points",
+   "title": {
+    "vi": "Bằng nghề tính điểm như bằng đại học? Đọc kỹ đề xuất sửa points test",
+    "en": "A trade certificate worth as much as a degree? Reading the points-test redesign carefully",
+    "zh": "技工证书与大学学位同分？细读打分表改革方案"
+   },
+   "lede": {
+    "vi": "Chính phủ đã công bố ý định cho người có tay nghề ngành nhà ở được điểm 'như thể đó là bằng đại học'. Nhưng Schedule 6D hiện hành vẫn chưa sửa, nên bảng điểm cũ vẫn áp dụng.",
+    "en": "The government has announced that housing-trade workers will get points 'as though it were a university qualification'. But Schedule 6D has not been amended, so the current table still applies.",
+    "zh": "政府已宣布，住房相关技工将获得“与大学学历相同”的分数。但附表6D尚未修订，现行打分表仍然适用。"
+   },
+   "body": {
+    "vi": [
+     "Theo bảng điểm hiện hành (Schedule 6D), bằng cử nhân hoặc thạc sĩ được 15 điểm, còn diploma hoặc bằng nghề được 10 điểm. Ngưỡng tối thiểu để được mời cho 189, 190 và 491 là 65 điểm. Nếu đề xuất được ban hành, chênh lệch 5 điểm này có thể biến mất với các nghề nhà ở.",
+     "Ông Burke cho biết bảng điểm đã được làm lại cùng Bộ Tài chính để tối đa hóa lợi ích kinh tế, và sẽ cho phép một số kỹ năng cụ thể được 'nâng hạng' như một trình độ cao hơn. Bài phát biểu không nêu số điểm cụ thể hay ngày áp dụng.",
+     "Lời khuyên thực tế: đừng tính điểm theo bảng 'dự kiến'. Hãy tính theo bảng hiện hành và theo dõi Federal Register of Legislation. Chỉ khi có văn bản sửa Schedule 6D thì quyền lợi mới mới có hiệu lực."
+    ],
+    "en": [
+     "Under the current table (Schedule 6D), a bachelor or masters degree scores 15 points and a diploma or trade qualification scores 10. The minimum to be invited for the 189, 190 and 491 is 65 points. If the proposal is made law, that 5-point gap could disappear for housing trades.",
+     "Mr Burke said the test was redone with Treasury to maximise economic benefit, and will let specific skills receive an uplift so they count as a higher qualification level. The speech gave no point values and no start date.",
+     "Practical advice: do not count points on the 'proposed' table. Count on the current one and watch the Federal Register of Legislation. The new benefit only applies once an instrument amends Schedule 6D."
+    ],
+    "zh": [
+     "按现行打分表（附表6D），学士或硕士学位得15分，文凭或技工资格得10分。189、190和491获邀最低分数为65分。若方案立法，住房技工这5分差距可能消失。",
+     "Burke表示，打分表已与财政部共同重新设计，以最大化经济效益，并允许特定技能“升级”为更高学历层次。演讲未给出具体分值和生效日期。",
+     "实用建议：不要按“拟议”表算分。请按现行表计算，并关注联邦立法登记册。只有修订附表6D的法规出台后，新待遇才生效。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Tin tốt cho thợ xây, nhưng hãy chờ văn bản pháp luật trước khi tính điểm mới.",
+    "en": "Good news for builders, but wait for the legal instrument before counting new points.",
+    "zh": "对建筑工人是好消息，但请等法规出台再按新分数计算。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Bằng nghề (hiện hành)",
+      "en": "Trade (current)",
+      "zh": "技工资格（现行）"
+     },
+     "value": {
+      "vi": "10",
+      "en": "10",
+      "zh": "10"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cử nhân/thạc sĩ",
+      "en": "Bachelor/masters",
+      "zh": "学士/硕士"
+     },
+     "value": {
+      "vi": "15",
+      "en": "15",
+      "zh": "15"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chênh lệch có thể xóa",
+      "en": "Gap that could close",
+      "zh": "可能消除的差距"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngưỡng mời",
+      "en": "Invitation pass mark",
+      "zh": "获邀分数线"
+     },
+     "value": {
+      "vi": "65",
+      "en": "65",
+      "zh": "65"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Công bố 17/9/2026",
+     "en": "Announced 17/9/2026",
+     "zh": "2026年9月17日宣布"
+    },
+    {
+     "vi": "Soạn văn bản",
+     "en": "Drafting",
+     "zh": "起草法规"
+    },
+    {
+     "vi": "Sửa Schedule 6D",
+     "en": "Amend Sch 6D",
+     "zh": "修订附表6D"
+    },
+    {
+     "vi": "Áp dụng",
+     "en": "In force",
+     "zh": "生效"
+    }
+   ],
+   "src": [
+    "ha_npc",
+    "ha_points"
+   ],
+   "tag": {
+    "vi": "Xây dựng",
+    "en": "Construction",
+    "zh": "建筑"
+   }
+  },
+  {
+   "id": "econ-household",
+   "date": "2026-12-06",
+   "cat": "econ",
+   "color": "#0a84ff,#5ac8fa",
+   "icon": "chart",
+   "title": {
+    "vi": "Từ 2,9 xuống 2,5 người mỗi nhà: phép tính đằng sau cơn khát nhà ở",
+    "en": "From 2.9 to 2.5 people per home: the arithmetic behind the housing squeeze",
+    "zh": "每户从2.9人降到2.5人：住房紧张背后的算术"
+   },
+   "lede": {
+    "vi": "Bộ trưởng Burke nói số người trung bình mỗi hộ đã giảm từ 2,9 xuống 2,5, và mỗi lần giảm 0,1 cần thêm khoảng 450.000 căn nhà. Di cư chỉ là một phần của câu chuyện nhà ở.",
+    "en": "Minister Burke said average household size fell from 2.9 to 2.5 people, and each 0.1 change needs about 450,000 homes. Migration is only one part of the housing story.",
+    "zh": "Burke部长表示，平均每户人数从2.9降至2.5，每变化0.1需要约45万套住房。移民只是住房问题的一部分。"
+   },
+   "body": {
+    "vi": [
+     "Con số này thay đổi cách nhìn: khi mỗi nhà có ít người hơn, cả nước cần nhiều nhà hơn dù dân số không đổi. Áp dụng đúng tỷ lệ ông nêu, mức giảm 0,4 người mỗi hộ tương ứng khoảng 1,8 triệu căn (phép nhân đơn giản, không phải dự báo chính thức).",
+     "Cùng lúc đó, di cư ròng (NOM) đã giảm còn khoảng 292.000, thấp hơn 47% so với đỉnh sau đại dịch năm 2023. Chính phủ đặt mục tiêu NOM 245.000 cho năm tài chính này và 225.000 cho 2027/28.",
+     "Người nhập cư vừa là người cần nhà, vừa là người xây nhà. Vì vậy chính sách đang làm hai việc cùng lúc: kiềm chế tổng số nhưng ưu tiên thợ xây. Với người mới đến, hiểu điều này giúp chọn nghề và nơi ở khôn ngoan hơn."
+    ],
+    "en": [
+     "This figure changes the picture: when each home holds fewer people, the country needs more homes even if the population stays the same. Applying his rule of thumb, a 0.4 drop per household works out to about 1.8 million homes (simple multiplication, not an official forecast).",
+     "Meanwhile net overseas migration (NOM) has fallen to about 292,000, 47% below the post-pandemic peak in 2023. The government is aiming for NOM of 245,000 this financial year and 225,000 in 2027/28.",
+     "Migrants both need homes and build them. So policy is doing two things at once: restraining the total while prioritising builders. For newcomers, understanding this helps in choosing an occupation and a place to live."
+    ],
+    "zh": [
+     "这个数字改变了视角：每户人数减少，即使人口不变，全国也需要更多住房。按他给出的比例简单相乘，每户减少0.4人约相当于180万套住房（仅为简单计算，并非官方预测）。",
+     "与此同时，净海外移民（NOM）已降至约29.2万，比2023年疫情后峰值低47%。政府目标是本财年NOM 24.5万，2027/28年22.5万。",
+     "移民既需要住房，也在建造住房。因此政策同时做两件事：控制总量，同时优先建筑工人。对新移民来说，理解这一点有助于更明智地选择职业和居住地。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Nhà ở là bài toán của cả dân số lẫn lối sống; thợ xây nhập cư là một phần lời giải.",
+    "en": "Housing is about how we live, not just how many we are; migrant builders are part of the answer.",
+    "zh": "住房问题关乎生活方式，不只是人口数量；建筑移民是答案的一部分。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Người/hộ trước đây",
+      "en": "People per home, before",
+      "zh": "以前每户人数"
+     },
+     "value": {
+      "vi": "2,9",
+      "en": "2.9",
+      "zh": "2.9"
+     }
+    },
+    {
+     "label": {
+      "vi": "Người/hộ hiện nay",
+      "en": "People per home, now",
+      "zh": "现在每户人数"
+     },
+     "value": {
+      "vi": "2,5",
+      "en": "2.5",
+      "zh": "2.5"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nhà cần cho mỗi 0,1",
+      "en": "Homes per 0.1 change",
+      "zh": "每0.1所需住房"
+     },
+     "value": {
+      "vi": "≈450.000",
+      "en": "≈450,000",
+      "zh": "≈450,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "NOM thấp hơn đỉnh",
+      "en": "NOM below peak",
+      "zh": "NOM低于峰值"
+     },
+     "value": {
+      "vi": "47%",
+      "en": "47%",
+      "zh": "47%"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Hộ nhỏ hơn",
+     "en": "Smaller households",
+     "zh": "家庭变小"
+    },
+    {
+     "vi": "Cần thêm nhà",
+     "en": "More homes needed",
+     "zh": "需要更多住房"
+    },
+    {
+     "vi": "Cần thêm thợ",
+     "en": "More builders needed",
+     "zh": "需要更多工人"
+    },
+    {
+     "vi": "Ưu tiên tay nghề",
+     "en": "Skills priority",
+     "zh": "技能优先"
+    }
+   ],
+   "src": [
+    "ha_npc",
+    "ha_reform",
+    "treasury_hac"
+   ],
+   "tag": {
+    "vi": "Kinh tế",
+    "en": "Economy",
+    "zh": "经济"
+   }
+  },
+  {
+   "id": "regional-whm-ballot",
+   "date": "2026-12-06",
+   "cat": "regional",
+   "color": "#34c759,#30d158",
+   "icon": "map",
+   "title": {
+    "vi": "Working holiday bốc thăm: 45.000 suất năm thứ hai, 5.000 suất năm thứ ba",
+    "en": "Working holiday by ballot: 45,000 second-year places, 5,000 third-year",
+    "zh": "打工度假改为抽签：第二年45,000个名额，第三年5,000个"
+   },
+   "lede": {
+    "vi": "Chính phủ chuyển visa working holiday năm thứ hai và thứ ba sang hình thức bốc thăm. Yêu cầu làm việc ở vùng regional vẫn giữ nguyên: 88 ngày cho năm hai, sáu tháng cho năm ba.",
+    "en": "The government is moving second and third-year working holiday visas to a ballot. The regional work requirement stays: 88 days for year two, six months for year three.",
+    "zh": "政府将第二年和第三年打工度假签证改为抽签。偏远地区工作要求不变：第二年88天，第三年六个月。"
+   },
+   "body": {
+    "vi": [
+     "Theo Bộ trưởng Burke, năm ngoái có 57.000 người đủ điều kiện xin năm thứ hai, nay giới hạn ở 45.000 suất. Với năm thứ ba, nhóm 31.000 người năm ngoái sẽ chỉ còn 5.000 suất. Thời gian xử lý hồ sơ được đặt mục tiêu ổn định ở ba tháng.",
+     "Điều này tác động thẳng tới các trang trại, nhà máy chế biến và công trình ở vùng thưa dân, nơi dân backpacker là nguồn lao động mùa vụ quan trọng. Chủ lao động vùng regional có thể sẽ phải nhìn sang các kênh dài hạn hơn như visa 494 hoặc DAMA.",
+     "Với người đang giữ visa 417 hoặc 462: làm đủ 'specified work' vẫn là điều kiện cần, nhưng không còn chắc chắn có visa. Hãy giữ phiếu lương, hợp đồng và bằng chứng nơi làm thật cẩn thận, và có phương án dự phòng."
+    ],
+    "en": [
+     "According to Minister Burke, 57,000 people qualified for a second year last year; that is now capped at 45,000 places. For the third year, a group of 31,000 last year will have only 5,000 places. Processing is set to stabilise at three months.",
+     "This hits farms, processing plants and building sites in low-population areas, where backpackers are a key seasonal workforce. Regional employers may need to look to longer-term channels such as the 494 visa or a DAMA.",
+     "For current 417 or 462 holders: completing specified work is still necessary, but no longer guarantees a visa. Keep payslips, contracts and proof of location carefully, and have a back-up plan."
+    ],
+    "zh": [
+     "Burke部长表示，去年有57,000人符合第二年条件，现上限为45,000个名额。第三年方面，去年31,000人的群体将只有5,000个名额。审理时间目标稳定在三个月。",
+     "这直接影响偏远地区的农场、加工厂和工地，背包客是这些地方重要的季节性劳动力。偏远地区雇主可能需要转向494签证或DAMA等长期渠道。",
+     "对现有417或462持有人：完成指定工作仍是必要条件，但不再保证获签。请妥善保存工资单、合同和工作地点证明，并准备备选方案。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Làm đủ ngày vẫn cần, nhưng giờ còn cần may mắn: hãy có kế hoạch B.",
+    "en": "Doing the days is still required, but now luck matters too: have a plan B.",
+    "zh": "做满天数仍然必要，但现在还需要运气：准备好B计划。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Suất năm thứ hai",
+      "en": "Year-two places",
+      "zh": "第二年名额"
+     },
+     "value": {
+      "vi": "45.000",
+      "en": "45,000",
+      "zh": "45,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đủ điều kiện năm ngoái",
+      "en": "Qualified last year",
+      "zh": "去年符合条件"
+     },
+     "value": {
+      "vi": "57.000",
+      "en": "57,000",
+      "zh": "57,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Suất năm thứ ba",
+      "en": "Year-three places",
+      "zh": "第三年名额"
+     },
+     "value": {
+      "vi": "5.000",
+      "en": "5,000",
+      "zh": "5,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngày làm vùng (năm 2)",
+      "en": "Regional days (yr 2)",
+      "zh": "偏远地区天数（第二年）"
+     },
+     "value": {
+      "vi": "88",
+      "en": "88",
+      "zh": "88"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Visa năm 1",
+     "en": "First visa",
+     "zh": "第一年签证"
+    },
+    {
+     "vi": "Specified work",
+     "en": "Specified work",
+     "zh": "指定工作"
+    },
+    {
+     "vi": "Bốc thăm",
+     "en": "Ballot",
+     "zh": "抽签"
+    },
+    {
+     "vi": "Visa năm 2/3",
+     "en": "Year 2/3 visa",
+     "zh": "第二/三年签证"
+    }
+   ],
+   "src": [
+    "ha_npc",
+    "ha_reform",
+    "ha_417sw"
+   ],
+   "tag": {
+    "vi": "Vùng thưa dân",
+    "en": "Regional",
+    "zh": "偏远地区"
+   }
+  },
+  {
+   "id": "regional-mmm",
+   "date": "2026-12-06",
+   "cat": "regional",
+   "color": "#30b0c7,#34c759",
+   "icon": "pin",
+   "title": {
+    "vi": "MM1 đến MM7: tấm bản đồ quyết định bác sĩ nước ngoài được làm ở đâu",
+    "en": "MM1 to MM7: the map that decides where overseas doctors can work",
+    "zh": "MM1到MM7：决定海外医生在哪里执业的地图"
+   },
+   "lede": {
+    "vi": "Modified Monash Model (MMM) chia nước Úc thành 7 mức từ thành phố lớn đến vùng rất xa xôi. Nhiều chương trình nhân lực y tế dùng MMM để quyết định nơi nào được ưu đãi.",
+    "en": "The Modified Monash Model (MMM) sorts Australia into 7 levels, from major cities to very remote communities. Many health workforce programs use it to decide which places get incentives.",
+    "zh": "改良莫纳什模型（MMM）把澳洲分为7级，从大城市到极偏远社区。许多卫生人力项目用它决定哪些地区获得激励。"
+   },
+   "body": {
+    "vi": [
+     "MM1 là các thành phố lớn, nơi có 70% dân số Úc. MM2 là trung tâm vùng gần thị trấn trên 50.000 dân như Ballarat, Mackay, Toowoomba. MM3 đến MM5 là các thị trấn nông thôn lớn, vừa và nhỏ. MM6 là vùng xa xôi, MM7 là vùng rất xa xôi như Longreach, Coober Pedy, đảo Thursday.",
+     "Bản MMM 2023 dựa trên dữ liệu điều tra dân số 2021 và hệ thống vùng xa xôi ASGS của ABS, cộng với khoảng cách đường bộ và quy mô thị trấn. Services Australia áp dụng MMM 2023 cho các chương trình nhân lực y tế từ 13/4/2025.",
+     "Với bác sĩ được đào tạo ở nước ngoài, mức MM của nơi làm việc ảnh hưởng tới ưu đãi và lựa chọn vị trí. Trước khi nhận việc, hãy tra địa chỉ phòng khám trên Health Workforce Locator của Bộ Y tế, đừng chỉ dựa vào lời giới thiệu."
+    ],
+    "en": [
+     "MM1 is major cities, home to 70% of Australians. MM2 is regional centres near towns of over 50,000 people, such as Ballarat, Mackay and Toowoomba. MM3 to MM5 are large, medium and small rural towns. MM6 is remote and MM7 very remote, such as Longreach, Coober Pedy and Thursday Island.",
+     "MMM 2023 is based on 2021 Census data and the ABS ASGS remoteness areas, plus road distance and town size. Services Australia implemented MMM 2023 for health workforce programs on 13 April 2025.",
+     "For overseas-trained doctors, the MM level of a workplace affects incentives and placement options. Before accepting a job, look up the clinic's address on the Department of Health's Health Workforce Locator rather than relying on word of mouth."
+    ],
+    "zh": [
+     "MM1为大城市，居住着70%的澳洲人口。MM2为靠近5万人以上城镇的地区中心，如巴拉瑞特、麦凯、图文巴。MM3至MM5为大、中、小型乡村城镇。MM6为偏远地区，MM7为极偏远地区，如朗里奇、库伯佩迪、星期四岛。",
+     "MMM 2023基于2021年人口普查数据和ABS的ASGS偏远地区分类，并结合道路距离和城镇规模。Services Australia自2025年4月13日起在卫生人力项目中采用MMM 2023。",
+     "对海外培训医生而言，工作地点的MM等级影响激励和职位选择。接受工作前，请在卫生部的Health Workforce Locator上查询诊所地址，不要只听口头介绍。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Một địa chỉ, một mức MM: tra trước khi ký hợp đồng.",
+    "en": "One address, one MM level: look it up before you sign.",
+    "zh": "一个地址，一个MM等级：签约前先查。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Số mức phân loại",
+      "en": "Levels",
+      "zh": "分级数"
+     },
+     "value": {
+      "vi": "7",
+      "en": "7",
+      "zh": "7"
+     }
+    },
+    {
+     "label": {
+      "vi": "Dân số ở MM1",
+      "en": "Population in MM1",
+      "zh": "MM1人口占比"
+     },
+     "value": {
+      "vi": "70%",
+      "en": "70%",
+      "zh": "70%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngưỡng thị trấn MM2",
+      "en": "MM2 town size",
+      "zh": "MM2城镇规模"
+     },
+     "value": {
+      "vi": ">50.000",
+      "en": ">50,000",
+      "zh": ">50,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Áp dụng MMM 2023",
+      "en": "MMM 2023 in use",
+      "zh": "MMM 2023启用"
+     },
+     "value": {
+      "vi": "13/4/2025",
+      "en": "13 Apr 2025",
+      "zh": "2025年4月13日"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Địa chỉ phòng khám",
+     "en": "Clinic address",
+     "zh": "诊所地址"
+    },
+    {
+     "vi": "Tra Locator",
+     "en": "Check Locator",
+     "zh": "查询Locator"
+    },
+    {
+     "vi": "Mức MM",
+     "en": "MM level",
+     "zh": "MM等级"
+    },
+    {
+     "vi": "Ưu đãi/vị trí",
+     "en": "Incentives/placement",
+     "zh": "激励/职位"
+    }
+   ],
+   "src": [
+    "health_mmm"
+   ],
+   "tag": {
+    "vi": "Vùng thưa dân",
+    "en": "Regional",
+    "zh": "偏远地区"
+   }
+  },
+  {
+   "id": "doctor-esp-numbers",
+   "date": "2026-12-06",
+   "cat": "health",
+   "color": "#ff2d55,#ff5a36",
+   "icon": "heart",
+   "title": {
+    "vi": "760 bác sĩ chuyên khoa được đăng ký qua 'đường nhanh': phần lớn là bác sĩ gia đình",
+    "en": "760 specialists registered via the 'fast track': most of them GPs",
+    "zh": "760名专科医生经“快速通道”注册：大多数是全科医生"
+   },
+   "lede": {
+    "vi": "Từ khi mở ngày 21/10/2024 đến 31/7/2026, Expedited Specialist pathway của Medical Board đã nhận 985 hồ sơ và đăng ký 760 bác sĩ chuyên khoa được đào tạo ở nước ngoài.",
+    "en": "From its opening on 21 October 2024 to 31 July 2026, the Medical Board's Expedited Specialist pathway received 985 applications and registered 760 internationally qualified specialists.",
+    "zh": "自2024年10月21日开通至2026年7月31日，医学委员会的快速专科通道共收到985份申请，注册了760名海外专科医生。"
+   },
+   "body": {
+    "vi": [
+     "Bác sĩ gia đình (GP) chiếm áp đảo: 840 hồ sơ và 668 người được đăng ký. Tiếp theo là tâm thần học (51 đăng ký), gây mê (27) và sản phụ khoa (12). Có 623 vị trí giám sát đã được duyệt trên khắp các bang và lãnh thổ.",
+     "Phần lớn hồ sơ đến từ bằng cấp Vương quốc Anh (855 hồ sơ), tiếp theo là New Zealand (91) và Ireland (37). Lý do: con đường này chỉ dành cho bằng chuyên khoa nằm trong danh sách được Medical Board chấp nhận.",
+     "Với bác sĩ người Việt hay người Hoa có bằng ngoài danh sách, đây chưa phải lối đi. Nhưng nó cho thấy một xu hướng: Úc sẵn sàng rút ngắn thủ tục khi chuẩn đào tạo tương đương, và vùng nông thôn là nơi hưởng lợi nhiều nhất từ đội ngũ GP mới."
+    ],
+    "en": [
+     "GPs dominate: 840 applications and 668 registrations. Next are psychiatry (51 registered), anaesthesia (27) and obstetrics and gynaecology (12). 623 supervised practice arrangements have been approved across every state and territory.",
+     "Most applications come from UK qualifications (855), followed by New Zealand (91) and Ireland (37). The reason: the pathway is only open to specialist qualifications on the Medical Board's accepted list.",
+     "For Vietnamese or Chinese doctors with qualifications not on the list, this is not yet the way in. But it shows a trend: Australia will shorten the process where training is comparable, and rural communities stand to gain most from new GPs."
+    ],
+    "zh": [
+     "全科医生占绝大多数：840份申请，668人注册。其次是精神科（注册51人）、麻醉科（27人）和妇产科（12人）。全国各州和领地已批准623个督导执业安排。",
+     "大多数申请来自英国资格（855份），其次是新西兰（91份）和爱尔兰（37份）。原因是该通道只对医学委员会认可名单上的专科资格开放。",
+     "对资格不在名单上的越南或华人医生来说，这还不是入门途径。但它显示了一个趋势：培训可比时澳洲愿意简化程序，而乡村社区将从新增全科医生中受益最多。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Đường nhanh dành cho bằng 'tương đương'; GP là nhóm hưởng lợi lớn nhất.",
+    "en": "The fast track is for 'comparable' qualifications; GPs are the biggest group.",
+    "zh": "快速通道面向“可比”资格；全科医生是最大群体。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Hồ sơ nhận",
+      "en": "Applications",
+      "zh": "申请数"
+     },
+     "value": {
+      "vi": "985",
+      "en": "985",
+      "zh": "985"
+     }
+    },
+    {
+     "label": {
+      "vi": "Được đăng ký",
+      "en": "Registered",
+      "zh": "已注册"
+     },
+     "value": {
+      "vi": "760",
+      "en": "760",
+      "zh": "760"
+     }
+    },
+    {
+     "label": {
+      "vi": "Trong đó GP",
+      "en": "Of which GPs",
+      "zh": "其中全科"
+     },
+     "value": {
+      "vi": "668",
+      "en": "668",
+      "zh": "668"
+     }
+    },
+    {
+     "label": {
+      "vi": "Vị trí giám sát duyệt",
+      "en": "Supervised positions",
+      "zh": "督导职位"
+     },
+     "value": {
+      "vi": "623",
+      "en": "623",
+      "zh": "623"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Bằng trong danh sách",
+     "en": "Qualification on list",
+     "zh": "资格在名单上"
+    },
+    {
+     "vi": "Nộp Ahpra",
+     "en": "Apply via Ahpra",
+     "zh": "经Ahpra申请"
+    },
+    {
+     "vi": "Đăng ký có điều kiện",
+     "en": "Conditional registration",
+     "zh": "附条件注册"
+    },
+    {
+     "vi": "Giám sát",
+     "en": "Supervision",
+     "zh": "督导执业"
+    }
+   ],
+   "src": [
+    "ahpra_esp",
+    "mba_esp"
+   ],
+   "tag": {
+    "vi": "Bác sĩ nông thôn",
+    "en": "Rural doctors",
+    "zh": "乡村医生"
+   }
+  },
+  {
+   "id": "doctor-esp-steps",
+   "date": "2026-12-06",
+   "cat": "health",
+   "color": "#af52de,#ff2d55",
+   "icon": "check",
+   "title": {
+    "vi": "Bảy chuyên khoa, sáu tháng giám sát: bên trong con đường chuyên khoa rút gọn",
+    "en": "Seven specialties, six months supervised: inside the expedited specialist pathway",
+    "zh": "七个专科、六个月督导：快速专科通道详解"
+   },
+   "lede": {
+    "vi": "Expedited Specialist pathway cho phép bác sĩ chuyên khoa có bằng trong danh sách được chấp nhận nộp thẳng cho Medical Board. Nó dẫn tới đăng ký chuyên khoa nhưng không dẫn tới fellowship.",
+    "en": "The Expedited Specialist pathway lets specialists with a qualification on the accepted list apply directly to the Medical Board. It leads to specialist registration but not to fellowship.",
+    "zh": "快速专科通道允许持有认可名单资格的专科医生直接向医学委员会申请。它通向专科注册，但不通向院士资格。"
+   },
+   "body": {
+    "vi": [
+     "Bảy chuyên khoa hiện có: gây mê, bác sĩ gia đình, sản phụ khoa, nhi khoa tổng quát, nội khoa tổng quát, tâm thần học và chẩn đoán hình ảnh. Nhóm ưu tiên tiếp theo gồm da liễu, cấp cứu, ngoại tổng quát và tai mũi họng.",
+     "Quy trình gồm ba bước: tìm đúng con đường, chuẩn bị giấy tờ theo danh mục, nộp qua cổng Ahpra. Trước đó bằng cấp phải được xác minh nguồn gốc qua AMC và ECFMG. Nên nộp ít nhất ba tháng và tối đa sáu tháng trước ngày dự định bắt đầu làm.",
+     "Sau khi được đăng ký có điều kiện, bác sĩ thường làm dưới giám sát khoảng sáu tháng: định hướng ba tháng đầu, đánh giá phản hồi đa nguồn tháng thứ 4 đến 5, rồi xin gỡ điều kiện ở tháng thứ 6. Mỗi năm cần 50 giờ CPD. Đăng ký hành nghề là bước riêng với visa, nên cần lên kế hoạch cả hai song song."
+    ],
+    "en": [
+     "The seven current specialties are anaesthesia, general practice, obstetrics and gynaecology, general paediatrics, general medicine, psychiatry and diagnostic radiology. Next in line are dermatology, emergency medicine, general surgery and otolaryngology.",
+     "There are three steps: find your pathway, gather documents using the checklist, apply through the Ahpra portal. Before that, qualifications need primary source verification through the AMC and ECFMG. Apply at least three and at most six months before your intended start date.",
+     "Once granted conditional registration, doctors usually practise under supervision for about six months: orientation in months 0 to 3, multi-source feedback in months 4 to 5, then apply to remove conditions at month 6. 50 hours of CPD are needed each year. Registration is separate from the visa, so plan both in parallel."
+    ],
+    "zh": [
+     "目前七个专科：麻醉、全科、妇产科、普通儿科、普通内科、精神科和诊断放射科。下一批优先专科为皮肤科、急诊科、普通外科和耳鼻喉科。",
+     "流程分三步：找到对应通道、按清单准备材料、通过Ahpra门户申请。此前资格须经AMC和ECFMG进行原始来源核实。应在计划开始工作前至少三个月、最多六个月申请。",
+     "获得附条件注册后，医生通常需督导执业约六个月：第0至3个月为入职培训，第4至5个月进行多源反馈评估，第6个月申请取消条件。每年需完成50小时持续职业发展（CPD）。注册与签证是两回事，应同步规划。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Đăng ký hành nghề và visa là hai đường ray chạy song song: đừng để một bên chờ bên kia.",
+    "en": "Registration and visa are two parallel tracks: don't let one wait for the other.",
+    "zh": "注册和签证是两条平行轨道：别让一方等另一方。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Chuyên khoa hiện có",
+      "en": "Current specialties",
+      "zh": "现有专科"
+     },
+     "value": {
+      "vi": "7",
+      "en": "7",
+      "zh": "7"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chuyên khoa kế tiếp",
+      "en": "Next specialties",
+      "zh": "下一批专科"
+     },
+     "value": {
+      "vi": "4",
+      "en": "4",
+      "zh": "4"
+     }
+    },
+    {
+     "label": {
+      "vi": "Giám sát (thường)",
+      "en": "Supervision (usual)",
+      "zh": "督导期（通常）"
+     },
+     "value": {
+      "vi": "6 tháng",
+      "en": "6 months",
+      "zh": "6个月"
+     }
+    },
+    {
+     "label": {
+      "vi": "CPD mỗi năm",
+      "en": "CPD per year",
+      "zh": "每年CPD"
+     },
+     "value": {
+      "vi": "50 giờ",
+      "en": "50 hours",
+      "zh": "50小时"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Xác minh AMC/ECFMG",
+     "en": "AMC/ECFMG verification",
+     "zh": "AMC/ECFMG核实"
+    },
+    {
+     "vi": "Nộp Ahpra",
+     "en": "Apply via Ahpra",
+     "zh": "经Ahpra申请"
+    },
+    {
+     "vi": "Định hướng 0–3 th",
+     "en": "Orientation 0–3 mo",
+     "zh": "入职0–3个月"
+    },
+    {
+     "vi": "Đánh giá 4–5 th",
+     "en": "Assessment 4–5 mo",
+     "zh": "评估4–5个月"
+    },
+    {
+     "vi": "Gỡ điều kiện th 6",
+     "en": "Remove conditions mo 6",
+     "zh": "第6个月取消条件"
+    }
+   ],
+   "src": [
+    "mba_esp"
+   ],
+   "tag": {
+    "vi": "Bác sĩ nông thôn",
+    "en": "Rural doctors",
+    "zh": "乡村医生"
+   }
+  },
+  {
+   "id": "doctor-map-change",
+   "date": "2026-12-06",
+   "cat": "health",
+   "color": "#ff9500,#ff2d55",
+   "icon": "map",
+   "title": {
+    "vi": "Khi tấm bản đồ đổi màu: 34 cộng đồng được thêm hỗ trợ để giữ chân bác sĩ",
+    "en": "When the map changes colour: 34 communities get extra support to attract doctors",
+    "zh": "地图换颜色：34个社区获得更多支持以吸引医生"
+   },
+   "lede": {
+    "vi": "Bộ trưởng Y tế Mark Butler công bố cập nhật 'không ai thiệt' cho MMM và Distribution Priority Area (DPA): 17 địa điểm được xếp xa xôi hơn và 17 cộng đồng được mở rộng DPA.",
+    "en": "Health Minister Mark Butler announced a 'no losers' update to the MMM and Distribution Priority Area (DPA) classifications: 17 locations reclassified as more remote and 17 communities given expanded DPA status.",
+    "zh": "卫生部长Mark Butler宣布对MMM和分配优先地区（DPA）分类进行“无人受损”的更新：17个地点被重新划为更偏远，17个社区获扩大DPA资格。"
+   },
+   "body": {
+    "vi": [
+     "Với những nơi chuyển từ đô thị sang vùng như Murwillumbah, khoản Medicare trả cho một lần khám tiêu chuẩn tăng từ 64,20 lên 75,35 AUD. Các cộng đồng được mở rộng DPA gồm Maroochy, Noosa và Mount Barker (SA), giúp phòng khám ở đó dễ tuyển và giữ bác sĩ hơn.",
+     "Thông cáo cho biết bác sĩ được đào tạo ở nước ngoài phải làm mười năm đầu bên ngoài các thành phố lớn để được cung cấp dịch vụ Medicare. Vì vậy, khi một nơi được mở DPA, nơi đó tiếp cận được một nguồn bác sĩ rộng hơn.",
+     "Cũng theo thông cáo, 5.431 bác sĩ đào tạo ở nước ngoài đã đăng ký hành nghề trong năm tài chính trước đó, nhiều hơn 80% so với 2018-19. Đây là ví dụ rõ ràng về việc chính sách di trú và chính sách y tế nông thôn đi cùng nhau."
+    ],
+    "en": [
+     "For places moving from metropolitan to regional, such as Murwillumbah, the Medicare payment for a standard consultation rises from AUD 64.20 to AUD 75.35. Communities gaining expanded DPA status include Maroochy, Noosa and Mount Barker (SA), making it easier for practices there to recruit and keep doctors.",
+     "The release notes that overseas-educated doctors must spend their first ten years practising outside major cities to provide Medicare services. So when a place gains DPA status, it can draw on a wider pool of doctors.",
+     "The release also says 5,431 overseas-educated doctors registered to practise in the previous financial year, 80% more than in 2018-19. It is a clear example of migration policy and rural health policy moving together."
+    ],
+    "zh": [
+     "对于从大都市区改为地区的地方，如默威伦巴，标准诊疗的Medicare支付从64.20澳元增至75.35澳元。获扩大DPA资格的社区包括马鲁奇、努萨和芒特巴克（南澳），使当地诊所更容易招聘和留住医生。",
+     "新闻稿指出，海外培训医生须在大城市以外执业满前十年才能提供Medicare服务。因此一个地方获得DPA资格后，就能吸引更多医生。",
+     "新闻稿还称，上一财年有5,431名海外培训医生注册执业，比2018-19年度多80%。这清楚说明移民政策和乡村卫生政策是联动的。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Phân loại địa lý nghe khô khan, nhưng nó quyết định một thị trấn có bác sĩ hay không.",
+    "en": "Geographic classifications sound dry, but they decide whether a town gets a doctor.",
+    "zh": "地理分类听来枯燥，却决定一个小镇有没有医生。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Địa điểm xếp lại MMM",
+      "en": "MMM reclassified",
+      "zh": "MMM重新分类"
+     },
+     "value": {
+      "vi": "17",
+      "en": "17",
+      "zh": "17"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mở rộng DPA",
+      "en": "Expanded DPA",
+      "zh": "扩大DPA"
+     },
+     "value": {
+      "vi": "17",
+      "en": "17",
+      "zh": "17"
+     }
+    },
+    {
+     "label": {
+      "vi": "Phí khám mới (AUD)",
+      "en": "New consult payment (AUD)",
+      "zh": "新诊疗支付（澳元）"
+     },
+     "value": {
+      "vi": "75,35",
+      "en": "75.35",
+      "zh": "75.35"
+     }
+    },
+    {
+     "label": {
+      "vi": "Bác sĩ nước ngoài đăng ký",
+      "en": "Overseas doctors registered",
+      "zh": "海外医生注册"
+     },
+     "value": {
+      "vi": "5.431",
+      "en": "5,431",
+      "zh": "5,431"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Dữ liệu điều tra dân số",
+     "en": "Census data",
+     "zh": "人口普查数据"
+    },
+    {
+     "vi": "Cập nhật MMM/DPA",
+     "en": "MMM/DPA update",
+     "zh": "MMM/DPA更新"
+    },
+    {
+     "vi": "Mở rộng nguồn tuyển",
+     "en": "Wider recruitment",
+     "zh": "扩大招聘"
+    },
+    {
+     "vi": "Thêm bác sĩ vùng",
+     "en": "More rural doctors",
+     "zh": "更多乡村医生"
+    }
+   ],
+   "src": [
+    "health_butler",
+    "health_dpa",
+    "sa_19ab"
+   ],
+   "tag": {
+    "vi": "Bác sĩ nông thôn",
+    "en": "Rural doctors",
+    "zh": "乡村医生"
+   }
+  },
+  {
+   "id": "people-485-family",
+   "date": "2026-12-06",
+   "cat": "people",
+   "color": "#5856d6,#af52de",
+   "icon": "people",
+   "title": {
+    "vi": "Visa 485 từ 13/11/2026: ai còn được mang gia đình theo, và vì sao người Việt nên đọc kỹ",
+    "en": "The 485 from 13 November 2026: who can still bring family, and why Vietnamese graduates should read closely",
+    "zh": "2026年11月13日起的485签证：谁还能带家属，越南毕业生为何要细读"
+   },
+   "lede": {
+    "vi": "Từ 13/11/2026, quy định về người phụ thuộc trong visa Temporary Graduate (485) thay đổi. Điều kiện cho đương đơn chính giữ nguyên, nhưng việc kèm vợ chồng, con cái bị siết lại.",
+    "en": "From 13 November 2026 the family member rules for the Temporary Graduate visa (485) changed. Requirements for the main applicant are unchanged, but including partners and children is tighter.",
+    "zh": "自2026年11月13日起，临时毕业生签证（485）的家属规则改变。主申请人条件不变，但携带配偶和子女收紧。"
+   },
+   "body": {
+    "vi": [
+     "Nguyên tắc chung: chỉ được kèm người thân đã có tên trong visa du học hoặc visa 485 trước đó, hoặc thuộc nhóm ngoại lệ, hoặc là con mới sinh đáp ứng yêu cầu. Người phụ thuộc phải nộp cùng lúc với đương đơn chính và không thể thêm sau.",
+     "Ngoại lệ quan trọng: công dân các nước Thái Bình Dương hoặc ASEAN, và người đã hoàn thành tiến sĩ hoặc khóa học do chính phủ nước ngoài tài trợ toàn phần khi giữ visa du học, được kèm bất kỳ thành viên gia đình nào. Việt Nam là thành viên ASEAN, nên sinh viên mang hộ chiếu Việt Nam thuộc nhóm ngoại lệ này.",
+     "Cảnh báo của Home Affairs: ImmiAccount có thể vẫn cho bạn thêm người không đủ điều kiện. Nếu họ không đáp ứng quy định, hồ sơ của họ sẽ không hợp lệ và quyết định này không được xem xét lại. Hồ sơ nộp trước 13/11/2026 vẫn xét theo quy định cũ."
+    ],
+    "en": [
+     "The general rule: you can only include family who were on your previous Student or Temporary Graduate visa, or who fall within an exception, or a newborn who meets the requirements. Family members must apply at the same time as the main applicant and cannot be added later.",
+     "A key exception: Pacific or ASEAN nationals, and people who completed a PhD or a fully foreign-government-funded course while on a Student visa, can include any family members. Vietnam is an ASEAN member, so Vietnamese passport holders fall within this exception.",
+     "Home Affairs warns that ImmiAccount may still let you add ineligible family members. If they do not meet the rules, their application will be invalid, and that cannot be merits reviewed. Applications lodged before 13 November 2026 are assessed under the old rules."
+    ],
+    "zh": [
+     "基本规则：只能携带曾在您之前的学生签证或485签证上的家属，或符合例外情形者，或符合要求的新生儿。家属须与主申请人同时递交，之后不能追加。",
+     "重要例外：太平洋岛国或东盟国家公民，以及持学生签证期间完成博士或全额外国政府资助课程者，可携带任何家属。越南是东盟成员，越南护照持有人属于此例外。",
+     "内政部提醒：ImmiAccount可能仍允许添加不符合条件的家属。若不符合规定，其申请将无效，且不能申请复审。2026年11月13日前递交的申请按旧规则审理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Hộ chiếu ASEAN là một lợi thế thật sự: nhưng vẫn phải nộp cả gia đình cùng một lúc.",
+    "en": "An ASEAN passport is a real advantage, but the whole family must still apply together.",
+    "zh": "东盟护照是真正的优势，但全家仍须同时递交。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Áp dụng từ",
+      "en": "Applies from",
+      "zh": "生效日期"
+     },
+     "value": {
+      "vi": "13/11/2026",
+      "en": "13 Nov 2026",
+      "zh": "2026年11月13日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mốc visa du học",
+      "en": "Student visa reference date",
+      "zh": "学生签证基准日"
+     },
+     "value": {
+      "vi": "2/10/2026",
+      "en": "2 Oct 2026",
+      "zh": "2026年10月2日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cửa sổ phụ thuộc gần đây",
+      "en": "Recent dependant window",
+      "zh": "近期家属窗口"
+     },
+     "value": {
+      "vi": "6 tháng",
+      "en": "6 months",
+      "zh": "6个月"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nhóm quốc tịch ngoại lệ",
+      "en": "Exempt nationality groups",
+      "zh": "例外国籍群体"
+     },
+     "value": {
+      "vi": "2",
+      "en": "2",
+      "zh": "2"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Kiểm tra quốc tịch/khóa học",
+     "en": "Check nationality/course",
+     "zh": "核对国籍/课程"
+    },
+    {
+     "vi": "Liệt kê người thân hợp lệ",
+     "en": "List eligible family",
+     "zh": "列出合格家属"
+    },
+    {
+     "vi": "Nộp cùng lúc",
+     "en": "Apply together",
+     "zh": "同时递交"
+    },
+    {
+     "vi": "Báo con mới sinh",
+     "en": "Notify newborn",
+     "zh": "申报新生儿"
+    }
+   ],
+   "src": [
+    "ha_485fam"
+   ],
+   "tag": {
+    "vi": "Cộng đồng",
+    "en": "Communities",
+    "zh": "社区"
+   }
+  },
+  {
+   "id": "policy-art-fee",
+   "date": "2026-12-06",
+   "cat": "policy",
+   "color": "#8e8e93,#0a84ff",
+   "icon": "doc",
+   "title": {
+    "vi": "Xin xem xét lại hồ sơ bảo hộ: lệ phí 1.863,50 AUD giờ phải trả ngay khi nộp",
+    "en": "Protection review: the AUD 1,863.50 fee is now paid upfront",
+    "zh": "保护签证复审：1,863.50澳元费用现须在申请时缴纳"
+   },
+   "lede": {
+    "vi": "Từ 1/11/2026, người xin Administrative Review Tribunal (ART) xem xét lại quyết định bảo hộ phải trả lệ phí ngay khi nộp, thay vì trong 7 ngày sau quyết định của ART.",
+    "en": "From 1 November 2026, people seeking Administrative Review Tribunal (ART) review of a protection decision must pay the fee when they apply, instead of within 7 days after the ART decision.",
+    "zh": "自2026年11月1日起，申请行政复审仲裁庭（ART）复审保护签证决定者须在申请时缴费，而非在ART作出决定后7天内缴纳。"
+   },
+   "body": {
+    "vi": [
+     "Mức phí bằng 50% lệ phí xem xét lại hồ sơ di trú thông thường, tức 1.863,50 AUD tại thời điểm áp dụng, và được điều chỉnh hằng năm. Người đang bị tạm giữ di trú không phải trả. Phí được hoàn đầy đủ trong một số trường hợp, ví dụ khi ART thay đổi hoặc hủy quyết định.",
+     "Cùng văn bản (Migration Amendment (2026 Measures No. 1) Regulations 2026), Bridging B visa không còn cấp được khi hồ sơ bảo hộ (Class XA) chưa có kết quả cuối cùng. Nói cách khác, người đang chờ visa bảo hộ không thể có visa bắc cầu cho phép đi ra nước ngoài rồi quay lại.",
+     "Bài học chung: các mốc 'trả phí khi nào' và 'được đi lại không' có thể thay đổi bằng một văn bản ngắn. Người trong hoàn cảnh này nên tìm đại lý di trú đăng ký hoặc luật sư, và kiểm tra trung tâm pháp lý cộng đồng nếu khó khăn tài chính."
+    ],
+    "en": [
+     "The fee is 50% of the standard migration review fee, AUD 1,863.50 at commencement, and is indexed each year. People in immigration detention do not pay. The full fee is refunded in some cases, for example when the ART varies or sets aside the decision.",
+     "Under the same instrument (Migration Amendment (2026 Measures No. 1) Regulations 2026), a Bridging B visa can no longer be granted while a Protection (Class XA) application is not finally determined. In other words, people waiting on a protection visa cannot get a bridging visa that lets them travel and return.",
+     "The broader lesson: 'when do I pay' and 'can I travel' can change with a short instrument. People in this situation should see a registered migration agent or lawyer, and check community legal centres if money is tight."
+    ],
+    "zh": [
+     "费用为一般移民复审费的50%，生效时为1,863.50澳元，每年调整。移民拘留中的人无需缴纳。部分情况下全额退款，例如ART变更或撤销原决定。",
+     "根据同一法规（《2026年移民修订（第1号措施）条例》），保护签证（XA类）申请未最终裁定期间不能再获批B类过桥签证。也就是说，等待保护签证者无法获得允许出境后返回的过桥签证。",
+     "总的教训：“何时缴费”和“能否出行”可能因一份简短法规而改变。处于这种情况的人应咨询注册移民代理或律师，经济困难时可联系社区法律中心。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Đọc kỹ mốc thời gian: phí trả trước, đi lại bị hạn chế.",
+    "en": "Read the dates carefully: fee upfront, travel restricted.",
+    "zh": "看清时间节点：费用先付，出行受限。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Lệ phí (AUD)",
+      "en": "Fee (AUD)",
+      "zh": "费用（澳元）"
+     },
+     "value": {
+      "vi": "1.863,50",
+      "en": "1,863.50",
+      "zh": "1,863.50"
+     }
+    },
+    {
+     "label": {
+      "vi": "So với phí di trú",
+      "en": "Of migration review fee",
+      "zh": "占移民复审费"
+     },
+     "value": {
+      "vi": "50%",
+      "en": "50%",
+      "zh": "50%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Áp dụng từ",
+      "en": "From",
+      "zh": "生效"
+     },
+     "value": {
+      "vi": "1/11/2026",
+      "en": "1 Nov 2026",
+      "zh": "2026年11月1日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Người bị tạm giữ trả",
+      "en": "Paid by detainees",
+      "zh": "拘留者缴费"
+     },
+     "value": {
+      "vi": "0",
+      "en": "0",
+      "zh": "0"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Quyết định bảo hộ",
+     "en": "Protection decision",
+     "zh": "保护签证决定"
+    },
+    {
+     "vi": "Nộp ART + phí",
+     "en": "Apply to ART + fee",
+     "zh": "向ART申请并缴费"
+    },
+    {
+     "vi": "ART xét",
+     "en": "ART reviews",
+     "zh": "ART审理"
+    },
+    {
+     "vi": "Hoàn phí nếu thắng",
+     "en": "Refund if successful",
+     "zh": "胜诉退费"
+    }
+   ],
+   "src": [
+    "legis_m1_2026",
+    "art_fees"
+   ],
+   "tag": {
+    "vi": "Chính sách",
+    "en": "Policy",
+    "zh": "政策"
+   }
+  },
   {
    "id": "build-housing",
    "date": "2026-12-06",
