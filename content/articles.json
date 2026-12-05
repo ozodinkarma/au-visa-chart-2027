@@ -30,6 +30,11 @@
    "vi": "Cộng đồng",
    "en": "Communities",
    "zh": "社区"
+  },
+  "trade": {
+   "vi": "Giao thương Úc–Việt",
+   "en": "Australia–Vietnam trade",
+   "zh": "澳越贸易"
   }
  },
  "sources": {
@@ -168,9 +173,636 @@
   "art_fees": {
    "title": "Administrative Review Tribunal: Fees",
    "url": "https://www.art.gov.au/help-and-resources/fees"
+  },
+  "dfat_vn": {
+   "title": "DFAT: Vietnam country brief",
+   "url": "https://www.dfat.gov.au/geo/vietnam/vietnam-country-brief"
+  },
+  "dfat_vn_cef": {
+   "title": "DFAT: Vietnam economic fact sheet (2023-24)",
+   "url": "https://www.dfat.gov.au/sites/default/files/viet-cef.pdf"
+  },
+  "dfat_eees": {
+   "title": "DFAT: Australia–Vietnam Enhanced Economic Engagement Strategy",
+   "url": "https://www.dfat.gov.au/australia-vietnam/eees/en/strategy/overview.html"
+  },
+  "jsa_osl": {
+   "title": "Jobs and Skills Australia: Occupation Shortage List",
+   "url": "https://www.jobsandskills.gov.au/data/occupation-shortages-analysis/occupation-shortage-list"
+  },
+  "naati": {
+   "title": "NAATI: Certification",
+   "url": "https://www.naati.com.au/"
+  },
+  "omara": {
+   "title": "OMARA: Find a registered migration agent",
+   "url": "https://portal.mara.gov.au/search-the-register-of-migration-agents/"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-285",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffcd00",
+   "icon": "globe",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "28,5 tỷ đô và một câu hỏi: thương mại Úc–Việt đang cần những nghề gì?",
+    "en": "A$28.5 billion and one question: which jobs does Australia–Vietnam trade need?",
+    "zh": "285亿澳元与一个问题：澳越贸易需要哪些职业？"
+   },
+   "lede": {
+    "vi": "Theo DFAT, tổng thương mại hàng hoá và dịch vụ hai chiều Úc–Việt đạt 28,5 tỷ AUD trong năm tài chính 2024-25. Phía sau con số là những dòng người: sinh viên, kỹ sư, thợ lành nghề và doanh nhân.",
+    "en": "DFAT puts two-way goods and services trade between Australia and Vietnam at A$28.5 billion in 2024-25. Behind the number are people: students, engineers, tradies and business owners.",
+    "zh": "据澳外交贸易部数据，2024-25财年澳越双向货物与服务贸易额达285亿澳元。数字背后是人：留学生、工程师、技工和企业主。"
+   },
+   "body": {
+    "vi": [
+     "Ngày 7/3/2024, hai nước nâng quan hệ lên Đối tác Chiến lược Toàn diện, mức cao nhất trong ngoại giao của Việt Nam. Úc và Việt Nam cùng là thành viên AANZFTA, CPTPP và RCEP, nên phần lớn hàng hoá qua lại đã hưởng thuế suất ưu đãi.",
+     "Thương mại lớn kéo theo nhu cầu nhân lực ở cả hai đầu: khai khoáng và nông nghiệp ở vùng Úc, logistics ở các cảng, giáo dục quốc tế ở thành phố lớn, và các nghề chuyên môn như kế toán, kỹ sư, chuyên viên chuỗi cung ứng biết hai thứ tiếng.",
+     "Với người đang tính đường di trú, điều đáng theo dõi là danh sách thiếu hụt nghề của Jobs and Skills Australia và các vòng mời của Home Affairs. Thương mại không tự tạo ra visa, nhưng nó cho biết ngành nào đang cần người và vùng nào đang tuyển."
+    ],
+    "en": [
+     "On 7 March 2024 the two countries upgraded ties to a Comprehensive Strategic Partnership, Vietnam's highest diplomatic level. Both are members of AANZFTA, CPTPP and RCEP, so most goods already move at preferential tariff rates.",
+     "Big trade drives labour demand at both ends: mining and farming in regional Australia, logistics at the ports, international education in the capitals, and professional roles such as bilingual accountants, engineers and supply-chain specialists.",
+     "If you are weighing a migration pathway, watch Jobs and Skills Australia's shortage list and Home Affairs invitation rounds. Trade does not create visas, but it shows which industries need people and which regions are hiring."
+    ],
+    "zh": [
+     "2024年3月7日，两国关系提升为全面战略伙伴关系，这是越南外交的最高级别。两国同为AANZFTA、CPTPP和RCEP成员，大部分货物已享受优惠关税。",
+     "大规模贸易带动两端的用工需求：澳洲地区的采矿和农业、港口物流、大城市的国际教育，以及双语会计师、工程师、供应链专员等专业岗位。",
+     "如果你在考虑移民路径，请关注澳洲就业与技能局的紧缺职业清单和内政部的邀请轮次。贸易本身不产生签证，但它告诉你哪些行业缺人、哪些地区在招聘。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Theo dõi dòng thương mại để biết ngành nào cần người, rồi đối chiếu với danh sách nghề chính thức.",
+    "en": "Follow the trade flows to see which sectors need people, then check the official occupation lists.",
+    "zh": "跟踪贸易流向了解哪些行业缺人，再对照官方职业清单。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Thương mại 2 chiều 2024-25",
+      "en": "Two-way trade 2024-25",
+      "zh": "2024-25双向贸易"
+     },
+     "value": {
+      "vi": "28,5 tỷ AUD",
+      "en": "A$28.5b",
+      "zh": "285亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đầu tư hai chiều 2024",
+      "en": "Two-way investment 2024",
+      "zh": "2024双向投资"
+     },
+     "value": {
+      "vi": "1,8 tỷ AUD",
+      "en": "A$1.8b",
+      "zh": "18亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đối tác Chiến lược Toàn diện",
+      "en": "Comprehensive Strategic Partnership",
+      "zh": "全面战略伙伴"
+     },
+     "value": {
+      "vi": "7/3/2024",
+      "en": "7 Mar 2024",
+      "zh": "2024年3月7日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hiệp định thương mại chung",
+      "en": "Shared trade agreements",
+      "zh": "共同贸易协定"
+     },
+     "value": {
+      "vi": "3",
+      "en": "3",
+      "zh": "3"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Dòng thương mại",
+     "en": "Trade flows",
+     "zh": "贸易流向"
+    },
+    {
+     "vi": "Ngành cần người",
+     "en": "Sectors hiring",
+     "zh": "用工行业"
+    },
+    {
+     "vi": "Danh sách nghề",
+     "en": "Occupation lists",
+     "zh": "职业清单"
+    },
+    {
+     "vi": "Lộ trình visa",
+     "en": "Visa pathway",
+     "zh": "签证路径"
+    }
+   ],
+   "src": [
+    "dfat_vn",
+    "jsa_osl"
+   ]
+  },
+  {
+   "id": "vn-trade-exports",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "pin",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Than, bông, quặng sắt, lúa mì: hàng Úc sang Việt Nam và việc làm ở vùng",
+    "en": "Coal, cotton, iron ore, wheat: Australia's exports to Vietnam and regional jobs",
+    "zh": "煤炭、棉花、铁矿石、小麦：澳洲对越出口与地区就业"
+   },
+   "lede": {
+    "vi": "Năm 2023-24, than là mặt hàng Úc xuất sang Việt Nam lớn nhất, khoảng 3,9 tỷ AUD, tiếp theo là bông 1,4 tỷ, quặng sắt 1,3 tỷ và lúa mì 0,7 tỷ.",
+    "en": "In 2023-24 coal was Australia's biggest export to Vietnam at about A$3.9 billion, followed by cotton (A$1.4b), iron ore (A$1.3b) and wheat (A$0.7b).",
+    "zh": "2023-24年，煤炭是澳洲对越最大出口商品，约39亿澳元，其次是棉花14亿、铁矿石13亿和小麦7亿。"
+   },
+   "body": {
+    "vi": [
+     "Bông Úc nuôi các nhà máy dệt may Việt Nam; than và quặng sắt cung cấp cho điện và thép. Những mặt hàng này đều được sản xuất ở vùng nông thôn và vùng mỏ của Úc, nơi luôn thiếu thợ máy, thợ điện, lái xe hạng nặng và kỹ thuật viên nông nghiệp.",
+     "Chính phủ Úc khuyến khích người nhập cư đến vùng qua các visa vùng như 491 và 494, cùng các thoả thuận lao động vùng (DAMA) ở một số địa phương. Mỗi visa có điều kiện riêng về nghề, tuổi, tiếng Anh và thẩm định tay nghề.",
+     "Xu hướng cần để ý: nhu cầu than dài hạn có thể giảm do chuyển đổi năng lượng, trong khi lương thực và khoáng sản cho pin đang tăng. Người chọn nghề nên nhìn vào hướng đi 10 năm tới, không chỉ đơn hàng năm nay."
+    ],
+    "en": [
+     "Australian cotton feeds Vietnam's textile mills; coal and iron ore supply power and steel. All are produced in regional and mining Australia, which is always short of mechanics, electricians, heavy-vehicle drivers and agricultural technicians.",
+     "The government encourages migrants to the regions through regional visas such as the 491 and 494, plus labour agreements (DAMAs) in some areas. Each has its own rules on occupation, age, English and skills assessment.",
+     "A trend to watch: long-term coal demand may fall with the energy transition, while food and battery minerals are rising. When choosing a trade, look at the next ten years, not just this year's orders."
+    ],
+    "zh": [
+     "澳洲棉花供应越南纺织厂；煤炭和铁矿石供应电力和钢铁。这些都产自澳洲地区和矿区，那里长期缺乏机械师、电工、重型车辆司机和农业技术员。",
+     "政府通过491和494等地区签证以及部分地区的劳工协议（DAMA）鼓励移民前往地区。每种签证对职业、年龄、英语和职业评估都有各自要求。",
+     "值得关注的趋势：随着能源转型，煤炭的长期需求可能下降，而粮食和电池矿产正在增长。选择职业时应看未来十年，而不只是今年的订单。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Hàng xuất khẩu được làm ra ở vùng: nghề kỹ thuật ở vùng là cánh cửa đáng xem xét.",
+    "en": "Exports are made in the regions: regional trade jobs are a door worth considering.",
+    "zh": "出口商品产自地区：地区技术岗位值得考虑。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Than",
+      "en": "Coal",
+      "zh": "煤炭"
+     },
+     "value": {
+      "vi": "3,9 tỷ",
+      "en": "A$3.9b",
+      "zh": "39亿"
+     }
+    },
+    {
+     "label": {
+      "vi": "Bông",
+      "en": "Cotton",
+      "zh": "棉花"
+     },
+     "value": {
+      "vi": "1,4 tỷ",
+      "en": "A$1.4b",
+      "zh": "14亿"
+     }
+    },
+    {
+     "label": {
+      "vi": "Quặng sắt",
+      "en": "Iron ore",
+      "zh": "铁矿石"
+     },
+     "value": {
+      "vi": "1,3 tỷ",
+      "en": "A$1.3b",
+      "zh": "13亿"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lúa mì",
+      "en": "Wheat",
+      "zh": "小麦"
+     },
+     "value": {
+      "vi": "0,7 tỷ",
+      "en": "A$0.7b",
+      "zh": "7亿"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Mỏ và nông trại",
+     "en": "Mines and farms",
+     "zh": "矿场与农场"
+    },
+    {
+     "vi": "Cảng xuất",
+     "en": "Export port",
+     "zh": "出口港"
+    },
+    {
+     "vi": "Nhà máy Việt Nam",
+     "en": "Vietnamese factories",
+     "zh": "越南工厂"
+    },
+    {
+     "vi": "Việc làm vùng Úc",
+     "en": "Regional jobs",
+     "zh": "澳洲地区就业"
+    }
+   ],
+   "src": [
+    "dfat_vn_cef",
+    "ha_491"
+   ]
+  },
+  {
+   "id": "vn-trade-imports",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "chart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Điện thoại, giày, TV 'Made in Vietnam' trên kệ Úc: ai đưa chúng tới tay bạn?",
+    "en": "Phones, shoes and TVs 'Made in Vietnam' on Aussie shelves: who gets them to you?",
+    "zh": "澳洲货架上的“越南制造”手机、鞋和电视：谁把它们送到你手中？"
+   },
+   "lede": {
+    "vi": "Năm 2023-24, Úc nhập từ Việt Nam khoảng 2,0 tỷ AUD thiết bị viễn thông, 1,1 tỷ dầu thô, 0,8 tỷ giày dép và 0,6 tỷ màn hình, TV.",
+    "en": "In 2023-24 Australia imported about A$2.0 billion of telecom equipment from Vietnam, A$1.1b of crude oil, A$0.8b of footwear and A$0.6b of monitors and TVs.",
+    "zh": "2023-24年，澳洲从越南进口约20亿澳元电信设备、11亿原油、8亿鞋类和6亿显示器与电视。"
+   },
+   "body": {
+    "vi": [
+     "Mỗi container từ Hải Phòng hay Cái Mép cập cảng Sydney, Melbourne hay Brisbane cần cả một chuỗi người: đại lý hải quan, nhân viên kho, lái xe, điều phối logistics, chuyên viên tuân thủ an toàn sản phẩm.",
+     "Logistics và chuỗi cung ứng là nhóm nghề ít người để ý nhưng ổn định. Một số vị trí như quản lý chuỗi cung ứng hay quản lý kho có thể nằm trong danh sách nghề tay nghề, tuỳ thời điểm; hãy kiểm tra danh sách hiện hành trước khi lập kế hoạch.",
+     "Người biết tiếng Việt có lợi thế khi làm với nhà cung cấp Việt Nam. Kỹ năng song ngữ còn có thể được cộng điểm nếu bạn có chứng nhận NAATI CCL, theo quy định điểm hiện hành."
+    ],
+    "en": [
+     "Every container from Hai Phong or Cai Mep that lands in Sydney, Melbourne or Brisbane needs a chain of people: customs brokers, warehouse staff, drivers, logistics coordinators and product-safety compliance officers.",
+     "Logistics and supply chain is an overlooked but steady field. Some roles, such as supply chain or warehouse manager, may appear on skilled occupation lists depending on the time; check the current list before you plan.",
+     "Vietnamese speakers have an edge when dealing with Vietnamese suppliers. Bilingual skills may also earn points with a NAATI CCL credential, under the current points rules."
+    ],
+    "zh": [
+     "每个从海防或盖梅港运抵悉尼、墨尔本或布里斯班的集装箱，都需要一条人员链：报关代理、仓库员工、司机、物流协调员和产品安全合规专员。",
+     "物流与供应链是容易被忽视却稳定的领域。供应链经理或仓库经理等职位可能在不同时期列入技术职业清单；规划前请查看现行清单。",
+     "会越南语的人在与越南供应商打交道时有优势。根据现行积分规则，持有NAATI CCL认证的双语能力还可能加分。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Hàng nhập khẩu tạo việc ở cảng và kho: logistics là ngành ổn định, hợp người song ngữ.",
+    "en": "Imports create jobs at ports and warehouses: logistics is steady and suits bilingual workers.",
+    "zh": "进口在港口和仓库创造就业：物流行业稳定，适合双语人才。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Thiết bị viễn thông",
+      "en": "Telecom equipment",
+      "zh": "电信设备"
+     },
+     "value": {
+      "vi": "2,0 tỷ",
+      "en": "A$2.0b",
+      "zh": "20亿"
+     }
+    },
+    {
+     "label": {
+      "vi": "Dầu thô",
+      "en": "Crude oil",
+      "zh": "原油"
+     },
+     "value": {
+      "vi": "1,1 tỷ",
+      "en": "A$1.1b",
+      "zh": "11亿"
+     }
+    },
+    {
+     "label": {
+      "vi": "Giày dép",
+      "en": "Footwear",
+      "zh": "鞋类"
+     },
+     "value": {
+      "vi": "0,8 tỷ",
+      "en": "A$0.8b",
+      "zh": "8亿"
+     }
+    },
+    {
+     "label": {
+      "vi": "Màn hình, TV",
+      "en": "Monitors, TVs",
+      "zh": "显示器与电视"
+     },
+     "value": {
+      "vi": "0,6 tỷ",
+      "en": "A$0.6b",
+      "zh": "6亿"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Nhà máy Việt Nam",
+     "en": "Vietnamese factory",
+     "zh": "越南工厂"
+    },
+    {
+     "vi": "Cảng biển",
+     "en": "Seaport",
+     "zh": "海港"
+    },
+    {
+     "vi": "Kho và hải quan",
+     "en": "Warehouse and customs",
+     "zh": "仓库与海关"
+    },
+    {
+     "vi": "Kệ hàng Úc",
+     "en": "Aussie shelves",
+     "zh": "澳洲货架"
+    }
+   ],
+   "src": [
+    "dfat_vn_cef",
+    "jsa_osl",
+    "naati"
+   ]
+  },
+  {
+   "id": "vn-trade-students",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "people",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "36.000 du học sinh: giáo dục là 'mặt hàng' Úc bán cho Việt Nam nhiều nhất trong dịch vụ",
+    "en": "36,000 students: education is Australia's biggest service 'export' to Vietnam",
+    "zh": "36,000名留学生：教育是澳洲对越最大的服务“出口”"
+   },
+   "lede": {
+    "vi": "Theo DFAT, hơn 36.000 sinh viên Việt Nam đang học tại Úc (2025), khiến Việt Nam là thị trường du học lớn thứ tư của Úc. Chi tiêu liên quan đến giáo dục năm 2023-24 khoảng 2,3 tỷ AUD.",
+    "en": "DFAT says more than 36,000 Vietnamese students were studying in Australia in 2025, making Vietnam Australia's fourth-largest international student market. Education-related travel was worth about A$2.3 billion in 2023-24.",
+    "zh": "据澳外交贸易部，2025年有超过36,000名越南学生在澳留学，越南是澳洲第四大国际学生市场。2023-24年教育相关旅行服务约23亿澳元。"
+   },
+   "body": {
+    "vi": [
+     "Hơn 160.000 cựu sinh viên Việt Nam từng học ở Úc, trong đó hơn 7.500 người nhận học bổng chính phủ Úc. Nhiều người về nước làm cầu nối cho doanh nghiệp hai bên.",
+     "Xu hướng gần đây là chính phủ Úc siết chặt du học: thêm yêu cầu tài chính, tiếng Anh và kiểm tra 'sinh viên thật'. Đường từ du học sang thường trú vẫn có, nhưng hẹp hơn và đòi hỏi chọn ngành học gắn với nghề đang thiếu.",
+     "Lời khuyên chung: chọn ngành vì nghề nghiệp, không vì visa. Các ngành như điều dưỡng, giáo dục mầm non, kỹ thuật, CNTT và xây dựng thường xuất hiện trong danh sách thiếu hụt, nhưng danh sách thay đổi hằng năm."
+    ],
+    "en": [
+     "More than 160,000 Vietnamese alumni have studied in Australia, including over 7,500 Australian Government scholarship recipients. Many return home as bridges for businesses on both sides.",
+     "The recent trend is tighter student rules: higher financial and English requirements and 'genuine student' checks. The path from study to permanent residence still exists, but it is narrower and rewards courses tied to occupations in shortage.",
+     "General tip: choose a course for the career, not the visa. Nursing, early childhood education, engineering, IT and construction often feature on shortage lists, but the lists change every year."
+    ],
+    "zh": [
+     "超过160,000名越南校友曾在澳留学，其中7,500多人获得澳洲政府奖学金。许多人回国后成为两国企业的桥梁。",
+     "近期趋势是留学政策收紧：更高的资金和英语要求以及“真实学生”审查。从留学到永居的路径仍然存在，但更窄，更看重与紧缺职业相关的专业。",
+     "一般建议：为职业选专业，而不是为签证。护理、幼教、工程、IT和建筑常出现在紧缺清单上，但清单每年都会变化。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Du học là bước đầu, nghề mới là đích: chọn ngành gắn với danh sách thiếu hụt.",
+    "en": "Study is the first step, the career is the goal: pick courses linked to shortage lists.",
+    "zh": "留学是起点，职业才是目标：选择与紧缺清单相关的专业。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Sinh viên Việt Nam (2025)",
+      "en": "Vietnamese students (2025)",
+      "zh": "越南学生(2025)"
+     },
+     "value": {
+      "vi": "36.000+",
+      "en": "36,000+",
+      "zh": "36,000+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Xếp hạng thị trường",
+      "en": "Market rank",
+      "zh": "市场排名"
+     },
+     "value": {
+      "vi": "Thứ 4",
+      "en": "4th",
+      "zh": "第4"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cựu sinh viên",
+      "en": "Alumni",
+      "zh": "校友"
+     },
+     "value": {
+      "vi": "160.000+",
+      "en": "160,000+",
+      "zh": "160,000+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Dịch vụ giáo dục 2023-24",
+      "en": "Education services 2023-24",
+      "zh": "教育服务2023-24"
+     },
+     "value": {
+      "vi": "2,3 tỷ AUD",
+      "en": "A$2.3b",
+      "zh": "23亿澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn ngành",
+     "en": "Choose course",
+     "zh": "选专业"
+    },
+    {
+     "vi": "Học và làm thêm",
+     "en": "Study and work",
+     "zh": "学习与打工"
+    },
+    {
+     "vi": "Visa tốt nghiệp",
+     "en": "Graduate visa",
+     "zh": "毕业生签证"
+    },
+    {
+     "vi": "Nghề thiếu hụt",
+     "en": "Shortage occupation",
+     "zh": "紧缺职业"
+    }
+   ],
+   "src": [
+    "dfat_vn",
+    "jsa_osl",
+    "ha_points"
+   ]
+  },
+  {
+   "id": "vn-trade-community",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "heart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "281.000 người gốc Việt: cộng đồng là 'hạ tầng mềm' của giao thương",
+    "en": "281,000 Vietnam-born Australians: community as the soft infrastructure of trade",
+    "zh": "28.1万越南出生人口：社区是贸易的“软基础设施”"
+   },
+   "lede": {
+    "vi": "Năm 2022 có khoảng 281.000 người sinh ra tại Việt Nam sống ở Úc. Theo Điều tra Dân số 2021, tiếng Việt là ngôn ngữ được nói ở nhà phổ biến thứ tư, chiếm 1,3% dân số.",
+    "en": "About 281,000 Vietnam-born people lived in Australia in 2022. In the 2021 Census, Vietnamese was the fourth most common language spoken at home, at 1.3% of the population.",
+    "zh": "2022年约有28.1万越南出生人口居住在澳洲。2021年人口普查中，越南语是第四大家庭用语，占人口1.3%。"
+   },
+   "body": {
+    "vi": [
+     "Cộng đồng đông đảo tạo ra nhu cầu cho nhà hàng, siêu thị châu Á, dịch vụ kế toán, bất động sản, du lịch và vận chuyển hàng về Việt Nam. Đây cũng là mạng lưới giúp doanh nghiệp nhỏ tìm đối tác và khách hàng.",
+     "Ngành dịch thuật và phiên dịch tiếng Việt luôn cần người ở bệnh viện, toà án, Centrelink và các cơ quan nhà nước. Chứng chỉ NAATI là tiêu chuẩn của nghề này.",
+     "Với người mới đến, cộng đồng giúp đỡ rất nhiều, nhưng cũng nên cẩn thận với lời khuyên di trú không chính thức. Chỉ đại lý di trú đã đăng ký với OMARA hoặc luật sư hành nghề mới được tư vấn di trú."
+    ],
+    "en": [
+     "A large community creates demand for restaurants, Asian grocers, accounting, real estate, travel and freight to Vietnam. It is also a network that helps small businesses find partners and customers.",
+     "Vietnamese translators and interpreters are always needed in hospitals, courts, Centrelink and government agencies. NAATI certification is the standard for the profession.",
+     "For newcomers the community helps a lot, but be careful with informal migration advice. Only OMARA-registered migration agents or practising lawyers may give immigration assistance."
+    ],
+    "zh": [
+     "庞大的社区带动了餐馆、亚洲超市、会计、房地产、旅游和对越货运的需求。它也是帮助小企业寻找伙伴和客户的网络。",
+     "医院、法院、Centrelink和政府机构一直需要越南语笔译和口译人员。NAATI认证是该职业的标准。",
+     "对新移民来说，社区帮助很大，但也要警惕非正式的移民建议。只有在OMARA注册的移民代理或执业律师才能提供移民协助。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Cộng đồng là lợi thế kinh doanh, nhưng tư vấn di trú phải đến từ người được cấp phép.",
+    "en": "Community is a business asset, but migration advice must come from licensed people.",
+    "zh": "社区是商业优势，但移民建议必须来自持牌人士。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Người sinh tại Việt Nam (2022)",
+      "en": "Vietnam-born (2022)",
+      "zh": "越南出生(2022)"
+     },
+     "value": {
+      "vi": "281.000",
+      "en": "281,000",
+      "zh": "281,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tiếng Việt ở nhà",
+      "en": "Vietnamese at home",
+      "zh": "家中说越南语"
+     },
+     "value": {
+      "vi": "1,3%",
+      "en": "1.3%",
+      "zh": "1.3%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Xếp hạng ngôn ngữ",
+      "en": "Language rank",
+      "zh": "语言排名"
+     },
+     "value": {
+      "vi": "Thứ 4",
+      "en": "4th",
+      "zh": "第4"
+     }
+    },
+    {
+     "label": {
+      "vi": "Học bổng chính phủ Úc",
+      "en": "Aus Gov scholarships",
+      "zh": "澳政府奖学金"
+     },
+     "value": {
+      "vi": "7.500+",
+      "en": "7,500+",
+      "zh": "7,500+"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Cộng đồng",
+     "en": "Community",
+     "zh": "社区"
+    },
+    {
+     "vi": "Doanh nghiệp nhỏ",
+     "en": "Small business",
+     "zh": "小企业"
+    },
+    {
+     "vi": "Dịch vụ song ngữ",
+     "en": "Bilingual services",
+     "zh": "双语服务"
+    },
+    {
+     "vi": "Việc làm",
+     "en": "Jobs",
+     "zh": "就业"
+    }
+   ],
+   "src": [
+    "dfat_vn",
+    "naati",
+    "omara"
+   ]
+  },
   {
    "id": "build-dir119",
    "date": "2026-12-06",
