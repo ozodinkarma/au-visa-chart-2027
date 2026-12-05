@@ -83,3 +83,8 @@ Xem mục `sources` trong `visa_data.json` hoặc cuối trang chart. Chart cũ:
 - Lunar calendar, zodiac, compatibility and 100 Guan Yin fortune sticks (`lunar.py`, `zodiac.json`, `fortunes.json`) — entertainment only.
 - Guide + anonymous-friendly feedback form and visit counter via Google Apps Script (`apps_script/gop-y-va-thong-ke.gs`).
   Set Streamlit secrets `FEEDBACK_URL` and `FEEDBACK_TOKEN`. Visits store no IP; feedback stores IP only with consent (APP 5 notice in app).
+
+## Update 5 (2026-12-06)
+- App name shown at the top: `APP_NAME` in app.py (now "Wattle Way").
+- Driving mode (toggle "🚗"): browser speech recognition (free, no key) listens for section names; `assistant.local_command()` maps them to pages and builds a spoken answer from the app's own data; the reply is read aloud with gTTS. Commands: "visa 482", "đọc bài viết", "chuyện cười", "lịch hôm nay", "xin xăm", "tiếp theo", "đọc tiếp", "nhắc lại", "tắt nghe".
+- "💬 Hỏi AI" floating chat + free-form voice questions use Google Gemini Flash-Lite (free tier), grounded only in app content. Needs Streamlit secret `GEMINI_API_KEY` (optional `GEMINI_MODEL`). Without a key, section commands still work.

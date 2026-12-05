@@ -1,4 +1,4 @@
-"""Visa Úc 2027 – preliminary self-check "super app" (Streamlit). Languages: vi / en / zh.
+"""Wattle Way – preliminary self-check "super app" (Streamlit). Languages: vi / en / zh.
 Run:  pip install -r requirements.txt  &&  streamlit run app.py
 GENERAL INFORMATION ONLY - not migration advice.
 """
@@ -13,7 +13,8 @@ import streamlit as st
 from engine import Profile, assess, load_data, points_breakdown, status_label, LIKELY, MAYBE
 
 HERE = Path(__file__).parent
-st.set_page_config(page_title="Visa Úc 2027", page_icon="🦘", layout="wide")
+APP_NAME = "Wattle Way"
+st.set_page_config(page_title=APP_NAME, page_icon="🦘", layout="wide")
 data = load_data()
 meta = data["meta"]
 SRC = data["sources"]
@@ -21,7 +22,7 @@ esc = html.escape
 
 # ---------------------------------------------------------------- strings
 U = {
- "app": ("Visa Úc 2027", "Visa Úc 2027", "Visa Úc 2027"),
+ "app": (APP_NAME, APP_NAME, APP_NAME),
  "tag": ("Tự đánh giá sơ bộ · Tra cứu visa · Chi phí · Dịch thuật · Đại lý", "Self-check · Visa guide · Costs · Translation · Agents", "自评 · 签证查询 · 费用 · 翻译 · 代理"),
  "home": ("🏠 Trang chủ", "🏠 Home", "🏠 首页"),
  "t_check": ("Tự đánh giá", "Self-check", "自评"), "d_check": ("Xem visa nào có thể phù hợp", "See which visas may suit you", "看看哪些签证可能适合"),
@@ -154,13 +155,13 @@ U.update({
  "t_guide": ("Hướng dẫn", "Guide", "使用指南"), "t_fb": ("Góp ý", "Feedback", "意见反馈"),
  "g_hi": ("Xin chào bạn!", "Hello!", "您好！"),
  "g_from": ("Nhóm sinh viên Luật và Công nghệ tại Úc", "A group of law and technology students in Australia", "澳洲法律与科技专业学生团队"),
- "g_body": (["Cảm ơn bạn đã ghé thăm Visa Úc 2027. Chúng mình là một nhóm sinh viên Luật và Công nghệ tại Úc, làm ứng dụng này để mọi người dễ tìm hiểu hệ thống visa Úc bằng tiếng Việt, tiếng Anh và tiếng Trung.",
+ "g_body": (["Cảm ơn bạn đã ghé thăm Wattle Way. Chúng mình là một nhóm sinh viên Luật và Công nghệ tại Úc, làm ứng dụng này để mọi người dễ tìm hiểu hệ thống visa Úc bằng tiếng Việt, tiếng Anh và tiếng Trung.",
              "Ứng dụng chỉ cung cấp thông tin chung, lấy từ các trang chính phủ Úc. Đây không phải tư vấn di trú. Khi cần hỗ trợ hồ sơ, bạn hãy liên hệ đại lý di trú đã đăng ký (MARN) hoặc luật sư.",
              "Mọi ý kiến của bạn, dù nhỏ, đều giúp chúng mình làm app tốt hơn. Rất mong nhận được góp ý của bạn!"],
-            ["Thank you for visiting Visa Úc 2027. We are a group of law and technology students in Australia who built this app to make the Australian visa system easier to understand in Vietnamese, English and Chinese.",
+            ["Thank you for visiting Wattle Way. We are a group of law and technology students in Australia who built this app to make the Australian visa system easier to understand in Vietnamese, English and Chinese.",
              "The app gives general information from Australian government sources. It is not migration advice. For help with an application, contact a registered migration agent (MARN) or a lawyer.",
              "Every piece of feedback, big or small, helps us improve. We'd love to hear from you!"],
-            ["感谢您访问 Visa Úc 2027。我们是一群在澳洲学习法律与科技的学生，开发这个应用，帮助大家用越南语、英语和中文了解澳洲签证制度。",
+            ["感谢您访问 Wattle Way。我们是一群在澳洲学习法律与科技的学生，开发这个应用，帮助大家用越南语、英语和中文了解澳洲签证制度。",
              "本应用仅提供来自澳洲政府网站的一般信息，不构成移民建议。如需办理申请，请联系注册移民代理（MARN）或律师。",
              "您的每一条意见都能帮助我们改进，期待您的反馈！"]),
  "g_how": ("Cách dùng nhanh", "Quick start", "快速上手"),
@@ -399,6 +400,12 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .mc{background:#fff;border-radius:12px;padding:6px 4px;text-align:center;min-height:52px}.mc b{display:block;font-size:16px}.mc span{font-size:11px;color:#8e8e93}.mc.out{background:transparent}
 .mc.g{background:#fff4e0}.mc.g b:after{content:" ☀️";font-size:9px}.mc.first span{color:#b3261e;font-weight:700}.mc.sel{outline:2px solid #b3261e}
 .state{background:#fff;border-radius:20px;padding:14px 16px;margin:6px 0}
+.st-key-aichat{position:fixed;right:16px;bottom:18px;z-index:1000;width:auto!important}
+.st-key-aichat button{border-radius:999px!important;background:linear-gradient(160deg,#0a84ff,#5e5ce6)!important;color:#fff!important;font-weight:700!important;box-shadow:0 10px 24px rgba(0,0,0,.25);padding:10px 18px!important}
+div[data-testid="stPopoverBody"]{width:min(440px,94vw)!important;max-width:94vw!important}
+div[data-testid="stPopoverBody"] button{background:revert;color:revert}
+.st-key-drivebox{background:rgba(48,177,88,.08);border-radius:22px;padding:12px}
+.vlog{font-size:18px;line-height:1.5;margin:8px 0;padding:12px 14px;border-radius:16px;background:#fff}
 @media (prefers-color-scheme: dark){
 .stApp{background:#000!important}
 .ltitle,.big,.story .lede,.app,.app span,.state b{color:#f2f2f7!important}
@@ -410,6 +417,7 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .joke{background:linear-gradient(160deg,#1c1c1e,#251f3a)!important;color:#f2f2f7}.take{background:#3a2a10!important;color:#ffd38a!important}.chg{background:#3a2a10!important;color:#ffd38a!important}
 .mc.g{background:#3a2a10!important}.giai{background:linear-gradient(180deg,#2a2112,#1f180c)!important;color:#f3e3bf!important;border-color:#5a4520!important}.giai .gh{color:#ffb4a8!important}.mc.out{background:transparent!important}.sect{color:#8e8e93}
 .stTextInput input,div[data-baseweb="select"]>div{background:#1c1c1e!important;color:#f2f2f7!important}
+.vlog{background:#1c1c1e!important;color:#f2f2f7!important}
 }
 </style>""", unsafe_allow_html=True)
 
@@ -576,6 +584,202 @@ def icon_link(k):
     ic, lab, g = TILES[k]
     return (f'<a class="app" href="?page={k}&lang={lang}" target="_self"><div class="ic" style="background:linear-gradient(160deg,{g})">{svg(ic, 30, "#fff", 1.9)}</div>'
             f'<span>{esc(u(lab))}</span></a>')
+
+
+# ---------------------------------------------------------------- voice driving mode + AI chat
+import assistant as _asst
+if getattr(_asst, "VERSION", 0) < 2:  # Streamlit Cloud may keep an older module in memory after a push
+    _asst = importlib.reload(_asst)
+VXG = json.loads((HERE / "visa_extra.json").read_text(encoding="utf-8"))["visas"]
+ACTX = dict(u=u, data=data, VX=VXG, ARTS=ARTS, INS=INS, JOKES=JOKES, FORT=FORT, lunar=lunar, KP=KP, T=T)
+GKEY = _secret("GEMINI_API_KEY")
+GMODELS = [m for m in dict.fromkeys([_secret("GEMINI_MODEL"), "gemini-3.1-flash-lite", "gemini-3.5-flash-lite"]) if m]
+AI_CAP = 40  # AI answers per visitor session (keeps the free quota for everyone)
+VL = {
+ "vi": dict(drive="Chế độ lái xe (điều khiển bằng giọng nói)", on="🎙️ Bắt đầu nghe", off="⏹ Dừng nghe", listening="Đang nghe… bạn cứ nói", speaking="🔊 Đang đọc…",
+            think="⏳ Đang xử lý…", nosr="Trình duyệt này chưa nghe được giọng nói. Hãy mở bằng Chrome hoặc Safari.", denied="Bạn chưa cho phép dùng micro. Hãy bật quyền micro cho trang này.",
+            tip="Bấm một lần, sau đó chỉ cần nói: “visa 482”, “đọc bài viết”, “chuyện cười”, “lịch hôm nay”, “tiếp theo”, “đọc tiếp”, “tắt nghe”. Hãy cài đặt trước khi lái xe.",
+            you="Bạn nói", app="App trả lời", rec="Hoặc bấm để ghi âm câu hỏi", ask="Hỏi AI", ph="Hỏi về nội dung trong app…",
+            priv="AI chỉ trả lời dựa trên nội dung app, là thông tin chung, không phải tư vấn di trú. Đừng nhập thông tin cá nhân. Câu hỏi được gửi tới Google Gemini (bản miễn phí, Google có thể dùng dữ liệu này để cải thiện dịch vụ).",
+            nokey="Phần hỏi đáp tự do bằng AI chưa được bật. Bạn vẫn có thể nói hoặc gõ tên mục để mở. ", busy="AI đang bận hoặc hết lượt miễn phí, bạn thử lại sau ít phút nhé.",
+            cap="Bạn đã dùng hết lượt hỏi AI cho phiên này.", go="Mở mục", clear="Xoá cuộc trò chuyện", hello="Xin chào! Bạn muốn tìm hiểu gì trong app? Ví dụ: “visa 482 là gì?”, “điểm đậu bao nhiêu?”"),
+ "en": dict(drive="Driving mode (voice control)", on="🎙️ Start listening", off="⏹ Stop listening", listening="Listening… go ahead", speaking="🔊 Reading…",
+            think="⏳ Working…", nosr="This browser can't listen to speech. Please open the app in Chrome or Safari.", denied="Microphone permission is off. Please allow the microphone for this site.",
+            tip="Tap once, then just say: “visa 482”, “read articles”, “jokes”, “today's calendar”, “next”, “read more”, “stop listening”. Set it up before you drive.",
+            you="You said", app="App says", rec="Or tap to record a question", ask="Ask AI", ph="Ask about anything in the app…",
+            priv="The AI answers only from the app's content. General information, not migration advice. Don't enter personal details. Questions go to Google Gemini (free tier; Google may use them to improve its services).",
+            nokey="Free-form AI answers aren't switched on yet. You can still say or type a section name to open it. ", busy="The AI is busy or the free quota ran out. Please try again in a few minutes.",
+            cap="You've used all AI questions for this session.", go="Open", clear="Clear chat", hello="Hi! What would you like to know from the app? E.g. “What is visa 482?”, “What's the pass mark?”"),
+ "zh": dict(drive="驾驶模式（语音控制）", on="🎙️ 开始收听", off="⏹ 停止收听", listening="正在听…请说", speaking="🔊 正在朗读…",
+            think="⏳ 处理中…", nosr="此浏览器无法识别语音，请用 Chrome 或 Safari 打开。", denied="麦克风权限未开启，请允许本网站使用麦克风。",
+            tip="点一次，然后直接说：“签证482”、“读文章”、“笑话”、“今天黄历”、“下一个”、“继续读”、“关闭”。请在开车前设置好。",
+            you="你说", app="应用回答", rec="或点击录音提问", ask="问AI", ph="询问应用里的内容…",
+            priv="AI只根据本应用内容回答，属一般信息，不是移民建议。请勿输入个人信息。问题会发送给 Google Gemini（免费版，Google 可能用于改进服务）。",
+            nokey="AI自由问答尚未开启。你仍可说出或输入栏目名称来打开。", busy="AI繁忙或免费额度已用完，请几分钟后再试。",
+            cap="本次会话的AI提问次数已用完。", go="打开", clear="清除对话", hello="你好！想了解应用里的什么内容？例如：“482签证是什么？”"),
+}[lang]
+SR_LANG = {"vi": "vi-VN", "en": "en-AU", "zh": "zh-CN"}[lang]
+_by_visa = {v["subclass"] for v in data["visas"]}
+
+
+def run_cmd(text, voice, hist_key, audio=None, mime="audio/wav"):
+    """Free keyword commands first; then (optional) free Gemini answer grounded in the app. Returns {say, go, set, off}."""
+    r = _asst.local_command(text, lang, ACTX, st.session_state) if text else None
+    if r is not None and GKEY and _asst.is_question(text):
+        r = None  # a real question: let the AI answer (it can still open the right section)
+    if r is not None:
+        return r
+    if not GKEY:
+        return {"say": VL["nokey"] + _asst.L[lang]["help"], "go": None, "set": {}}
+    if st.session_state.get("ai_n", 0) >= AI_CAP:
+        return {"say": VL["cap"], "go": None, "set": {}}
+    hist = st.session_state.setdefault(hist_key, [])
+    if text:
+        hist.append({"role": "user", "text": text})
+    try:
+        sysmsg = _asst.system_prompt(lang, _ai_ctx(lang), voice)
+        a = _asst.ask_ai(GKEY, GMODELS, sysmsg, hist, audio, mime)
+        st.session_state["ai_n"] = st.session_state.get("ai_n", 0) + 1
+    except Exception:
+        if text and hist and hist[-1]["role"] == "user":
+            hist.pop()
+        return {"say": VL["busy"], "go": None, "set": {}}
+    if not text:
+        hist.append({"role": "user", "text": "🎙️"})
+    hist.append({"role": "assistant", "text": a["say"]})
+    s = {"vsel": a["visa"]} if a["visa"] in _by_visa else {}
+    return {"say": a["say"], "go": a["go"] or ("chart" if s else None), "set": s}
+
+
+@st.cache_data(show_spinner=False)
+def _ai_ctx(lng):
+    return _asst.build_context(lng, {**ACTX, "u": None})
+
+
+def apply_cmd(r):
+    for k, v in (r.get("set") or {}).items():
+        st.session_state[k] = v
+    if r.get("go"):
+        st.session_state["page"] = r["go"]; st.session_state["_qp_page"] = r["go"]
+        st.query_params.clear()
+
+
+def voice_reply(r, heard):
+    say = r.get("say") or ""
+    st.session_state["v_last"] = say
+    try:
+        b64 = __import__("base64").b64encode(_tts(say, lang, False)).decode()
+    except Exception:
+        b64 = ""
+    n = st.session_state.get("v_say", {}).get("id", 0) + 1
+    st.session_state["v_say"] = {"id": n, "audio": b64, "text": say, "off": bool(r.get("off")), "heard": heard}
+    apply_cmd(r)
+
+
+_SILENT = "data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA=="
+VOICE_JS = r"""
+export default function(component){
+  const {data, setTriggerValue, parentElement} = component;
+  const W = window.__wwv || (window.__wwv = {on:false, speaking:false, last:null, rec:null, audio:new Audio(), state:''});
+  W.send = setTriggerValue; W.d = data;
+  let root = parentElement.querySelector('.vu');
+  if(!root){ root=document.createElement('div'); root.className='vu';
+    root.innerHTML='<button class="vb" type="button"></button><div class="vs"></div>'; parentElement.appendChild(root);
+    root.querySelector('.vb').addEventListener('click', ()=>W.toggle()); }
+  const btn=root.querySelector('.vb'), stx=root.querySelector('.vs');
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  W.ui = function(){ const L=W.d.l; btn.textContent = W.on ? L.off : L.on; btn.className='vb'+(W.on?' on':''); stx.textContent = W.state||''; };
+  function stopRec(){ if(W.rec){ try{W.rec.abort()}catch(e){} W.rec=null; } }
+  W.listen = function(){
+    if(!W.on || W.speaking || W.rec) return;
+    if(!SR){ W.state=W.d.l.nosr; W.ui(); return; }
+    const r=new SR(); r.lang=W.d.lang; r.interimResults=false; r.continuous=false; r.maxAlternatives=1;
+    let got=false;
+    r.onresult=e=>{ const t=(e.results[0] && e.results[0][0].transcript)||''; if(!t.trim()) return; got=true; W.state='“'+t+'”'; W.ui(); W.send('heard', t+'␞'+Date.now()); };
+    r.onerror=e=>{ if(e.error==='not-allowed'||e.error==='service-not-allowed'){ W.on=false; W.state=W.d.l.denied; W.ui(); } };
+    r.onend=()=>{ W.rec=null; if(got){ W.state=W.d.l.think; W.ui(); } else if(W.on && !W.speaking){ setTimeout(()=>W.listen(), 250); } };
+    W.rec=r; try{ r.start(); W.state=W.d.l.listening; W.ui(); }catch(e){ W.rec=null; }
+  };
+  function done(){ W.speaking=false; if(W.on){ setTimeout(()=>W.listen(), 350); } else { W.state=''; W.ui(); } }
+  W.say = function(d){
+    stopRec(); W.speaking=true; W.state=W.d.l.speaking; W.ui();
+    const fb=()=>{ const s=window.speechSynthesis; if(!s || !d.text){ done(); return; } s.cancel(); const u=new SpeechSynthesisUtterance(d.text); u.lang=d.lang; u.onend=done; u.onerror=done; s.speak(u); };
+    if(d.audio){ const a=W.audio; a.onended=done; a.onerror=fb; a.src='data:audio/mpeg;base64,'+d.audio; const p=a.play(); if(p && p.catch) p.catch(fb); } else fb();
+  };
+  W.toggle = function(){
+    if(W.on){ W.on=false; stopRec(); try{W.audio.pause()}catch(e){} if(window.speechSynthesis) speechSynthesis.cancel(); W.speaking=false; W.state=''; W.ui(); return; }
+    W.on=true; try{ W.audio.src=W.d.silent; const p=W.audio.play(); if(p && p.catch) p.catch(()=>{}); }catch(e){}
+    if(SR){ try{ const r0=new SR(); r0.lang=W.d.lang; r0.onend=()=>{}; r0.start(); r0.abort(); }catch(e){} }
+    W.state=W.d.l.think; W.ui(); W.send('heard', '__start__␞'+Date.now());
+  };
+  W.ui();
+  if(data.id && data.id!==W.last){ W.last=data.id; if(data.off){ W.on=false; } W.say(data); }
+  else if(W.on && !W.speaking && !W.rec){ W.listen(); }
+}
+"""
+VOICE_CSS = """
+.vu{font-family:-apple-system,"Be Vietnam Pro",Segoe UI,sans-serif}
+.vb{width:100%;min-height:64px;border:0;border-radius:20px;font-size:20px;font-weight:800;color:#fff;cursor:pointer;background:linear-gradient(160deg,#30b158,#0b5d3b);box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.vb.on{background:linear-gradient(160deg,#ff375f,#b3261e);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,55,95,.5)}50%{box-shadow:0 0 0 12px rgba(255,55,95,0)}}
+.vs{text-align:center;font-size:18px;font-weight:600;margin-top:8px;min-height:24px;color:var(--st-text-color)}
+"""
+try:
+    import streamlit.components.v2 as _cv2
+    VOICE = _cv2.component("ww_voice", css=VOICE_CSS, js=VOICE_JS)
+except Exception:
+    VOICE = None
+
+if st.toggle("🚗 " + VL["drive"], key="drive"):
+    with st.container(key="drivebox"):
+        st.caption(VL["tip"])
+        vs = st.session_state.get("v_say") or {}
+        res = None
+        if VOICE is not None:
+            res = VOICE(key="voicebar", data={"lang": SR_LANG, "id": vs.get("id", 0), "audio": vs.get("audio", ""), "text": vs.get("text", ""),
+                                               "off": vs.get("off", False), "silent": _SILENT,
+                                               "l": {k: VL[k] for k in ("on", "off", "listening", "speaking", "think", "nosr", "denied")}},
+                        on_heard_change=lambda: None)
+        heard = getattr(res, "heard", None) if res is not None else None
+        if heard and heard != st.session_state.get("v_seen"):
+            st.session_state["v_seen"] = heard
+            txt = heard.split("␞")[0].strip()
+            voice_reply(run_cmd(txt, True, "v_hist"), "" if txt == "__start__" else txt)
+            st.rerun()
+        if vs.get("heard") or vs.get("text"):
+            st.markdown(f'<div class="vlog">{"<b>" + esc(VL["you"]) + ":</b> " + esc(vs["heard"]) + "<br>" if vs.get("heard") else ""}<b>{esc(VL["app"])}:</b> {esc(vs.get("text", ""))}</div>', unsafe_allow_html=True)
+        if GKEY:
+            rk = st.session_state.get("v_rk", 0)
+            rec = st.audio_input(VL["rec"], key=f"vrec{rk}")
+            if rec is not None:
+                st.session_state["v_rk"] = rk + 1
+                voice_reply(run_cmd(None, True, "v_hist", rec.getvalue(), "audio/wav"), "🎙️")
+                st.rerun()
+
+with st.container(key="aichat"):
+    with st.popover("💬 " + VL["ask"]):
+        st.caption(VL["priv"])
+        chat = st.session_state.setdefault("chat", [])
+        box = st.container(height=340)
+        with box:
+            if not chat:
+                st.chat_message("assistant").markdown(VL["hello"])
+            for i, m in enumerate(chat):
+                with st.chat_message(m["role"]):
+                    st.markdown(m["text"])
+                    g = m.get("go")
+                    if g:
+                        lab = u({"gopy": "t_fb"}.get(g, "t_" + g)) if g != "home" else u("home")
+                        if st.button(f"→ {VL['go']}: {lab}", key=f"chgo{i}"):
+                            apply_cmd({"go": g, "set": m.get("set") or {}}); st.rerun()
+        q = st.chat_input(VL["ph"], key="chat_in")
+        if q:
+            chat.append({"role": "user", "text": q})
+            r = run_cmd(q, False, "ai_hist")
+            chat.append({"role": "assistant", "text": r["say"], "go": r.get("go"), "set": r.get("set")})
+            st.rerun()
+        if chat and st.button(VL["clear"], key="chclr"):
+            st.session_state["chat"] = []; st.session_state["ai_hist"] = []; st.rerun()
 
 
 # ---------------------------------------------------------------- pages
