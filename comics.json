@@ -1472,6 +1472,299 @@
     "en": "Not sure what a word means? Just ask. It's the fastest way to learn.",
     "zh": "不确定某个词的意思？问就对了，这是最快的学习方法。"
    }
+  },
+  {
+   "id": "robot-bin",
+   "title": {
+    "vi": "Cánh tay xe rác",
+    "en": "The bin truck arm",
+    "zh": "垃圾车的机械臂"
+   },
+   "panels": [
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Sáng mai bà dậy sớm, phụ chú công nhân khiêng thùng rác!",
+      "en": "Tomorrow I'll get up early and help the garbage man lift the bin!",
+      "zh": "明天奶奶早起，帮清洁工抬垃圾桶！"
+     },
+     "props": [
+      "bins"
+     ]
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Bà ơi, ở Úc xe rác có tay robot tự gắp đó!",
+      "en": "Grandma, in Australia the truck has a robot arm that grabs it!",
+      "zh": "奶奶，澳洲的垃圾车有机械臂会自己夹！"
+     },
+     "props": [
+      "bins"
+     ]
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "noi",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Đặt thùng sát lề, quay nắp ra đường, cách xa xe đỗ nha!",
+      "en": "Bins at the kerb, lid facing the road, away from parked cars!",
+      "zh": "桶放路边、盖子朝马路、离停着的车远一点！"
+     },
+     "props": [
+      "bins"
+     ]
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "noi",
+      "be",
+      "roo"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Vậy bà đứng vẫy tay chào cánh tay robot cho lịch sự!",
+      "en": "Then I'll stand here and wave to the robot arm, to be polite!",
+      "zh": "那奶奶就站这儿跟机械臂挥手，有礼貌！"
+     },
+     "props": [
+      "bins"
+     ]
+    }
+   ],
+   "moral": {
+    "vi": "Đặt thùng rác đúng cách giúp xe gom rác làm việc nhanh và an toàn.",
+    "en": "Putting bins out the right way helps the truck work quickly and safely.",
+    "zh": "正确摆放垃圾桶，能让垃圾车又快又安全地工作。"
+   }
+  },
+  {
+   "id": "summer-xmas",
+   "title": {
+    "vi": "Giáng sinh mùa hè",
+    "en": "A summer Christmas",
+    "zh": "夏天的圣诞节"
+   },
+   "panels": [
+    {
+     "scene": "home",
+     "chars": [
+      "be",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ba ơi, ông già Noel mặc áo lông có nóng không? Trời 38 độ!",
+      "en": "Dad, doesn't Santa get hot in his fur coat? It's 38 degrees!",
+      "zh": "爸爸，圣诞老人穿毛大衣不热吗？今天38度！"
+     }
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "ba",
+      "me"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Ở Úc, Giáng sinh là ra biển, ăn tôm và chơi cricket.",
+      "en": "In Australia, Christmas means the beach, prawns and cricket.",
+      "zh": "在澳洲，圣诞节就是去海边、吃虾、打板球。"
+     },
+     "props": [
+      "flags"
+     ]
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "kiki",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Nhớ bơi giữa hai lá cờ và thoa kem chống nắng nha!",
+      "en": "Swim between the flags and put on sunscreen!",
+      "zh": "记得在两面旗之间游泳，还要擦防晒霜！"
+     },
+     "props": [
+      "flags"
+     ]
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "ba",
+      "be",
+      "roo"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Năm sau con viết thư xin ông Noel... một cái quần đùi!",
+      "en": "Next year I'll write to Santa and ask for... board shorts!",
+      "zh": "明年我给圣诞老人写信，要……一条沙滩裤！"
+     },
+     "props": [
+      "flags"
+     ]
+    }
+   ],
+   "moral": {
+    "vi": "Lễ hội quen thuộc có thể mang dáng vẻ mới ở quê hương mới.",
+    "en": "Familiar holidays can take on a new look in a new home.",
+    "zh": "熟悉的节日在新家园会换上新模样。"
+   }
+  },
+  {
+   "id": "dusk-drive",
+   "title": {
+    "vi": "Lái xe lúc chạng vạng",
+    "en": "Driving at dusk",
+    "zh": "黄昏开车"
+   },
+   "panels": [
+    {
+     "scene": "road",
+     "chars": [
+      "ba",
+      "me"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Đường quê đẹp quá, mình chạy nhanh chút cho kịp về ăn tối.",
+      "en": "Lovely country road. Let's speed up to get home for dinner.",
+      "zh": "乡间小路真美，开快点赶回家吃晚饭。"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "me",
+      "roo"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Anh ơi chậm lại! Chạng vạng là giờ kangaroo đi chơi đó!",
+      "en": "Slow down! Dusk is when the kangaroos come out!",
+      "zh": "慢点！黄昏是袋鼠出来活动的时间！"
+     }
+    },
+    {
+     "scene": "night",
+     "chars": [
+      "roo",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Cảm ơn đã nhường đường. Nhà tôi đông lắm, còn mấy đứa phía sau.",
+      "en": "Thanks for giving way. Big family, a few more coming behind me.",
+      "zh": "谢谢让路。我家人多，后面还有几只。"
+     }
+    },
+    {
+     "scene": "night",
+     "chars": [
+      "ba",
+      "me",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Về muộn chút cũng được. Bữa tối không bỏ chạy như kangaroo đâu.",
+      "en": "Getting home late is fine. Dinner won't hop away like a kangaroo.",
+      "zh": "晚点回家没关系，晚饭不会像袋鼠一样跳走。"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Ở vùng quê, lái chậm lúc bình minh và chạng vạng vì thú hoang hay ra đường.",
+    "en": "In the country, drive slowly at dawn and dusk when wildlife is on the move.",
+    "zh": "在乡村，黎明和黄昏要慢行，那时野生动物常上路。"
+   }
+  },
+  {
+   "id": "tet-at-school",
+   "title": {
+    "vi": "Tết ở lớp của Bin",
+    "en": "Tết in Bin's class",
+    "zh": "小斌班上的越南新年"
+   },
+   "panels": [
+    {
+     "scene": "school",
+     "chars": [
+      "be",
+      "me"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Mẹ ơi, cô giáo mời mẹ lên lớp kể chuyện Tết!",
+      "en": "Mum, my teacher invited you to tell the class about Tết!",
+      "zh": "妈妈，老师请你来班上讲越南新年！"
+     }
+    },
+    {
+     "scene": "school",
+     "chars": [
+      "me",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Tết là năm mới âm lịch. Nhà nhà gói bánh chưng, chúc nhau may mắn.",
+      "en": "Tết is Lunar New Year. Families wrap bánh chưng and wish each other luck.",
+      "zh": "越南新年是农历新年，家家包粽子、互相祝福。"
+     }
+    },
+    {
+     "scene": "school",
+     "chars": [
+      "be",
+      "roo"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Chúc mừng năm mới! Tôi tập cả tuần mới nói được đó!",
+      "en": "Chúc mừng năm mới! I practised all week to say that!",
+      "zh": "Chúc mừng năm mới！我练了一整周才会说！"
+     }
+    },
+    {
+     "scene": "school",
+     "chars": [
+      "me",
+      "be",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Cả lớp muốn năm nào cũng có Tết, vì có... bánh!",
+      "en": "The whole class wants Tết every year, because of... the cake!",
+      "zh": "全班都希望每年都过越南新年，因为有……年糕！"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Chia sẻ văn hoá của mình giúp bạn bè hiểu và gần nhau hơn.",
+    "en": "Sharing your culture helps friends understand each other and grow closer.",
+    "zh": "分享自己的文化，能让朋友更了解彼此、更亲近。"
+   }
   }
  ]
 }
