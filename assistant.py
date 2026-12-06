@@ -51,7 +51,7 @@ KW = [
 L = {
     "vi": {"open": "Đã mở mục {t}.", "hands": "Mục này cần chạm để nhập. Hãy làm khi đã dừng xe an toàn.", "screen": "Chi tiết hiện trên màn hình, bạn xem khi đã dừng xe nhé.",
            "help": "Bạn có thể nói: trang chủ, visa 482, chi phí, tính điểm, số liệu, đọc bài viết, tin mới, nước Úc, chuyện cười, lịch hôm nay, xin xăm, tiếp theo, đọc tiếp, nhắc lại, hoặc tắt nghe.",
-           "hello": "Xin chào, tôi có thể giúp gì cho bạn hôm nay?", "bye": "Đã tắt chế độ nghe. Lái xe an toàn nhé.",
+           "hello": "Xin chào, tôi có thể giúp gì cho bạn hôm nay?", "notfound": "Tôi chưa tìm thấy nội dung này trong app. Bạn thử hỏi về một visa, chi phí, bài viết hoặc nói tên mục nhé.", "bye": "Đã tắt chế độ nghe. Lái xe an toàn nhé.",
            "nokey": "Tôi chưa hiểu câu này. ", "visas": "Có {n} loại visa. Hãy nói số visa, ví dụ visa 482 hoặc visa 190, để nghe tóm tắt.",
            "visa": "Visa {sc}, {nm}. Nhóm {g}, loại {ty}. Thời hạn: {stay}. Làm việc: {work}. Đường lên thường trú: {pr}. Lệ phí chính: {fee}. Điều kiện chính: {crit}. Nói visa khác để nghe visa tiếp theo.",
            "art": "Bài viết: {t}. {l} Điểm mấu chốt: {k} Nói đọc tiếp để nghe toàn bài, hoặc bài khác.", "artfull": "{t}. {b} Điểm mấu chốt: {k}",
@@ -71,7 +71,7 @@ L = {
                      "home": "Trang chủ gồm công cụ, khám phá và hỗ trợ."}},
     "en": {"open": "Opened {t}.", "hands": "This section needs typing or tapping. Please use it once you've parked safely.", "screen": "Details are on screen; have a look once you've stopped.",
            "help": "You can say: home, visa 482, cost, points, data, read articles, news, Australia, jokes, today's calendar, fortune stick, next, read more, repeat, or stop listening.",
-           "hello": "Hello, how can I help you today?", "bye": "Listening is off. Drive safely.",
+           "hello": "Hello, how can I help you today?", "notfound": "I couldn't find that in the app. Try asking about a visa, costs or articles, or say a section name.", "bye": "Listening is off. Drive safely.",
            "nokey": "Sorry, I didn't catch a section there. ", "visas": "There are {n} visa types. Say a visa number, like visa 482 or visa 190, to hear a summary.",
            "visa": "Visa {sc}, {nm}. Group {g}, {ty}. Stay: {stay}. Work: {work}. Path to permanent residence: {pr}. Main fee: {fee}. Key criteria: {crit}. Say next visa to hear the next one.",
            "art": "Article: {t}. {l} Key takeaway: {k} Say read more for the full article, or another.", "artfull": "{t}. {b} Key takeaway: {k}",
@@ -90,7 +90,7 @@ L = {
                      "home": "Home has tools, explore and help."}},
     "zh": {"open": "已打开{t}。", "hands": "此栏目需要输入或点击，请在安全停车后使用。", "screen": "详细内容在屏幕上，请停车后查看。",
            "help": "你可以说：主页、签证482、费用、积分、数据、读文章、新闻、澳洲、笑话、今天黄历、求签、下一个、继续读、重复，或关闭。",
-           "hello": "你好，今天有什么可以帮你？", "bye": "已关闭收听。祝你行车安全。",
+           "hello": "你好，今天有什么可以帮你？", "notfound": "应用里没有找到相关内容。可以问某个签证、费用、文章，或说出栏目名称。", "bye": "已关闭收听。祝你行车安全。",
            "nokey": "抱歉，没听出是哪个栏目。", "visas": "共有{n}类签证。请说签证编号，例如签证482或签证190，听取摘要。",
            "visa": "签证{sc}，{nm}。类别：{g}，{ty}。停留：{stay}。工作：{work}。永居途径：{pr}。主申请费：{fee}。主要条件：{crit}。说下一个可听下一类签证。",
            "art": "文章：{t}。{l} 要点：{k} 说继续读可听全文，或说下一个。", "artfull": "{t}。{b} 要点：{k}",
@@ -305,3 +305,55 @@ def ask_ai(api_key, models, sysmsg, history, audio=None, audio_mime="audio/wav")
             if code in (400, 401, 403):
                 break
     raise last
+
+
+# ------------------------------------------------------------------ local answers (no network, instant)
+STOP = set("la co khong cho toi ban minh the nao gi bao nhieu duoc can ve cua va voi mot nhung nay do thi se da dang hay hoi nhe a o tren trong tai sao lam sao "
+           "what which how why when the a an is are do does can i you me my of to for in on and or about tell please 吗 什么 哪 怎么 的 是 我 你 吧 呢".split())
+_IDX = {}
+
+
+def _toks(s):
+    w = [t for t in re.findall(r"[a-z0-9]+|[\u4e00-\u9fff]", fold(s)) if t not in STOP]
+    return set(w) | {a + " " + b for a, b in zip(w, w[1:])}
+
+
+def _index(lang, ctx):
+    key = (lang, len(ctx["ARTS"]["articles"]), len(ctx.get("CASES", [])))
+    if key in _IDX:
+        return _IDX[key]
+    loc = lambda x: x.get(lang, "") if isinstance(x, dict) else (x or "")
+    T = L[lang]
+    docs = []
+    for v in ctx["data"]["visas"]:
+        x = ctx["VX"].get(v["subclass"], {})
+        crit = "; ".join(loc(v["key_criteria"])[:2])
+        say = f"Visa {v['subclass']}, {loc(v['name'])}. {crit}. {loc(x.get('stay', ''))}. {loc(x.get('pr', ''))}"
+        docs.append((f"visa {v['subclass']} {v['name_en']} {loc(v['name'])} {loc(v['group'])} {crit} {loc(x.get('work', ''))} {loc(x.get('pr', ''))}", say, "chart", {"vsel": v["subclass"]}))
+    for t in ctx["data"]["thresholds_2026_27"].values():
+        docs.append((loc(t["label"]) + " " + t.get("label", {}).get("en", ""), f"{loc(t['label'])}: {t['value']:,}.", "points", {}))
+    for c in ctx["data"]["system_changes"]:
+        docs.append((loc(c["topic"]) + " " + loc(c["text"]), f"{loc(c['topic'])}. {loc(c['text'])}", "news", {}))
+    for ar in ctx["ARTS"]["articles"]:
+        docs.append((loc(ar["title"]) + " " + loc(ar["lede"]) + " " + loc(ar.get("tag", {})), f"{loc(ar['title'])}. {loc(ar['lede'])} {loc(ar['takeaway'])}", "articles", {"asel": ar["id"]}))
+    for f in ctx["INS"]["facts"]:
+        docs.append((loc(f["k"]) + " " + f["k"].get("en", ""), f"{loc(f['k'])}: {loc(f['v'])}.", "aus", {}))
+    for c in ctx.get("CASES", []):
+        docs.append((loc(c["title"]) + " " + loc(c["lede"]) + " " + loc(c.get("place", {})), f"{loc(c['title'])}. {loc(c['lede'])}", "cases", {}))
+    _IDX[key] = [(_toks(d[0]), d[1], d[2], d[3]) for d in docs]
+    return _IDX[key]
+
+
+def local_answer(text, lang, ctx):
+    """Best matching piece of app content, read aloud. Instant, no network."""
+    q = _toks(text)
+    best, score = None, 0
+    for toks, say, go, st in _index(lang, ctx):
+        s = sum(2 if " " in t else 1 for t in q & toks)
+        if s > score:
+            best, score = (say, go, st), s
+    if not best or score < 2:
+        return {"say": L[lang]["notfound"], "go": None, "set": {}}
+    say, go, st = best
+    words = say.split()
+    return {"say": " ".join(words[:70]) + ("…" if len(words) > 70 else ""), "go": go, "set": st}
