@@ -271,7 +271,7 @@ def system_prompt(lang, app_ctx, voice):
             "For personal cases, recommend a registered migration agent (check their MARN) or a lawyer.\n"
             "3. Never ask for or store personal details. If the user shares them, don't repeat them.\n"
             "4. If a section of the app would help, set 'go' to its id (one of: " + ", ".join(PAGES) + ") and 'visa' to a subclass number when relevant; otherwise use empty strings.\n"
-            + ("5. VOICE MODE: the user may be driving. Reply in at most 60 words, plain speakable sentences, no lists, no markdown, no URLs. Never ask them to tap or read.\n" if voice else
+            + ("5. VOICE CHAT: this is a spoken conversation and the user may be driving. Be warm and natural, like a friendly person talking; brief small talk (greetings, thanks) is fine. Reply in at most 60 words, plain speakable sentences, no lists, no markdown, no URLs. You may end with one short follow-up question. Never ask them to tap or read.\n" if voice else
                "5. Keep replies under 150 words. Simple Markdown is fine.\n")
             + "\nAPP CONTENT:\n" + app_ctx)
 

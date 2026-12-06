@@ -799,23 +799,23 @@ GKEY = _secret("GEMINI_API_KEY")
 GMODELS = [m for m in dict.fromkeys([_secret("GEMINI_MODEL"), "gemini-3.1-flash-lite", "gemini-3.5-flash-lite"]) if m]
 AI_CAP = 40  # AI answers per visitor session (keeps the free quota for everyone)
 VL = {
- "vi": dict(drive="Chế độ lái xe (điều khiển bằng giọng nói)", on="🎙️ Bắt đầu nghe", off="⏹ Dừng nghe", listening="Đang nghe… bạn cứ nói", speaking="🔊 Đang đọc…",
+ "vi": dict(drive="Trò chuyện bằng giọng nói với Gemini", on="🎙️ Bắt đầu nghe", off="⏹ Dừng nghe", listening="Đang nghe… bạn cứ nói", speaking="🔊 Đang đọc…",
             think="⏳ Đang xử lý…", nosr="Trình duyệt này chưa nghe được giọng nói. Hãy mở bằng Chrome hoặc Safari.", denied="Bạn chưa cho phép dùng micro. Hãy bật quyền micro cho trang này.",
-            tip="Bấm một lần, sau đó chỉ cần nói: “visa 482”, “đọc bài viết”, “chuyện cười”, “lịch hôm nay”, “tiếp theo”, “đọc tiếp”, “tắt nghe”. Hãy cài đặt trước khi lái xe.",
+            tip="Bấm một lần rồi cứ nói chuyện tự nhiên: Gemini trả lời và đọc to, rồi nghe tiếp. Lệnh ngắn như “visa 482”, “tiếp theo”, “tắt nghe” vẫn dùng được. Hợp cả khi lái xe.",
             you="Bạn nói", app="App trả lời", rec="Hoặc bấm để ghi âm câu hỏi", ask="Hỏi AI", ph="Hỏi về nội dung trong app…",
             priv="AI chỉ trả lời dựa trên nội dung app, là thông tin chung, không phải tư vấn di trú. Đừng nhập thông tin cá nhân. Câu hỏi được gửi tới Google Gemini (bản miễn phí, Google có thể dùng dữ liệu này để cải thiện dịch vụ).",
             nokey="Phần hỏi đáp tự do bằng AI chưa được bật. Bạn vẫn có thể nói hoặc gõ tên mục để mở. ", busy="AI đang bận hoặc hết lượt miễn phí, bạn thử lại sau ít phút nhé.",
             cap="Bạn đã dùng hết lượt hỏi AI cho phiên này.", go="Mở mục", clear="Xoá cuộc trò chuyện", hello="Xin chào! Bạn muốn tìm hiểu gì trong app? Ví dụ: “visa 482 là gì?”, “điểm đậu bao nhiêu?”"),
- "en": dict(drive="Driving mode (voice control)", on="🎙️ Start listening", off="⏹ Stop listening", listening="Listening… go ahead", speaking="🔊 Reading…",
+ "en": dict(drive="Voice chat with Gemini", on="🎙️ Start listening", off="⏹ Stop listening", listening="Listening… go ahead", speaking="🔊 Reading…",
             think="⏳ Working…", nosr="This browser can't listen to speech. Please open the app in Chrome or Safari.", denied="Microphone permission is off. Please allow the microphone for this site.",
-            tip="Tap once, then just say: “visa 482”, “read articles”, “jokes”, “today's calendar”, “next”, “read more”, “stop listening”. Set it up before you drive.",
+            tip="Tap once and just talk: Gemini answers out loud, then listens again. Short commands like “visa 482”, “next”, “stop listening” still work. Hands-free for driving.",
             you="You said", app="App says", rec="Or tap to record a question", ask="Ask AI", ph="Ask about anything in the app…",
             priv="The AI answers only from the app's content. General information, not migration advice. Don't enter personal details. Questions go to Google Gemini (free tier; Google may use them to improve its services).",
             nokey="Free-form AI answers aren't switched on yet. You can still say or type a section name to open it. ", busy="The AI is busy or the free quota ran out. Please try again in a few minutes.",
             cap="You've used all AI questions for this session.", go="Open", clear="Clear chat", hello="Hi! What would you like to know from the app? E.g. “What is visa 482?”, “What's the pass mark?”"),
- "zh": dict(drive="驾驶模式（语音控制）", on="🎙️ 开始收听", off="⏹ 停止收听", listening="正在听…请说", speaking="🔊 正在朗读…",
+ "zh": dict(drive="与Gemini语音聊天", on="🎙️ 开始收听", off="⏹ 停止收听", listening="正在听…请说", speaking="🔊 正在朗读…",
             think="⏳ 处理中…", nosr="此浏览器无法识别语音，请用 Chrome 或 Safari 打开。", denied="麦克风权限未开启，请允许本网站使用麦克风。",
-            tip="点一次，然后直接说：“签证482”、“读文章”、“笑话”、“今天黄历”、“下一个”、“继续读”、“关闭”。请在开车前设置好。",
+            tip="点一次后直接说话：Gemini会朗读回答并继续聆听。“签证482”、“下一个”、“关闭”等短指令仍可使用。开车时也能免手操作。",
             you="你说", app="应用回答", rec="或点击录音提问", ask="问AI", ph="询问应用里的内容…",
             priv="AI只根据本应用内容回答，属一般信息，不是移民建议。请勿输入个人信息。问题会发送给 Google Gemini（免费版，Google 可能用于改进服务）。",
             nokey="AI自由问答尚未开启。你仍可说出或输入栏目名称来打开。", busy="AI繁忙或免费额度已用完，请几分钟后再试。",
@@ -830,6 +830,10 @@ def run_cmd(text, voice, hist_key, audio=None, mime="audio/wav"):
     r = _asst.local_command(text, lang, ACTX, st.session_state) if text else None
     if r is not None and GKEY and _asst.is_question(text):
         r = None  # a real question: let the AI answer (it can still open the right section)
+    if r is not None and GKEY and voice and text not in ("__start__", "__resume__"):
+        _f, _n, _h = _asst.match(text)
+        if not any(h in _asst.CMD for h in _h) and len(text.split()) > 3:
+            r = None  # voice chat: anything longer than a short command is a conversation with Gemini
     if r is not None:
         return r
     if not GKEY:
@@ -841,7 +845,7 @@ def run_cmd(text, voice, hist_key, audio=None, mime="audio/wav"):
         hist.append({"role": "user", "text": text})
     try:
         sysmsg = _asst.system_prompt(lang, _ai_ctx(lang), voice)
-        a = _asst.ask_ai(GKEY, GMODELS, sysmsg, hist, audio, mime)
+        a = _asst.ask_ai(GKEY, GMODELS, sysmsg, hist[-12:], audio, mime)
         st.session_state["ai_n"] = st.session_state.get("ai_n", 0) + 1
     except Exception:
         if text and hist and hist[-1]["role"] == "user":
@@ -933,7 +937,7 @@ try:
 except Exception:
     VOICE = None
 
-if st.toggle("🚗 " + VL["drive"], key="drive"):
+if st.toggle("🎙️ " + VL["drive"], key="drive"):
     with st.container(key="drivebox"):
         st.caption(VL["tip"])
         vs = st.session_state.get("v_say") or {}
