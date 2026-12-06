@@ -260,6 +260,10 @@ svg = _icons.svg
 import calendar as _cal
 from datetime import date, timedelta
 import lunar
+import importlib as _il
+_lmt = (Path(__file__).parent / "lunar.py").stat().st_mtime
+if getattr(lunar, "_MTIME", None) != _lmt or not hasattr(lunar, "extra_info"):
+    lunar = _il.reload(lunar); lunar._MTIME = _lmt
 
 INS = json.loads((HERE / "insights.json").read_text(encoding="utf-8"))
 FORT = {f["no"]: f for f in json.loads((HERE / "fortunes.json").read_text(encoding="utf-8"))["items"]}
