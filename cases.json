@@ -810,6 +810,173 @@
      "gov": true
     }
    ]
+  },
+  {
+   "id": "tichborne",
+   "year": "1865–1874",
+   "place": {
+    "vi": "Wagga Wagga (NSW) và London",
+    "en": "Wagga Wagga (NSW) and London",
+    "zh": "瓦加瓦加（新州）与伦敦"
+   },
+   "emoji": "🎩",
+   "title": {
+    "vi": "Người bán thịt ở Wagga Wagga tự nhận là quý tộc Anh: vụ Tichborne",
+    "en": "The Wagga Wagga butcher who claimed an English title: the Tichborne case",
+    "zh": "自称英国贵族的瓦加瓦加屠夫：蒂奇伯恩案"
+   },
+   "lede": {
+    "vi": "Năm 1854, Roger Tichborne, người thừa kế một gia tộc quý tộc Anh, mất tích khi tàu Bella chìm. Mười một năm sau, một người bán thịt ở Wagga Wagga tên Tom Castro tuyên bố mình chính là Roger.",
+    "en": "In 1854 Roger Tichborne, heir to an English baronetcy, was lost when the ship Bella went down. Eleven years later a Wagga Wagga butcher called Tom Castro announced that he was Roger.",
+    "zh": "1854年，英国准男爵继承人罗杰·蒂奇伯恩随“贝拉号”沉没而失踪。十一年后，瓦加瓦加一位名叫汤姆·卡斯特罗的屠夫宣称自己就是罗杰。"
+   },
+   "body": {
+    "vi": [
+     "Theo Thư viện Bang NSW, mẹ của Roger, phu nhân Tichborne, không tin con đã chết và gửi thông báo tìm con khắp thế giới, trong đó có một mẩu quảng cáo trên Sydney Morning Herald ngày 26/7/1865. Tháng 11 năm đó, Tom Castro liên hệ luật sư William Gibbes và tự nhận là Roger. Phu nhân Tichborne chấp nhận ông ta là con mình.",
+     "Gia đình phản đối. Vụ kiện dân sự Tichborne v. Lushington kéo dài từ 11/5/1871 đến 5/3/1872, gần một năm, và yêu cầu của 'người tự nhận' bị bác. Sau đó là phiên tòa hình sự Regina v. Castro, bắt đầu năm 1873 và kéo dài hơn sáu tháng. Tháng 2/1874, ông bị kết tội hai tội khai man trước tòa và lĩnh án 14 năm lao động khổ sai.",
+     "Người đàn ông này được xác định là Arthur Orton, sinh ở London. Ông thụ án mười năm, ra tù năm 1884 và mất năm 1898 ở London; theo Thư viện Bang NSW, giấy chứng tử và tấm biển trên quan tài vẫn ghi tên 'Sir Roger Tichborne'. Đây là một trong những phiên tòa dài nhất lịch sử pháp luật Anh, và bắt đầu từ một thị trấn nhỏ ở NSW."
+    ],
+    "en": [
+     "According to the State Library of NSW, Roger's mother, Lady Tichborne, refused to believe her son was dead and sent inquiries around the world, including an advertisement in the Sydney Morning Herald on 26 July 1865. That November, Tom Castro contacted the solicitor William Gibbes and claimed to be Roger. Lady Tichborne accepted him as her son.",
+     "The rest of the family objected. The civil case Tichborne v. Lushington ran from 11 May 1871 to 5 March 1872, almost a year, and the claim failed. Then came the criminal trial Regina v. Castro, which began in 1873 and lasted more than six months. In February 1874 he was convicted on two counts of perjury and sentenced to 14 years' hard labour.",
+     "The man was identified as Arthur Orton, born in London. He served ten years, was released in 1884 and died in London in 1898; according to the State Library of NSW, his death certificate and coffin plate still named him 'Sir Roger Tichborne'. It was one of the longest trials in English legal history, and it began in a small NSW town."
+    ],
+    "zh": [
+     "据新南威尔士州立图书馆记载，罗杰的母亲蒂奇伯恩夫人不相信儿子已死，向世界各地发出寻人启事，其中包括1865年7月26日刊登在《悉尼先驱晨报》上的广告。同年11月，汤姆·卡斯特罗联系律师威廉·吉布斯，自称罗杰。蒂奇伯恩夫人认他为子。",
+     "家族其他成员表示反对。民事诉讼“蒂奇伯恩诉卢辛顿案”从1871年5月11日持续到1872年3月5日，将近一年，其主张被驳回。随后进行刑事审判“女王诉卡斯特罗案”，1873年开庭，历时六个多月。1874年2月，他被判两项伪证罪，判处14年苦役。",
+     "此人被认定为出生于伦敦的亚瑟·奥顿。他服刑十年，1884年获释，1898年在伦敦去世；据新州州立图书馆记载，他的死亡证明和棺材铭牌上仍写着“罗杰·蒂奇伯恩爵士”。这是英国法律史上最漫长的审判之一，而它始于新州的一个小镇。"
+    ]
+   },
+   "lesson": {
+    "vi": "Niềm tin của người thân có thể rất mạnh, nhưng tòa án cần bằng chứng; và khai man trước tòa là tội nghiêm trọng.",
+    "en": "A family's hope can be powerful, but courts need evidence, and lying under oath is a serious crime.",
+    "zh": "亲人的希望可以很强烈，但法庭需要证据；在法庭上作伪证是严重的罪行。"
+   },
+   "src": [
+    {
+     "t": "State Library of NSW: The Tichborne case",
+     "u": "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/justice/felons/tichborne/index.html",
+     "gov": true
+    },
+    {
+     "t": "National Portrait Gallery: The Tichborne claimant, Arthur Orton",
+     "u": "https://portrait.gov.au/portraits/2001.23/the-tichborne-claimant-arthur-orton",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "pyjama-girl",
+   "year": "1934–1944",
+   "place": {
+    "vi": "Albury (NSW) và Sydney",
+    "en": "Albury (NSW) and Sydney",
+    "zh": "奥尔伯里（新州）与悉尼"
+   },
+   "emoji": "🦷",
+   "title": {
+    "vi": "'Cô gái mặc pyjama': mười năm để trả lại tên cho một người phụ nữ",
+    "en": "The 'Pyjama Girl': ten years to give a woman back her name",
+    "zh": "“睡衣女孩”：用十年时间还一位女性以姓名"
+   },
+   "lede": {
+    "vi": "Ngày 1/9/1934, thi thể một phụ nữ trẻ được tìm thấy bên đường gần Albury. Không ai nhận ra cô, và báo chí gọi cô là 'Pyjama Girl'. Phải tới năm 1944, nhờ hồ sơ răng, cô mới được xác định là Linda Agostini.",
+    "en": "On 1 September 1934 the body of a young woman was found by a roadside near Albury. No one could identify her, and the press called her the 'Pyjama Girl'. Only in 1944, through dental records, was she identified as Linda Agostini.",
+    "zh": "1934年9月1日，奥尔伯里附近的路边发现一具年轻女性遗体。无人能认出她，报纸称她为“睡衣女孩”。直到1944年，才通过牙科记录确认她是琳达·阿戈斯蒂尼。"
+   },
+   "body": {
+    "vi": [
+     "Theo Lưu trữ Phim và Âm thanh Quốc gia (NFSA), khám nghiệm cho thấy cô bị sát hại. Vì không xác định được danh tính, thi thể được bảo quản trong formalin tại Đại học Sydney với hy vọng sẽ có người nhận ra. Các bản tin thời sự thời đó vẫn được NFSA lưu giữ.",
+     "Năm 1944, một cuộc giám định lại răng và so sánh hồ sơ nha khoa đã xác định cô là Linda Agostini, một thợ làm tóc sinh năm 1905. Chồng cô, Antonio Agostini, sau đó thú nhận đã gây ra cái chết của cô. ⚠ Theo các nguồn tiểu sử không thuộc chính phủ, ông bị tòa kết tội ngộ sát năm 1944.",
+     "Vụ án thường được nhắc tới như một cột mốc của khoa học pháp y răng ở Úc, và cũng là lời nhắc về những định kiến xã hội thời đó trong cách luật xử lý bạo lực gia đình. Câu chuyện được kể lại ở đây để tưởng nhớ Linda như một con người, không phải một bí ẩn."
+    ],
+    "en": [
+     "According to the National Film and Sound Archive (NFSA), a post-mortem showed she had been murdered. Because she could not be identified, her body was preserved in formalin at the University of Sydney in the hope that someone would recognise her. Newsreels from the time are still held by the NFSA.",
+     "In 1944 a fresh examination of her teeth against dental records identified her as Linda Agostini, a hairdresser born in 1905. Her husband, Antonio Agostini, then confessed to causing her death. ⚠ According to non-government biographical sources, he was convicted of manslaughter in 1944.",
+     "The case is often cited as a landmark for forensic dentistry in Australia, and as a reminder of the social attitudes of the time in how the law treated domestic violence. It is told here to remember Linda as a person, not a mystery."
+    ],
+    "zh": [
+     "据澳洲国家影音档案馆（NFSA）介绍，尸检显示她是被谋杀的。由于无法确认身份，她的遗体被保存在悉尼大学的福尔马林中，希望有人能认出她。当时的新闻片至今仍由NFSA保存。",
+     "1944年，通过重新检查牙齿并比对牙科记录，确认她是生于1905年的美发师琳达·阿戈斯蒂尼。她的丈夫安东尼奥·阿戈斯蒂尼随后承认导致了她的死亡。⚠ 据非政府传记资料，他于1944年被判过失杀人罪。",
+     "此案常被视为澳洲法医牙科学的里程碑，也提醒人们当时社会观念如何影响法律对家庭暴力的处理。在这里讲述它，是为了把琳达当作一个人来纪念，而不是一个谜。"
+    ]
+   },
+   "lesson": {
+    "vi": "Khoa học pháp y có thể trả lại danh tính cho người đã khuất; và bạo lực gia đình chưa bao giờ là chuyện riêng. Ở Úc, gọi 1800RESPECT nếu bạn cần hỗ trợ.",
+    "en": "Forensic science can give the dead back their names, and domestic violence is never a private matter. In Australia, call 1800RESPECT if you need support.",
+    "zh": "法医科学可以让逝者重获姓名；家庭暴力从来不是私事。在澳洲如需帮助，请拨打1800RESPECT。"
+   },
+   "src": [
+    {
+     "t": "NFSA: True crime – the Pyjama Girl and Graeme Thorne cases",
+     "u": "https://nfsa.gov.au/latest/true-crime-pyjama-girl-and-graeme-thorne-cases",
+     "gov": true
+    },
+    {
+     "t": "NFSA: Australia Today – the 'Pyjama Girl' murder case (newsreel)",
+     "u": "https://www.nfsa.gov.au/collection/curated/australia-today-pyjama-girl-murder-case",
+     "gov": true
+    },
+    {
+     "t": "⚠ Australian Dictionary of Biography (ANU): Agostini, Linda",
+     "u": "https://adb.anu.edu.au/biography/agostini-linda-9966",
+     "gov": false
+    }
+   ]
+  },
+  {
+   "id": "moondyne-joe",
+   "year": "1865–1873",
+   "place": {
+    "vi": "Nhà tù Fremantle (WA)",
+    "en": "Fremantle Prison (WA)",
+    "zh": "弗里曼特尔监狱（西澳）"
+   },
+   "emoji": "⛏️",
+   "title": {
+    "vi": "Moondyne Joe: tù nhân vượt ngục nhiều lần tới mức có hẳn một xà lim 'chống vượt ngục'",
+    "en": "Moondyne Joe: the convict who escaped so often he got his own 'escape-proof' cell",
+    "zh": "月光乔：越狱次数多到专门为他修了“防越狱”牢房的囚犯"
+   },
+   "lede": {
+    "vi": "Joseph Bolitho Johns, biệt danh Moondyne Joe, tới Fremantle năm 1853. Trong những năm 1860, ông liên tục trốn thoát, khiến chính quyền thuộc địa phải làm cho ông một xà lim đặc biệt.",
+    "en": "Joseph Bolitho Johns, known as Moondyne Joe, arrived at Fremantle in 1853. In the 1860s he escaped again and again, until the colonial authorities built him a special cell.",
+    "zh": "约瑟夫·博利索·约翰斯，绰号“月光乔”，1853年抵达弗里曼特尔。19世纪60年代，他一再越狱，殖民当局只好为他专门修建一间牢房。"
+   },
+   "body": {
+    "vi": [
+     "Theo Nhà tù Fremantle (Di sản Thế giới do chính quyền WA quản lý), Joe được cấp giấy phép tạm tha ngay khi đến nơi. Năm 1865 ông trốn khỏi một đội lao động, bị bắt lại và bị cộng thêm một năm tù; năm 1866 ông lại trốn, bị bắt và bị cộng thêm năm năm.",
+     "Thống đốc Hampton ra lệnh làm một xà lim gia cố bằng ván gỗ và đinh dài để Joe không thể đào tường. Tương truyền ông còn mỉa mai rằng nếu Joe trốn được lần nữa thì sẽ tha cho. Năm 1867, khi được cho ra ngoài đập đá ở sân Parade, Joe dùng cuốc đào xuyên tường nhà tù rồi chạy qua sân của Giám đốc.",
+     "Năm 1869, ông bị bắt lại tại vườn nho Houghton ở Swan Valley, khi tình cờ đụng phải cảnh sát đang ở trong hầm rượu. Năm 1871 ông được tạm tha, năm 1873 trở thành người tự do, và theo Nhà tù Fremantle thì sau đó không gây rắc rối nữa. Ngày nay Toodyay còn có lễ hội mang tên ông."
+    ],
+    "en": [
+     "According to Fremantle Prison (a World Heritage site managed by the WA Government), Joe was given a ticket of leave as soon as he arrived. In 1865 he escaped from a work party, was recaptured and had a year added; in 1866 he escaped again, was caught and had five years added.",
+     "Governor Hampton ordered a cell reinforced with timber panelling and long nails so Joe couldn't dig out. He reportedly told Joe, sarcastically, that he would forgive him if he escaped again. In 1867, while breaking rocks on the Parade Ground, Joe dug through the prison wall with a pickaxe and fled through the Superintendent's yard.",
+     "In 1869 he was recaptured at Houghton's vineyard in the Swan Valley, after running into police who happened to be in the cellars. He received a ticket of leave in 1871, became a free man in 1873 and, according to Fremantle Prison, stayed out of trouble afterwards. Today the town of Toodyay holds a festival in his name."
+    ],
+    "zh": [
+     "据弗里曼特尔监狱（由西澳政府管理的世界遗产）介绍，乔一抵达就获得了假释许可。1865年他从劳役队逃跑，被抓回后加刑一年；1866年再次逃跑，被抓后加刑五年。",
+     "汉普顿总督下令修建一间用木板和长钉加固的牢房，让乔无法挖墙逃跑。据说他还讽刺地对乔说，如果再逃出去就赦免他。1867年，乔在阅兵场砸石头时用镐头挖穿监狱围墙，从典狱长的院子逃走。",
+     "1869年，他在天鹅谷的霍顿葡萄园被抓回，当时恰好撞见在酒窖里的警察。1871年他获得假释，1873年成为自由人，据弗里曼特尔监狱介绍，此后再没惹过麻烦。如今图德耶镇还有以他命名的节日。"
+    ]
+   },
+   "lesson": {
+    "vi": "Nhà tù kiên cố nhất cũng có kẽ hở; nhưng cuối cùng, điều giúp Joe tự do là khi ông chọn sống ngay thẳng.",
+    "en": "Even the strongest prison has gaps, but in the end what set Joe free was choosing to go straight.",
+    "zh": "再坚固的监狱也有漏洞；但最终让乔获得自由的，是他选择了正道。"
+   },
+   "src": [
+    {
+     "t": "Fremantle Prison: Escape stories",
+     "u": "https://fremantleprison.com.au/history-heritage/history/the-convict-era/escape-stories/",
+     "gov": true
+    },
+    {
+     "t": "Shire of Toodyay: Moondyne Joe",
+     "u": "https://toodyay.wa.gov.au/documents/254/moondyne-joe",
+     "gov": true
+    }
+   ]
   }
  ]
 }

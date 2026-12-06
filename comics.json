@@ -108,6 +108,42 @@
     {"scene": "road", "chars": ["ba", "kiki"], "who": 0, "say": {"vi": "Vậy ba sẽ nói thật to: Cảm ơn bác tài nhiều lắm ạ!", "en": "Then I'll say it loudly: Thank you very much, driver!", "zh": "那我要大声说：非常感谢司机师傅！"}},
     {"scene": "road", "chars": ["ba", "be", "noi"], "who": 1, "props": ["heart"], "say": {"vi": "Bác tài cười và vẫy tay. Mai ba lại muốn đi xe buýt!", "en": "The driver smiled and waved. Now Dad wants to catch the bus again tomorrow!", "zh": "司机笑着挥手。爸爸明天还想坐公交车！"}}
    ],
-   "moral": {"vi": "Một lời cảm ơn nhỏ giúp mình hoà nhập và làm ngày của người khác vui hơn.", "en": "A small thank-you helps you fit in and brightens someone's day.", "zh": "一句小小的谢谢能帮你融入，也让别人一天更开心。"}}
+   "moral": {"vi": "Một lời cảm ơn nhỏ giúp mình hoà nhập và làm ngày của người khác vui hơn.", "en": "A small thank-you helps you fit in and brightens someone's day.", "zh": "一句小小的谢谢能帮你融入，也让别人一天更开心。"}},
+  {"id": "bring-a-plate",
+   "title": {"vi": "Mang theo một cái đĩa", "en": "Bring a plate", "zh": "带个盘子来"},
+   "panels": [
+    {"scene": "home", "chars": ["me", "ba"], "who": 0, "say": {"vi": "Hàng xóm mời BBQ, dặn 'bring a plate'. Nhà họ thiếu đĩa à anh?", "en": "The neighbours said 'bring a plate' to the barbie. Are they short of plates?", "zh": "邻居请烧烤，说“带个盘子”。他们家盘子不够吗？"}},
+    {"scene": "bbq", "chars": ["ba", "kiki"], "who": 0, "say": {"vi": "Anh mang mười cái đĩa sứ đẹp nhất nhà, rửa sạch bóng!", "en": "I brought our ten best china plates, polished and shiny!", "zh": "我带了家里最好的十个瓷盘，洗得锃亮！"}},
+    {"scene": "bbq", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Haha, 'bring a plate' nghĩa là mang một đĩa đồ ăn để chia cho mọi người đó!", "en": "Haha, 'bring a plate' means bring a plate of food to share!", "zh": "哈哈，“带个盘子”是指带一盘食物和大家分享！"}},
+    {"scene": "bbq", "chars": ["me", "noi", "roo"], "who": 1, "props": ["heart"], "say": {"vi": "May quá, bà có mang chả giò. Đĩa thì để đựng luôn!", "en": "Lucky I brought spring rolls. Now we have plates for them too!", "zh": "幸好奶奶带了春卷，盘子正好拿来装！"}}
+   ],
+   "moral": {"vi": "'Bring a plate' là mang một món ăn để chia sẻ. Món quê nhà thường được mọi người khen nhất!", "en": "'Bring a plate' means bring a dish to share. Food from home is often the biggest hit!", "zh": "“带个盘子”就是带一道菜分享。家乡菜往往最受欢迎！"}},
+  {"id": "ice-cream-van",
+   "title": {"vi": "Tiếng nhạc ngoài phố", "en": "Music in the street", "zh": "街上的音乐"},
+   "panels": [
+    {"scene": "home", "chars": ["noi", "be"], "who": 0, "props": ["bins"], "say": {"vi": "Có tiếng nhạc! Xe rác tới sớm, Bin phụ bà kéo thùng ra mau!", "en": "Music! The garbage truck's early. Bin, help me drag the bins out!", "zh": "有音乐！垃圾车来早了，阿宾快帮奶奶把桶拉出去！"}},
+    {"scene": "road", "chars": ["be", "kiki"], "who": 1, "say": {"vi": "Không phải xe rác đâu, đó là xe kem! Bọn trẻ đang chạy theo kìa!", "en": "That's not the garbage truck, it's the ice-cream van! Look at the kids running!", "zh": "那不是垃圾车，是冰淇淋车！你看孩子们都在追！"}},
+    {"scene": "road", "chars": ["roo", "be"], "who": 0, "say": {"vi": "Nhớ nhìn hai bên đường trước khi chạy ra nha Bin!", "en": "Look both ways before you run out, Bin!", "zh": "阿宾，跑出去前先看两边的车！"}},
+    {"scene": "home", "chars": ["noi", "be", "kiki"], "who": 0, "props": ["heart"], "say": {"vi": "Ngon thật. Từ nay xe rác cũng nên mở nhạc, bà sẽ chạy ra đón!", "en": "Delicious. The garbage truck should play music too. I'd run out to meet it!", "zh": "真好吃。以后垃圾车也该放音乐，奶奶会跑出去迎接！"}}
+   ],
+   "moral": {"vi": "Xe kem vẫn chạy ở nhiều khu phố Úc vào mùa hè. Trẻ con nghe nhạc là chạy, người lớn nhớ để ý xe cộ.", "en": "Ice-cream vans still tour many Aussie streets in summer. Kids run at the music, so grown-ups should watch the traffic.", "zh": "夏天澳洲很多街区仍有冰淇淋车。孩子听到音乐就跑，大人要注意来往车辆。"}},
+  {"id": "op-shop",
+   "title": {"vi": "Kho báu ở op shop", "en": "Op shop treasure", "zh": "二手店寻宝"},
+   "panels": [
+    {"scene": "shop", "chars": ["me", "noi"], "who": 0, "say": {"vi": "Áo khoác mùa đông chỉ 6 đô ở cửa hàng từ thiện này, mẹ ơi!", "en": "Winter coats for just $6 at this charity shop, Mum!", "zh": "妈，这家慈善店的冬衣只要6块！"}},
+    {"scene": "shop", "chars": ["noi", "kiki"], "who": 0, "say": {"vi": "Ủa, cái áo này giống hệt áo bà đem cho tháng trước…", "en": "Hang on, this jacket looks just like the one I donated last month…", "zh": "咦，这件外套跟我上个月捐的一模一样……"}},
+    {"scene": "shop", "chars": ["roo", "noi"], "who": 0, "say": {"vi": "Tiền bán đồ ở op shop dùng để giúp người khó khăn. Bà vừa làm từ thiện hai lần đó!", "en": "Op shop money goes to people in need. You've just done charity twice!", "zh": "二手店的收入用来帮助有需要的人。您这是做了两次善事！"}},
+    {"scene": "home", "chars": ["noi", "me", "be"], "who": 0, "props": ["heart"], "say": {"vi": "Vậy tháng sau bà đem cho, rồi lại mua về. Từ thiện ba lần!", "en": "Then next month I'll donate it and buy it back again. Charity three times!", "zh": "那下个月我再捐出去，再买回来。做三次善事！"}}
+   ],
+   "moral": {"vi": "Op shop bán đồ cũ giá rẻ và dùng lợi nhuận cho việc thiện. Rất hợp để sắm đồ mùa đông khi mới sang.", "en": "Op shops sell second-hand goods cheaply and use the profits for charity. Great for winter clothes when you first arrive.", "zh": "二手慈善店低价出售旧物，收益用于慈善。刚到澳洲时买冬衣很合适。"}},
+  {"id": "democracy-sausage",
+   "title": {"vi": "Xúc xích ngày bầu cử", "en": "The election-day sausage", "zh": "选举日的香肠"},
+   "panels": [
+    {"scene": "school", "chars": ["ba", "be"], "who": 0, "props": ["flags"], "say": {"vi": "Lần đầu ba đi bầu cử với tư cách công dân Úc. Hồi hộp quá!", "en": "My first time voting as an Australian citizen. So nervous!", "zh": "第一次以澳洲公民身份投票，好紧张！"}},
+    {"scene": "school", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Ở Úc đi bầu là bắt buộc. Đánh số các ô theo thứ tự anh chọn nhé.", "en": "Voting is compulsory in Australia. Number the boxes in the order you choose.", "zh": "在澳洲投票是强制的。按你选择的顺序给方框编号就行。"}},
+    {"scene": "bbq", "chars": ["be", "kiki"], "who": 1, "say": {"vi": "Ra khỏi phòng phiếu là có xúc xích nướng, tiền ủng hộ trường học!", "en": "Outside the polling place there's a sausage sizzle raising money for the school!", "zh": "投票站外有烤香肠，收入捐给学校！"}},
+    {"scene": "bbq", "chars": ["ba", "me", "be"], "who": 0, "props": ["heart"], "say": {"vi": "Bầu xong, ăn xúc xích, ủng hộ trường. Dân chủ ngon thật!", "en": "Voted, ate a sausage, helped the school. Democracy tastes good!", "zh": "投完票、吃香肠、帮学校。民主真香！"}}
+   ],
+   "moral": {"vi": "Công dân Úc từ 18 tuổi bắt buộc đăng ký và đi bầu. 'Democracy sausage' là nét văn hoá vui của ngày bầu cử.", "en": "Australian citizens 18 and over must enrol and vote. The 'democracy sausage' is a fun election-day tradition.", "zh": "年满18岁的澳洲公民必须登记并投票。“民主香肠”是选举日的有趣传统。"}}
  ]
 }
