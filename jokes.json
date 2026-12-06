@@ -2,6 +2,1881 @@
  "_readme": "Original culture-shock stories (vi/en/zh), written for this app. Keep them kind: laugh with Australia, never at a group of people. Fields: emoji, topic (lang/life/nature/politics/work/food), scene (beach/outback/home/office/shop/bbq/school/road/sport), props (3 emoji for the illustration), title, joke (paragraphs split by \\n), tip. Goal: 1000 stories, added in daily batches.",
  "items": [
   {
+   "emoji": "🦘",
+   "topic": "lang",
+   "scene": "bbq",
+   "props": [
+    "🌭",
+    "🇦🇺",
+    "✅"
+   ],
+   "title": {
+    "vi": "Dinky-di là món gì?",
+    "en": "What dish is dinky-di?",
+    "zh": "Dinky-di是什么菜？"
+   },
+   "joke": {
+    "vi": "Ở tiệc nướng, chú hàng xóm cắn miếng xúc xích rồi khen: “Dinky-di Aussie snag!”\nBa Tuấn lén ghi vào sổ “dinky-di” để mai ra siêu thị hỏi mua một ký.\nCô bán hàng cười: “Dinky-di nghĩa là ‘chuẩn Úc’. Anh mua xúc xích thường là chuẩn rồi, khỏi cần ký nào.”",
+    "en": "At the barbie, the neighbour bit into a sausage and declared: “A dinky-di Aussie snag!”\nDad Tuấn quietly wrote “dinky-di” in his notebook, planning to buy a kilo of it tomorrow.\nThe shop assistant laughed: “Dinky-di just means ‘the real thing’. Any normal sausage is dinky-di, mate. No kilos required.”",
+    "zh": "烧烤时，邻居咬了一口香肠，赞叹：“A dinky-di Aussie snag！”\n阿俊爸偷偷把“dinky-di”记进本子，准备明天去超市买一公斤。\n店员笑了：“Dinky-di就是‘地道正宗’的意思。普通香肠就够地道了，不用称重。”"
+   },
+   "tip": {
+    "vi": "“Dinky-di” (cũ, thân mật) nghĩa là thật, chuẩn, đúng kiểu Úc.",
+    "en": "“Dinky-di” (old-fashioned, friendly) means genuine, true-blue, the real deal.",
+    "zh": "“Dinky-di”（较老派、亲切）意为真正的、地道的。"
+   }
+  },
+  {
+   "emoji": "😤",
+   "topic": "lang",
+   "scene": "shop",
+   "props": [
+    "🛒",
+    "🧸",
+    "😭"
+   ],
+   "title": {
+    "vi": "Chuck a wobbly ở quầy kẹo",
+    "en": "Chucking a wobbly at the lolly aisle",
+    "zh": "糖果区的chuck a wobbly"
+   },
+   "joke": {
+    "vi": "Bé Bin nằm lăn ra sàn siêu thị vì không được mua kẹo. Một bà cụ đi ngang an ủi mẹ: “He's just chucking a wobbly, love.”\nMẹ tưởng “wobbly” là cái xe đẩy bị lắc, liền đi đổi xe đẩy khác.\nBin thấy xe mới bóng loáng, quên luôn kẹo, đòi ngồi lên. Mẹ kết luận: tiếng Úc đúng là chữa được cả ăn vạ.",
+    "en": "Little Bin threw himself on the supermarket floor over a packet of lollies. A passing grandma told Mum kindly: “He's just chucking a wobbly, love.”\nMum thought “wobbly” meant the trolley with the wonky wheel, so she went and swapped trolleys.\nBin saw the shiny new trolley, forgot the lollies and demanded a ride. Mum concluded Aussie English can even cure tantrums.",
+    "zh": "小斌因为没买到糖，躺在超市地上打滚。一位路过的老奶奶安慰妈妈：“He's just chucking a wobbly, love.”\n妈妈以为“wobbly”是那辆轮子晃的购物车，就去换了一辆。\n小斌看到亮闪闪的新车，忘了糖，吵着要坐上去。妈妈总结：澳洲英语连撒泼都能治。"
+   },
+   "tip": {
+    "vi": "“Chuck a wobbly” là nổi cơn tam bành, ăn vạ (trẻ con hay người lớn đều dùng).",
+    "en": "“Chuck a wobbly” means to throw a tantrum, for kids or grown-ups.",
+    "zh": "“Chuck a wobbly”指发脾气、撒泼，大人小孩都适用。"
+   }
+  },
+  {
+   "emoji": "🏃",
+   "topic": "lang",
+   "scene": "office",
+   "props": [
+    "🚪",
+    "⏰",
+    "💨"
+   ],
+   "title": {
+    "vi": "Shoot through không phải đi bắn",
+    "en": "Shooting through without a gun",
+    "zh": "Shoot through不用开枪"
+   },
+   "joke": {
+    "vi": "4 giờ 55 chiều, đồng nghiệp xách túi: “Righto, I'm gonna shoot through.”\nBa Tuấn hoảng hồn, gọi bảo vệ báo có người định bắn.\nBảo vệ ra hỏi rồi cười: “Anh ấy chỉ định về sớm thôi. Ở đây ai ‘bắn’ nhanh nhất lúc 5 giờ là người đó thắng.”",
+    "en": "At 4:55 p.m. a colleague grabbed his bag: “Righto, I'm gonna shoot through.”\nDad Tuấn panicked and called security to report a possible shooting.\nThe guard asked around and laughed: “He's just leaving early. Round here, whoever shoots through fastest at five wins.”",
+    "zh": "下午4点55分，同事拎起包：“Righto, I'm gonna shoot through.”\n阿俊爸吓坏了，打给保安说有人要开枪。\n保安问清楚后大笑：“他只是要先走了。在这儿，五点钟谁‘溜’得最快谁就赢。”"
+   },
+   "tip": {
+    "vi": "“Shoot through” là rời đi nhanh, chuồn sớm. Không liên quan súng ống.",
+    "en": "“Shoot through” means to leave quickly or head off. No firearms involved.",
+    "zh": "“Shoot through”就是赶紧离开、溜走，与枪无关。"
+   }
+  },
+  {
+   "emoji": "💸",
+   "topic": "lang",
+   "scene": "shop",
+   "props": [
+    "🥭",
+    "🏷️",
+    "😮"
+   ],
+   "title": {
+    "vi": "Exy là trái gì?",
+    "en": "Is exy a fruit?",
+    "zh": "Exy是一种水果吗？"
+   },
+   "joke": {
+    "vi": "Mẹ cầm hộp xoài 30 đô, cô bạn Úc lắc đầu: “Mate, that's a bit exy.”\nMẹ tưởng “exy” là giống xoài mới, liền hỏi người bán: “Có xoài exy không, loại rẻ hơn?”\nNgười bán ngẫm một hồi rồi đáp: “Xoài nào ở đây cũng exy hết, chị ơi. Đợi tháng Mười Hai đi.”",
+    "en": "Mum picked up a $30 tray of mangoes. Her Aussie friend shook her head: “Mate, that's a bit exy.”\nMum assumed “exy” was a new mango variety and asked the seller: “Do you have exy ones, the cheaper kind?”\nThe seller thought for a while: “Love, all of them are exy right now. Wait till December.”",
+    "zh": "妈妈拿起一盒30澳元的芒果，澳洲朋友摇头：“Mate, that's a bit exy.”\n妈妈以为“exy”是芒果新品种，便问摊主：“有exy芒果吗？便宜点的那种。”\n摊主想了半天：“亲爱的，现在每一种都很exy。等到十二月吧。”"
+   },
+   "tip": {
+    "vi": "“Exy” là viết tắt của expensive, nghĩa là đắt. Xoài Úc rẻ nhất vào giữa mùa hè.",
+    "en": "“Exy” is short for expensive. Aussie mangoes are cheapest in the height of summer.",
+    "zh": "“Exy”是expensive的缩写，意为贵。澳洲芒果在盛夏最便宜。"
+   }
+  },
+  {
+   "emoji": "🍖",
+   "topic": "lang",
+   "scene": "home",
+   "props": [
+    "🥩",
+    "🎉",
+    "🙄"
+   ],
+   "title": {
+    "vi": "Làm như miếng sườn heo",
+    "en": "Carrying on like a pork chop",
+    "zh": "像猪排一样折腾"
+   },
+   "joke": {
+    "vi": "Bin nhảy loạn trên sofa vì đội bóng thắng. Chú hàng xóm qua chơi nói: “Look at him, carrying on like a pork chop!”\nBà nội nghe “pork chop” liền vào bếp ướp ngay một khay sườn.\nTối đó cả nhà ăn sườn nướng. Bin bảo: “Lần sau con nhảy tiếp, biết đâu được ăn bò.”",
+    "en": "Bin was bouncing on the sofa after his team won. The visiting neighbour said: “Look at him, carrying on like a pork chop!”\nGrandma heard “pork chop” and marched off to marinate a whole tray.\nThat night everyone ate grilled chops. Bin said: “If I bounce again next week, maybe we'll get steak.”",
+    "zh": "球队赢了，小斌在沙发上乱跳。来串门的邻居说：“Look at him, carrying on like a pork chop!”\n奶奶听到“pork chop”，马上进厨房腌了一整盘猪排。\n那晚全家吃烤猪排。小斌说：“下周我再跳，说不定能吃牛排。”"
+   },
+   "tip": {
+    "vi": "“Carry on like a pork chop” là làm ầm ĩ, cư xử lố. Thường nói vui, không nặng nề.",
+    "en": "“Carry on like a pork chop” means to make a silly fuss. Usually said in fun.",
+    "zh": "“Carry on like a pork chop”意为大惊小怪、胡闹，多为玩笑话。"
+   }
+  },
+  {
+   "emoji": "🐍",
+   "topic": "lang",
+   "scene": "outback",
+   "props": [
+    "🐍",
+    "✂️",
+    "😠"
+   ],
+   "title": {
+    "vi": "Giận như rắn bị cắt",
+    "en": "Mad as a cut snake",
+    "zh": "像被切断的蛇一样疯"
+   },
+   "joke": {
+    "vi": "Chú chủ trại kể về ông hàng xóm bị bò dẫm nát vườn: “He was mad as a cut snake!”\nBa Tuấn nghe “cut snake” thì vội lùi ba bước, ngó quanh tìm con rắn.\nChú chủ trại cười: “Không có rắn đâu. Chỉ có ông hàng xóm giận thôi, mà ông ấy còn đáng sợ hơn.”",
+    "en": "The farmer described a neighbour whose garden got trampled by cattle: “He was mad as a cut snake!”\nDad Tuấn heard “cut snake”, stepped back three paces and scanned the ground.\nThe farmer laughed: “No snake, mate. Just an angry neighbour, which is scarier.”",
+    "zh": "农场主讲起邻居的菜园被牛踩烂：“He was mad as a cut snake!”\n阿俊爸一听“cut snake”，连退三步，四处找蛇。\n农场主大笑：“没有蛇，只有一个生气的邻居，那更可怕。”"
+   },
+   "tip": {
+    "vi": "“Mad as a cut snake” là cực kỳ tức giận (hoặc rất điên rồ), tùy ngữ cảnh.",
+    "en": "“Mad as a cut snake” means furious, or a bit crazy, depending on context.",
+    "zh": "“Mad as a cut snake”视语境指暴怒或很疯狂。"
+   }
+  },
+  {
+   "emoji": "🌳",
+   "topic": "lang",
+   "scene": "school",
+   "props": [
+    "🌳",
+    "📚",
+    "😵"
+   ],
+   "title": {
+    "vi": "Đứng trên cây bạch đàn",
+    "en": "Up a gum tree",
+    "zh": "爬到桉树上了"
+   },
+   "joke": {
+    "vi": "Cô giáo nhắn: “Bin's a bit up a gum tree with fractions.”\nBa Tuấn chạy ra trường, nhìn khắp các cây bạch đàn tìm con.\nBin ngồi trong lớp, vẫy tay: “Ba ơi, con đâu có trèo cây. Con chỉ kẹt phân số thôi, ba giúp con là con xuống liền.”",
+    "en": "The teacher messaged: “Bin's a bit up a gum tree with fractions.”\nDad Tuấn rushed to school and checked every gum tree in the yard for his son.\nBin waved from the classroom: “Dad, I'm not in a tree. I'm just stuck on fractions. Help me and I'll come right down.”",
+    "zh": "老师发消息：“Bin's a bit up a gum tree with fractions.”\n阿俊爸冲到学校，把操场上每棵桉树都看了一遍找儿子。\n小斌在教室里挥手：“爸，我没上树，只是分数卡住了。你教我，我就‘下来’了。”"
+   },
+   "tip": {
+    "vi": "“Up a gum tree” là đang bối rối, gặp rắc rối, bí. Cách giúp tốt nhất là hỏi thầy cô cụ thể chỗ nào.",
+    "en": "“Up a gum tree” means stuck, confused or in a fix. Ask the teacher exactly where the trouble is.",
+    "zh": "“Up a gum tree”意为陷入困境、一头雾水。最好问老师具体卡在哪。"
+   }
+  },
+  {
+   "emoji": "🐟",
+   "topic": "lang",
+   "scene": "school",
+   "props": [
+    "🐟",
+    "❓",
+    "😶"
+   ],
+   "title": {
+    "vi": "Như con cá đối bị choáng",
+    "en": "Like a stunned mullet",
+    "zh": "像被打晕的鲻鱼"
+   },
+   "joke": {
+    "vi": "Thầy hỏi câu khó, Bin đứng im. Thầy cười: “Don't look like a stunned mullet, mate!”\nVề nhà Bin hỏi cá đối là gì. Bà nội vui vẻ dẫn đi chợ mua hai con về kho.\nHôm sau Bin trả lời được câu hỏi. Bà tin chắc là nhờ ăn cá.",
+    "en": "The teacher asked a tricky question and Bin froze. The teacher smiled: “Don't look like a stunned mullet, mate!”\nAt home Bin asked what a mullet was. Grandma happily took him to the market and bought two for braising.\nNext day Bin answered the question. Grandma is convinced it was the fish.",
+    "zh": "老师问了个难题，小斌愣住了。老师笑道：“Don't look like a stunned mullet, mate!”\n回家小斌问鲻鱼是什么，奶奶高兴地带他去市场买了两条回来红烧。\n第二天小斌答对了问题。奶奶坚信是吃鱼的功劳。"
+   },
+   "tip": {
+    "vi": "“Like a stunned mullet” là mặt ngơ ngác, đứng hình. Nói đùa, không có ý chê.",
+    "en": "“Like a stunned mullet” means looking blank and dazed. It's teasing, not mean.",
+    "zh": "“Like a stunned mullet”指一脸茫然、呆住。是打趣，没有恶意。"
+   }
+  },
+  {
+   "emoji": "🤠",
+   "topic": "lang",
+   "scene": "bbq",
+   "props": [
+    "🏏",
+    "🤝",
+    "😅"
+   ],
+   "title": {
+    "vi": "Fair crack of the whip",
+    "en": "Fair crack of the whip",
+    "zh": "Fair crack of the whip"
+   },
+   "joke": {
+    "vi": "Chơi cricket sân sau, ba Tuấn bị loại ngay quả đầu. Cả nhà la ó, chú hàng xóm can: “Fair crack of the whip! Give him another go.”\nBa nghe “whip” là roi, tái mặt: “Không cần quất đâu, tôi tự ra.”\nChú cười: “Ý là cho anh cơ hội công bằng! Cầm gậy lên, lần này đừng nhắm mắt.”",
+    "en": "Backyard cricket: Dad Tuấn was out first ball. Everyone booed until the neighbour stepped in: “Fair crack of the whip! Give him another go.”\nDad heard “whip” and went pale: “No need for whipping, I'll walk off myself.”\nThe neighbour laughed: “It means give you a fair chance! Pick up the bat, and keep your eyes open this time.”",
+    "zh": "后院板球，阿俊爸第一球就出局。大家起哄，邻居出来说：“Fair crack of the whip! Give him another go.”\n爸爸听到“whip”（鞭子），脸都白了：“不用抽，我自己下场。”\n邻居大笑：“意思是给你个公平机会！拿起球拍，这次别闭眼。”"
+   },
+   "tip": {
+    "vi": "“Fair crack of the whip” là “công bằng chút đi”, hãy cho người ta một cơ hội.",
+    "en": "“Fair crack of the whip” means “be fair”, give someone a reasonable chance.",
+    "zh": "“Fair crack of the whip”意为“公平点”，给人一个机会。"
+   }
+  },
+  {
+   "emoji": "🚗",
+   "topic": "lang",
+   "scene": "road",
+   "props": [
+    "🚙",
+    "🪟",
+    "🙊"
+   ],
+   "title": {
+    "vi": "Rụt đầu vào đi",
+    "en": "Pull your head in",
+    "zh": "把头缩回去"
+   },
+   "joke": {
+    "vi": "Ở bãi xe, một ông bấm còi inh ỏi vì chỗ đậu. Người phụ nữ bên cạnh quát: “Oh, pull your head in!”\nBa Tuấn đang thò đầu ra cửa sổ xem, nghe vậy vội rụt đầu vào, quay kính lên.\nMẹ cười: “Cô ấy nói ông kia bớt làm ồn, chứ không phải anh. Nhưng anh rụt vào cũng đúng, đừng hóng nữa.”",
+    "en": "In the car park a man was honking furiously over a spot. A woman nearby snapped: “Oh, pull your head in!”\nDad Tuấn, leaning out his window to watch, quickly ducked inside and wound it up.\nMum laughed: “She meant him, telling him to settle down. But you did right. Stop being nosy.”",
+    "zh": "停车场里，一个男人为了车位狂按喇叭。旁边一位女士喊道：“Oh, pull your head in!”\n正把头探出车窗看热闹的阿俊爸，赶紧缩回头摇上车窗。\n妈妈笑了：“她是让那人消停点，不是说你。不过你缩回来也对，别看热闹了。”"
+   },
+   "tip": {
+    "vi": "“Pull your head in” là “bớt lại đi, lo chuyện của mình đi”. Câu này khá thẳng, chỉ dùng với người quen.",
+    "en": "“Pull your head in” means “settle down, mind your own business”. It's blunt, so use it only with people you know.",
+    "zh": "“Pull your head in”意为“消停点，少管闲事”。语气较冲，只对熟人说。"
+   }
+  },
+  {
+   "emoji": "📣",
+   "topic": "lang",
+   "scene": "outback",
+   "props": [
+    "🗣️",
+    "🌄",
+    "📍"
+   ],
+   "title": {
+    "vi": "Cách một tiếng cooee",
+    "en": "Within cooee",
+    "zh": "一声cooee的距离"
+   },
+   "joke": {
+    "vi": "Hỏi đường đến trạm xăng, chú nông dân chỉ tay: “It's within cooee.”\nBa Tuấn hạ kính xe, hét “COOEE!” thật to rồi lắng nghe.\nKhông ai đáp, chỉ có đàn vẹt bay lên. Mười phút sau thấy trạm xăng thật. Ba kết luận: cooee của nông dân Úc vang xa lắm.",
+    "en": "Asking the way to a petrol station, the farmer pointed: “It's within cooee.”\nDad Tuấn wound down the window, yelled “COOEE!” as loud as he could, and listened.\nNo reply, just a flock of cockatoos taking off. Ten minutes later, there was the servo. Dad concluded a farmer's cooee travels a long way.",
+    "zh": "问加油站怎么走，农夫一指：“It's within cooee.”\n阿俊爸摇下车窗，用尽全力喊了一声“COOEE！”，然后侧耳倾听。\n没人回应，只有一群凤头鹦鹉飞起。十分钟后真的看到了加油站。爸爸总结：澳洲农夫的cooee传得真远。"
+   },
+   "tip": {
+    "vi": "“Cooee” là tiếng gọi xa trong rừng; “within cooee” nghĩa là gần thôi. Nhưng “gần” ở vùng quê có khi vài chục cây số.",
+    "en": "“Cooee” is a long-distance bush call; “within cooee” means close by. In the country, “close” can still be a fair drive.",
+    "zh": "“Cooee”是丛林中远距离呼喊；“within cooee”指很近。不过在乡下，“近”也可能要开好一阵车。"
+   }
+  },
+  {
+   "emoji": "🐊",
+   "topic": "lang",
+   "scene": "outback",
+   "props": [
+    "🐊",
+    "😲",
+    "📺"
+   ],
+   "title": {
+    "vi": "Crikey không phải tên cá sấu",
+    "en": "Crikey is not the croc's name",
+    "zh": "Crikey不是鳄鱼的名字"
+   },
+   "joke": {
+    "vi": "Đi xem cá sấu ở công viên, anh hướng dẫn viên la lên: “Crikey, look at the size of him!”\nBin ghi vội vào sổ: “Cá sấu tên Crikey, dài 5 mét.”\nCuối buổi Bin đến chào: “Bye Crikey!” Anh hướng dẫn viên cười: “Nó tên Bruce. Crikey là tiếng tôi kêu vì ngạc nhiên thôi.”",
+    "en": "At the wildlife park the ranger shouted: “Crikey, look at the size of him!”\nBin scribbled in his notebook: “Crocodile named Crikey, 5 metres.”\nAt the end Bin waved: “Bye, Crikey!” The ranger laughed: “He's called Bruce. Crikey is just what I yell when I'm amazed.”",
+    "zh": "在野生动物园看鳄鱼，管理员喊道：“Crikey, look at the size of him!”\n小斌赶紧在本子上记：“鳄鱼名叫Crikey，5米长。”\n结束时小斌挥手：“拜拜，Crikey！”管理员大笑：“它叫Bruce。Crikey是我惊讶时的口头禅。”"
+   },
+   "tip": {
+    "vi": "“Crikey!” là tiếng thốt lên khi ngạc nhiên, giống “Trời ơi!”.",
+    "en": "“Crikey!” is an exclamation of surprise, like “Wow!” or “Goodness!”.",
+    "zh": "“Crikey!”是表示惊讶的感叹词，相当于“天哪！”。"
+   }
+  },
+  {
+   "emoji": "👍",
+   "topic": "lang",
+   "scene": "home",
+   "props": [
+    "📻",
+    "👴",
+    "✨"
+   ],
+   "title": {
+    "vi": "Ông nội học chữ bonzer",
+    "en": "Grandpa learns bonzer",
+    "zh": "爷爷学会了bonzer"
+   },
+   "joke": {
+    "vi": "Ông nội nghe đài thấy cụ già Úc khen “bonzer!” liền dùng cho mọi thứ: phở bonzer, thời tiết bonzer, cháu học giỏi bonzer.\nBin xấu hổ: “Ông ơi, bây giờ không ai nói bonzer nữa đâu.”\nHôm sau chú hàng xóm 80 tuổi nghe ông nói, rưng rưng bắt tay: “Lâu lắm rồi mới có người nói chuyện giống tôi!” Hai ông thành bạn thân.",
+    "en": "Grandpa heard an old Aussie on the radio say “bonzer!” and started using it for everything: bonzer phở, bonzer weather, bonzer grandson.\nBin was mortified: “Grandpa, nobody says bonzer anymore.”\nNext day the 80-year-old neighbour heard him, teared up and shook his hand: “Haven't heard anyone talk like me in years!” They've been best mates ever since.",
+    "zh": "爷爷在收音机里听到一位澳洲老人说“bonzer!”，从此什么都用：bonzer河粉、bonzer天气、bonzer孙子。\n小斌很尴尬：“爷爷，现在没人说bonzer了。”\n第二天，80岁的邻居听到了，激动地握住他的手：“好多年没人像我这样说话了！”两位老人从此成了好朋友。"
+   },
+   "tip": {
+    "vi": "“Bonzer” là từ lóng cũ nghĩa “tuyệt vời”. Người trẻ ít dùng, nhưng người lớn tuổi rất thích nghe.",
+    "en": "“Bonzer” is old slang for excellent. Young people rarely use it, but older Aussies love hearing it.",
+    "zh": "“Bonzer”是老派俚语，意为“极好”。年轻人很少说，但老一辈很爱听。"
+   }
+  },
+  {
+   "emoji": "🐛",
+   "topic": "lang",
+   "scene": "school",
+   "props": [
+    "🎒",
+    "⏰",
+    "🏃"
+   ],
+   "title": {
+    "vi": "Get a wriggle on",
+    "en": "Get a wriggle on",
+    "zh": "Get a wriggle on"
+   },
+   "joke": {
+    "vi": "Sáng nào cô giáo cũng nhắc lớp xếp hàng: “Come on, get a wriggle on!”\nBin về nhà dạy em gái, hai đứa nằm lăn ra sàn uốn éo như con sâu.\nMẹ trễ giờ, hét: “Nhanh lên!” Bin vừa uốn vừa đáp: “Tụi con đang wriggle đây mà!”",
+    "en": "Every morning the teacher hurried the class into line: “Come on, get a wriggle on!”\nBin taught his little sister at home, and both lay on the floor wriggling like caterpillars.\nMum, running late, shouted: “Hurry up!” Bin, still wriggling, replied: “We ARE getting a wriggle on!”",
+    "zh": "每天早上老师催大家排队：“Come on, get a wriggle on!”\n小斌回家教妹妹，两人趴在地上像毛毛虫一样扭来扭去。\n快迟到的妈妈大喊：“快点！”小斌边扭边答：“我们正在wriggle呢！”"
+   },
+   "tip": {
+    "vi": "“Get a wriggle on” là “nhanh lên”. Thầy cô và phụ huynh Úc hay dùng mỗi sáng.",
+    "en": "“Get a wriggle on” means “hurry up”. Aussie teachers and parents say it every morning.",
+    "zh": "“Get a wriggle on”就是“快点”，澳洲老师和家长每天早上都会说。"
+   }
+  },
+  {
+   "emoji": "🌿",
+   "topic": "lang",
+   "scene": "shop",
+   "props": [
+    "🧾",
+    "🤨",
+    "🌾"
+   ],
+   "title": {
+    "vi": "Tuần lễ trong rừng à?",
+    "en": "What is this, bush week?",
+    "zh": "今天是丛林周吗？"
+   },
+   "joke": {
+    "vi": "Mẹ mua quạt bị trả thiếu tiền thối. Cô thu ngân đếm lại, chú đứng sau nói đùa: “What do you think this is, bush week?”\nMẹ tưởng có lễ hội “bush week” giảm giá, hỏi cô thu ngân lễ kéo dài mấy ngày.\nCô thu ngân cười, trả đủ tiền: “Không có lễ đâu chị, chú ấy chỉ nói đừng để ai lừa chị thôi.”",
+    "en": "Mum was short-changed buying a fan. As the cashier recounted, the man behind joked: “What do you think this is, bush week?”\nMum assumed “bush week” was a sale festival and asked the cashier how many days it lasted.\nThe cashier laughed and handed over the right change: “No festival, love. He just means don't let anyone take you for a fool.”",
+    "zh": "妈妈买风扇时找零少了。收银员重新数钱，后面的大叔开玩笑：“What do you think this is, bush week?”\n妈妈以为“丛林周”是打折节，问收银员活动持续几天。\n收银员笑着把钱找齐：“没有这个节，大叔是说别让人把你当傻子。”"
+   },
+   "tip": {
+    "vi": "“What do you think this is, bush week?” là “đừng tưởng tôi dễ bị lừa”. Luôn đếm lại tiền thối.",
+    "en": "“What do you think this is, bush week?” means “don't take me for a fool”. Always count your change.",
+    "zh": "“What do you think this is, bush week?”意为“别把我当傻子”。找零一定要数清。"
+   }
+  },
+  {
+   "emoji": "🐸",
+   "topic": "lang",
+   "scene": "road",
+   "props": [
+    "🐸",
+    "🐢",
+    "🛣️"
+   ],
+   "title": {
+    "vi": "Đụng con ếch và con cóc",
+    "en": "Hitting the frog and toad",
+    "zh": "撞上青蛙和蟾蜍"
+   },
+   "joke": {
+    "vi": "Cuối tiệc, chú hàng xóm đứng dậy: “Well, better hit the frog and toad.”\nBà nội hoảng: “Trời, ngoài đường có ếch hả? Lái chậm thôi kẻo đụng tụi nó!”\nChú cười ngặt nghẽo: “Frog and toad là ‘road’, nghĩa là tôi về đây. Nhưng cảm ơn bà, tôi sẽ lái chậm.”",
+    "en": "At the end of the party the neighbour stood up: “Well, better hit the frog and toad.”\nGrandma was alarmed: “There are frogs on the road? Drive slowly, don't hit them!”\nHe laughed till he cried: “Frog and toad means ‘road’, I'm heading home. But thanks, I'll drive slowly.”",
+    "zh": "聚会结束，邻居站起来：“Well, better hit the frog and toad.”\n奶奶吓一跳：“路上有青蛙？开慢点，别撞到它们！”\n邻居笑出眼泪：“Frog and toad就是‘road’，意思是我要走了。不过谢谢您，我会开慢点。”"
+   },
+   "tip": {
+    "vi": "Đây là tiếng lóng vần điệu: “frog and toad” = road. “Hit the road” là ra về.",
+    "en": "Rhyming slang: “frog and toad” = road. “Hit the road” means to leave.",
+    "zh": "押韵俚语：“frog and toad” = road。“Hit the road”就是出发、离开。"
+   }
+  },
+  {
+   "emoji": "📢",
+   "topic": "lang",
+   "scene": "office",
+   "props": [
+    "🎤",
+    "💼",
+    "😬"
+   ],
+   "title": {
+    "vi": "Big-noting không phải ghi chú to",
+    "en": "Big-noting isn't big notes",
+    "zh": "Big-noting不是大字笔记"
+   },
+   "joke": {
+    "vi": "Trong buổi họp, một đồng nghiệp kể mãi về chiếc xe mới. Chị ngồi cạnh thì thầm: “He's big-noting himself again.”\nBa Tuấn tưởng “big note” là ghi chú cỡ lớn, lặng lẽ lấy giấy A3 ghi biên bản thật to cho đúng kiểu Úc.\nSếp nhìn tờ A3 khen: “Biên bản dễ đọc nhất từ trước đến giờ!” Ba được giao ghi biên bản cả năm.",
+    "en": "In a meeting, a colleague kept going on about his new car. The woman next to Dad whispered: “He's big-noting himself again.”\nDad Tuấn thought “big note” meant large notes and quietly took the minutes on A3 paper in huge letters.\nThe boss admired it: “Most readable minutes ever!” Dad has been minute-taker for the whole year.",
+    "zh": "开会时，一位同事一直在炫耀他的新车。旁边的女同事小声说：“He's big-noting himself again.”\n阿俊爸以为“big note”是大号笔记，就默默用A3纸写了超大字的会议记录。\n老板看了称赞：“史上最好读的会议记录！”于是爸爸被指定做了一整年的记录员。"
+   },
+   "tip": {
+    "vi": "“Big-note yourself” là khoe khoang. Văn hóa Úc chuộng khiêm tốn, kể thành tích nhẹ nhàng thì được quý hơn.",
+    "en": "To “big-note yourself” is to brag. Aussie culture prefers modesty, so share wins lightly.",
+    "zh": "“Big-note yourself”指自吹自擂。澳洲文化崇尚谦虚，分享成绩要低调。"
+   }
+  },
+  {
+   "emoji": "🐦",
+   "topic": "nature",
+   "scene": "home",
+   "props": [
+    "💙",
+    "🧺",
+    "🪺"
+   ],
+   "title": {
+    "vi": "Kẻ trộm kẹp phơi đồ màu xanh",
+    "en": "The blue peg thief",
+    "zh": "偷蓝色衣夹的贼"
+   },
+   "joke": {
+    "vi": "Mỗi tuần mẹ mất vài cái kẹp phơi đồ, toàn màu xanh dương. Ba nghi hàng xóm, lắp camera rình.\nCamera quay được một con chim đen bóng, cắp từng cái kẹp xanh bay vào bụi cây.\nBa lần theo thì thấy một “ổ” trang trí toàn đồ xanh: kẹp, nắp chai, ống hút. Mẹ đành mua kẹp đỏ, còn kẹp xanh tặng chim.",
+    "en": "Every week Mum lost a few pegs, always the blue ones. Dad suspected the neighbours and set up a camera.\nThe footage showed a glossy black bird carrying off blue pegs one by one into the bushes.\nDad followed it and found a display decorated entirely in blue: pegs, bottle caps, straws. Mum now buys red pegs and leaves the blue ones for the bird.",
+    "zh": "妈妈每周都会丢几个衣夹，而且全是蓝色的。爸爸怀疑邻居，装了摄像头。\n画面里是一只黑亮的鸟，把蓝衣夹一个个叼进灌木丛。\n爸爸跟过去，发现一个全用蓝色东西装饰的“展台”：衣夹、瓶盖、吸管。妈妈现在改买红衣夹，蓝的留给鸟。"
+   },
+   "tip": {
+    "vi": "Chim bower (satin bowerbird) đực sưu tầm đồ màu xanh để trang trí “sân khấu” tán tỉnh. Đừng cho chim ăn đồ người.",
+    "en": "Male satin bowerbirds collect blue objects to decorate their courtship bower. Please don't feed them human food.",
+    "zh": "雄性缎蓝园丁鸟会收集蓝色物品装饰求偶亭。请不要喂它们人类食物。"
+   }
+  },
+  {
+   "emoji": "🪱",
+   "topic": "nature",
+   "scene": "outback",
+   "props": [
+    "🥾",
+    "🌧️",
+    "🌿"
+   ],
+   "title": {
+    "vi": "Đi rừng mưa, về có thêm bạn",
+    "en": "The rainforest walk with extra guests",
+    "zh": "雨林步道带回的客人"
+   },
+   "joke": {
+    "vi": "Cả nhà đi bộ trong rừng mưa, về đến xe thì bà nội phát hiện ba con vắt đang bám chân.\nBà bình tĩnh: “Hồi xưa ở quê bà gặp hoài, để bà xử.” Bà gỡ từng con bằng móng tay rồi thả lại bụi cỏ.\nAnh kiểm lâm đi ngang trầm trồ: “Bà làm chuẩn hơn tôi hướng dẫn khách cả năm nay!”",
+    "en": "After a rainforest walk, Grandma found three leeches on her legs back at the car.\nShe stayed calm: “We had these back home, let me handle it.” She slid each off with a fingernail and returned it to the grass.\nA passing ranger was impressed: “That's better technique than I've been teaching visitors all year!”",
+    "zh": "全家去雨林徒步，回到车上奶奶发现腿上有三条水蛭。\n她很淡定：“老家常见，我来。”用指甲把它们一条条刮下来，放回草丛。\n路过的护林员佩服地说：“您的手法比我一年来教游客的还标准！”"
+   },
+   "tip": {
+    "vi": "Vắt thường vô hại. Trượt móng tay ở đầu hút để gỡ, đừng giật mạnh; rửa sạch vết cắn. Mặc tất dài khi đi rừng ẩm.",
+    "en": "Leeches are usually harmless. Slide a fingernail under the sucker rather than yanking, then clean the bite. Long socks help on wet tracks.",
+    "zh": "水蛭通常无害。用指甲从吸盘处刮下，别硬拽，并清洗伤口。走潮湿步道时穿长袜。"
+   }
+  },
+  {
+   "emoji": "🪰",
+   "topic": "nature",
+   "scene": "beach",
+   "props": [
+    "🪰",
+    "🏖️",
+    "👋"
+   ],
+   "title": {
+    "vi": "Con ruồi tháng Ba đến tháng Mười Hai",
+    "en": "The March fly that came in December",
+    "zh": "十二月来的“三月蝇”"
+   },
+   "joke": {
+    "vi": "Đang tắm nắng, ba bị một con ruồi to cắn đau điếng. Chú bên cạnh nói: “That's a March fly, mate.”\nBa thắc mắc: “Giờ là tháng Mười Hai mà?” Chú nhún vai: “Chúng nó không xem lịch.”\nBa về ghi sổ: “Ở Úc, ruồi tháng Ba đến tháng Mười Hai, lễ King's Birthday không phải sinh nhật vua. Lịch chỉ để tham khảo.”",
+    "en": "Sunbaking at the beach, Dad got a painful bite from a big fly. The bloke next to him said: “That's a March fly, mate.”\nDad asked: “But it's December?” The bloke shrugged: “They don't read calendars.”\nDad wrote in his notebook: “In Australia, March flies come in December and the King's Birthday isn't his birthday. Calendars are a suggestion.”",
+    "zh": "爸爸在海滩晒太阳，被一只大苍蝇狠狠咬了一口。旁边的大哥说：“That's a March fly, mate.”\n爸爸问：“可现在是十二月啊？”大哥耸耸肩：“它们不看日历。”\n爸爸在本子上写：“在澳洲，三月蝇十二月来，国王生日不是国王生日。日历仅供参考。”"
+   },
+   "tip": {
+    "vi": "Ruồi “March fly” (ruồi trâu) cắn đau vào mùa ấm. Mặc áo dài tay sáng màu, dùng thuốc chống côn trùng.",
+    "en": "March flies (horse flies) bite in warm months. Light long sleeves and insect repellent help.",
+    "zh": "“三月蝇”（马蝇）在温暖季节叮人很痛。穿浅色长袖、用驱虫剂。"
+   }
+  },
+  {
+   "emoji": "🐄",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🚗",
+    "🐄",
+    "🛤️"
+   ],
+   "title": {
+    "vi": "Cái lưới sắt giữa đường",
+    "en": "The metal grid across the road",
+    "zh": "路中间的铁栅栏"
+   },
+   "joke": {
+    "vi": "Lái xe về quê, ba thấy một tấm lưới sắt nằm ngang đường, liền dừng xe, bật đèn khẩn cấp, gọi tổng đài báo “đường bị hỏng”.\nTổng đài viên hỏi vài câu rồi cười: “Đó là cattle grid, để bò không đi qua được. Xe anh qua thoải mái.”\nBa chạy qua, nghe xe kêu rột rột. Bin bảo: “Ba ơi, bò còn biết, sao ba không biết?”",
+    "en": "Driving in the country, Dad saw a metal grid across the road, stopped, put his hazards on and phoned to report “a broken road”.\nThe operator asked a few questions and laughed: “That's a cattle grid, so cows can't cross. Your car's fine.”\nDad rolled over with a loud rattle. Bin said: “Dad, even the cows know that.”",
+    "zh": "开车去乡下，爸爸看到路上横着一排铁栅栏，赶紧停车、打双闪，打电话报告“路坏了”。\n接线员问了几句后笑了：“那是牲畜栅栏，防止牛走过去。您的车可以直接过。”\n爸爸开过去，车子哐啷哐啷响。小斌说：“爸，连牛都知道。”"
+   },
+   "tip": {
+    "vi": "Cattle grid là rào lưới chắn gia súc trên đường quê. Giảm tốc khi qua và để ý gia súc gần đó.",
+    "en": "A cattle grid stops livestock crossing on country roads. Slow down over it and watch for stock nearby.",
+    "zh": "牲畜栅栏用于乡间道路阻挡牲畜通过。经过时减速，并注意附近的牲畜。"
+   }
+  },
+  {
+   "emoji": "🌉",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🌉",
+    "🚗",
+    "🤝"
+   ],
+   "title": {
+    "vi": "Cây cầu một làn",
+    "en": "The one-lane bridge",
+    "zh": "单车道桥"
+   },
+   "joke": {
+    "vi": "Đến cây cầu một làn, ba và một xe bên kia cùng dừng lại. Ba ra hiệu mời, bên kia cũng ra hiệu mời.\nHai bên mời qua mời lại năm phút, đến khi một đàn cừu đi bộ qua cầu trước cả hai.\nCuối cùng ba nhìn biển báo mới biết bên mình phải nhường. Ba vẫy tay cảm ơn, xe kia vẫy lại. Đàn cừu không ai vẫy.",
+    "en": "At a one-lane bridge, Dad and a car on the other side both stopped. Dad waved them on. They waved him on.\nFive minutes of polite waving later, a mob of sheep strolled across the bridge before either of them.\nFinally Dad read the sign: his side had to give way. He waved thanks, they waved back. The sheep didn't wave at anyone.",
+    "zh": "到了一座单车道桥，爸爸和对面一辆车同时停下。爸爸示意对方先走，对方也示意爸爸先走。\n两边客气地互相挥手了五分钟，结果一群羊先从桥上走了过去。\n最后爸爸看了标志，才知道自己这边要让行。他挥手道谢，对方也挥手。羊谁也没理。"
+   },
+   "tip": {
+    "vi": "Ở cầu một làn, biển “Give way to oncoming vehicles” cho biết bên nào phải nhường. Nhìn biển trước khi ra hiệu.",
+    "en": "At one-lane bridges, a “Give way to oncoming vehicles” sign tells you which side yields. Check the sign before waving.",
+    "zh": "单车道桥上，“Give way to oncoming vehicles”标志会说明哪一侧让行。挥手前先看标志。"
+   }
+  },
+  {
+   "emoji": "❄️",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "⛓️",
+    "🏔️",
+    "🚙"
+   ],
+   "title": {
+    "vi": "Xích chống trượt và chiếc xe thuê",
+    "en": "Snow chains on a hire car",
+    "zh": "租来的车和防滑链"
+   },
+   "joke": {
+    "vi": "Lần đầu lên núi tuyết, ba thuê kèm bộ xích bánh xe. Đến điểm lắp xích, ba loay hoay 40 phút, lắp vào... bánh dự phòng trong cốp.\nMột anh nhân viên mặc áo phản quang chạy lại, lắp đúng bốn phút.\nAnh ấy cười: “Anh nên tập ở nhà trước. Nhưng công nhận bánh dự phòng của anh an toàn nhất núi.”",
+    "en": "On his first trip to the snow, Dad hired chains with the car. At the fitting bay he struggled for 40 minutes and fitted them to... the spare wheel in the boot.\nA worker in hi-vis jogged over and did it properly in four minutes.\nHe grinned: “Practise at home first next time. But your spare tyre is the safest on the mountain.”",
+    "zh": "第一次上雪山，爸爸租车时一起租了防滑链。到了安装点，他折腾了40分钟，把链子装在了……后备箱里的备胎上。\n一位穿反光背心的工作人员跑过来，四分钟就装好了。\n他笑着说：“下次先在家练练。不过您的备胎绝对是全山最安全的。”"
+   },
+   "tip": {
+    "vi": "Vào mùa tuyết, một số đường lên khu trượt tuyết ở NSW và Victoria yêu cầu mang theo xích. Tập lắp trước khi đi.",
+    "en": "In snow season, some alpine roads in NSW and Victoria require you to carry chains. Practise fitting them before you go.",
+    "zh": "雪季时，新州和维州部分高山道路要求随车携带防滑链。出发前先练习安装。"
+   }
+  },
+  {
+   "emoji": "🪨",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🪨",
+    "🚘",
+    "💥"
+   ],
+   "title": {
+    "vi": "Viên sỏi và kính chắn gió",
+    "en": "The pebble and the windscreen",
+    "zh": "小石子与挡风玻璃"
+   },
+   "joke": {
+    "vi": "Chạy đường sỏi, một viên đá bay vào kính trước cái “tách”. Ba tự nhủ: “Vết nhỏ xíu, kệ nó.”\nMột tuần sau vết nhỏ thành một đường nứt dài như bản đồ sông Mê Kông.\nThợ sửa kính lắc đầu: “Lúc nó bé bằng hạt đậu thì vá có mấy chục đô. Giờ thì anh đổi kính mới nhé.”",
+    "en": "On a gravel road a stone hit the windscreen with a “tick”. Dad thought: “Tiny chip, ignore it.”\nA week later the chip had grown into a crack as long as a map of the Mekong.\nThe glass repairer shook his head: “When it was pea-sized, a quick repair. Now it's a whole new windscreen.”",
+    "zh": "在碎石路上，一颗石子“啪”地打在挡风玻璃上。爸爸想：“小坑而已，不管它。”\n一周后，小坑变成了一条长裂缝，像湄公河地图。\n修玻璃的师傅摇头：“豌豆大小时补一下很便宜。现在得换整块玻璃了。”"
+   },
+   "tip": {
+    "vi": "Vết mẻ kính nhỏ nên sửa sớm trước khi lan. Xem bảo hiểm xe có bao kính không; đi đường sỏi nên giữ khoảng cách xa xe trước.",
+    "en": "Fix small windscreen chips early before they spread. Check whether your car insurance covers glass, and leave a big gap on gravel roads.",
+    "zh": "挡风玻璃小坑要尽早修补以免扩散。看看车险是否包玻璃；碎石路上与前车保持较大距离。"
+   }
+  },
+  {
+   "emoji": "🅿️",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🚉",
+    "🅿️",
+    "⏰"
+   ],
+   "title": {
+    "vi": "Bãi đỗ xe ga tàu lúc 7 giờ",
+    "en": "The station car park at 7 a.m.",
+    "zh": "早上7点的车站停车场"
+   },
+   "joke": {
+    "vi": "Ba quyết định đi tàu cho tiết kiệm, 7 giờ 15 sáng lái đến bãi đỗ xe ga. Bãi đã kín sạch.\nHôm sau ba đến lúc 6 giờ 45, vẫn kín. Hôm sau nữa 6 giờ 15, còn đúng một chỗ.\nBa đỗ xe xong, tàu chưa có chuyến. Ba ngồi uống cà phê ở ga một tiếng. Mẹ hỏi: “Thế tiết kiệm được gì?” Ba: “Tiết kiệm được giấc ngủ… của người khác.”",
+    "en": "To save money Dad decided to take the train and drove to the station car park at 7:15 a.m. Full.\nNext day 6:45, still full. The day after, 6:15, one spot left.\nHe parked, but the first useful train was an hour away, so he sat with a coffee. Mum asked: “So what did you save?” Dad: “Other people's sleep-ins.”",
+    "zh": "为了省钱，爸爸决定坐火车，早上7点15分开到车站停车场。满了。\n第二天6点45，还是满。第三天6点15，只剩一个车位。\n停好车，下一班合适的火车还要等一个小时，他只好坐着喝咖啡。妈妈问：“省了什么？”爸爸：“省了别人的懒觉。”"
+   },
+   "tip": {
+    "vi": "Bãi “park and ride” ở nhiều ga đầy rất sớm. Thử đi xe buýt nối tuyến, xe đạp, hoặc kiểm tra ứng dụng báo chỗ trống nếu có.",
+    "en": "Commuter car parks at many stations fill early. Try a feeder bus or bike, or check whether a live parking app covers your station.",
+    "zh": "许多车站的通勤停车场很早就满。可坐接驳巴士、骑车，或看看有无实时车位应用。"
+   }
+  },
+  {
+   "emoji": "🏢",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "📦",
+    "🔢",
+    "🏢"
+   ],
+   "title": {
+    "vi": "Địa chỉ 3/12 không phải phân số",
+    "en": "3/12 is not a fraction",
+    "zh": "3/12不是分数"
+   },
+   "joke": {
+    "vi": "Bạn của Bin gửi địa chỉ tiệc sinh nhật: “3/12 Rose Street”.\nBa nhìn một hồi rồi đoán: “Ba phần mười hai… chắc là căn thứ ba trong mười hai căn?” Rồi đi gõ cửa số 3.\nChủ nhà số 3 là một cụ ông, vui vẻ cho Bin ăn bánh rồi mới chỉ: “Cháu cần căn hộ số 3 ở số nhà 12, đầu phố kia.”",
+    "en": "Bin's friend sent the party address: “3/12 Rose Street”.\nDad studied it: “Three twelfths… the third of twelve houses?” He knocked on number 3.\nAn old man answered, cheerfully gave Bin a biscuit, then pointed: “You want Unit 3 at number 12, up the other end.”",
+    "zh": "小斌同学发来生日会地址：“3/12 Rose Street”。\n爸爸研究半天：“十二分之三……是十二栋里的第三栋？”然后去敲了3号的门。\n开门的是一位老爷爷，高兴地给小斌一块饼干，然后指路：“你们要找12号的3单元，在街那头。”"
+   },
+   "tip": {
+    "vi": "Ở Úc, “3/12” nghĩa là căn hộ (unit) số 3 tại số nhà 12. Số căn đứng trước dấu gạch.",
+    "en": "In Australia “3/12” means Unit 3 at street number 12. The unit number comes first.",
+    "zh": "在澳洲，“3/12”指12号的3单元，单元号写在前面。"
+   }
+  },
+  {
+   "emoji": "☕",
+   "topic": "work",
+   "scene": "office",
+   "props": [
+    "☕",
+    "🏷️",
+    "😳"
+   ],
+   "title": {
+    "vi": "Cái cốc có chủ",
+    "en": "The mug with an owner",
+    "zh": "有主人的杯子"
+   },
+   "joke": {
+    "vi": "Tuần đầu đi làm, ba lấy đại một cái cốc in hình mèo trong bếp chung để pha trà.\nCả phòng bỗng im lặng như trong phim. Một chị đứng dậy, nhẹ nhàng: “That's Brenda's mug. Brenda's had it since 2009.”\nBa rửa sạch, lau khô, trả về chỗ cũ, rồi mang từ nhà lên một cái cốc in chữ “TUẤN”. Không ai dám đụng.",
+    "en": "In his first week, Dad grabbed a cat mug from the shared kitchen for his tea.\nThe office went silent like a movie scene. A colleague stood up and said gently: “That's Brenda's mug. Brenda's had it since 2009.”\nDad washed it, dried it, put it back, and brought in a mug printed “TUẤN”. Nobody touches it.",
+    "zh": "上班第一周，爸爸在公用厨房随手拿了个印着猫的杯子泡茶。\n办公室突然像电影一样安静下来。一位同事站起来轻声说：“That's Brenda's mug. Brenda从2009年就用它了。”\n爸爸洗干净、擦干、放回原处，然后从家里带来一个印着“TUẤN”的杯子。没人敢碰。"
+   },
+   "tip": {
+    "vi": "Ở nhiều văn phòng Úc, cốc trong bếp chung có thể là đồ riêng. Hỏi trước, hoặc tự mang cốc của mình.",
+    "en": "In many Aussie offices, mugs in the shared kitchen may belong to someone. Ask first, or bring your own.",
+    "zh": "在很多澳洲办公室，公用厨房的杯子可能是私人的。先问一下，或者自带杯子。"
+   }
+  },
+  {
+   "emoji": "🏷️",
+   "topic": "life",
+   "scene": "shop",
+   "props": [
+    "📅",
+    "💻",
+    "🏷️"
+   ],
+   "title": {
+    "vi": "Cơn sốt cuối năm tài chính",
+    "en": "EOFY sale fever",
+    "zh": "财年末大促热"
+   },
+   "joke": {
+    "vi": "Cuối tháng Sáu, TV, radio, email đều hét: “EOFY SALE!” Ba tưởng là lễ hội gì lớn lắm.\nBa đi siêu thị điện máy, về với một máy hút bụi, một nồi chiên và một cái ghế massage.\nMẹ hỏi: “EOFY là gì?” Ba: “End Of… Financial… You-know, hết tiền.”",
+    "en": "In late June, TV, radio and email all shouted: “EOFY SALE!” Dad assumed it was a major festival.\nHe went to the electronics store and came home with a vacuum, an air fryer and a massage chair.\nMum asked: “What does EOFY mean?” Dad: “End Of Financial… Year. And also end of my finances.”",
+    "zh": "六月底，电视、电台、邮件都在喊：“EOFY SALE！”爸爸以为是什么大节日。\n他去了电器店，带回一台吸尘器、一个空气炸锅和一把按摩椅。\n妈妈问：“EOFY是什么？”爸爸：“End Of Financial Year……也是我的财政年终。”"
+   },
+   "tip": {
+    "vi": "Năm tài chính Úc kết thúc 30/6, nên cửa hàng hay giảm giá cuối tháng Sáu. Lập danh sách trước khi mua.",
+    "en": "Australia's financial year ends on 30 June, so stores run EOFY sales. Make a list before you shop.",
+    "zh": "澳洲财政年度在6月30日结束，所以商家会搞年终促销。购物前先列清单。"
+   }
+  },
+  {
+   "emoji": "✉️",
+   "topic": "lang",
+   "scene": "office",
+   "props": [
+    "✉️",
+    "👩",
+    "❓"
+   ],
+   "title": {
+    "vi": "Ms, Mrs hay Miss?",
+    "en": "Ms, Mrs or Miss?",
+    "zh": "Ms、Mrs还是Miss？"
+   },
+   "joke": {
+    "vi": "Mẹ viết email cho chị quản lý mới, đắn đo mãi: Mrs thì sợ chị chưa chồng, Miss thì sợ chị có chồng.\nMẹ ghi luôn “Dear Mrs Miss Sarah” cho an toàn.\nChị Sarah trả lời: “Cứ gọi Sarah thôi! Nếu cần trang trọng thì dùng Ms, không ai thắc mắc gì đâu.”",
+    "en": "Mum was emailing her new manager and agonised: “Mrs” in case she's not married, “Miss” in case she is?\nTo be safe, she wrote “Dear Mrs Miss Sarah”.\nSarah replied: “Just Sarah is fine! If you want to be formal, use Ms. Nobody will mind.”",
+    "zh": "妈妈给新经理写邮件，纠结半天：写Mrs怕她没结婚，写Miss又怕她结婚了。\n为了保险，她写了“Dear Mrs Miss Sarah”。\nSarah回复：“叫我Sarah就好！要正式的话用Ms，没人会介意。”"
+   },
+   "tip": {
+    "vi": "“Ms” là danh xưng trung tính cho phụ nữ, không cho biết tình trạng hôn nhân. Ở Úc, gọi tên riêng là bình thường.",
+    "en": "“Ms” is a neutral title for women that doesn't indicate marital status. First names are normal in Australian workplaces.",
+    "zh": "“Ms”是女性的中性称谓，不表明婚姻状况。在澳洲职场，直接叫名字很常见。"
+   }
+  },
+  {
+   "emoji": "🗓️",
+   "topic": "work",
+   "scene": "office",
+   "props": [
+    "🗓️",
+    "🏖️",
+    "😅"
+   ],
+   "title": {
+    "vi": "Cuối tuần có kế hoạch gì không?",
+    "en": "Any plans for the weekend?",
+    "zh": "周末有什么计划？"
+   },
+   "joke": {
+    "vi": "Thứ Sáu nào đồng nghiệp cũng hỏi: “Any plans for the weekend?” Ba thật thà: “Đi chợ, giặt đồ, ngủ.”\nThứ Hai họ lại hỏi: “How was your weekend?” Ba: “Đi chợ, giặt đồ, ngủ.”\nSau ba tháng, cả phòng rủ ba đi cắm trại cho có chuyện kể. Ba đi, rồi về kể suốt một tháng. Giờ ai cũng hỏi ba trước.",
+    "en": "Every Friday colleagues asked: “Any plans for the weekend?” Dad answered honestly: “Shopping, laundry, sleep.”\nEvery Monday: “How was your weekend?” Dad: “Shopping, laundry, sleep.”\nAfter three months, the team invited him camping just to give him a story. He went, and talked about it for a month. Now everyone asks him first.",
+    "zh": "每周五同事都问：“Any plans for the weekend?”爸爸老实回答：“买菜、洗衣服、睡觉。”\n每周一又问：“How was your weekend?”爸爸：“买菜、洗衣服、睡觉。”\n三个月后，同事们干脆约他去露营，好让他有故事讲。他去了，回来讲了一个月。现在大家都先问他。"
+   },
+   "tip": {
+    "vi": "Hỏi chuyện cuối tuần là xã giao bình thường ở công sở Úc. Một câu ngắn và hỏi lại họ là đủ.",
+    "en": "Weekend small talk is a normal Aussie office ritual. A short answer and asking them back is enough.",
+    "zh": "聊周末是澳洲办公室的日常寒暄。简短回答再反问一句就够了。"
+   }
+  },
+  {
+   "emoji": "🔧",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "🔧",
+    "⚾",
+    "🧾"
+   ],
+   "title": {
+    "vi": "Con số trên sân bóng chày",
+    "en": "A ballpark figure",
+    "zh": "棒球场上的数字"
+   },
+   "joke": {
+    "vi": "Ba hỏi thợ sửa ống nước giá bao nhiêu. Anh thợ gãi đầu: “Ballpark figure? Maybe three to five hundred.”\nBa nghe “ballpark” là sân bóng chày, thắc mắc sao sửa vòi nước lại liên quan bóng chày.\nMẹ giải thích: “Là giá ước chừng.” Ba gật gù: “Vậy anh ấy ném bóng hơi xa, mình xin báo giá viết ra giấy nhé.”",
+    "en": "Dad asked the plumber for a price. He scratched his head: “Ballpark figure? Maybe three to five hundred.”\nDad heard “ballpark” and wondered what baseball had to do with a leaking tap.\nMum explained: “It's a rough estimate.” Dad nodded: “Then he's throwing a wide pitch. Let's ask for a written quote.”",
+    "zh": "爸爸问水管工多少钱。师傅挠挠头：“Ballpark figure? 大概三到五百。”\n爸爸听到“ballpark”（棒球场），纳闷修水龙头跟棒球有什么关系。\n妈妈解释：“是大概估价。”爸爸点头：“那他这球扔得有点偏，我们要一份书面报价吧。”"
+   },
+   "tip": {
+    "vi": "“Ballpark figure” là con số ước lượng. Với việc sửa chữa lớn, xin báo giá bằng văn bản (quote) và kiểm tra giấy phép của thợ.",
+    "en": "A “ballpark figure” is a rough estimate. For bigger jobs, get a written quote and check the tradie's licence.",
+    "zh": "“Ballpark figure”指粗略估价。较大的工程要拿书面报价，并核实师傅的执照。"
+   }
+  },
+  {
+   "emoji": "🍓",
+   "topic": "food",
+   "scene": "home",
+   "props": [
+    "🫖",
+    "🍓",
+    "🥛"
+   ],
+   "title": {
+    "vi": "Mứt trước hay kem trước?",
+    "en": "Jam first or cream first?",
+    "zh": "先抹果酱还是先抹奶油？"
+   },
+   "joke": {
+    "vi": "Bà hàng xóm mời trà chiều với bánh scone. Mẹ vừa phết kem lên trước thì bà kêu khẽ: “Oh! Cream first?”\nCả bàn bỗng chia phe tranh luận như họp quốc hội: phe mứt trước, phe kem trước.\nBà nội lặng lẽ kẹp scone với chà bông, cắn một miếng. Cả bàn im lặng, rồi xin thử. Từ đó có phe thứ ba.",
+    "en": "The neighbour invited them for scones. Mum spread cream first and the neighbour gasped softly: “Oh! Cream first?”\nThe table split into factions like Parliament: Team Jam First versus Team Cream First.\nGrandma quietly filled her scone with pork floss and took a bite. Silence, then everyone asked to try. Now there's a third party.",
+    "zh": "邻居请喝下午茶吃司康。妈妈先抹了奶油，邻居轻呼：“Oh! Cream first?”\n整桌人立刻像国会一样分成两派：先果酱派和先奶油派。\n奶奶默默在司康里夹了肉松，咬了一口。全桌安静，然后都要尝。从此出现了第三党。"
+   },
+   "tip": {
+    "vi": "Thứ tự mứt hay kem là cuộc tranh luận vui có gốc từ Anh. Không có đáp án sai, cứ ăn theo cách mình thích.",
+    "en": "Jam or cream first is a fun debate inherited from England. There's no wrong answer.",
+    "zh": "先果酱还是先奶油是源自英国的趣味之争。怎么吃都不算错。"
+   }
+  },
+  {
+   "emoji": "🛍️",
+   "topic": "food",
+   "scene": "shop",
+   "props": [
+    "🧄",
+    "🍜",
+    "🤩"
+   ],
+   "title": {
+    "vi": "Dẫn bạn Úc đi chợ châu Á",
+    "en": "Taking my Aussie mate to the Asian grocer",
+    "zh": "带澳洲朋友逛亚洲超市"
+   },
+   "joke": {
+    "vi": "Ba dẫn đồng nghiệp Úc đi chợ châu Á. Anh ta đứng trước kệ nước mắm 40 loại, hỏi: “Loại nào ngon nhất?”\nBa đáp: “Loại mẹ tôi mua.” Anh hỏi: “Mẹ anh mua loại nào?” Ba: “Mỗi lần một loại khác.”\nAnh ấy mua năm chai, giờ nhắn tin hỏi ba công thức hằng tuần. Ba bảo: “Anh còn rành nước mắm hơn tôi rồi.”",
+    "en": "Dad took his Aussie colleague to the Asian grocer. Standing before forty kinds of fish sauce, he asked: “Which is best?”\nDad: “The one my mum buys.” “Which one does she buy?” Dad: “A different one every time.”\nHe bought five bottles and now texts Dad for recipes weekly. Dad says: “You know more about fish sauce than me now.”",
+    "zh": "爸爸带澳洲同事逛亚洲超市。同事站在四十种鱼露前问：“哪种最好？”\n爸爸：“我妈买的那种。”“她买哪种？”爸爸：“每次都不一样。”\n同事买了五瓶，现在每周发消息问菜谱。爸爸说：“你比我还懂鱼露了。”"
+   },
+   "tip": {
+    "vi": "Chia sẻ đồ ăn quê nhà là cách kết bạn tuyệt vời. Nhớ giới thiệu món phổ biến, dễ ăn trước.",
+    "en": "Sharing your home food is a great way to make friends. Start with something approachable.",
+    "zh": "分享家乡美食是交朋友的好办法。先从容易接受的开始。"
+   }
+  },
+  {
+   "emoji": "🍚",
+   "topic": "food",
+   "scene": "home",
+   "props": [
+    "🍚",
+    "🍝",
+    "😱"
+   ],
+   "title": {
+    "vi": "Nấu cơm như nấu mì Ý",
+    "en": "Rice cooked like pasta",
+    "zh": "像煮意面一样煮米饭"
+   },
+   "joke": {
+    "vi": "Bin sang nhà bạn ăn tối, thấy mẹ bạn đổ gạo vào nồi nước sôi to, luộc rồi chắt nước như mì Ý.\nBin về kể, bà nội chấn động: “Chắt nước cơm?! Vậy nồi cơm điện để làm gì?”\nTuần sau bà gói một cái nồi cơm điện làm quà sinh nhật cho mẹ bạn Bin. Giờ bên đó tuần nào cũng ăn cơm.",
+    "en": "At a friend's house, Bin watched the mum boil rice in a big pot of water and drain it like pasta.\nWhen he told Grandma, she was shaken: “Drain the rice?! Then what are rice cookers for?”\nThe next week she gift-wrapped a rice cooker for the friend's mum's birthday. Now they have rice every week.",
+    "zh": "小斌在同学家吃晚饭，看到同学妈妈用一大锅开水煮米，然后像意面一样沥水。\n他回家一讲，奶奶震惊了：“米饭还要沥水？！那电饭锅是干什么的？”\n下周奶奶包了个电饭锅送给同学妈妈当生日礼物。现在他们家每周都吃米饭。"
+   },
+   "tip": {
+    "vi": "Có nhiều cách nấu cơm (luộc chắt, hấp, nồi cơm). Tặng nồi cơm điện là món quà thiết thực cho bạn mới.",
+    "en": "There are many ways to cook rice: boiling, absorption, steaming. A rice cooker makes a very practical gift.",
+    "zh": "煮饭方法很多：煮沥法、吸水法、蒸。电饭锅是很实用的礼物。"
+   }
+  },
+  {
+   "emoji": "🥔",
+   "topic": "food",
+   "scene": "home",
+   "props": [
+    "🥔",
+    "🥬",
+    "🍳"
+   ],
+   "title": {
+    "vi": "Món ăn biết kêu “chít chít”",
+    "en": "The dish that squeaks",
+    "zh": "会吱吱叫的菜"
+   },
+   "joke": {
+    "vi": "Cô giáo dạy món “bubble and squeak”: khoai và rau thừa chiên lại. Bin về hỏi bà: “Món này có kêu ‘squeak’ không bà?”\nBà nội thử làm, chiên xèo xèo, bà khẳng định: “Kêu thật đấy.”\nBin ăn xong bảo: “Giống cơm chiên của bà, chỉ là không có cơm.” Bà gật gù: “Thế giới này ai cũng biết tiếc đồ ăn thừa.”",
+    "en": "The teacher taught “bubble and squeak”: leftover potato and veggies fried up. Bin asked Grandma: “Does it actually squeak?”\nGrandma tried it. It sizzled in the pan. She declared: “It squeaks.”\nBin finished his plate: “It's like your fried rice, but without the rice.” Grandma nodded: “Everyone in the world hates wasting leftovers.”",
+    "zh": "老师教了一道“bubble and squeak”：剩土豆和剩菜一起煎。小斌问奶奶：“它真的会吱吱叫吗？”\n奶奶试着做，锅里滋滋作响，她宣布：“真的会叫。”\n小斌吃完说：“像奶奶的炒饭，就是没有饭。”奶奶点头：“全世界的人都舍不得浪费剩菜。”"
+   },
+   "tip": {
+    "vi": "“Bubble and squeak” là món Anh–Úc từ rau củ thừa chiên giòn, tên gọi theo tiếng xèo xèo trong chảo.",
+    "en": "“Bubble and squeak” is a British-Aussie dish of fried leftover veg, named for the sounds in the pan.",
+    "zh": "“Bubble and squeak”是英澳家常菜，用剩蔬菜煎成，名字来自锅里的声音。"
+   }
+  },
+  {
+   "emoji": "📚",
+   "topic": "life",
+   "scene": "school",
+   "props": [
+    "🎒",
+    "📕",
+    "🗓️"
+   ],
+   "title": {
+    "vi": "Ngày mang túi thư viện",
+    "en": "Library bag day",
+    "zh": "图书馆书袋日"
+   },
+   "joke": {
+    "vi": "Cô giáo dặn: “Thứ Tư là library day, nhớ mang library bag.” Mẹ không hiểu, gói cho Bin một túi vải đựng… sách giáo khoa của cả tuần.\nBin vác túi nặng trịch đến trường, các bạn chỉ cầm một túi vải nhỏ với một cuốn truyện.\nCô thủ thư cười: “Túi này đựng sách mượn thôi. Nhưng con mang nhiều vậy, cô cho con mượn gấp đôi nhé.”",
+    "en": "The teacher said: “Wednesday is library day, bring your library bag.” Mum didn't get it and packed Bin a sack with every textbook for the week.\nBin lugged it to school while everyone else carried a little cloth bag with one book.\nThe librarian laughed: “The bag is just for borrowed books. But since you brought so much, you can borrow double.”",
+    "zh": "老师说：“周三是图书馆日，记得带图书馆书袋。”妈妈没明白，给小斌装了一袋子一整周的课本。\n小斌扛着沉甸甸的袋子去学校，别人都只拿一个小布袋装一本书。\n图书管理员笑了：“书袋只是装借的书。不过你带这么多，可以借双倍。”"
+   },
+   "tip": {
+    "vi": "Nhiều trường tiểu học Úc yêu cầu túi vải riêng để bảo vệ sách mượn thư viện. Hỏi cô giáo ngày thư viện của lớp.",
+    "en": "Many Australian primary schools ask for a cloth library bag to protect borrowed books. Ask which day is your child's library day.",
+    "zh": "很多澳洲小学要求用布袋装借来的书以作保护。问问孩子班上哪天是图书馆日。"
+   }
+  },
+  {
+   "emoji": "🤝",
+   "topic": "life",
+   "scene": "school",
+   "props": [
+    "👦",
+    "🧒",
+    "📖"
+   ],
+   "title": {
+    "vi": "Lớp anh em kết nghĩa",
+    "en": "The buddy class",
+    "zh": "伙伴班"
+   },
+   "joke": {
+    "vi": "Bin lên lớp 5 được giao làm “buddy” cho một bé lớp Prep. Bin nghiêm túc như được làm lớp trưởng.\nCả tuần Bin luyện đọc truyện tranh trước gương, tập giọng cá sấu, giọng gấu.\nĐến ngày đọc cho em nghe, bé Prep ngủ gật sau hai trang. Bin vẫn đọc hết, rồi về nhà nói: “Con hiểu cảm giác của ba khi kể chuyện cho con rồi.”",
+    "en": "In Year 5, Bin became the “buddy” of a Prep kid. He took it as seriously as being school captain.\nAll week he practised reading a picture book in front of the mirror, with a croc voice and a bear voice.\nOn the day, his buddy fell asleep after two pages. Bin finished anyway, then told Dad: “Now I know how you feel at bedtime.”",
+    "zh": "小斌上五年级，成了一个学前班孩子的“伙伴”。他认真得像当了学生会主席。\n一整周，他对着镜子练读绘本，还练了鳄鱼和熊的声音。\n到了那天，小伙伴听了两页就睡着了。小斌还是读完了，回家对爸爸说：“我现在懂你睡前讲故事的感觉了。”"
+   },
+   "tip": {
+    "vi": "Chương trình “buddy class” ghép học sinh lớn với học sinh nhỏ để giúp các em mới làm quen trường.",
+    "en": "Buddy programs pair older students with new little ones to help them settle into school.",
+    "zh": "伙伴项目让高年级学生和新入学的小朋友结对，帮助他们适应学校。"
+   }
+  },
+  {
+   "emoji": "🪩",
+   "topic": "life",
+   "scene": "school",
+   "props": [
+    "🪩",
+    "🎶",
+    "👨"
+   ],
+   "title": {
+    "vi": "Ông bố canh vũ hội trường",
+    "en": "Dad on duty at the school disco",
+    "zh": "在学校舞会值班的爸爸"
+   },
+   "joke": {
+    "vi": "Trường tổ chức school disco, ba đăng ký làm phụ huynh trực để “canh con”.\nBa đứng góc phòng, khoanh tay nghiêm nghị. Đến bài hát quen, ba bất giác nhún nhảy, rồi lên giữa sàn nhảy hết mình.\nBin trốn sau rèm. Hôm sau cả lớp hỏi: “Bố cậu có đến nữa không? Bố cậu là nhất!”",
+    "en": "At the school disco, Dad volunteered as a parent helper to “keep an eye on things”.\nHe stood in a corner, arms folded, stern. Then a song he knew came on, he started bopping, and ended up in the middle of the dance floor.\nBin hid behind the curtain. Next day the whole class asked: “Is your dad coming next time? He's the best!”",
+    "zh": "学校办舞会，爸爸报名当家长志愿者“看着点”。\n他站在角落，双手抱胸，一脸严肃。结果放到一首熟悉的歌，他忍不住跟着晃，最后跳到了舞池中央。\n小斌躲在窗帘后。第二天全班都问：“你爸下次还来吗？他太棒了！”"
+   },
+   "tip": {
+    "vi": "Làm phụ huynh tình nguyện ở sự kiện trường là cách hay để quen thầy cô và phụ huynh khác. Có thể cần thẻ kiểm tra làm việc với trẻ em.",
+    "en": "Volunteering at school events is a great way to meet staff and parents. You may need a Working With Children Check.",
+    "zh": "在学校活动做志愿者是认识老师和家长的好方式。可能需要儿童工作审查卡。"
+   }
+  },
+  {
+   "emoji": "🧃",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "🧃",
+    "🧸",
+    "⏰"
+   ],
+   "title": {
+    "vi": "Buổi playdate có cần ở lại?",
+    "en": "Should I stay at the playdate?",
+    "zh": "玩伴聚会家长要留下吗？"
+   },
+   "joke": {
+    "vi": "Mẹ đưa Bin đến nhà bạn chơi, không biết nên về hay ở lại. Mẹ ngồi ở sofa ba tiếng, uống bốn cốc trà.\nCuối buổi mẹ của bạn mới hỏi nhỏ: “You're welcome to stay… but I was going to do the groceries.”\nMẹ đỏ mặt về ngay. Lần sau mẹ hỏi trước: “Drop off hay ở lại?” Hai mẹ thành bạn thân vì cùng sợ hỏi.",
+    "en": "Mum took Bin to a friend's place and couldn't tell whether to leave or stay. She sat on the sofa for three hours and drank four cups of tea.\nAt the end the other mum said softly: “You're welcome to stay… but I was going to do the groceries.”\nMum blushed and left. Next time she asked first: “Drop off or stay?” The two mums became friends over their shared fear of asking.",
+    "zh": "妈妈送小斌去同学家玩，不知道该走还是留。她在沙发上坐了三小时，喝了四杯茶。\n最后对方妈妈小声说：“欢迎你留下……不过我本来打算去买菜。”\n妈妈红着脸赶紧走了。下次她先问：“送下就走还是留下？”两位妈妈因为都怕开口问而成了好朋友。"
+   },
+   "tip": {
+    "vi": "Cứ hỏi thẳng là “drop off” (đưa rồi về) hay phụ huynh ở lại. Nhớ báo trước con dị ứng gì.",
+    "en": "Just ask whether it's a drop-off or a stay. Mention any allergies up front.",
+    "zh": "直接问是送下就走还是留下。提前说明孩子的过敏情况。"
+   }
+  },
+  {
+   "emoji": "🏃",
+   "topic": "life",
+   "scene": "sport",
+   "props": [
+    "🏃",
+    "🌳",
+    "🥇"
+   ],
+   "title": {
+    "vi": "Chạy việt dã và chiếc huy chương",
+    "en": "The cross country ribbon",
+    "zh": "越野跑的绶带"
+   },
+   "joke": {
+    "vi": "Bin về đích thứ 47 trong giải chạy việt dã của trường. Bin buồn thiu.\nCô giáo vẫn trao cho Bin một dải ruy băng “Participation”. Bà nội đem đi đóng khung, treo cạnh bàn thờ.\nKhách đến chơi hỏi, bà tự hào: “Cháu tôi chạy hết 3 cây số, không bỏ cuộc.” Bin nghe xong, năm sau tập chạy mỗi sáng.",
+    "en": "Bin came 47th in the school cross country and was gutted.\nThe teacher still gave him a “Participation” ribbon. Grandma had it framed and hung it near the family altar.\nWhen visitors asked, she said proudly: “My grandson ran the full 3 km and didn't give up.” Bin heard that and trained every morning the next year.",
+    "zh": "小斌在学校越野跑中得了第47名，很沮丧。\n老师还是给了他一条“参与奖”绶带。奶奶拿去裱了框，挂在神台旁边。\n客人来问，她骄傲地说：“我孙子跑完了3公里，没有放弃。”小斌听了，第二年每天早上都去练跑。"
+   },
+   "tip": {
+    "vi": "Trường Úc thường coi trọng tham gia và nỗ lực, không chỉ thứ hạng. Khen con vì đã cố gắng.",
+    "en": "Australian schools often celebrate participation and effort, not just placings. Praise the effort.",
+    "zh": "澳洲学校常常重视参与和努力，而非只看名次。多夸孩子的努力。"
+   }
+  },
+  {
+   "emoji": "🚴",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🚴",
+    "☕",
+    "🌄"
+   ],
+   "title": {
+    "vi": "Đoàn xe đạp áo bó sáng thứ Bảy",
+    "en": "The Saturday lycra peloton",
+    "zh": "周六的紧身衣骑行队"
+   },
+   "joke": {
+    "vi": "Sáng thứ Bảy, ba bị kẹt sau một đoàn hai mươi người đạp xe mặc đồ bó sát màu sặc sỡ.\nBa bực, nhưng đến quán cà phê thì thấy cả đoàn ngồi đó, vui vẻ mời ba ngồi cùng.\nMột tháng sau, ba mua xe đạp, mặc đồ bó màu cam. Mẹ nói: “Anh giống con tôm hùm.” Ba: “Con tôm hùm đạp 60 cây số đấy nhé.”",
+    "en": "On Saturday morning Dad got stuck behind twenty cyclists in bright lycra.\nHe was annoyed, until he found the whole group at the café, who cheerfully invited him to join them.\nA month later Dad bought a bike and orange lycra. Mum said: “You look like a lobster.” Dad: “A lobster who rides 60 kilometres.”",
+    "zh": "周六早上，爸爸被堵在二十个穿着鲜艳紧身衣的骑行者后面。\n他很恼火，直到在咖啡馆看到整个车队，他们热情地邀请他一起坐。\n一个月后，爸爸买了自行车和橙色紧身衣。妈妈说：“你像只龙虾。”爸爸：“骑60公里的龙虾。”"
+   },
+   "tip": {
+    "vi": "Ở hầu hết các bang, người đi xe đạp được phép đi hàng đôi. Khi vượt, giữ khoảng cách an toàn theo luật bang.",
+    "en": "In most states cyclists may ride two abreast. When overtaking, give the minimum passing distance your state requires.",
+    "zh": "在大多数州，骑行者可以并排骑两人。超车时须保持本州规定的最小安全距离。"
+   }
+  },
+  {
+   "emoji": "🛶",
+   "topic": "life",
+   "scene": "beach",
+   "props": [
+    "🐉",
+    "🥁",
+    "🌊"
+   ],
+   "title": {
+    "vi": "Đội thuyền rồng công ty",
+    "en": "The office dragon boat team",
+    "zh": "公司龙舟队"
+   },
+   "joke": {
+    "vi": "Công ty lập đội thuyền rồng, mọi người nhìn ba: “You're Asian, you must be good at this!”\nBa chưa từng chèo thuyền bao giờ. Buổi đầu ba chèo ngược, té xuống nước hai lần.\nNgười chèo giỏi nhất đội là chị kế toán tên Karen, người gốc Ireland. Chị nói: “Tôi học trên YouTube. Anh cứ xem nhé.”",
+    "en": "The company formed a dragon boat team and everyone looked at Dad: “You're Asian, you must be good at this!”\nDad had never paddled in his life. In the first session he paddled backwards and fell in twice.\nThe team's best paddler was Karen from accounts, of Irish heritage. She said: “Learned it on YouTube. Have a look.”",
+    "zh": "公司组建龙舟队，大家都看向爸爸：“你是亚洲人，肯定很会划！”\n爸爸这辈子没划过船。第一次训练他划反了方向，还掉进水里两次。\n队里划得最好的是会计部的Karen，爱尔兰裔。她说：“我在YouTube上学的，你也看看。”"
+   },
+   "tip": {
+    "vi": "Thuyền rồng là môn thể thao cộng đồng phổ biến ở Úc, ai cũng có thể học, không phân biệt gốc gác.",
+    "en": "Dragon boating is a popular community sport in Australia, open to anyone regardless of background.",
+    "zh": "龙舟在澳洲是很受欢迎的社区运动，任何背景的人都可以学。"
+   }
+  },
+  {
+   "emoji": "⚖️",
+   "topic": "politics",
+   "scene": "shop",
+   "props": [
+    "📄",
+    "🖊️",
+    "🔏"
+   ],
+   "title": {
+    "vi": "Đi tìm Justice of the Peace",
+    "en": "Hunting for a Justice of the Peace",
+    "zh": "寻找太平绅士"
+   },
+   "joke": {
+    "vi": "Mẹ cần chứng thực bản sao giấy tờ. Đồng nghiệp bảo: “Find a JP.” Mẹ tưởng phải đến tòa án, mặc vest, chuẩn bị lời khai.\nCuối cùng mẹ tìm thấy JP ngồi ở một bàn nhỏ trong… thư viện, là một cụ ông tình nguyện, đeo kính lão, cầm con dấu.\nCụ ký xong, không lấy đồng nào, còn cho mẹ một viên kẹo. Mẹ về khen: “Công lý Úc ngọt thật.”",
+    "en": "Mum needed copies certified. A colleague said: “Find a JP.” Mum assumed that meant court, a suit and a prepared statement.\nShe eventually found the JP at a little desk in… the library: a retired volunteer with reading glasses and a stamp.\nHe signed, charged nothing, and gave her a lolly. Mum reported: “Australian justice is sweet.”",
+    "zh": "妈妈需要认证复印件。同事说：“Find a JP.”妈妈以为要去法院，还穿了西装、准备了陈述。\n结果她在……图书馆的一张小桌前找到了太平绅士：一位戴老花镜、拿着印章的退休志愿者。\n他签了字，分文不取，还给了她一颗糖。妈妈回家说：“澳洲的正义是甜的。”"
+   },
+   "tip": {
+    "vi": "Justice of the Peace (JP) chứng thực bản sao và làm chứng tờ khai miễn phí. Nhiều thư viện, trung tâm mua sắm có lịch JP.",
+    "en": "Justices of the Peace certify copies and witness declarations free of charge. Many libraries and shopping centres host JP sessions.",
+    "zh": "太平绅士免费认证复印件、见证声明。很多图书馆和购物中心有太平绅士服务时段。"
+   }
+  },
+  {
+   "emoji": "✍️",
+   "topic": "politics",
+   "scene": "home",
+   "props": [
+    "📜",
+    "✍️",
+    "😇"
+   ],
+   "title": {
+    "vi": "Tờ khai có tuyên thệ",
+    "en": "The statutory declaration",
+    "zh": "法定声明"
+   },
+   "joke": {
+    "vi": "Ba phải làm “stat dec” xác nhận đã sống chung với mẹ. Đọc dòng “khai sai là phạm tội”, ba run tay.\nBa viết đi viết lại, ghi cả chuyện năm 2019 mẹ giận ba vì quên sinh nhật, “cho trung thực tuyệt đối”.\nMẹ đọc xong gạch đi: “Anh chỉ cần khai sự thật cần thiết thôi. Chuyện sinh nhật để em khai riêng.”",
+    "en": "Dad had to make a “stat dec” confirming he lived with Mum. Reading that false statements are an offence, his hand shook.\nHe rewrote it again and again, even including the time in 2019 Mum was cross because he forgot her birthday, “for complete honesty”.\nMum crossed it out: “Just the relevant facts. I'll make my own declaration about the birthday.”",
+    "zh": "爸爸需要做一份“法定声明”，证明他和妈妈同居。读到“虚假陈述属违法”，他手都抖了。\n他改了一遍又一遍，连2019年忘了妈妈生日被骂的事都写上了，“为了绝对诚实”。\n妈妈把它划掉：“只写相关事实就行。生日的事我单独声明。”"
+   },
+   "tip": {
+    "vi": "Statutory declaration là lời khai viết có giá trị pháp lý; khai sai là phạm tội. Ghi đúng, đủ, rõ ràng, và ký trước người làm chứng hợp lệ.",
+    "en": "A statutory declaration is a legal written statement; false statements are an offence. Keep it accurate and relevant, and sign before an authorised witness.",
+    "zh": "法定声明是具有法律效力的书面陈述，虚假陈述属违法。内容要准确相关，并在授权见证人面前签署。"
+   }
+  },
+  {
+   "emoji": "🏛️",
+   "topic": "politics",
+   "scene": "office",
+   "props": [
+    "🏛️",
+    "🇦🇺",
+    "🎫"
+   ],
+   "title": {
+    "vi": "Tham quan Nhà Quốc hội",
+    "en": "A visit to Parliament House",
+    "zh": "参观国会大厦"
+   },
+   "joke": {
+    "vi": "Cả nhà đi Canberra, ba mua sẵn “vé” trên một trang web lạ, giá 50 đô một người.\nĐến nơi mới biết vào cửa Nhà Quốc hội miễn phí. Ba tiếc 200 đô, đứng thở dài trước cửa.\nBin an ủi: “Ba coi như đóng góp cho nền dân chủ.” Ba gật gù: “Ừ, nhưng lần sau ba sẽ xem trang chính phủ trước.”",
+    "en": "On a Canberra trip, Dad prepaid “tickets” on a dodgy website: $50 each.\nAt the door he learned that entry to Parliament House is free. He stood there sighing over $200.\nBin consoled him: “Think of it as a donation to democracy.” Dad nodded: “Next time I'm checking the official site first.”",
+    "zh": "全家去堪培拉，爸爸在一个奇怪的网站上预付了“门票”，每人50澳元。\n到了才知道国会大厦免费参观。他在门口为200澳元叹气。\n小斌安慰：“就当捐给民主了。”爸爸点头：“下次我先看政府官网。”"
+   },
+   "tip": {
+    "vi": "Vào tham quan Nhà Quốc hội ở Canberra miễn phí (qua kiểm tra an ninh). Luôn kiểm tra thông tin trên trang chính thức .gov.au.",
+    "en": "Entry to Parliament House in Canberra is free, after a security check. Always check the official .gov.au site.",
+    "zh": "堪培拉国会大厦免费参观（需安检）。务必以官方.gov.au网站信息为准。"
+   }
+  },
+  {
+   "emoji": "🔔",
+   "topic": "politics",
+   "scene": "home",
+   "props": [
+    "🍲",
+    "🗣️",
+    "🔨"
+   ],
+   "title": {
+    "vi": "Bà nội hô “Order!” trong bữa tối",
+    "en": "Grandma calls “Order!” at dinner",
+    "zh": "奶奶在饭桌上喊“肃静！”"
+   },
+   "joke": {
+    "vi": "Bà nội xem Question Time mỗi chiều, mê nhất ông Chủ tịch Hạ viện hô “Order! Order!”.\nBữa tối, ba và Bin cãi nhau chuyện bóng đá. Bà gõ đũa vào bát: “ORDER! Bin, con nói trước. Tuấn, ngồi xuống!”\nCả nhà im phăng phắc. Từ đó bữa cơm nào cũng có “phiên chất vấn”, và bà luôn giữ quyền phát biểu cuối.",
+    "en": "Grandma watches Question Time every afternoon and loves the Speaker calling “Order! Order!”.\nAt dinner, Dad and Bin argued about footy. Grandma tapped her chopsticks on her bowl: “ORDER! Bin has the call. Tuấn, resume your seat!”\nSilence. Now every dinner has a “Question Time”, and Grandma always has the final word.",
+    "zh": "奶奶每天下午看质询时间，最喜欢议长喊“Order! Order!”。\n晚饭时，爸爸和小斌为足球吵起来。奶奶用筷子敲碗：“ORDER！小斌先发言。阿俊，坐下！”\n全家鸦雀无声。从此每顿饭都有“质询时间”，最后发言权永远是奶奶的。"
+   },
+   "tip": {
+    "vi": "Question Time ở Quốc hội Liên bang được phát sóng và có thể xem trực tiếp trên trang Aph.gov.au. Một cách vui để học chính trị Úc.",
+    "en": "Federal Question Time is broadcast and streamed on aph.gov.au, a fun way to learn Australian politics.",
+    "zh": "联邦议会质询时间可在aph.gov.au观看直播，是了解澳洲政治的有趣方式。"
+   }
+  },
+  {
+   "emoji": "🏘️",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "👁️",
+    "🏘️",
+    "🤝"
+   ],
+   "title": {
+    "vi": "Biển báo Neighbourhood Watch",
+    "en": "The Neighbourhood Watch sign",
+    "zh": "邻里守望标志"
+   },
+   "joke": {
+    "vi": "Thấy biển “Neighbourhood Watch” đầu phố, bà nội hiểu là “hàng xóm hãy canh”. Bà ngồi canh cửa sổ từ sáng đến tối.\nBà ghi sổ chi tiết: xe giao hàng mấy giờ, chó nhà số 8 đi dạo mấy lần, ai quên đổ rác.\nBuổi họp nhóm, bà mang sổ đến. Mọi người trầm trồ, bầu bà làm điều phối viên. Bà nói: “Ở quê bà làm việc này miễn phí từ lâu rồi.”",
+    "en": "Seeing the “Neighbourhood Watch” sign, Grandma took it literally and watched from the window from dawn till dusk.\nShe kept a detailed log: delivery times, how often number 8's dog went out, who forgot bin night.\nAt the group meeting she brought the log. Everyone was amazed and elected her coordinator. She said: “I did this for free back home for years.”",
+    "zh": "看到街口的“邻里守望”牌子，奶奶就照字面意思，从早到晚守在窗前。\n她详细记录：快递几点来、8号的狗出去几次、谁忘了倒垃圾。\n小组开会时她带去了本子。大家惊叹不已，选她当协调员。她说：“这活我在老家免费干了好多年。”"
+   },
+   "tip": {
+    "vi": "Neighbourhood Watch là mạng lưới cộng đồng giúp hàng xóm quen nhau và chia sẻ thông tin an toàn. Báo việc khẩn cấp qua 000, không khẩn qua 131 444.",
+    "en": "Neighbourhood Watch helps neighbours connect and share safety info. Report emergencies on 000 and non-urgent matters on 131 444.",
+    "zh": "邻里守望帮助邻居互相认识、分享安全信息。紧急情况拨000，非紧急拨131 444。"
+   }
+  },
+  {
+   "emoji": "🥬",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "🥬",
+    "🪴",
+    "📋"
+   ],
+   "title": {
+    "vi": "Danh sách chờ vườn cộng đồng",
+    "en": "The community garden waiting list",
+    "zh": "社区菜园的候补名单"
+   },
+   "joke": {
+    "vi": "Bà nội đăng ký một ô đất ở vườn cộng đồng. Họ báo: “Danh sách chờ khoảng 18 tháng.”\nBà không nản, tuần nào cũng đến giúp tưới nước, nhổ cỏ cho các ô khác, mang theo bánh.\nBa tháng sau, cả vườn tự nguyện nhường bà một góc. Rau muống của bà mọc nhanh nhất vườn, giờ ai cũng xin giống.",
+    "en": "Grandma applied for a plot at the community garden. They said: “The waiting list is about 18 months.”\nUndeterred, she came every week to help water and weed other plots, bringing cakes.\nThree months later the gardeners gave her a corner. Her water spinach grows fastest in the garden, and now everyone wants cuttings.",
+    "zh": "奶奶申请社区菜园的一块地。对方说：“候补名单大约要等18个月。”\n她不灰心，每周都来帮别人浇水除草，还带糕点。\n三个月后，菜园的人主动让给她一个角落。她种的空心菜长得全园最快，现在人人都来要苗。"
+   },
+   "tip": {
+    "vi": "Nhiều hội đồng địa phương có vườn cộng đồng. Tham gia làm tình nguyện là cách tốt để quen người và học cách trồng theo khí hậu Úc.",
+    "en": "Many councils have community gardens. Volunteering is a great way to meet people and learn local growing seasons.",
+    "zh": "很多市政府有社区菜园。做志愿者是认识朋友、了解本地种植季节的好方法。"
+   }
+  },
+  {
+   "emoji": "📮",
+   "topic": "life",
+   "scene": "shop",
+   "props": [
+    "📮",
+    "🧸",
+    "📷"
+   ],
+   "title": {
+    "vi": "Bưu điện bán đủ thứ",
+    "en": "The post office that sells everything",
+    "zh": "什么都卖的邮局"
+   },
+   "joke": {
+    "vi": "Ông nội vào bưu điện gửi thư, ra về với một cuốn sách nấu ăn, một hộp đồ chơi lắp ráp, bộ sạc điện thoại và ảnh hộ chiếu.\nBà hỏi: “Thư gửi chưa?” Ông ngẩn người, móc túi ra, thư vẫn còn nguyên.\nÔng quay lại lần hai, gửi thư xong, mua thêm tấm thiệp. Bà nói: “Lần sau đưa danh sách cho ông.”",
+    "en": "Grandpa went to the post office to send a letter and came home with a cookbook, a building toy, a phone charger and passport photos.\nGrandma asked: “Did you post the letter?” He froze, checked his pocket. Still there.\nHe went back, posted it, and bought a card. Grandma said: “Next time you get a list.”",
+    "zh": "爷爷去邮局寄信，回来时带了一本菜谱、一盒拼装玩具、一个手机充电器和护照照片。\n奶奶问：“信寄了吗？”他愣住，一摸口袋，信还在。\n他又去了一趟，寄完信，还买了张贺卡。奶奶说：“下次给你列清单。”"
+   },
+   "tip": {
+    "vi": "Bưu điện Úc còn chụp ảnh hộ chiếu, nhận đơn hộ chiếu, chứng thực danh tính và bán nhiều đồ dùng khác.",
+    "en": "Australian post offices also take passport photos, lodge passport applications, offer ID checks and sell all sorts of things.",
+    "zh": "澳洲邮局还能拍护照照片、递交护照申请、做身份验证，还卖各种商品。"
+   }
+  },
+  {
+   "emoji": "💈",
+   "topic": "life",
+   "scene": "shop",
+   "props": [
+    "💈",
+    "✂️",
+    "✂️"
+   ],
+   "title": {
+    "vi": "Cắt số hai ở tiệm hớt tóc",
+    "en": "A number two at the barber",
+    "zh": "理发店的“二号”"
+   },
+   "joke": {
+    "vi": "Thợ cắt tóc hỏi ba: “Number two on the sides?” Ba không hiểu, đoán là “kiểu số hai trong menu”, gật đầu.\nNăm phút sau hai bên đầu ba gần như trọc. Ba nhìn gương, im lặng thật lâu.\nAnh thợ: “Lần sau muốn dài hơn thì nói number four.” Ba về nhà, Bin hỏi: “Ba đi lính hả?”",
+    "en": "The barber asked Dad: “Number two on the sides?” Dad didn't understand, guessed it meant “style number two on the menu”, and nodded.\nFive minutes later the sides were almost shaved. Dad stared into the mirror for a long time.\nThe barber: “If you want it longer next time, say number four.” At home Bin asked: “Did you join the army?”",
+    "zh": "理发师问爸爸：“两侧二号？”爸爸没听懂，以为是“菜单上的二号发型”，就点了头。\n五分钟后，两边几乎剃光了。爸爸盯着镜子沉默了很久。\n理发师：“下次想留长点就说四号。”回到家，小斌问：“爸，你去当兵了？”"
+   },
+   "tip": {
+    "vi": "“Number” là cỡ cữ tông-đơ: số càng nhỏ tóc càng ngắn (số 2 khoảng 6 mm). Mang ảnh mẫu cho chắc.",
+    "en": "The “number” is the clipper guard size: the lower, the shorter (a two is about 6 mm). Bring a photo to be safe.",
+    "zh": "“号数”是推子卡尺的大小：数字越小越短（二号约6毫米）。保险起见带张参考照片。"
+   }
+  },
+  {
+   "emoji": "💇",
+   "topic": "life",
+   "scene": "shop",
+   "props": [
+    "💇",
+    "💬",
+    "☕"
+   ],
+   "title": {
+    "vi": "Cô thợ làm tóc thích tám chuyện",
+    "en": "The chatty hairdresser",
+    "zh": "爱聊天的理发师"
+   },
+   "joke": {
+    "vi": "Mẹ đi làm tóc, cô thợ hỏi: “Doing anything nice today?” Mẹ nghĩ phải trả lời hay, kể hết lịch trình cả tuần.\nCô thợ tiếp tục hỏi về con, về quê, về món ăn. Hai tiếng sau, cô biết cả công thức phở bò của mẹ.\nTuần sau cô thợ nhắn: “Tôi nấu phở theo cách chị chỉ, chồng tôi khóc!” Mẹ được giảm giá trọn đời.",
+    "en": "At the salon the hairdresser asked: “Doing anything nice today?” Mum felt she should give a good answer and recited her whole week.\nThe hairdresser kept asking about the kids, home, food. Two hours later she knew Mum's beef phở recipe.\nNext week she texted: “Made your phở, my husband cried!” Mum now gets a lifetime discount.",
+    "zh": "妈妈去做头发，发型师问：“今天有什么好安排吗？”妈妈觉得得好好回答，把一周日程都讲了。\n发型师又问孩子、老家、美食。两小时后，她连妈妈的牛肉河粉配方都知道了。\n下周她发消息：“照你说的做了河粉，我老公感动哭了！”妈妈从此终身打折。"
+   },
+   "tip": {
+    "vi": "Thợ làm tóc ở Úc hay nói chuyện xã giao. Nếu muốn yên tĩnh, có thể lịch sự nói “I'm happy to just relax today”.",
+    "en": "Aussie hairdressers often make small talk. If you'd rather not chat, it's fine to say “I'm happy to just relax today”.",
+    "zh": "澳洲理发师喜欢闲聊。想安静的话，可以礼貌地说“I'm happy to just relax today”。"
+   }
+  },
+  {
+   "emoji": "💊",
+   "topic": "life",
+   "scene": "shop",
+   "props": [
+    "💊",
+    "🪪",
+    "🤧"
+   ],
+   "title": {
+    "vi": "Mua thuốc cảm phải trình giấy",
+    "en": "ID for cold tablets",
+    "zh": "买感冒药要出示证件"
+   },
+   "joke": {
+    "vi": "Ba bị cảm, vào nhà thuốc mua một hộp thuốc nghẹt mũi. Dược sĩ hỏi: “Can I see some photo ID?”\nBa hoảng: “Tôi chỉ bị sổ mũi thôi, không phải tội phạm!” rồi trình bằng lái, tay run.\nDược sĩ cười: “Quy định với loại thuốc này thôi. Anh trông rất lương thiện, chỉ hơi đỏ mũi.”",
+    "en": "Dad had a cold and went to the chemist for decongestant tablets. The pharmacist asked: “Can I see some photo ID?”\nDad panicked: “I just have a runny nose, I'm not a criminal!” and handed over his licence with shaking hands.\nThe pharmacist smiled: “It's just the rule for this medicine. You look very honest, just a bit red in the nose.”",
+    "zh": "爸爸感冒了，去药房买鼻塞药。药剂师问：“能看一下带照片的证件吗？”\n爸爸慌了：“我只是流鼻涕，不是罪犯！”双手颤抖地递上驾照。\n药剂师笑了：“这种药就是这么规定的。您看起来很老实，只是鼻子有点红。”"
+   },
+   "tip": {
+    "vi": "Một số thuốc cảm chứa pseudoephedrine chỉ bán sau quầy, dược sĩ có thể yêu cầu giấy tờ có ảnh. Mang theo bằng lái hoặc thẻ ảnh.",
+    "en": "Some cold medicines containing pseudoephedrine are sold from behind the counter and pharmacists may ask for photo ID.",
+    "zh": "部分含伪麻黄碱的感冒药需在柜台后购买，药剂师可能要求出示带照片的证件。"
+   }
+  },
+  {
+   "emoji": "📱",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "📱",
+    "👵",
+    "🩺"
+   ],
+   "title": {
+    "vi": "Bà nội khám bệnh qua video",
+    "en": "Grandma's telehealth appointment",
+    "zh": "奶奶的视频问诊"
+   },
+   "joke": {
+    "vi": "Bà nội được hẹn khám qua video. Bà mặc áo dài đẹp nhất, trang điểm, ngồi thẳng lưng trước điện thoại từ 30 phút trước.\nBác sĩ gọi đến, chỉ thấy… trần nhà. Bà cầm ngược điện thoại.\nBin chỉnh lại. Bác sĩ cười: “Bà là bệnh nhân lịch sự nhất tuần này.” Bà dặn: “Lần sau bác sĩ cũng mặc đẹp nhé.”",
+    "en": "Grandma had a video appointment with the GP. She wore her best áo dài, put on make-up and sat upright in front of the phone 30 minutes early.\nThe doctor called and saw… the ceiling. Grandma was holding the phone upside down.\nBin fixed it. The doctor laughed: “You're my best-dressed patient this week.” Grandma replied: “Next time you dress up too.”",
+    "zh": "奶奶约了视频看家庭医生。她穿上最漂亮的奥黛，化了妆，提前30分钟端坐在手机前。\n医生打来，只看到……天花板。奶奶把手机拿反了。\n小斌帮她调好。医生笑道：“您是本周穿得最隆重的病人。”奶奶说：“下次你也穿好看点。”"
+   },
+   "tip": {
+    "vi": "Nhiều phòng khám có khám qua điện thoại hoặc video. Hỏi phòng khám về chi phí và cách kết nối trước giờ hẹn; có thể xin thông dịch viên miễn phí.",
+    "en": "Many clinics offer phone or video appointments. Ask about costs and how to connect beforehand; free interpreters are available.",
+    "zh": "很多诊所提供电话或视频问诊。提前问清费用和连接方式；可申请免费口译。"
+   }
+  },
+  {
+   "emoji": "🩸",
+   "topic": "life",
+   "scene": "shop",
+   "props": [
+    "🩸",
+    "🍞",
+    "⏰"
+   ],
+   "title": {
+    "vi": "Xét nghiệm máu phải nhịn ăn",
+    "en": "The fasting blood test",
+    "zh": "空腹抽血"
+   },
+   "joke": {
+    "vi": "Bác sĩ dặn ba đi xét nghiệm máu, “fasting”. Ba nghe thành “fast”, sáng hôm sau chạy hộc tốc đến phòng xét nghiệm lúc 6 giờ.\nTrên đường ba còn tạt vào mua bánh mì ăn cho có sức chạy.\nCô y tá hỏi: “Anh nhịn ăn chưa?” Ba thở hổn hển: “Tôi chạy nhanh lắm rồi!” Ba được hẹn lại hôm sau.",
+    "en": "The GP told Dad to get a blood test, “fasting”. Dad heard “fast”, and next morning rushed to the pathology centre at 6 a.m.\nOn the way he grabbed a bánh mì for energy.\nThe nurse asked: “Have you been fasting?” Dad, panting: “I came as fast as I could!” He was booked in again for tomorrow.",
+    "zh": "医生让爸爸去抽血，要“fasting”。爸爸听成“fast”，第二天早上6点就飞奔去化验所。\n路上他还买了个越南法包补充体力。\n护士问：“您空腹了吗？”爸爸气喘吁吁：“我已经尽快赶来了！”结果被改约到第二天。"
+   },
+   "tip": {
+    "vi": "“Fasting” là nhịn ăn (thường 8–12 tiếng, uống nước lọc được). Làm theo hướng dẫn trên giấy xét nghiệm.",
+    "en": "“Fasting” means not eating, often for 8 to 12 hours, water usually allowed. Follow the instructions on your pathology form.",
+    "zh": "“Fasting”指空腹（通常8到12小时，一般可喝水）。请按化验单上的说明执行。"
+   }
+  },
+  {
+   "emoji": "🌀",
+   "topic": "nature",
+   "scene": "home",
+   "props": [
+    "🌀",
+    "🔦",
+    "🍜"
+   ],
+   "title": {
+    "vi": "Bộ đồ dùng mùa bão",
+    "en": "The cyclone kit",
+    "zh": "飓风应急包"
+   },
+   "joke": {
+    "vi": "Chuyển lên miền Bắc nước Úc, hội đồng phát tờ rơi: “Chuẩn bị bộ đồ dùng mùa bão.” Mẹ chuẩn bị: đèn pin, nước, radio, và… 60 gói mì tôm.\nBa thắc mắc: “Sao nhiều mì vậy?” Mẹ: “Phòng khi bão to và hàng xóm sang chơi.”\nMùa bão qua êm. Hàng xóm vẫn sang chơi để ăn mì. Giờ mì là món đặc sản của cả khu.",
+    "en": "After moving to the Top End, the council's leaflet said: “Prepare your cyclone kit.” Mum packed a torch, water, a radio and… 60 packets of instant noodles.\nDad asked why so many. Mum: “In case it's a big one and the neighbours come over.”\nThe season passed quietly. The neighbours came over anyway, for the noodles. Now they're the street's signature dish.",
+    "zh": "搬到澳洲北部后，市政府传单写着：“准备好飓风应急包。”妈妈准备了手电筒、水、收音机，还有……60包方便面。\n爸爸问为什么这么多。妈妈：“万一风暴大，邻居都来呢。”\n飓风季平安过去。邻居们还是来了，为了吃面。现在方便面成了整条街的招牌菜。"
+   },
+   "tip": {
+    "vi": "Mùa bão ở miền Bắc nước Úc thường từ tháng 11 đến tháng 4. Theo dõi Cục Khí tượng (BoM) và hướng dẫn khẩn cấp của bang.",
+    "en": "Cyclone season in northern Australia generally runs November to April. Follow the Bureau of Meteorology and your state emergency service.",
+    "zh": "澳洲北部飓风季一般为11月至次年4月。请关注气象局（BoM）和所在州应急服务的信息。"
+   }
+  },
+  {
+   "emoji": "📞",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "📞",
+    "🌙",
+    "😴"
+   ],
+   "title": {
+    "vi": "Gọi về quê lúc nửa đêm",
+    "en": "Calling home at the wrong hour",
+    "zh": "半夜打电话回老家"
+   },
+   "joke": {
+    "vi": "Ba hào hứng gọi video về quê lúc 9 giờ tối thứ Bảy ở Sydney để khoe nhà mới.\nỞ quê mới 5 giờ chiều, cả nhà đang nấu cơm. Ba thấy hợp lý. Tuần sau ba gọi lúc 6 giờ sáng Sydney, ở quê là 2 giờ sáng.\nÔng ngoại bắt máy, mắt nhắm mắt mở: “Con ơi, nhà đẹp lắm. Giờ cho ông ngủ tiếp.” Ba lập luôn bảng giờ dán tủ lạnh.",
+    "en": "Dad excitedly video-called home at 9 p.m. Saturday Sydney time to show off the new house.\nIt was 5 p.m. there, everyone cooking dinner. Perfect. The next week he called at 6 a.m. Sydney time: 2 a.m. back home.\nGrandpa answered half asleep: “Beautiful house, son. Now let me sleep.” Dad made a time-zone chart for the fridge.",
+    "zh": "爸爸周六晚9点（悉尼时间）兴奋地视频回老家，展示新房子。\n那边是下午5点，大家正在做饭，刚刚好。下一周他在悉尼早上6点打过去：老家凌晨2点。\n外公迷迷糊糊接起来：“儿子，房子很漂亮。现在让我睡觉。”爸爸做了一张时差表贴在冰箱上。"
+   },
+   "tip": {
+    "vi": "Việt Nam theo giờ UTC+7. Sydney/Melbourne chênh 3 tiếng vào mùa đông, 4 tiếng khi có giờ mùa hè.",
+    "en": "Vietnam is UTC+7. Sydney and Melbourne are 3 hours ahead in winter and 4 hours ahead during daylight saving.",
+    "zh": "越南是UTC+7。悉尼和墨尔本冬季比越南快3小时，夏令时快4小时。"
+   }
+  },
+  {
+   "emoji": "🪪",
+   "topic": "lang",
+   "scene": "office",
+   "props": [
+    "🪪",
+    "🔤",
+    "🔁"
+   ],
+   "title": {
+    "vi": "Họ trước, tên sau, và ba tờ đơn",
+    "en": "Family name first, and three forms later",
+    "zh": "姓在前，名在后，填了三张表"
+   },
+   "joke": {
+    "vi": "Mẹ điền đơn theo kiểu Việt: “Nguyễn Thị Lan”. Thư trả lời gửi đến “Dear Ms Lan”, nhưng thẻ lại in “Thi Lan Nguyen”.\nNgân hàng gọi mẹ là “Ms Thi”, phòng khám gọi “Mrs Nguyen Lan”, trường của Bin gọi “Bin's mum”.\nMẹ quyết định thống nhất: “Family name: Nguyen. Given names: Thi Lan.” Giờ mọi người gọi đúng “Lan”, trừ trường của Bin. Ở đó mẹ vẫn là “Bin's mum”.",
+    "en": "Mum filled in forms Vietnamese-style: “Nguyễn Thị Lan”. Letters came addressed “Dear Ms Lan”, but her card said “Thi Lan Nguyen”.\nThe bank called her “Ms Thi”, the clinic “Mrs Nguyen Lan”, Bin's school “Bin's mum”.\nShe standardised it: “Family name: Nguyen. Given names: Thi Lan.” Now everyone calls her Lan, except Bin's school, where she's still “Bin's mum”.",
+    "zh": "妈妈按越南习惯填表：“Nguyễn Thị Lan”。来信写着“Dear Ms Lan”，卡上却印着“Thi Lan Nguyen”。\n银行叫她“Ms Thi”，诊所叫“Mrs Nguyen Lan”，小斌学校叫她“小斌妈妈”。\n她统一了写法：“姓：Nguyen。名：Thi Lan。”现在大家都叫她Lan，只有小斌学校还叫她“小斌妈妈”。"
+   },
+   "tip": {
+    "vi": "Trên giấy tờ Úc, “Family name/Surname” là họ, “Given names” là tên đệm và tên. Ghi giống hệt hộ chiếu ở mọi nơi.",
+    "en": "On Australian forms, “Family name/Surname” is your last name and “Given names” are the rest. Write it exactly as on your passport, every time.",
+    "zh": "在澳洲表格上，“Family name/Surname”是姓，“Given names”是名。每次都要与护照完全一致。"
+   }
+  },
+  {
+   "emoji": "🏷️",
+   "topic": "lang",
+   "scene": "school",
+   "props": [
+    "🏷️",
+    "🤔",
+    "📝"
+   ],
+   "title": {
+    "vi": "Chọn tên tiếng Anh",
+    "en": "Choosing an English name",
+    "zh": "取个英文名"
+   },
+   "joke": {
+    "vi": "Trước ngày nhập học, cả nhà họp chọn tên tiếng Anh cho Bin. Ba thích “Kevin”, mẹ thích “Brian”, bà nội đề xuất “Bin Bin”.\nNgày đầu, cô giáo đọc danh sách: “Bin?” Cả lớp nhắc lại dễ dàng. Có bạn khen tên ngắn, dễ nhớ.\nBin về nhà tuyên bố: “Con giữ tên Bin.” Bà nội đắc thắng: “Thấy chưa, tên bà đặt là chuẩn quốc tế.”",
+    "en": "Before school started, the family met to choose Bin an English name. Dad liked “Kevin”, Mum liked “Brian”, Grandma proposed “Bin Bin”.\nOn day one, the teacher read the roll: “Bin?” The whole class said it easily. Someone said it was short and cool.\nBin announced at home: “I'm keeping Bin.” Grandma triumphant: “See? My name is internationally approved.”",
+    "zh": "开学前，全家开会给小斌取英文名。爸爸喜欢“Kevin”，妈妈喜欢“Brian”，奶奶提议“Bin Bin”。\n第一天，老师点名：“Bin？”全班轻松念出来，还有同学说名字短又酷。\n小斌回家宣布：“我就叫Bin。”奶奶得意：“看吧，我取的名字国际通用。”"
+   },
+   "tip": {
+    "vi": "Không bắt buộc đổi tên. Có thể đăng ký “preferred name” ở trường; đổi tên chính thức làm qua cơ quan Hộ tịch (BDM) của bang.",
+    "en": "You don't need an English name. Schools can record a preferred name; legal name changes go through your state's Births, Deaths and Marriages registry.",
+    "zh": "不一定要取英文名。学校可登记常用名；正式改名需通过所在州的出生、死亡和婚姻登记处。"
+   }
+  },
+  {
+   "emoji": "🎂",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "🎂",
+    "🔢",
+    "👵"
+   ],
+   "title": {
+    "vi": "Thật ra bà bao nhiêu tuổi?",
+    "en": "How old are you, really?",
+    "zh": "您到底几岁？"
+   },
+   "joke": {
+    "vi": "Cô y tá hỏi tuổi bà nội. Bà đáp: “76.” Cô nhìn giấy tờ: “Ở đây ghi bà 74 tuổi mà?”\nBà giải thích: “Tuổi mụ, cộng một khi sinh, cộng thêm Tết.” Cô y tá rối não, hỏi thêm ba câu.\nCuối cùng cô ghi “74”, rồi nói thêm: “Nhưng bà trông như 65.” Bà tuyên bố từ giờ dùng tuổi Úc vĩnh viễn.",
+    "en": "The nurse asked Grandma her age. “76.” The nurse checked the file: “It says 74 here?”\nGrandma explained: “Traditional age. One at birth, plus one every Lunar New Year.” The nurse's brain buffered through three more questions.\nShe wrote “74” and added: “But you look 65.” Grandma declared she would use Australian age forever.",
+    "zh": "护士问奶奶几岁。“76。”护士看档案：“这里写的是74？”\n奶奶解释：“虚岁，出生就算一岁，每过一个农历新年再加一岁。”护士又问了三个问题，脑子转不过来。\n最后她写了“74”，补了一句：“不过您看起来像65。”奶奶宣布从此永远用澳洲年龄。"
+   },
+   "tip": {
+    "vi": "Trên giấy tờ Úc luôn dùng tuổi theo ngày sinh dương lịch. Ghi ngày sinh đúng như hộ chiếu.",
+    "en": "Australian records always use age from your calendar date of birth, as shown on your passport.",
+    "zh": "澳洲的记录一律以公历出生日期计算年龄，与护照一致。"
+   }
+  },
+  {
+   "emoji": "🧳",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "🧳",
+    "🎁",
+    "⚖️"
+   ],
+   "title": {
+    "vi": "Vali toàn quà của người khác",
+    "en": "A suitcase full of other people's gifts",
+    "zh": "满箱都是别人的礼物"
+   },
+   "joke": {
+    "vi": "Ba về thăm quê, họ hàng khắp nơi nhờ gửi quà: sữa bột, vitamin, dầu gió, thư tay. Vali nặng 46 ký, đồ của ba chỉ có hai cái áo.\nCân ở nhà thấy dư 16 ký, ba lần lượt mặc ba áo khoác, nhét sữa vào túi quần.\nĐến sân bay, ba đi như người tuyết giữa mùa hè. Nhân viên hỏi: “Anh lạnh à?” Ba: “Không, tôi đang chở hộ cả họ.”",
+    "en": "Visiting home, Dad was asked by relatives to carry gifts: milk powder, vitamins, balm, letters. The suitcase hit 46 kg; his own stuff was two shirts.\nThe bathroom scale said 16 kg over, so he put on three jackets and stuffed tins in his pockets.\nHe waddled through the airport like a snowman in summer. Staff asked: “Cold?” Dad: “No, I'm the family courier.”",
+    "zh": "爸爸回老家探亲，亲戚们托他带礼物：奶粉、维生素、风油精、手写信。行李箱46公斤，他自己的东西只有两件衬衫。\n在家一称超重16公斤，他穿上三件外套，口袋里塞满奶粉罐。\n他在机场像夏天里的雪人一样挪动。工作人员问：“冷吗？”爸爸：“不冷，我是全家族的快递员。”"
+   },
+   "tip": {
+    "vi": "Kiểm tra hạn mức hành lý của hãng bay và khai báo thực phẩm, thuốc khi nhập cảnh Úc. Đừng nhận chuyển đồ mà bạn không biết rõ bên trong.",
+    "en": "Check your airline's baggage allowance, and declare food and medicines when entering Australia. Never carry items for others if you don't know what's inside.",
+    "zh": "查清航空公司行李额度，入境澳洲时申报食品和药品。不清楚内容的东西不要替人携带。"
+   }
+  },
+  {
+   "emoji": "🌅",
+   "topic": "life",
+   "scene": "outback",
+   "props": [
+    "🌅",
+    "🧘",
+    "🦜"
+   ],
+   "title": {
+    "vi": "Thái cực quyền lúc bình minh",
+    "en": "Tai chi at dawn",
+    "zh": "黎明太极"
+   },
+   "joke": {
+    "vi": "Bà nội tập thái cực quyền ở công viên lúc 6 giờ sáng. Hôm đầu chỉ có bà và một con chim ác là đứng nhìn.\nTuần sau có thêm một cụ ông chạy bộ dừng lại bắt chước, rồi hai cô dắt chó, rồi một anh mặc vest đi làm.\nGiờ lớp có 15 người, gọi bà là “Sifu”. Con ác là vẫn đứng hàng đầu, chưa bao giờ vắng.",
+    "en": "Grandma practised tai chi in the park at 6 a.m. On day one it was just her and a magpie watching.\nThe next week a jogging retiree stopped to copy her, then two dog walkers, then a man in a suit on his way to work.\nNow the class has 15 people who call her “Sifu”. The magpie still stands in the front row and has never missed a session.",
+    "zh": "奶奶每天早上6点在公园打太极。第一天只有她和一只喜鹊在看。\n下一周，一位晨跑的退休老人停下来跟着学，接着是两位遛狗的女士，再后来是一位穿西装去上班的男士。\n现在班上有15人，都叫她“师傅”。那只喜鹊依旧站在第一排，从未缺席。"
+   },
+   "tip": {
+    "vi": "Nhiều hội đồng có lớp thể dục miễn phí ngoài trời cho người cao tuổi. Hỏi thư viện hoặc trung tâm cộng đồng gần nhà.",
+    "en": "Many councils run free outdoor exercise classes for seniors. Ask at your local library or community centre.",
+    "zh": "很多市政府为长者开设免费户外运动课。可咨询附近图书馆或社区中心。"
+   }
+  },
+  {
+   "emoji": "🎵",
+   "topic": "politics",
+   "scene": "home",
+   "props": [
+    "☎️",
+    "🎵",
+    "⏳"
+   ],
+   "title": {
+    "vi": "Bản nhạc chờ thuộc lòng",
+    "en": "The hold music I can hum",
+    "zh": "我会哼的等待音乐"
+   },
+   "joke": {
+    "vi": "Ba gọi đường dây cơ quan nhà nước, bị chờ máy 58 phút. Bản nhạc chờ lặp lại 40 lần.\nĐến lúc có người bắt máy, ba đang ngân nga theo, quên mất mình định hỏi gì.\nCô nhân viên kiên nhẫn đợi ba nhớ ra. Từ đó tối nào Bin cũng nghe ba hát ru bằng bản nhạc chờ đó, và ngủ ngon lành.",
+    "en": "Dad rang a government phone line and was on hold for 58 minutes. The hold music looped 40 times.\nWhen someone finally answered, Dad was humming along and forgot what he'd called about.\nThe operator waited patiently while he remembered. Now Dad hums that hold music as Bin's lullaby, and Bin sleeps like a log.",
+    "zh": "爸爸打政府热线，等了58分钟。等待音乐循环了40遍。\n终于有人接听时，爸爸正跟着哼，忘了自己要问什么。\n接线员耐心地等他想起来。从此爸爸每晚用那段等待音乐给小斌哼摇篮曲，小斌睡得特别香。"
+   },
+   "tip": {
+    "vi": "Gọi vào đầu giờ sáng hoặc giữa tuần thường ít chờ hơn; nhiều việc làm được trực tuyến qua myGov. Cần thông dịch: gọi TIS National 131 450.",
+    "en": "Calling early in the morning or mid-week often means shorter waits, and many tasks can be done online via myGov. For an interpreter, call TIS National on 131 450.",
+    "zh": "早上一开门或周中打电话通常等得短些，很多事务可在myGov网上办理。需要口译请拨TIS National 131 450。"
+   }
+  },
+  {
+   "emoji": "🔢",
+   "topic": "lang",
+   "scene": "home",
+   "props": [
+    "📱",
+    "🌏",
+    "🔢"
+   ],
+   "title": {
+    "vi": "Bỏ số 0 đi",
+    "en": "Dropping the zero",
+    "zh": "去掉那个零"
+   },
+   "joke": {
+    "vi": "Bà ngoại ở Việt Nam gọi sang mãi không được. Hóa ra bà bấm “+61 0412…”.\nBa giải thích qua Zalo: “Mẹ bỏ số 0 đi.” Bà bỏ luôn số 0… ở cuối số.\nSau ba lần thử, bà gọi được, câu đầu tiên: “Số điện thoại bên Úc khó hơn đề thi đại học!”",
+    "en": "Grandma in Vietnam couldn't get through. Turns out she was dialling “+61 0412…”.\nDad explained by message: “Drop the zero, Mum.” She dropped the zero… at the end of the number.\nThird try, she got through. Her first words: “Australian phone numbers are harder than the university entrance exam!”",
+    "zh": "越南的外婆怎么也打不通。原来她拨的是“+61 0412……”。\n爸爸发消息解释：“妈，把0去掉。”她去掉了……号码最后的那个0。\n第三次终于打通了。她的第一句话：“澳洲电话号码比高考还难！”"
+   },
+   "tip": {
+    "vi": "Gọi số Úc từ nước ngoài: +61 rồi bỏ số 0 đầu. Ví dụ 0412 345 678 thành +61 412 345 678.",
+    "en": "Calling an Australian number from overseas: +61 and drop the leading 0. 0412 345 678 becomes +61 412 345 678.",
+    "zh": "从海外拨打澳洲号码：+61并去掉开头的0。如0412 345 678变成+61 412 345 678。"
+   }
+  },
+  {
+   "emoji": "🏦",
+   "topic": "work",
+   "scene": "office",
+   "props": [
+    "🏦",
+    "🔢",
+    "🎤"
+   ],
+   "title": {
+    "vi": "BSB không phải ban nhạc",
+    "en": "BSB is not a boy band",
+    "zh": "BSB不是男子组合"
+   },
+   "joke": {
+    "vi": "Phòng nhân sự xin ba “BSB and account number”. Ba nhớ ngay đến nhóm nhạc thập niên 90, hỏi lại: “Anh muốn bài nào?”\nChị nhân sự nhịn cười: “BSB là mã ngân hàng sáu số, anh.”\nBa đưa số đúng, nhưng tối đó cả nhà mở nhạc thập niên 90 hát karaoke. Lương về đúng hạn, giọng hát thì không.",
+    "en": "HR asked Dad for his “BSB and account number”. He immediately thought of the '90s band and asked: “Which song do you want?”\nThe HR officer held back a laugh: “BSB is your six-digit bank code.”\nDad gave the right numbers, but that night the family sang '90s karaoke. The pay arrived on time; the singing didn't.",
+    "zh": "人事部向爸爸要“BSB和账号”。他立刻想起90年代那个男团，反问：“你想听哪首？”\n人事忍住笑：“BSB是六位数的银行代码。”\n爸爸给了正确号码，但那晚全家唱起了90年代卡拉OK。工资按时到账，歌声却总是跑调。"
+   },
+   "tip": {
+    "vi": "BSB (Bank-State-Branch) là mã 6 số xác định chi nhánh ngân hàng. Kiểm tra kỹ BSB và số tài khoản khi đưa cho chủ lao động.",
+    "en": "A BSB (Bank-State-Branch) is a six-digit code identifying your bank branch. Double-check it and your account number before giving them to an employer.",
+    "zh": "BSB（银行-州-分行）是识别分行的六位代码。提供给雇主前请仔细核对BSB和账号。"
+   }
+  },
+  {
+   "emoji": "💵",
+   "topic": "life",
+   "scene": "shop",
+   "props": [
+    "🛒",
+    "💵",
+    "💳"
+   ],
+   "title": {
+    "vi": "Rút tiền mặt ở quầy tính tiền",
+    "en": "Cash out with the groceries",
+    "zh": "结账时取现金"
+   },
+   "joke": {
+    "vi": "Cô thu ngân hỏi bà nội: “Any cash out?” Bà tưởng hỏi “có mang tiền mặt không”, liền đưa cả ví ra.\nCô thu ngân giải thích: “Bà có thể rút tiền mặt từ thẻ ngay tại đây.” Bà sáng mắt: “Vậy rút 500!”\nCô cười: “Có giới hạn ạ.” Bà rút vừa đủ, rồi kể cả tuần: “Siêu thị Úc có cả ngân hàng bên trong.”",
+    "en": "The cashier asked Grandma: “Any cash out?” Grandma thought she was asking if she had cash and handed over her whole purse.\nThe cashier explained: “You can withdraw cash from your card right here.” Grandma's eyes lit up: “Then 500!”\nThe cashier smiled: “There's a limit.” Grandma took what she could and told everyone for a week: “Aussie supermarkets have a bank inside.”",
+    "zh": "收银员问奶奶：“Any cash out?”奶奶以为问她有没有带现金，直接把整个钱包递了过去。\n收银员解释：“您可以在这里用卡取现金。”奶奶眼睛一亮：“那取500！”\n收银员笑了：“有限额哦。”奶奶取了能取的金额，接下来一周逢人就说：“澳洲超市里面有银行。”"
+   },
+   "tip": {
+    "vi": "Nhiều siêu thị cho rút tiền mặt khi thanh toán bằng thẻ ghi nợ (debit), có hạn mức. Không mất phí ATM.",
+    "en": "Many supermarkets let you take cash out when paying with a debit card, up to a limit, and it avoids ATM fees.",
+    "zh": "很多超市允许用借记卡结账时取现，有限额，还能省ATM手续费。"
+   }
+  },
+  {
+   "emoji": "🛏️",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "🛏️",
+    "🔌",
+    "❄️"
+   ],
+   "title": {
+    "vi": "Chăn điện và ông nội",
+    "en": "Grandpa and the electric blanket",
+    "zh": "爷爷和电热毯"
+   },
+   "joke": {
+    "vi": "Mùa đông Melbourne, mẹ mua cho ông nội chăn điện. Ông nghi ngờ: “Chăn mà cắm điện? Lỡ giật thì sao?”\nĐêm đầu ông đắp ba lớp chăn bông lên trên chăn điện, rồi bật mức cao nhất.\nNửa đêm ông ra phòng khách ngủ sofa, mồ hôi nhễ nhại: “Ở Úc mùa đông mà như mùa hè ở Sài Gòn.” Sáng mai ông học cách chỉnh mức 1.",
+    "en": "In a Melbourne winter, Mum bought Grandpa an electric blanket. He was suspicious: “A blanket you plug in? What if it zaps me?”\nThe first night he piled three quilts on top and turned it to max.\nAt midnight he moved to the sofa, drenched in sweat: “Australian winter feels like Saigon summer.” Next morning he learned about setting 1.",
+    "zh": "墨尔本的冬天，妈妈给爷爷买了电热毯。他很怀疑：“插电的毯子？电到我怎么办？”\n第一晚他在上面盖了三床棉被，还开到最高档。\n半夜他满头大汗地跑到客厅沙发上睡：“澳洲的冬天像西贡的夏天。”第二天早上他学会了调到1档。"
+   },
+   "tip": {
+    "vi": "Dùng chăn điện an toàn: kiểm tra dây không sờn, không gấp khi bật, không dùng chung với túi chườm nóng, và tắt khi ngủ nếu không có hẹn giờ.",
+    "en": "Electric blanket safety: check for worn cords, don't use it folded or with a hot water bottle, and switch off at bedtime unless it has a timer.",
+    "zh": "电热毯安全：检查电线是否磨损，不要折叠使用或与热水袋同用，没有定时功能的话睡前关掉。"
+   }
+  },
+  {
+   "emoji": "🍂",
+   "topic": "nature",
+   "scene": "home",
+   "props": [
+    "🪜",
+    "🍂",
+    "🔥"
+   ],
+   "title": {
+    "vi": "Dọn máng xối trước mùa cháy",
+    "en": "Clearing the gutters before fire season",
+    "zh": "火灾季前清理檐槽"
+   },
+   "joke": {
+    "vi": "Hàng xóm nhắc: “Clean your gutters before fire season.” Ba trèo thang lên mái, phát hiện máng xối là cả một khu vườn: lá, cỏ, và một cây non cao 30 phân.\nBa không nỡ vứt cây, đem xuống trồng ngoài sân.\nBa năm sau cây đã cao hơn mái nhà. Hàng xóm nhìn lên: “Mate, giờ anh lại phải dọn lá từ chính cây này.”",
+    "en": "The neighbour reminded him: “Clean your gutters before fire season.” Dad climbed up and found a whole garden: leaves, grass and a 30 cm sapling.\nHe couldn't bear to bin the sapling, so he planted it in the yard.\nThree years later it's taller than the roof. The neighbour looked up: “Mate, now you're clearing that tree's leaves out of your gutters.”",
+    "zh": "邻居提醒：“火灾季前要清檐槽。”爸爸爬梯子上去，发现檐槽里是一整个花园：树叶、草，还有一棵30厘米高的小树苗。\n他舍不得扔，拿下来种在院子里。\n三年后，树比屋顶还高。邻居抬头说：“Mate，现在你要从檐槽里清这棵树的叶子了。”"
+   },
+   "tip": {
+    "vi": "Cơ quan cứu hỏa khuyến cáo dọn lá khô trong máng xối và quanh nhà trước mùa cháy rừng, và lập kế hoạch ứng phó cháy cho gia đình.",
+    "en": "Fire services recommend clearing gutters and dry leaves around the house before bushfire season, and having a family bushfire plan.",
+    "zh": "消防部门建议在山火季前清理檐槽和房屋周围的枯叶，并制定家庭山火应对计划。"
+   }
+  },
+  {
+   "emoji": "📬",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "📬",
+    "📦",
+    "🏠"
+   ],
+   "title": {
+    "vi": "Thư vẫn về nhà cũ",
+    "en": "The mail still going to the old house",
+    "zh": "信还寄到旧家"
+   },
+   "joke": {
+    "vi": "Chuyển nhà ba tháng, thư vẫn về địa chỉ cũ. Ba hỏi bưu điện, họ nói: “Bạn chưa đăng ký chuyển tiếp thư.”\nBa tự lái xe về nhà cũ mỗi tuần để lấy thư. Chủ mới thân đến mức để sẵn thư và một cốc trà.\nKhi ba đăng ký chuyển tiếp xong, ông chủ mới buồn: “Thế thứ Bảy này anh không ghé nữa à?” Hai nhà giờ ăn tối với nhau mỗi tháng.",
+    "en": "Three months after moving, mail was still going to the old address. The post office said: “You haven't set up mail redirection.”\nDad drove back every week to collect it. The new owner got so friendly he left the mail out with a cup of tea.\nWhen Dad finally set up redirection, the owner was sad: “So you won't drop by this Saturday?” The families now have dinner monthly.",
+    "zh": "搬家三个月，信还寄到旧地址。邮局说：“您还没办理邮件转寄。”\n爸爸每周开车回旧家取信。新房主跟他熟到每次都准备好信和一杯茶。\n等爸爸终于办好转寄，房主很失落：“那这周六你不来了？”现在两家每月一起吃晚饭。"
+   },
+   "tip": {
+    "vi": "Bưu điện Úc có dịch vụ chuyển tiếp thư (có phí). Nhớ cập nhật địa chỉ mới với ngân hàng, Medicare, ATO và cơ quan di trú.",
+    "en": "Australia Post offers a paid mail redirection service. Also update your address with your bank, Medicare, the ATO and Home Affairs.",
+    "zh": "澳洲邮政提供付费邮件转寄服务。也要记得向银行、Medicare、税务局和内政部更新地址。"
+   }
+  },
+  {
+   "emoji": "🧸",
+   "topic": "life",
+   "scene": "school",
+   "props": [
+    "🧸",
+    "🔄",
+    "📚"
+   ],
+   "title": {
+    "vi": "Thư viện cho mượn đồ chơi",
+    "en": "The toy library",
+    "zh": "玩具图书馆"
+   },
+   "joke": {
+    "vi": "Mẹ phát hiện thư viện đồ chơi: mượn đồ chơi như mượn sách. Bin mượn một bộ xe lửa to, chơi say mê hai tuần.\nĐến ngày trả, Bin ôm xe lửa khóc như chia tay người yêu.\nThủ thư dỗ: “Hôm nay có bộ khủng long mới về.” Bin lau nước mắt, quên luôn xe lửa. Mẹ thở phào: nhà không chật thêm, ví không vơi thêm.",
+    "en": "Mum discovered the toy library: borrow toys like books. Bin borrowed a huge train set and played with it for two weeks straight.\nOn return day, he hugged the train and cried like it was a break-up.\nThe librarian said gently: “A new dinosaur set just came in.” Bin wiped his tears and forgot the train. Mum sighed with relief: no extra clutter, no extra cost.",
+    "zh": "妈妈发现了玩具图书馆：像借书一样借玩具。小斌借了一大套火车，连玩了两周。\n还的那天，他抱着火车哭得像失恋。\n管理员温柔地说：“今天刚到一套新的恐龙。”小斌擦干眼泪，立马忘了火车。妈妈松了口气：家里不多占地方，钱包也不变瘦。"
+   },
+   "tip": {
+    "vi": "Nhiều khu vực có thư viện đồ chơi với phí thành viên thấp. Tiết kiệm tiền và giảm rác thải.",
+    "en": "Many areas have toy libraries with low membership fees. They save money and reduce waste.",
+    "zh": "很多地区有会员费很低的玩具图书馆，既省钱又减少浪费。"
+   }
+  },
+  {
+   "emoji": "🔧",
+   "topic": "life",
+   "scene": "shop",
+   "props": [
+    "🔧",
+    "📻",
+    "☕"
+   ],
+   "title": {
+    "vi": "Quán cà phê sửa đồ",
+    "en": "The repair café",
+    "zh": "维修咖啡馆"
+   },
+   "joke": {
+    "vi": "Cái radio cũ của ông nội hỏng, ba định mua mới. Bà hàng xóm bảo: “Bring it to the repair café.”\nỞ đó, một cụ kỹ sư về hưu mở radio ra, vừa sửa vừa kể chuyện thời trẻ. Ông nội ngồi nghe, kể lại chuyện thời trẻ của mình.\nRadio sửa xong trong 20 phút. Hai ông ngồi nói chuyện thêm ba tiếng. Giờ tháng nào ông nội cũng mang một món đồ “hỏng” đến.",
+    "en": "Grandpa's old radio broke and Dad was going to buy a new one. The neighbour said: “Bring it to the repair café.”\nThere, a retired engineer opened it up and told stories of his youth while fixing it. Grandpa swapped stories of his own.\nThe radio was fixed in 20 minutes. The two men chatted for three more hours. Now Grandpa brings a “broken” item every month.",
+    "zh": "爷爷的老收音机坏了，爸爸打算买新的。邻居说：“拿去维修咖啡馆吧。”\n在那里，一位退休工程师一边修一边讲年轻时的故事，爷爷也讲起了自己的往事。\n收音机20分钟就修好了，两位老人又聊了三个小时。现在爷爷每个月都带一件“坏了”的东西去。"
+   },
+   "tip": {
+    "vi": "Repair café là sự kiện cộng đồng do tình nguyện viên giúp sửa đồ miễn phí hoặc quyên góp tùy tâm. Tìm qua hội đồng địa phương.",
+    "en": "Repair cafés are community events where volunteers help fix items for free or a donation. Check your local council.",
+    "zh": "维修咖啡馆是社区活动，志愿者免费或自愿捐款帮忙修东西。可向当地市政府查询。"
+   }
+  },
+  {
+   "emoji": "🏏",
+   "topic": "lang",
+   "scene": "sport",
+   "props": [
+    "🏏",
+    "📣",
+    "😂"
+   ],
+   "title": {
+    "vi": "Have a go, ya mug!",
+    "en": "Have a go, ya mug!",
+    "zh": "Have a go, ya mug!"
+   },
+   "joke": {
+    "vi": "Xem cricket ở sân, cầu thủ đánh chậm rì, khán giả hét: “Have a go, ya mug!”\nBà nội nghe “mug” là cái cốc, liền đứng dậy giơ cao cốc trà của bà, hét theo cổ vũ.\nCamera chiếu bà lên màn hình lớn. Cả sân vỗ tay, cầu thủ đánh luôn cú sáu điểm. Bà tin là nhờ cốc trà.",
+    "en": "At the cricket, the batter was scoring painfully slowly and the crowd yelled: “Have a go, ya mug!”\nGrandma heard “mug”, stood up and raised her tea mug high, cheering along.\nThe camera put her on the big screen. The whole ground cheered and the batter hit a six. Grandma is sure it was the mug.",
+    "zh": "在球场看板球，击球手得分慢吞吞，观众大喊：“Have a go, ya mug!”\n奶奶听到“mug”（杯子），站起来高举她的茶杯一起欢呼。\n大屏幕给了她一个镜头。全场鼓掌，击球手随即打出一个六分球。奶奶坚信是茶杯的功劳。"
+   },
+   "tip": {
+    "vi": "“Have a go, ya mug!” là câu khán giả cricket giục cầu thủ đánh mạnh dạn hơn. “Mug” ở đây là “đồ ngốc” kiểu đùa.",
+    "en": "“Have a go, ya mug!” is a cricket crowd's call for a batter to play more boldly. Here “mug” means a goose, said in jest.",
+    "zh": "“Have a go, ya mug!”是板球观众催击球手大胆打的喊声。这里的“mug”是开玩笑说“笨蛋”。"
+   }
+  },
+  {
+   "emoji": "🦷",
+   "topic": "lang",
+   "scene": "road",
+   "props": [
+    "🚗",
+    "🦷",
+    "🐢"
+   ],
+   "title": {
+    "vi": "Fang it không phải răng nanh",
+    "en": "Fang it has no fangs",
+    "zh": "Fang it和獠牙无关"
+   },
+   "joke": {
+    "vi": "Trễ giờ đá bóng, đồng đội ngồi ghế sau giục: “Fang it, Tuấn!”\nBa nghe “fang” là răng nanh, nhe răng ra cười cho vui. Xe vẫn chạy đúng 60.\nĐồng đội ôm bụng cười, rồi bảo: “Thôi, đúng tốc độ là tốt nhất. Trễ một chút còn hơn bị phạt.” Ba nhe răng lần nữa, lần này vì đồng ý.",
+    "en": "Running late for footy, a teammate in the back seat urged: “Fang it, Tuấn!”\nDad heard “fang”, bared his teeth in a big grin. The car stayed at exactly 60.\nThe teammate cracked up: “Actually, the speed limit's best. Better late than fined.” Dad bared his teeth again, this time in agreement.",
+    "zh": "踢球要迟到了，后座的队友催道：“Fang it, Tuấn!”\n爸爸听到“fang”（獠牙），咧嘴露出牙齿笑。车速依然是60。\n队友笑得前仰后合：“算了，守速度最好。迟到总比罚款强。”爸爸又咧嘴一笑，这次是表示同意。"
+   },
+   "tip": {
+    "vi": "“Fang it” là lóng cho “chạy nhanh hết cỡ”. Hãy luôn giữ đúng giới hạn tốc độ; camera và phạt điểm ở Úc rất nghiêm.",
+    "en": "“Fang it” is slang for driving flat out. Stick to the limit; speed cameras and demerit points are strict in Australia.",
+    "zh": "“Fang it”是俚语，意为全速飞驰。请遵守限速，澳洲测速摄像头和扣分制度很严格。"
+   }
+  },
+  {
+   "emoji": "🧊",
+   "topic": "lang",
+   "scene": "bbq",
+   "props": [
+    "🧊",
+    "🥤",
+    "🍵"
+   ],
+   "title": {
+    "vi": "Ông nội xin một chai coldie",
+    "en": "Grandpa asks for a coldie",
+    "zh": "爷爷要一瓶coldie"
+   },
+   "joke": {
+    "vi": "Ở tiệc nướng, chú hàng xóm mời: “Want a coldie, mate?” Ông nội không uống bia, nhưng nghĩ “coldie” là đồ uống lạnh, gật đầu.\nChú mang ra một lon bia. Ông nội lịch sự đổ vào cốc trà nóng cho “bớt lạnh”.\nCả bàn im lặng. Chú hàng xóm thử một ngụm, nhăn mặt rồi phá lên cười: “Mate, ông vừa phát minh ra món bia trà Việt Nam.”",
+    "en": "At a barbie the neighbour offered: “Want a coldie, mate?” Grandpa doesn't drink beer, but thought “coldie” meant any cold drink, and nodded.\nThe neighbour brought a can of beer. Grandpa politely poured it into his hot tea “to warm it up”.\nSilence. The neighbour tried a sip, grimaced, then roared: “Mate, you've just invented Vietnamese beer tea.”",
+    "zh": "烧烤时，邻居问：“Want a coldie, mate?”爷爷不喝啤酒，但以为“coldie”是冷饮，就点了头。\n邻居拿来一罐啤酒。爷爷礼貌地把它倒进热茶里“暖一暖”。\n全桌安静。邻居尝了一口，皱眉，然后大笑：“Mate，您刚发明了越南啤酒茶。”"
+   },
+   "tip": {
+    "vi": "“Coldie” là bia lạnh. Không uống rượu bia thì cứ nói “No thanks, I'll have a soft drink” hoặc “water's fine”.",
+    "en": "A “coldie” is a cold beer. If you don't drink, “No thanks, I'll have a soft drink” is perfectly fine.",
+    "zh": "“Coldie”就是冰啤酒。不喝酒的话，说“No thanks, I'll have a soft drink”完全没问题。"
+   }
+  },
+  {
+   "emoji": "📲",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "📲",
+    "🪫",
+    "🚓"
+   ],
+   "title": {
+    "vi": "Bằng lái trên điện thoại hết pin",
+    "en": "The digital licence on a flat phone",
+    "zh": "手机没电的电子驾照"
+   },
+   "joke": {
+    "vi": "Ba khoe với cả nhà: “Giờ bằng lái nằm trong điện thoại, khỏi mang ví!”\nHôm đó cảnh sát kiểm tra hơi thở ngẫu nhiên, hỏi bằng lái. Ba mở điện thoại: màn hình đen thui, hết pin.\nAnh cảnh sát kiên nhẫn đợi ba cắm sạc trên xe. Ba lẩm bẩm: “Công nghệ hiện đại cũng cần cục sạc cổ điển.”",
+    "en": "Dad bragged: “My licence is on my phone now. No more wallet!”\nThat day, at a random breath test, the officer asked for his licence. Dad opened his phone: black screen, flat battery.\nThe officer waited patiently while Dad plugged it into the car charger. Dad muttered: “Modern technology still needs an old-fashioned cable.”",
+    "zh": "爸爸向全家炫耀：“驾照现在在手机里，不用带钱包了！”\n那天遇到随机酒精检测，警察要看驾照。爸爸打开手机：黑屏，没电了。\n警察耐心地等他把手机插到车载充电器上。爸爸嘟囔：“高科技也需要老式充电线。”"
+   },
+   "tip": {
+    "vi": "Một số bang có bằng lái điện tử, nhưng quy định khác nhau. Kiểm tra trang của cơ quan giao thông bang, giữ điện thoại có pin hoặc mang thẻ vật lý.",
+    "en": "Several states offer digital licences, but rules differ. Check your state transport authority, keep your phone charged, or carry the card.",
+    "zh": "多个州提供电子驾照，但规定各异。请查看所在州交通部门的说明，保持手机有电或随身携带实体卡。"
+   }
+  },
+  {
+   "emoji": "🥢",
+   "topic": "food",
+   "scene": "bbq",
+   "props": [
+    "🥢",
+    "🍚",
+    "🤗"
+   ],
+   "title": {
+    "vi": "Đôi đũa cắm đứng trong bát cơm",
+    "en": "Chopsticks standing in the rice",
+    "zh": "插在饭里的筷子"
+   },
+   "joke": {
+    "vi": "Mời đồng nghiệp Úc ăn cơm nhà, anh ấy hào hứng cắm thẳng đôi đũa vào bát cơm để rảnh tay chụp ảnh.\nBà nội hít một hơi, cả nhà nín thở. Mẹ nhẹ nhàng giải thích: ở Việt Nam, đũa cắm đứng giống nén nhang cúng.\nAnh ấy vội rút đũa, xin lỗi rối rít, rồi cúi đầu chào bà ba lần. Bà cười, gắp cho anh miếng thịt to nhất.",
+    "en": "Dad's Aussie colleague came for dinner and excitedly stood his chopsticks upright in the rice to free his hands for a photo.\nGrandma drew a breath; the family froze. Mum gently explained: in Vietnam, chopsticks standing up look like incense at a memorial.\nHe whipped them out, apologised profusely, and bowed to Grandma three times. She laughed and gave him the biggest piece of meat.",
+    "zh": "爸爸的澳洲同事来家里吃饭，为了腾出手拍照，兴奋地把筷子直插在米饭里。\n奶奶倒吸一口气，全家都屏住了呼吸。妈妈轻声解释：在越南，筷子竖插像祭祀时的香。\n他赶紧拔出筷子，连连道歉，还向奶奶鞠了三次躬。奶奶笑了，夹给他最大的一块肉。"
+   },
+   "tip": {
+    "vi": "Giải thích phong tục nhẹ nhàng giúp bạn bè hiểu mà không ngại. Gác đũa lên bát hoặc gác đũa thay vì cắm đứng.",
+    "en": "Explaining customs kindly helps friends learn without embarrassment. Rest chopsticks across the bowl or on a rest instead of upright.",
+    "zh": "温和地解释习俗，能让朋友学习而不尴尬。筷子应横放在碗上或筷架上，而非竖插。"
+   }
+  },
+  {
    "emoji": "🏡",
    "topic": "life",
    "scene": "home",

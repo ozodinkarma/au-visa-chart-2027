@@ -1817,6 +1817,124 @@
      "gov": true
     }
    ]
+  },
+  {
+   "id": "shearers-strike",
+   "year": "1891",
+   "place": {
+    "vi": "Barcaldine và Rockhampton, Queensland",
+    "en": "Barcaldine and Rockhampton, Queensland",
+    "zh": "昆士兰州巴卡尔丁与罗克汉普顿"
+   },
+   "emoji": "🐑",
+   "title": {
+    "vi": "Cuộc đình công thợ xén lông cừu 1891: ba năm khổ sai trên đảo St Helena, và sự ra đời của một đảng chính trị",
+    "en": "The 1891 shearers' strike: three years' hard labour on St Helena Island, and the birth of a political party",
+    "zh": "1891年剪羊毛工人大罢工：圣海伦娜岛三年苦役，以及一个政党的诞生"
+   },
+   "lede": {
+    "vi": "Khi giá len giảm cuối năm 1890, chủ trại cắt lương và quyền lợi của thợ xén lông. Ngày 5/1/1891, các công đoàn họp ở Barcaldine và lập trụ sở ủy ban đình công. Vài tháng sau, các thủ lĩnh bị kết án âm mưu.",
+    "en": "As wool prices fell in late 1890, pastoralists cut shearers' wages and conditions. On 5 January 1891 the unions met at Barcaldine and set up a strike committee headquarters. Within months, the leaders were convicted of conspiracy.",
+    "zh": "1890年底羊毛价格下跌，牧场主削减剪羊毛工人的工资和待遇。1891年1月5日，工会在巴卡尔丁开会，成立罢工委员会总部。几个月后，领导人被判共谋罪。"
+   },
+   "body": {
+    "vi": [
+     "Theo Cục Lưu trữ Bang Queensland, các trại đình công lan khắp Queensland và New South Wales. Đầu tháng 2/1891, chủ trại đưa lao động không thuộc công đoàn từ Victoria lên bằng tàu hỏa; người đình công tháo toa và tìm cách phá một cây cầu đường sắt. Ngày 10/3, khoảng 1.500 người chặn sân ga Barcaldine.",
+     "Tháng 3/1891, 13 người tổ chức bị bắt. Một doanh trại quân đội được dựng gần tòa án Barcaldine, và khoảng 1.000 quân nhân theo dõi các trại đình công. Các thủ lĩnh bị buộc tội nổi loạn (sedition) và âm mưu; những người bị kết án âm mưu nhận ba năm tù có lao động khổ sai trên đảo St Helena. Ngày 26/5/1891, tù nhân được đưa từ nhà giam Rockhampton xuống tàu chính phủ Otter ra đảo.",
+     "Giữa tháng 6/1891 cuộc đình công kết thúc, thợ quay lại làm theo điều kiện của chủ trại. Nhưng năm 1892, các công đoàn lại họp ở Barcaldine để lập “Đảng Chính trị Công nhân”, tiền thân của Công đảng Úc. Thua ở trại cừu, họ chuyển cuộc đấu tranh vào nghị trường."
+    ],
+    "en": [
+     "According to Queensland State Archives, strike camps spread across Queensland and New South Wales. In early February 1891 employers brought in non-union labour by train from Victoria; strikers uncoupled carriages and tried to destroy a railway bridge. On 10 March about 1,500 unionists blocked the Barcaldine railway platform.",
+     "In March 1891 thirteen organisers were arrested. A military camp was set up near the Barcaldine courthouse, and around 1,000 military personnel monitored the strike camps. Leaders were charged with sedition and conspiracy; those convicted of conspiracy were sentenced to three years' imprisonment with hard labour on St Helena Island. On 26 May 1891 prisoners were taken from Rockhampton gaol aboard the government steamer Otter to the island.",
+     "By mid-June 1891 the strike was called off and the shearers returned on the pastoralists' terms. But in 1892 the unions met again at Barcaldine to form the “Workers Political Party”, which later became the Australian Labor Party. Beaten in the woolsheds, they moved the fight into Parliament."
+    ],
+    "zh": [
+     "据昆士兰州档案馆介绍，罢工营地遍布昆士兰和新南威尔士。1891年2月初，雇主用火车从维多利亚运来非工会工人；罢工者摘下车厢，并试图破坏一座铁路桥。3月10日，约1500名工会成员封锁了巴卡尔丁火车站月台。",
+     "1891年3月，13名组织者被捕。巴卡尔丁法院附近设立了军营，约1000名军人监视罢工营地。领导人被控煽动叛乱罪和共谋罪；被判共谋罪者处三年监禁并服苦役，关押在圣海伦娜岛。1891年5月26日，囚犯们从罗克汉普顿监狱被押上政府汽船“水獭号”送往该岛。",
+     "1891年6月中旬，罢工结束，工人按牧场主的条件复工。但在1892年，工会再次在巴卡尔丁开会，成立了“工人政党”，即后来的澳大利亚工党。在剪毛棚里失败后，他们把斗争带进了议会。"
+    ]
+   },
+   "lesson": {
+    "vi": "Thua một trận không có nghĩa là thua cả cuộc; nhiều quyền lao động ở Úc hôm nay bắt đầu từ những thất bại như thế.",
+    "en": "Losing a battle isn't losing the cause; many of today's Australian workplace rights began with defeats like this.",
+    "zh": "输掉一场仗不等于输掉整个事业；今天澳洲的许多劳工权利，正是从这样的失败中起步的。"
+   },
+   "src": [
+    {
+     "t": "Queensland State Archives: Shear power, the shearers' strike of 1891",
+     "u": "https://blogs.archives.qld.gov.au/2021/12/21/shear-power-shearers-strike-of-1891/",
+     "gov": true
+    },
+    {
+     "t": "State Library of Queensland: Shearers' strike 1891",
+     "u": "https://www.slq.qld.gov.au/blog/shearers-strike-1891",
+     "gov": true
+    },
+    {
+     "t": "National Museum of Australia: ALP forms",
+     "u": "https://nma.gov.au/defining-moments/resources/alp-forms",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "cowra-breakout",
+   "year": "1944",
+   "place": {
+    "vi": "Cowra, New South Wales",
+    "en": "Cowra, New South Wales",
+    "zh": "新南威尔士州考拉"
+   },
+   "emoji": "🎺",
+   "title": {
+    "vi": "Vụ vượt trại Cowra: tiếng kèn lúc 2 giờ sáng, hai người lính được truy tặng George Cross, và một khu vườn hòa giải",
+    "en": "The Cowra breakout: a bugle at 2 a.m., two soldiers awarded the George Cross, and a garden of reconciliation",
+    "zh": "考拉越狱事件：凌晨2点的军号、两名追授乔治十字勋章的士兵，以及一座和解花园"
+   },
+   "lede": {
+    "vi": "Khoảng 2 giờ sáng thứ Bảy 5/8/1944, hàng trăm tù binh Nhật ở trại tù binh số 12 gần Cowra lao ra hàng rào trong một cuộc vượt ngục tập thể. Đây là một trong những vụ vượt trại tù binh lớn nhất Thế chiến II.",
+    "en": "At about 2 a.m. on Saturday 5 August 1944, hundreds of Japanese prisoners at No. 12 Prisoner of War Compound near Cowra rushed the wire in a mass breakout, one of the largest POW escapes of the Second World War.",
+    "zh": "1944年8月5日星期六凌晨2点左右，考拉附近第12号战俘营的数百名日本战俘冲向铁丝网集体越狱，这是第二次世界大战中规模最大的战俘越狱事件之一。"
+   },
+   "body": {
+    "vi": [
+     "Theo Đài Tưởng niệm Chiến tranh Úc (AWM), trại B giam 1.104 tù binh, trong tổng số 2.223 tù binh Nhật ở Úc vào tháng 8/1944. Ngày 4/8, trại thông báo sẽ chuyển tù binh dưới cấp hạ sĩ sang trại Hay, sau khi có tin họ bàn chuyện vượt ngục tập thể. Đêm đó, một tiếng kèn hiệu vang lên.",
+     "Vài trăm người thoát ra vùng nông thôn. Trong chín ngày sau, 334 người bị bắt lại. Theo AWM, 234 tù binh Nhật thiệt mạng và 108 người bị thương; phía Úc có ba binh sĩ tử nạn và ba người bị thương trong đêm đó. Hai binh nhì B.G. Hardy và R. Jones bị áp đảo khi giữ vị trí súng máy và được truy tặng Huân chương George Cross.",
+     "Câu chuyện không dừng ở bạo lực. Cowra ngày nay có nghĩa trang chiến tranh Nhật Bản duy nhất ở Úc và một khu vườn Nhật, trở thành biểu tượng hòa giải giữa hai dân tộc từng là kẻ thù. Năm 2024, New South Wales tưởng niệm 80 năm sự kiện."
+    ],
+    "en": [
+     "According to the Australian War Memorial, Camp B held 1,104 prisoners, out of 2,223 Japanese POWs in Australia by August 1944. On 4 August notice was given that prisoners below the rank of lance corporal would be transferred to Hay, after information that a mass outbreak was being discussed. That night a bugle sounded.",
+     "Several hundred escaped into open country. Over the next nine days 334 were retaken. The AWM records 234 Japanese killed and 108 wounded, and three Australian soldiers killed and three wounded on the night. Privates B.G. Hardy and R. Jones were overwhelmed while manning a machine-gun post and were posthumously awarded the George Cross.",
+     "The story doesn't end with violence. Cowra is now home to Australia's only Japanese war cemetery and a Japanese garden, a symbol of reconciliation between former enemies. In 2024 New South Wales marked the 80th anniversary."
+    ],
+    "zh": [
+     "据澳大利亚战争纪念馆（AWM）记载，B营关押着1104名战俘，而1944年8月全澳共有2223名日本战俘。8月4日，在得知战俘正在谋划集体越狱后，营方通知将把下士以下军衔的战俘转往海伊战俘营。当晚，一声军号响起。",
+     "数百人逃入旷野。此后九天内，334人被抓回。据AWM记载，日方234人死亡、108人受伤；澳方当晚有三名士兵阵亡、三人受伤。二等兵B.G.哈迪和R.琼斯在坚守机枪阵地时被压倒，被追授乔治十字勋章。",
+     "故事并未止于暴力。如今考拉拥有澳洲唯一的日本战争公墓和一座日本花园，成为昔日敌国之间和解的象征。2024年，新南威尔士州举行了80周年纪念活动。"
+    ]
+   },
+   "lesson": {
+    "vi": "Những vết thương sâu nhất của chiến tranh vẫn có thể trở thành nơi gặp gỡ, nếu hai bên chọn tưởng nhớ cùng nhau.",
+    "en": "Even the deepest wounds of war can become a meeting place, if both sides choose to remember together.",
+    "zh": "即使是战争最深的伤口，只要双方选择共同纪念，也能成为相遇之地。"
+   },
+   "src": [
+    {
+     "t": "Australian War Memorial: Cowra breakout",
+     "u": "https://www.awm.gov.au/encyclopedia/cowra",
+     "gov": true
+    },
+    {
+     "t": "National Archives of Australia: Cowra breakout, 1944",
+     "u": "https://www.naa.gov.au/help-your-research/fact-sheets/cowra-breakout-1944",
+     "gov": true
+    },
+    {
+     "t": "NSW Government: 80th anniversary of the Cowra breakout",
+     "u": "https://www.nsw.gov.au/media-releases/80th-anniversary-of-cowra-breakout",
+     "gov": true
+    }
+   ]
   }
  ]
 }

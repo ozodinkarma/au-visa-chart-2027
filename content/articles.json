@@ -577,9 +577,890 @@
   "austrade_khaingo": {
    "title": "Austrade: Khai Ngo, building trade ties and connecting cultures (27 June 2025)",
    "url": "https://www.austrade.gov.au/en/news-and-analysis/news/khai-ngo-building-trade-ties-and-connecting-cultures"
+  },
+  "ind_seafood": {
+   "title": "Department of Industry: New seafood country of origin labelling law starts in hospitality settings",
+   "url": "https://www.industry.gov.au/news/new-seafood-country-origin-labelling-law-starts-hospitality-settings"
+  },
+  "bga_seafood": {
+   "title": "business.gov.au: Labelling seafood in your hospitality business",
+   "url": "https://www.business.gov.au/seafoodlabels"
+  },
+  "dfat_obj4": {
+   "title": "DFAT: Vietnam development assistance, inclusive and participatory social and economic development (key investments)",
+   "url": "https://www.dfat.gov.au/geo/vietnam/development-assistance/objective-4-inclusive-and-participatory-social-and-economic-development"
+  },
+  "dfat_a4t": {
+   "title": "DFAT: Vietnam Aus4Transport fact sheet",
+   "url": "https://www.dfat.gov.au/about-us/publications/vietnam-aus4transport-fact-sheet"
+  },
+  "dewr_budget27": {
+   "title": "DEWR: 2026–27 Budget",
+   "url": "https://www.dewr.gov.au/about-department/corporate-reporting/budget/202627-budget"
+  },
+  "daff_blueberry": {
+   "title": "DAFF: Industry Advice Notice 2025-53, market access for Australian fresh blueberries to Vietnam",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/export/controlled-goods/plants-plant-products/ian/2025/2025-53"
+  },
+  "tm_plums": {
+   "title": "Minister for Trade: Plum deal for Australian stone fruit growers",
+   "url": "https://trademinister.gov.au/node/2623"
+  },
+  "emb_edu_min": {
+   "title": "Australian Embassy Vietnam: Australian Education Minister deepens strategic education ties with Vietnam",
+   "url": "https://vietnam.embassy.gov.au/hnoi/MR251211.html"
+  },
+  "tm_dealteams": {
+   "title": "Minister for Trade: Southeast Asia hubs for investment Deal Teams",
+   "url": "https://trademinister.gov.au/node/2564"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-seafood-label",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "check",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Nhãn xuất xứ hải sản tại nhà hàng từ 1/7/2026: quán phở, nhà hàng Việt và chuỗi tôm nhập khẩu",
+    "en": "Seafood origin labels in restaurants from 1 July 2026: phở shops, Vietnamese kitchens and the imported prawn chain",
+    "zh": "2026年7月1日起餐厅须标注海鲜产地：越南粉店、越南餐厅与进口虾供应链"
+   },
+   "lede": {
+    "vi": "Từ 1/7/2026, mọi nơi bán hải sản để ăn ngay, từ nhà hàng, quán mang về đến quán rượu và xe đồ ăn, phải cho khách biết hải sản là của Úc (A), nhập khẩu (I) hay pha trộn (M).",
+    "en": "From 1 July 2026, every business serving seafood for immediate consumption, from restaurants and takeaways to pubs and food trucks, must tell customers whether it is Australian (A), imported (I) or mixed (M).",
+    "zh": "自2026年7月1日起，所有供应即食海鲜的商家，从餐厅、外卖店到酒吧和餐车，都必须告知顾客海鲜是澳洲产（A）、进口（I）还是混合（M）。"
+   },
+   "body": {
+    "vi": [
+     "Theo Bộ Công nghiệp, nhãn phải rõ ràng, dễ thấy, bằng tiếng Anh và khách phải nhìn thấy trước khi gọi món. Có thể dùng chữ viết tắt A/I/M kèm chú thích, hoặc ghi đầy đủ Australian, imported, mixed. Trước khi bắt buộc, doanh nghiệp đã có 12 tháng chuyển tiếp. Luật Người tiêu dùng Úc do cơ quan liên bang và bang thực thi.",
+     "Đây là chuyện sát sườn với cộng đồng người Việt: rất nhiều quán phở, bún, cơm tấm và nhà hàng hải sản do người Việt điều hành. Một bài trước trong mục này đã nêu Việt Nam là nguồn cung tôm lớn cho Úc, nên món tôm nhập ghi “I” là điều bình thường, miễn ghi đúng. Thực đơn, bảng gọi món và thực đơn trên ứng dụng giao hàng đều cần được rà lại.",
+     "Luật mới cũng tạo việc làm nhỏ nhưng thật: người làm bếp và quản lý quán cần nắm quy định, nhà cung cấp phải đưa thông tin xuất xứ cho khách sỉ, và người song ngữ có thể giúp chủ quán lớn tuổi hiểu hướng dẫn. Đây là thông tin chung; chi tiết xem business.gov.au hoặc cơ quan bảo vệ người tiêu dùng của bang."
+    ],
+    "en": [
+     "According to the Department of Industry, labels must be clear, prominent, legible and in English, and customers must see them before ordering. Businesses can use A/I/M with a legend, or spell out Australian, imported and mixed. A 12-month transition period came before the rules became mandatory. The Australian Consumer Law is enforced by Commonwealth, state and territory regulators.",
+     "This matters to the Vietnamese community: many phở, bún, broken-rice and seafood restaurants are Vietnamese-run. An earlier article in this section noted Vietnam is a major prawn supplier to Australia, so imported prawns marked “I” are perfectly normal, as long as the label is accurate. Printed menus, menu boards and delivery-app menus all need checking.",
+     "The law creates small but real work: cooks and managers must know the rules, suppliers need to pass origin information to wholesale customers, and bilingual staff can help older owners understand the guidance. This is general information; see business.gov.au or your state consumer protection agency for details."
+    ],
+    "zh": [
+     "据工业部介绍，标签必须清晰、显眼、易读、使用英文，并让顾客在点餐前看到。商家可使用A/I/M缩写并附图例，也可写全Australian、imported、mixed。规定强制执行前有12个月过渡期。澳大利亚消费者法由联邦及各州、领地监管机构执行。",
+     "这与越南社区息息相关：许多河粉、米线、碎米饭和海鲜餐厅由越南人经营。本栏目之前的文章提到越南是澳洲的重要虾类供应国，所以进口虾标注“I”很正常，关键是标注准确。纸质菜单、点餐牌和外卖平台菜单都需要检查。",
+     "新法也带来实实在在的小岗位：厨师和店长需要了解规定，供应商需向批发客户提供产地信息，双语员工可以帮助年长店主理解指引。本文为一般信息，详情请查看business.gov.au或所在州的消费者保护机构。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Quán có món hải sản: ghi A, I hoặc M trên thực đơn từ 1/7/2026, kể cả thực đơn giao hàng.",
+    "en": "If you serve seafood, mark A, I or M on the menu from 1 July 2026, delivery menus included.",
+    "zh": "供应海鲜的商家：自2026年7月1日起在菜单上标注A、I或M，外卖菜单也不例外。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Bắt buộc từ",
+      "en": "Mandatory from",
+      "zh": "强制执行"
+     },
+     "value": {
+      "vi": "1/7/2026",
+      "en": "1 Jul 2026",
+      "zh": "2026年7月1日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thời gian chuyển tiếp",
+      "en": "Transition period",
+      "zh": "过渡期"
+     },
+     "value": {
+      "vi": "12 tháng",
+      "en": "12 months",
+      "zh": "12个月"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ba loại nhãn",
+      "en": "Label types",
+      "zh": "标签类型"
+     },
+     "value": {
+      "vi": "A · I · M",
+      "en": "A · I · M",
+      "zh": "A · I · M"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngôn ngữ nhãn",
+      "en": "Label language",
+      "zh": "标签语言"
+     },
+     "value": {
+      "vi": "Tiếng Anh",
+      "en": "English",
+      "zh": "英文"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Liệt kê món có hải sản",
+     "en": "List every seafood dish",
+     "zh": "列出所有海鲜菜品"
+    },
+    {
+     "vi": "Hỏi nhà cung cấp xuất xứ",
+     "en": "Ask suppliers for origin",
+     "zh": "向供应商确认产地"
+    },
+    {
+     "vi": "Ghi A, I hoặc M",
+     "en": "Mark A, I or M",
+     "zh": "标注A、I或M"
+    },
+    {
+     "vi": "Rà cả thực đơn giao hàng",
+     "en": "Check delivery menus too",
+     "zh": "同步检查外卖菜单"
+    }
+   ],
+   "src": [
+    "ind_seafood",
+    "bga_seafood",
+    "daff_prawns"
+   ]
+  },
+  {
+   "id": "vn-trade-great-tourism",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "heart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "A$67,4 triệu cho phụ nữ dân tộc thiểu số ở Lào Cai và Sơn La: du lịch, nông nghiệp và nghề bếp",
+    "en": "A$67.4 million for ethnic minority women in Lao Cai and Son La: tourism, farming and kitchen skills",
+    "zh": "6740万澳元支持老街和山罗少数民族妇女：旅游、农业与厨艺"
+   },
+   "lede": {
+    "vi": "Chương trình GREAT (Nông nghiệp và Du lịch Bình đẳng, Có trách nhiệm giới) của Úc trị giá A$67,4 triệu giai đoạn 2017–27, tập trung vào phụ nữ dân tộc thiểu số ở hai tỉnh Tây Bắc.",
+    "en": "Australia's GREAT program (Gender-Responsive Equitable Agriculture and Tourism) is worth A$67.4 million over 2017–27 and focuses on ethnic minority women in two north-western provinces.",
+    "zh": "澳大利亚的GREAT项目（性别敏感的公平农业与旅游）在2017–27年间投入6740万澳元，重点支持西北两省的少数民族妇女。"
+   },
+   "body": {
+    "vi": [
+     "Theo DFAT, GREAT làm việc với chính quyền cấp tỉnh, huyện và xã; đối tác chính là Ủy ban Nhân dân tỉnh Lào Cai và Sơn La. Chương trình nằm trong nhóm Aus4Equality về phát triển kinh tế xã hội bao trùm. Cũng trong nhóm này có dự án Her Turn (A$0,83 triệu, 2018–26) với KOTO, đào tạo nghề và khởi nghiệp cho phụ nữ nông thôn và dân tộc thiểu số.",
+     "Vì sao chuyện này liên quan tới thương mại và di cư? Du lịch cộng đồng và nông sản đặc sản vùng cao là chuỗi giá trị có thể kết nối với khách và nhà nhập khẩu Úc. Kỹ năng phục vụ, nấu ăn, quản lý homestay là kỹ năng dịch chuyển được, phù hợp với nhu cầu lao động du lịch, khách sạn mà các bài khác trong mục này đã nêu.",
+     "Với người Việt ở Úc, đây là cơ hội làm cầu nối: hướng dẫn viên song ngữ, công ty lữ hành đưa khách Úc lên Tây Bắc, hoặc doanh nghiệp nhập khẩu nông sản vùng cao phải qua kiểm dịch Úc. Lưu ý: các dự án viện trợ không phải con đường di cư; muốn sang Úc làm việc vẫn phải đáp ứng điều kiện visa."
+    ],
+    "en": [
+     "According to DFAT, GREAT works with provincial, district and commune authorities; its main counterparts are the Provincial People's Committees of Lao Cai and Son La. It sits within the Aus4Equality group of inclusive development investments. The same group includes Her Turn (A$0.83 million, 2018–26) with KOTO, providing vocational and entrepreneurship training for disadvantaged rural and ethnic minority women.",
+     "Why does this matter for trade and migration? Community tourism and highland specialty produce are value chains that can link to Australian visitors and importers. Hospitality, cooking and homestay management are portable skills that match the tourism and hospitality workforce needs covered elsewhere in this section.",
+     "For Vietnamese Australians it's a bridge-building opportunity: bilingual guides, tour operators bringing Australians to the north-west, or importers of highland produce that must clear Australian biosecurity. Note: aid projects are not a migration pathway; working in Australia still requires meeting visa criteria."
+    ],
+    "zh": [
+     "据澳外交贸易部（DFAT）介绍，GREAT与省、县、乡三级政府合作，主要对口单位是老街省和山罗省人民委员会。该项目属于“Aus4Equality”包容性发展投资系列。同一系列还包括与KOTO合作的“Her Turn”项目（83万澳元，2018–26），为农村弱势和少数民族妇女提供职业与创业培训。",
+     "这与贸易和移民有什么关系？社区旅游和高原特色农产品构成的价值链，可以连接澳洲游客和进口商。餐饮服务、烹饪、民宿管理都是可迁移的技能，与本栏目其他文章提到的旅游和酒店业用工需求相吻合。",
+     "对在澳越南人而言，这是搭桥的机会：双语导游、带澳洲游客去西北的旅行社，或进口须通过澳洲检疫的高原农产品的企业。注意：援助项目不是移民途径，来澳工作仍须符合签证条件。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Kỹ năng du lịch cộng đồng và nghề bếp là cầu nối kinh tế Úc–Việt, nhưng không thay thế điều kiện visa.",
+    "en": "Community tourism and kitchen skills bridge the two economies, but they don't replace visa criteria.",
+    "zh": "社区旅游和厨艺技能是澳越经济的桥梁，但不能替代签证条件。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Vốn GREAT",
+      "en": "GREAT funding",
+      "zh": "GREAT经费"
+     },
+     "value": {
+      "vi": "A$67,4 tr",
+      "en": "A$67.4m",
+      "zh": "6740万澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Giai đoạn",
+      "en": "Period",
+      "zh": "期限"
+     },
+     "value": {
+      "vi": "2017–27",
+      "en": "2017–27",
+      "zh": "2017–27"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tỉnh",
+      "en": "Provinces",
+      "zh": "省份"
+     },
+     "value": {
+      "vi": "Lào Cai, Sơn La",
+      "en": "Lao Cai, Son La",
+      "zh": "老街、山罗"
+     }
+    },
+    {
+     "label": {
+      "vi": "Her Turn (KOTO)",
+      "en": "Her Turn (KOTO)",
+      "zh": "Her Turn（KOTO）"
+     },
+     "value": {
+      "vi": "A$0,83 tr",
+      "en": "A$0.83m",
+      "zh": "83万澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Phụ nữ vùng cao học nghề",
+     "en": "Highland women gain skills",
+     "zh": "高原妇女学技能"
+    },
+    {
+     "vi": "Homestay, nông sản đặc sản",
+     "en": "Homestays and specialty produce",
+     "zh": "民宿与特色农产品"
+    },
+    {
+     "vi": "Khách và nhà nhập khẩu Úc",
+     "en": "Australian visitors and importers",
+     "zh": "澳洲游客与进口商"
+    },
+    {
+     "vi": "Cầu nối song ngữ",
+     "en": "Bilingual bridge-builders",
+     "zh": "双语桥梁人才"
+    }
+   ],
+   "src": [
+    "dfat_obj4",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-aus4transport",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "map",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Aus4Transport: Úc giúp Việt Nam chuẩn bị dự án giao thông, kéo về 446 triệu USD vốn đầu tư",
+    "en": "Aus4Transport: Australia helps Vietnam prepare transport projects, leveraging US$446 million in financing",
+    "zh": "Aus4Transport：澳洲协助越南筹备交通项目，撬动4.46亿美元融资"
+   },
+   "lede": {
+    "vi": "Theo DFAT, chương trình Aus4Transport đã giúp huy động tổng cộng 446 triệu USD vốn cho hạ tầng giao thông và chuẩn bị ba dự án xây dựng lớn do các ngân hàng phát triển đa phương và Chính phủ Việt Nam đồng tài trợ.",
+    "en": "According to DFAT, Aus4Transport has leveraged a total of US$446 million in transport infrastructure financing and prepared three major construction projects co-funded by multilateral development banks and the Government of Vietnam.",
+    "zh": "据DFAT介绍，Aus4Transport项目已撬动共计4.46亿美元的交通基础设施融资，并为三个由多边开发银行和越南政府共同出资的大型建设项目做了前期准备。"
+   },
+   "body": {
+    "vi": [
+     "Mục tiêu của chương trình là giúp Bộ Giao thông Vận tải Việt Nam xây dựng đề xuất dự án chất lượng nhanh hơn, thúc đẩy hợp tác công tư (PPP) và nâng cao năng lực cho cán bộ ngành đường bộ, đường sắt và đường thủy nội địa. Tờ thông tin nêu hai dự án: thiết kế kỹ thuật chi tiết kết nối đường bộ cho Tây Nguyên và miền núi phía Bắc, và cập nhật nghiên cứu khả thi đường thủy khu vực phía Nam ở Đồng bằng sông Cửu Long.",
+     "Chương trình có 14 hoạt động nâng cao năng lực với 39 cơ quan nhà nước, tỷ lệ nữ tham gia đạt 40%, và hơn 2.000 người dân tộc thiểu số được tham vấn. Bình đẳng giới và hòa nhập xã hội được lồng ghép vào mọi hoạt động.",
+     "Cơ hội cho người song ngữ: các công ty tư vấn kỹ thuật, quy hoạch, logistics của Úc làm việc với Việt Nam cần kỹ sư, chuyên viên PPP, phiên dịch kỹ thuật hiểu cả hai hệ thống. Ở Úc, kỹ sư xây dựng dân dụng vẫn là nghề thường xuyên được tuyển; muốn làm việc tại Úc cần thẩm định kỹ năng và visa phù hợp. Đây là thông tin chung, không phải tư vấn di trú."
+    ],
+    "en": [
+     "The program aims to help Vietnam's Ministry of Transport develop high-quality project proposals faster, encourage public-private partnerships, and build capacity for transport professionals across roads, railways and inland waterways. The fact sheet names two projects: detailed engineering designs for road connectivity in the Central Highlands and Northern Mountain provinces, and a feasibility study update for Southern Region Waterways in the Mekong Delta.",
+     "It runs 14 capacity-development activities with 39 public agencies, has reached 40% female participation, and consulted more than 2,000 ethnic minority people. Gender equality and social inclusion are built into every activity.",
+     "For bilinguals: Australian engineering, planning and logistics consultancies working with Vietnam need engineers, PPP specialists and technical interpreters who understand both systems. In Australia, civil engineers are regularly in demand; working here requires a skills assessment and a suitable visa. This is general information, not migration advice."
+    ],
+    "zh": [
+     "项目旨在帮助越南交通运输部更快地编制高质量项目建议，推动公私合作（PPP），并提升公路、铁路和内河航运领域专业人员的能力。资料列出两个项目：中部高原和北部山区道路互联的详细工程设计，以及湄公河三角洲南部水道可行性研究更新。",
+     "项目开展了14项能力建设活动，涉及39个公共机构，女性参与率达40%，并征询了2000多名少数民族群众的意见。性别平等和社会包容融入了每项活动。",
+     "双语人才的机会：与越南合作的澳洲工程、规划和物流咨询公司，需要熟悉两国体系的工程师、PPP专家和技术口译。在澳洲，土木工程师长期有需求；来澳工作须通过技能评估并持有合适签证。本文为一般信息，不构成移民建议。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Hạ tầng giao thông Việt Nam là đất dụng võ cho kỹ sư và chuyên viên PPP song ngữ.",
+    "en": "Vietnam's transport build-out is a stage for bilingual engineers and PPP specialists.",
+    "zh": "越南交通建设是双语工程师和PPP专家的用武之地。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Vốn huy động",
+      "en": "Financing leveraged",
+      "zh": "撬动融资"
+     },
+     "value": {
+      "vi": "446 tr USD",
+      "en": "US$446m",
+      "zh": "4.46亿美元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cơ quan tham gia",
+      "en": "Public agencies",
+      "zh": "参与机构"
+     },
+     "value": {
+      "vi": "39",
+      "en": "39",
+      "zh": "39"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tỷ lệ nữ",
+      "en": "Female participation",
+      "zh": "女性参与"
+     },
+     "value": {
+      "vi": "40%",
+      "en": "40%",
+      "zh": "40%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Người DTTS được tham vấn",
+      "en": "Ethnic minority people consulted",
+      "zh": "征询少数民族人数"
+     },
+     "value": {
+      "vi": "2.000+",
+      "en": "2,000+",
+      "zh": "2000+"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Úc hỗ trợ chuẩn bị dự án",
+     "en": "Australia supports project prep",
+     "zh": "澳洲支持项目准备"
+    },
+    {
+     "vi": "Ngân hàng phát triển cùng tài trợ",
+     "en": "Development banks co-fund",
+     "zh": "开发银行共同出资"
+    },
+    {
+     "vi": "Đường bộ, đường thủy được xây",
+     "en": "Roads and waterways get built",
+     "zh": "道路与水道建成"
+    },
+    {
+     "vi": "Kỹ sư song ngữ có việc",
+     "en": "Work for bilingual engineers",
+     "zh": "双语工程师就业"
+    }
+   ],
+   "src": [
+    "dfat_a4t",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-tra-budget27",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "doc",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Ngân sách 2026–27: A$75,1 triệu cho hệ thống thẩm định tay nghề thợ mới, gắn với giấy phép hành nghề",
+    "en": "Budget 2026–27: A$75.1 million for a new trade skills assessment system linked to occupational licensing",
+    "zh": "2026–27年度预算：7510万澳元打造与职业执照挂钩的新技工技能评估系统"
+   },
+   "lede": {
+    "vi": "Ngân sách 2026–27 của Bộ Việc làm (DEWR) dành A$75,1 triệu trong bốn năm để xây hệ thống thẩm định tay nghề thợ mới, trong đó tích hợp giấy phép hành nghề vào thẩm định của Trades Recognition Australia (TRA).",
+    "en": "DEWR's 2026–27 Budget provides A$75.1 million over four years for a new trade skills assessment system, including integrating occupational licensing into Trades Recognition Australia (TRA) assessments.",
+    "zh": "就业与劳资关系部（DEWR）2026–27年度预算在四年内投入7510万澳元建设新的技工技能评估系统，包括把职业执照纳入澳大利亚技工认证局（TRA）的评估。"
+   },
+   "body": {
+    "vi": [
+     "Một bài trong mục này từng nhắc: với thợ điện, thợ ống nước, có visa chưa đủ, còn phải có giấy phép của bang. Biện pháp mới nhằm gắn hai bước này gần nhau hơn. Chi phí dự kiến được thu hồi đầy đủ trong trung hạn, nghĩa là người nộp đơn có thể phải trả phí.",
+     "Ngân sách còn có A$5,6 triệu trong ba năm để TRA chạy chương trình công nhận kỹ năng cho người đang ở Úc với visa không thuộc diện tay nghề; A$4,5 triệu trong bốn năm để tăng giám sát các cơ quan thẩm định (Assessing Authorities); và A$85,2 triệu trong bốn năm để củng cố hệ thống di cư tay nghề. Bộ cũng sẽ tham vấn về một vị trí ủy viên di cư tay nghề.",
+     "Với người Việt đang làm thợ ở Úc theo visa sinh viên, bạn đời hay working holiday, đây là tin đáng theo dõi, nhưng chi tiết như ai đủ điều kiện, bắt đầu khi nào, phí bao nhiêu chưa được công bố trong trang ngân sách. Đừng trả tiền cho dịch vụ hứa “bảo đảm” kết quả; theo dõi trang TRA và DEWR, và hỏi đại lý di trú có đăng ký OMARA."
+    ],
+    "en": [
+     "An earlier article in this section noted that for electricians and plumbers a visa isn't enough; a state licence is needed too. The new measure aims to bring those two steps closer together. Costs are expected to be fully recovered over the medium term, which suggests applicants may pay fees.",
+     "The Budget also includes A$5.6 million over three years for TRA to run a skills recognition program for onshore non-skilled visa holders; A$4.5 million over four years for more oversight of Assessing Authorities; and A$85.2 million over four years to strengthen the skilled migration system. The department will also consult on a skills migration commissioner.",
+     "For Vietnamese working in trades in Australia on student, partner or working holiday visas, this is worth watching, but eligibility, start dates and fees weren't on the budget page. Don't pay anyone promising a “guaranteed” result; follow TRA and DEWR, and ask an OMARA-registered agent."
+    ],
+    "zh": [
+     "本栏目之前的文章提到：电工、水管工光有签证还不够，还需要州政府颁发的执照。新措施旨在把这两步更紧密地结合起来。成本预计在中期内全额回收，意味着申请人可能需要付费。",
+     "预算还包括：三年560万澳元，用于TRA为在澳持非技术类签证者开展技能认证项目；四年450万澳元，用于加强对评估机构的监管；四年8520万澳元，用于强化技术移民体系。该部还将就设立技术移民专员进行咨询。",
+     "对于持学生、配偶或打工度假签证在澳从事技工工作的越南人，这值得关注，但资格、启动时间和费用在预算页面上尚未公布。不要向承诺“保证”结果的人付钱；请关注TRA和DEWR官网，并咨询OMARA注册代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Thẩm định tay nghề và giấy phép sẽ gần nhau hơn; chờ hướng dẫn chính thức trước khi nộp đơn hay trả phí.",
+    "en": "Skills assessment and licensing are moving closer; wait for official guidance before applying or paying.",
+    "zh": "技能评估与执照将更紧密衔接；申请或付费前请等待官方指引。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Hệ thống thẩm định mới",
+      "en": "New assessment system",
+      "zh": "新评估系统"
+     },
+     "value": {
+      "vi": "A$75,1 tr",
+      "en": "A$75.1m",
+      "zh": "7510万澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Công nhận kỹ năng tại Úc",
+      "en": "Onshore skills recognition",
+      "zh": "在澳技能认证"
+     },
+     "value": {
+      "vi": "A$5,6 tr",
+      "en": "A$5.6m",
+      "zh": "560万澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Giám sát cơ quan thẩm định",
+      "en": "Assessing Authority oversight",
+      "zh": "评估机构监管"
+     },
+     "value": {
+      "vi": "A$4,5 tr",
+      "en": "A$4.5m",
+      "zh": "450万澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Củng cố di cư tay nghề",
+      "en": "Skilled migration system",
+      "zh": "技术移民体系"
+     },
+     "value": {
+      "vi": "A$85,2 tr",
+      "en": "A$85.2m",
+      "zh": "8520万澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Kiểm tra nghề trong danh sách",
+     "en": "Check your occupation's list",
+     "zh": "核对职业清单"
+    },
+    {
+     "vi": "Thẩm định qua TRA",
+     "en": "Skills assessment via TRA",
+     "zh": "通过TRA评估"
+    },
+    {
+     "vi": "Giấy phép hành nghề của bang",
+     "en": "State occupational licence",
+     "zh": "州职业执照"
+    },
+    {
+     "vi": "Chọn visa phù hợp",
+     "en": "Choose a suitable visa",
+     "zh": "选择合适签证"
+    }
+   ],
+   "src": [
+    "dewr_budget27",
+    "tra_constr",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-fruit-access",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "globe",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Mận và việt quất Úc sang Việt Nam, chanh dây Việt sang Úc: mở cửa trái cây hai chiều",
+    "en": "Aussie plums and blueberries to Vietnam, Vietnamese passionfruit to Australia: two-way fruit access",
+    "zh": "澳洲李子、蓝莓输越，越南百香果输澳：水果双向准入"
+   },
+   "lede": {
+    "vi": "Mận Úc được phép xuất sang Việt Nam trong một thỏa thuận hai chiều cho chanh dây Việt Nam vào Úc. Ngày 10/10/2025, Bộ Nông nghiệp Úc thông báo Việt Nam đã cấp phép cho việt quất tươi của Úc.",
+    "en": "Australian plums gained access to Vietnam in a two-way deal that also opened Australia to Vietnamese passionfruit. On 10 October 2025, the Department of Agriculture announced Vietnam had granted access for Australian fresh blueberries.",
+    "zh": "澳洲李子获准出口越南，这是一项双向协议，同时允许越南百香果进入澳洲。2025年10月10日，澳洲农业部宣布越南已批准澳洲新鲜蓝莓准入。"
+   },
+   "body": {
+    "vi": [
+     "Theo Bộ trưởng Thương mại, xuất khẩu nông, lâm, thủy sản của Úc sang Việt Nam đạt A$3,7 tỷ năm 2023–24, và Việt Nam là thị trường xuất khẩu lớn thứ sáu. Đào và xuân đào Úc đã có quyền tiếp cận từ trước; việt quất Úc và bưởi Việt Nam khi đó đang trong đàm phán, và việt quất đã được mở cửa vào tháng 10/2025.",
+     "Xuất khẩu theo nghị định thư không đơn giản: vườn và nhà đóng gói phải được Bộ Nông nghiệp công nhận hằng năm và qua kiểm tra; cơ sở xử lý (lạnh, chiếu xạ, xông hơi) phải được đăng ký; người giám sát vườn phải hoàn thành đào tạo trực tuyến. Mỗi bước là một công việc cụ thể.",
+     "Chuỗi này cần người: hái và đóng gói ở vùng trồng, nơi nhiều bạn trẻ Việt làm việc theo visa Work and Holiday 462; nhân viên kiểm dịch và tuân thủ; nhân viên logistics lạnh; và người song ngữ làm thị trường, phân phối tại Việt Nam. Đây là thông tin chung; điều kiện xuất khẩu chi tiết nằm trên hệ thống Micor của Bộ Nông nghiệp."
+    ],
+    "en": [
+     "According to the Trade Minister, Australia's agriculture, fisheries and forestry exports to Vietnam were worth A$3.7 billion in 2023–24, making Vietnam the sixth-largest export market. Peaches and nectarines already had access; blueberries and Vietnamese pomelos were then under negotiation, and blueberries were opened in October 2025.",
+     "Protocol exports are demanding: farms and packhouses must be accredited by the department annually and pass audits; treatment facilities (cold, irradiation, fumigation) must be registered; crop monitors must complete online training. Every step is a real job.",
+     "The chain needs people: pickers and packers in growing regions, where many young Vietnamese work on Work and Holiday 462 visas; biosecurity and compliance staff; cold-chain logistics workers; and bilingual marketers and distributors in Vietnam. This is general information; detailed export conditions are on the department's Micor system."
+    ],
+    "zh": [
+     "据贸易部长介绍，2023–24年度澳洲对越农林渔业出口额达37亿澳元，越南是澳洲第六大出口市场。桃子和油桃早已获准；当时蓝莓和越南柚子正在谈判中，蓝莓已于2025年10月获准。",
+     "按议定书出口要求很高：果园和包装厂须每年获农业部认证并通过审核；处理设施（冷处理、辐照、熏蒸）须注册；作物监测员须完成在线培训。每一步都是实实在在的工作。",
+     "这条链需要人手：产区的采摘和包装工（不少越南年轻人持462打工度假签证在此工作）、检疫与合规人员、冷链物流员工，以及在越南从事营销和分销的双语人才。本文为一般信息，详细出口条件见农业部Micor系统。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Mỗi loại trái cây được mở cửa kéo theo việc làm ở vườn, nhà đóng gói, kiểm dịch và logistics lạnh.",
+    "en": "Every new fruit protocol brings jobs in orchards, packhouses, biosecurity and cold chain.",
+    "zh": "每开放一种水果，都会带动果园、包装厂、检疫和冷链的就业。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "XK nông lâm thủy sản sang VN (2023–24)",
+      "en": "Agri exports to Vietnam (2023–24)",
+      "zh": "对越农林渔出口（2023–24）"
+     },
+     "value": {
+      "vi": "A$3,7 tỷ",
+      "en": "A$3.7b",
+      "zh": "37亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thứ hạng thị trường XK",
+      "en": "Export market rank",
+      "zh": "出口市场排名"
+     },
+     "value": {
+      "vi": "Thứ 6",
+      "en": "6th",
+      "zh": "第6"
+     }
+    },
+    {
+     "label": {
+      "vi": "Việt quất được mở cửa",
+      "en": "Blueberry access",
+      "zh": "蓝莓准入"
+     },
+     "value": {
+      "vi": "10/10/2025",
+      "en": "10 Oct 2025",
+      "zh": "2025年10月10日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đổi lại cho Việt Nam",
+      "en": "In return for Vietnam",
+      "zh": "越南获准"
+     },
+     "value": {
+      "vi": "Chanh dây",
+      "en": "Passionfruit",
+      "zh": "百香果"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Đàm phán nghị định thư",
+     "en": "Protocol negotiated",
+     "zh": "谈判议定书"
+    },
+    {
+     "vi": "Vườn, nhà đóng gói được công nhận",
+     "en": "Farms and packhouses accredited",
+     "zh": "果园和包装厂认证"
+    },
+    {
+     "vi": "Xử lý và kiểm dịch",
+     "en": "Treatment and inspection",
+     "zh": "处理与检疫"
+    },
+    {
+     "vi": "Lên kệ ở Việt Nam",
+     "en": "On shelves in Vietnam",
+     "zh": "上架越南"
+    }
+   ],
+   "src": [
+    "tm_plums",
+    "daff_blueberry",
+    "ha_462"
+   ]
+  },
+  {
+   "id": "vn-trade-tne-education",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffcd00",
+   "icon": "spark",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "17.000 người học bằng Úc ngay tại Việt Nam, 160.000 cựu sinh viên: mạng lưới giáo dục xuyên biên giới",
+    "en": "17,000 studying Australian qualifications in Vietnam, 160,000 alumni: the cross-border education network",
+    "zh": "1.7万人在越南就读澳洲学历，16万校友：跨境教育网络"
+   },
+   "lede": {
+    "vi": "Theo Đại sứ quán Úc, khoảng 17.000 người đang học chương trình cấp bằng Úc ngay tại Việt Nam, bên cạnh 36.000 du học sinh Việt ở Úc và hơn 160.000 cựu sinh viên trong mạng lưới giáo dục Úc.",
+    "en": "According to the Australian Embassy, about 17,000 people are enrolled in Australian qualifications inside Vietnam, alongside 36,000 Vietnamese students in Australia and more than 160,000 alumni in the Australian education network.",
+    "zh": "据澳大利亚大使馆介绍，约1.7万人在越南境内就读澳洲学历课程，另有3.6万名越南学生在澳留学，澳洲教育网络在越校友超过16万。"
+   },
+   "body": {
+    "vi": [
+     "Trong chuyến thăm của Bộ trưởng Giáo dục Úc, thông cáo nêu RMIT Việt Nam ở Hà Nội và TP.HCM là cơ sở chi nhánh nước ngoài lớn nhất của Úc, hoạt động 25 năm với hơn 25.000 cựu sinh viên. Thông cáo cũng nhắc tới trường Hanoi Adelaide School, nơi học sinh học chương trình Chứng chỉ Giáo dục Nam Úc (SACE), và hợp tác của nhiều đại học Úc như ANU, Deakin, Macquarie, UQ, Western Sydney.",
+     "Giáo dục xuyên biên giới tạo ra một lực lượng lao động hiểu chuẩn mực Úc ngay tại Việt Nam: kỹ sư, kế toán, nhà quản lý làm cho doanh nghiệp Úc hoặc đối tác Việt. Với doanh nghiệp Úc vào Việt Nam, đây là nguồn tuyển dụng sẵn có; với người học, đây là cách tiếp cận bằng cấp Úc với chi phí sinh hoạt ở nhà.",
+     "Lưu ý về di cư: học bằng Úc tại Việt Nam không tự động cho quyền visa hay điểm “học tại Úc”; nhiều quy định visa sau tốt nghiệp yêu cầu học thực tế tại Úc. Nếu định chuyển tiếp sang Úc, hãy kiểm tra điều kiện của từng visa trên trang Bộ Nội vụ hoặc hỏi đại lý có đăng ký OMARA."
+    ],
+    "en": [
+     "During the Education Minister's visit, the release described RMIT Vietnam in Hanoi and Ho Chi Minh City as Australia's largest foreign branch campus, operating for 25 years with more than 25,000 alumni. It also mentioned Hanoi Adelaide School, where students study the South Australian Certificate of Education (SACE), and partnerships involving ANU, Deakin, Macquarie, UQ and Western Sydney University.",
+     "Transnational education builds a workforce in Vietnam that knows Australian standards: engineers, accountants and managers working for Australian firms or Vietnamese partners. For Australian businesses entering Vietnam, it's a ready talent pool; for learners, it's an Australian qualification at home living costs.",
+     "A migration note: an Australian qualification earned in Vietnam does not automatically give visa rights or “Australian study” points; many post-study visa rules require study physically in Australia. If you plan to transfer to Australia, check each visa's criteria on the Home Affairs site or ask an OMARA-registered agent."
+    ],
+    "zh": [
+     "在澳洲教育部长访越期间，新闻稿称河内和胡志明市的RMIT越南校区是澳洲最大的海外分校，已运营25年，校友超过2.5万。新闻稿还提到河内阿德莱德学校（学生修读南澳教育证书SACE），以及澳国立大学、迪肯、麦考瑞、昆士兰大学、西悉尼大学等的合作。",
+     "跨境教育在越南培养了一支熟悉澳洲标准的劳动力：为澳企或越南合作方工作的工程师、会计师和管理人员。对进入越南的澳企来说，这是现成的人才库；对学生来说，可以用国内的生活成本获得澳洲学历。",
+     "移民提示：在越南获得的澳洲学历不会自动带来签证权利或“澳洲学习”加分；许多毕业后签证要求在澳洲实地学习。如计划转来澳洲，请在内政部网站核对各签证条件，或咨询OMARA注册代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Bằng Úc học tại Việt Nam là lợi thế nghề nghiệp, nhưng không tự động là lộ trình visa.",
+    "en": "An Australian degree earned in Vietnam is a career asset, not an automatic visa pathway.",
+    "zh": "在越南读的澳洲学历是职业优势，但不是自动的签证途径。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Học bằng Úc tại VN",
+      "en": "Studying Aus quals in Vietnam",
+      "zh": "在越读澳洲学历"
+     },
+     "value": {
+      "vi": "17.000",
+      "en": "17,000",
+      "zh": "1.7万"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cựu sinh viên",
+      "en": "Alumni",
+      "zh": "校友"
+     },
+     "value": {
+      "vi": "160.000+",
+      "en": "160,000+",
+      "zh": "16万+"
+     }
+    },
+    {
+     "label": {
+      "vi": "RMIT Việt Nam",
+      "en": "RMIT Vietnam",
+      "zh": "RMIT越南"
+     },
+     "value": {
+      "vi": "25 năm",
+      "en": "25 years",
+      "zh": "25年"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cựu SV RMIT VN",
+      "en": "RMIT Vietnam alumni",
+      "zh": "RMIT越南校友"
+     },
+     "value": {
+      "vi": "25.000+",
+      "en": "25,000+",
+      "zh": "2.5万+"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Học bằng Úc tại Việt Nam",
+     "en": "Study an Aus degree in Vietnam",
+     "zh": "在越读澳洲学位"
+    },
+    {
+     "vi": "Làm cho doanh nghiệp Úc–Việt",
+     "en": "Work for Aus–Viet firms",
+     "zh": "任职澳越企业"
+    },
+    {
+     "vi": "Muốn sang Úc? Kiểm tra visa",
+     "en": "Moving? Check visa rules",
+     "zh": "想来澳？核对签证"
+    },
+    {
+     "vi": "Hỏi đại lý OMARA",
+     "en": "Ask an OMARA agent",
+     "zh": "咨询OMARA代理"
+    }
+   ],
+   "src": [
+    "emb_edu_min",
+    "dfat_vn",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-deal-teams",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffd60a",
+   "icon": "coin",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Đội Giao dịch Đầu tư ở TP.HCM: A$70,2 triệu để tìm dự án cho nhà đầu tư Úc, và APEC 2027 tại Việt Nam",
+    "en": "An Investment Deal Team hub in Ho Chi Minh City: A$70.2 million to find projects for Australian investors, and APEC 2027 in Vietnam",
+    "zh": "胡志明市投资交易团队中心：7020万澳元为澳洲投资者寻找项目，以及2027年越南APEC"
+   },
+   "lede": {
+    "vi": "Theo Bộ trưởng Thương mại, Úc dành A$70,2 triệu cho các Đội Giao dịch Đầu tư (Deal Teams) với trung tâm tại Singapore, Jakarta và TP.HCM. Việt Nam sẽ đăng cai APEC năm 2027.",
+    "en": "According to the Trade Minister, Australia committed A$70.2 million to investment Deal Teams with hubs in Singapore, Jakarta and Ho Chi Minh City. Vietnam will host APEC in 2027.",
+    "zh": "据贸易部长介绍，澳洲投入7020万澳元设立投资交易团队，在新加坡、雅加达和胡志明市设中心。越南将于2027年主办APEC。"
+   },
+   "body": {
+    "vi": [
+     "Các Deal Team làm việc với chính phủ và doanh nghiệp Đông Nam Á để tìm cơ hội đầu tư ra nước ngoài cho nhà đầu tư Úc, xây dựng danh mục dự án sẵn sàng đầu tư, cung cấp thông tin thị trường, tư vấn về phê duyệt pháp lý và tìm đối tác địa phương, và giúp tiếp cận Quỹ Tài chính Đầu tư Đông Nam Á A$2 tỷ. Cùng gói còn có A$19,2 triệu cho chương trình Trao đổi Doanh nghiệp Úc–Đông Nam Á.",
+     "DFAT ghi nhận đầu tư hai chiều Úc–Việt đạt A$1,8 tỷ năm 2024, còn khiêm tốn so với thương mại A$28,5 tỷ năm 2024–25. Trung tâm ở TP.HCM nhằm thu hẹp khoảng cách đó. Năm 2025, Đối thoại Bộ trưởng Thương mại lần hai diễn ra tại Melbourne (tháng 11).",
+     "Ai được lợi? Người hiểu cả luật đầu tư Việt Nam lẫn cách làm việc của doanh nghiệp Úc: chuyên viên phân tích, luật sư, kế toán, phiên dịch thương mại. Với APEC 2027, nhu cầu về sự kiện, hậu cần và truyền thông song ngữ có thể tăng. Đây là thông tin chung, không phải tư vấn đầu tư hay di trú."
+    ],
+    "en": [
+     "Deal Teams work with Southeast Asian governments and businesses to identify outbound investment opportunities for Australian investors, build a pipeline of investment-ready projects, provide market intelligence, advise on regulatory approvals and finding local partners, and help businesses access the A$2 billion Southeast Asia Investment Financing Facility. The same package included A$19.2 million for the Australia–Southeast Asia Business Exchange.",
+     "DFAT puts two-way Australia–Vietnam investment at A$1.8 billion in 2024, modest next to A$28.5 billion in trade in 2024–25. The Ho Chi Minh City hub aims to close that gap. The second Trade Ministers' Dialogue was held in Melbourne in November 2025.",
+     "Who benefits? People who understand both Vietnamese investment law and how Australian businesses work: analysts, lawyers, accountants and commercial interpreters. With APEC 2027, demand for bilingual events, logistics and communications may grow. This is general information, not investment or migration advice."
+    ],
+    "zh": [
+     "交易团队与东南亚各国政府和企业合作，为澳洲投资者寻找对外投资机会，建立可投资项目储备，提供市场情报，就监管审批和寻找本地合作伙伴提供建议，并帮助企业利用20亿澳元的东南亚投资融资机制。同一方案还包括1920万澳元的澳大利亚–东南亚商业交流项目。",
+     "DFAT数据显示，2024年澳越双向投资为18亿澳元，与2024–25年度285亿澳元的贸易额相比仍不多。胡志明市中心旨在缩小这一差距。第二次贸易部长对话于2025年11月在墨尔本举行。",
+     "谁会受益？既懂越南投资法、又了解澳企运作方式的人：分析师、律师、会计师和商务口译。随着2027年APEC临近，对双语会展、物流和传播的需求可能上升。本文为一般信息，不构成投资或移民建议。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Đầu tư Úc–Việt còn nhỏ so với thương mại; người song ngữ hiểu luật và thị trường sẽ là cầu nối.",
+    "en": "Investment lags trade; bilinguals who know law and markets are the bridge.",
+    "zh": "澳越投资落后于贸易；懂法律和市场的双语人才是桥梁。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Deal Teams",
+      "en": "Deal Teams",
+      "zh": "交易团队"
+     },
+     "value": {
+      "vi": "A$70,2 tr",
+      "en": "A$70.2m",
+      "zh": "7020万澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Quỹ tài chính ĐNA",
+      "en": "SE Asia financing facility",
+      "zh": "东南亚融资机制"
+     },
+     "value": {
+      "vi": "A$2 tỷ",
+      "en": "A$2b",
+      "zh": "20亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đầu tư hai chiều (2024)",
+      "en": "Two-way investment (2024)",
+      "zh": "双向投资（2024）"
+     },
+     "value": {
+      "vi": "A$1,8 tỷ",
+      "en": "A$1.8b",
+      "zh": "18亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Việt Nam đăng cai APEC",
+      "en": "Vietnam hosts APEC",
+      "zh": "越南主办APEC"
+     },
+     "value": {
+      "vi": "2027",
+      "en": "2027",
+      "zh": "2027"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Deal Team tìm dự án",
+     "en": "Deal Team finds projects",
+     "zh": "交易团队寻找项目"
+    },
+    {
+     "vi": "Kết nối đối tác Việt",
+     "en": "Connects Vietnamese partners",
+     "zh": "对接越南伙伴"
+    },
+    {
+     "vi": "Tài chính từ quỹ A$2 tỷ",
+     "en": "Finance from A$2b facility",
+     "zh": "20亿澳元机制融资"
+    },
+    {
+     "vi": "Việc làm song ngữ",
+     "en": "Bilingual jobs",
+     "zh": "双语岗位"
+    }
+   ],
+   "src": [
+    "tm_dealteams",
+    "pm_seaiff",
+    "dfat_vn"
+   ]
+  },
   {
    "id": "vn-trade-gs2025",
    "date": "2026-12-06",
