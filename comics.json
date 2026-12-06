@@ -2058,6 +2058,278 @@
     "en": "Two customs can live side by side, and kids love getting both.",
     "zh": "两种习俗可以并存，孩子们两样都喜欢。"
    }
+  },
+  {
+   "id": "driver-reviver",
+   "title": {
+    "vi": "Trạm cà phê miễn phí",
+    "en": "The free coffee stop",
+    "zh": "免费咖啡站"
+   },
+   "panels": [
+    {
+     "scene": "road",
+     "chars": [
+      "ba",
+      "me"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Anh lái bốn tiếng rồi. Nghỉ chút đi anh.",
+      "en": "You've driven four hours. Take a break, love.",
+      "zh": "你开了四个小时了，休息一下吧。"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "ba",
+      "roo"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Driver Reviver đây! Trà, cà phê miễn phí cho tài xế.",
+      "en": "Driver Reviver! Free tea and coffee for drivers.",
+      "zh": "司机提神站！司机免费喝茶喝咖啡。"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "ba",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Miễn phí à? Vậy cho ba thêm ly nữa... và ly nữa.",
+      "en": "Free? Then one more cup for me... and another.",
+      "zh": "免费？那再给我来一杯……再一杯。"
+     }
+    },
+    {
+     "scene": "night",
+     "chars": [
+      "ba",
+      "me",
+      "be"
+     ],
+     "who": 2,
+     "say": {
+      "vi": "Ba tỉnh như sáo, giờ cả nhà không ai ngủ được!",
+      "en": "Dad's wide awake, and now nobody can sleep!",
+      "zh": "爸爸精神十足，现在全家都睡不着了！"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Đi đường dài, cứ hai tiếng nên dừng nghỉ ít nhất 15 phút.",
+    "en": "On long drives, stop for at least 15 minutes every two hours.",
+    "zh": "长途驾驶每两小时至少休息15分钟。"
+   }
+  },
+  {
+   "id": "half-time",
+   "title": {
+    "vi": "Trái cây giữa hiệp",
+    "en": "Half-time fruit",
+    "zh": "中场水果"
+   },
+   "panels": [
+    {
+     "scene": "park",
+     "chars": [
+      "me",
+      "be"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Mẹ ơi, tuần này nhà mình mang trái cây cho đội.",
+      "en": "Mum, it's our turn to bring fruit for the team.",
+      "zh": "妈妈，这周轮到我们给球队带水果。"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "me",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Ở đây ai cũng mang cam cắt miếng đó!",
+      "en": "Everyone brings orange quarters here!",
+      "zh": "这里大家都带切块橙子！"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "me",
+      "roo"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Cô mang xoài, thanh long và chôm chôm nhé.",
+      "en": "I brought mango, dragon fruit and rambutans.",
+      "zh": "我带了芒果、火龙果和红毛丹。"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "be",
+      "roo",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Cả hai đội đều muốn sang đội Bin rồi!",
+      "en": "Now both teams want to join Bin's side!",
+      "zh": "现在两个队都想加入小斌的队了！"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Chia sẻ món ăn quê nhà là cách kết bạn nhanh nhất.",
+    "en": "Sharing food from home is the fastest way to make friends.",
+    "zh": "分享家乡食物是交朋友最快的方式。"
+   }
+  },
+  {
+   "id": "harmony-day",
+   "title": {
+    "vi": "Ngày Hoà hợp",
+    "en": "Harmony Day",
+    "zh": "和谐日"
+   },
+   "panels": [
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Bà ơi, mai Harmony Day, phải mặc đồ màu cam.",
+      "en": "Grandma, tomorrow's Harmony Day. We wear orange.",
+      "zh": "奶奶，明天是和谐日，要穿橙色。"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Áo cam, nón cam, khăn cam... thêm hai trái quýt!",
+      "en": "Orange shirt, orange hat, orange scarf... and two mandarins!",
+      "zh": "橙色衣服、橙色帽子、橙色围巾……再加两个橘子！"
+     }
+    },
+    {
+     "scene": "school",
+     "chars": [
+      "be",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Ơ, có trái quýt khổng lồ biết đi kìa!",
+      "en": "Look, a giant walking mandarin!",
+      "zh": "快看，一个会走路的大橘子！"
+     }
+    },
+    {
+     "scene": "school",
+     "chars": [
+      "be",
+      "roo",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Màu cam là để nói: ở đây ai cũng có chỗ của mình.",
+      "en": "Orange means: everyone belongs here.",
+      "zh": "橙色的意思是：这里每个人都有归属。"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Harmony Day (21/3) tôn vinh mọi nền văn hoá cùng chung sống ở Úc.",
+    "en": "Harmony Day (21 March) celebrates all the cultures living together in Australia.",
+    "zh": "和谐日（3月21日）庆祝在澳洲共同生活的各种文化。"
+   }
+  },
+  {
+   "id": "lollipop",
+   "title": {
+    "vi": "Bà cầm kẹo mút",
+    "en": "The lollipop lady",
+    "zh": "棒棒糖阿姨"
+   },
+   "panels": [
+    {
+     "scene": "road",
+     "chars": [
+      "be",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Bà lollipop lady giúp con qua đường mỗi sáng.",
+      "en": "The lollipop lady helps me cross every morning.",
+      "zh": "棒棒糖阿姨每天早上帮我过马路。"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Kẹo mút à? Để bà xin một cây!",
+      "en": "Lollipops? I'll ask for one!",
+      "zh": "棒棒糖？我也去要一根！"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "noi",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Không phải kẹo đâu bà, là biển STOP tròn đó!",
+      "en": "It's not candy, Grandma, it's a round STOP sign!",
+      "zh": "不是糖，奶奶，是圆形的STOP牌！"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "noi",
+      "be",
+      "roo"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Kẹo to vậy mà không ăn được. Thôi, bà qua đường vậy.",
+      "en": "Such a big lollipop and you can't eat it. Fine, I'll just cross.",
+      "zh": "这么大的棒棒糖却不能吃。算了，我过马路吧。"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Khi người hướng dẫn qua đường giơ biển STOP, mọi xe phải dừng hẳn.",
+    "en": "When a school crossing supervisor holds up the STOP sign, every car must stop.",
+    "zh": "学校过街引导员举起STOP牌时，所有车辆都必须停下。"
+   }
   }
  ]
 }

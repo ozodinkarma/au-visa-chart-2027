@@ -1591,6 +1591,119 @@
      "gov": true
     }
    ]
+  },
+  {
+   "id": "fishers-ghost",
+   "year": "1826",
+   "place": {
+    "vi": "Campbelltown, New South Wales",
+    "en": "Campbelltown, New South Wales",
+    "zh": "新南威尔士州坎贝尔敦"
+   },
+   "emoji": "👻",
+   "title": {
+    "vi": "Hồn ma của Fisher: người hàng xóm nói \"ông ấy về Anh rồi\", và một bóng người trên lan can cầu",
+    "en": "Fisher's Ghost: a neighbour says \"he's gone to England\", and a figure on a bridge rail",
+    "zh": "费舍尔的鬼魂：邻居说“他回英国了”，桥栏上却出现一个身影"
+   },
+   "lede": {
+    "vi": "Frederick Fisher, một cựu tù nhân đã làm ăn khấm khá ở Campbelltown, biến mất ngày 17/6/1826. Người hàng xóm George Worrall nói ông đã lên tàu về Anh, rồi bán ngựa và đồ đạc của ông. Vài tháng sau, một nông dân kể đã thấy \"hồn ma\" của Fisher.",
+    "en": "Frederick Fisher, a former convict who had prospered at Campbelltown, disappeared on 17 June 1826. His neighbour George Worrall said he had sailed for England, then sold his horse and belongings. Months later a farmer said he had seen Fisher's ghost.",
+    "zh": "曾是流放犯、后在坎贝尔敦发家的弗雷德里克·费舍尔于1826年6月17日失踪。邻居乔治·沃勒尔说他已乘船回英国，随后卖掉了他的马和财物。几个月后，一位农民说看见了费舍尔的“鬼魂”。"
+   },
+   "body": {
+    "vi": [
+     "Theo Hội đồng thành phố Campbelltown, Fisher sinh ở London năm 1792, bị kết án lưu đày 14 năm vì dính tới tiền giả, sau đó được \"ticket-of-leave\" và mua đất ở Campbelltown. Trong một lần phải ngồi tù ngắn năm 1825, ông giao giấy uỷ quyền cho hàng xóm George Worrall.",
+     "Gần bốn tháng sau khi Fisher mất tích, nông dân John Farley kể đã thấy Fisher ngồi trên lan can một cây cầu bắc qua con lạch, tay chỉ về một khoảnh ruộng phía hạ lưu. Thi thể Fisher sau đó được tìm thấy ở chính khu ruộng ấy. Worrall bị bắt ngày 17/9/1826 và thú nhận trong phiên toà. ⚠ Theo các nguồn lịch sử, ông bị xử treo cổ đầu năm 1827.",
+     "Điều thú vị về pháp lý: câu chuyện hồn ma không thể đưa ra làm chứng cứ, vì toà án không chấp nhận lời kể siêu nhiên. Vụ án được xử bằng chứng cứ thông thường. Câu chuyện thì sống mãi: Campbelltown tổ chức Lễ hội Hồn ma Fisher hằng năm, và con lạch nay mang tên Fisher's Ghost Creek."
+    ],
+    "en": [
+     "According to Campbelltown City Council, Fisher was born in London in 1792, sentenced to 14 years' transportation over forged banknotes, later gained a ticket-of-leave and bought land at Campbelltown. During a short prison term in 1825 he gave his neighbour George Worrall power of attorney.",
+     "Almost four months after Fisher vanished, farmer John Farley said he saw Fisher sitting on the rail of a bridge over a creek, pointing to a paddock downstream. Fisher's body was later found in that very paddock. Worrall was arrested on 17 September 1826 and confessed during the trial. ⚠ Historical sources say he was hanged early in 1827.",
+     "The legal twist: the ghost story could not be used as evidence, because courts did not admit supernatural accounts. The case was decided on ordinary evidence. The story lives on: Campbelltown holds an annual Festival of Fisher's Ghost, and the creek is now called Fisher's Ghost Creek."
+    ],
+    "zh": [
+     "据坎贝尔敦市议会介绍，费舍尔1792年生于伦敦，因涉及伪钞被判流放14年，后获得假释许可（ticket-of-leave），在坎贝尔敦置地。1825年他短暂入狱期间，把授权书交给了邻居乔治·沃勒尔。",
+     "费舍尔失踪近四个月后，农民约翰·法利说看见费舍尔坐在一座小溪桥的栏杆上，指向下游的一块田地。后来费舍尔的遗体正是在那块田里找到的。沃勒尔于1826年9月17日被捕，并在审判中认罪。⚠ 据历史资料，他于1827年初被处以绞刑。",
+     "法律上的看点：鬼魂的说法不能作为证据，因为法庭不采纳超自然陈述。案件依靠普通证据审理。故事却流传至今：坎贝尔敦每年举办“费舍尔鬼魂节”，那条小溪也被命名为费舍尔鬼魂溪。"
+    ]
+   },
+   "lesson": {
+    "vi": "Toà án chỉ xét chứng cứ, không xét lời đồn hay chuyện ma; nhưng ký ức cộng đồng có thể giữ một vụ án sống hàng trăm năm.",
+    "en": "Courts weigh evidence, not rumours or ghost stories; but community memory can keep a case alive for centuries.",
+    "zh": "法庭只看证据，不听传闻或鬼故事；但社区记忆能让一桩案件流传数百年。"
+   },
+   "src": [
+    {
+     "t": "Campbelltown City Council: Fisher, Frederick",
+     "u": "https://www.campbelltown.nsw.gov.au/About-Campbelltown/History/Prominent-People-From-Our-Past/Fisher-Frederick",
+     "gov": true
+    },
+    {
+     "t": "Campbelltown City Council: The Legend of Fisher's Ghost",
+     "u": "https://www.campbelltown.nsw.gov.au/About-Campbelltown/Events-in-Campbelltown/Fishers-Ghost/History-of-the-Festival/The-Legend-of-Fishers-Ghost",
+     "gov": true
+    },
+    {
+     "t": "⚠ Wikipedia: Fisher's ghost",
+     "u": "https://en.wikipedia.org/wiki/Fisher%27s_ghost",
+     "gov": false
+    }
+   ]
+  },
+  {
+   "id": "federici",
+   "year": "1888",
+   "place": {
+    "vi": "Nhà hát Princess, Melbourne",
+    "en": "Princess Theatre, Melbourne",
+    "zh": "墨尔本公主剧院"
+   },
+   "emoji": "🎭",
+   "title": {
+    "vi": "Federici: vai quỷ Mephistopheles, cửa sập sân khấu, và chiếc ghế để trống mỗi đêm công diễn",
+    "en": "Federici: the role of Mephistopheles, a stage trapdoor, and the seat left empty on every opening night",
+    "zh": "费德里奇：魔鬼梅菲斯特一角、舞台活板门，以及每个首演夜空着的座位"
+   },
+   "lede": {
+    "vi": "Ca sĩ opera người Anh Frederick Baker, nghệ danh \"Federici\", đóng vai quỷ Mephistopheles trong vở Faust ở Nhà hát Princess. Trong cảnh cuối, khi nhân vật kéo Faust xuống địa ngục qua cửa sập, ông ngã quỵ và qua đời không lâu sau đó.",
+    "en": "English opera singer Frederick Baker, known on stage as \"Federici\", was playing Mephistopheles in Faust at the Princess Theatre. In the final scene, as his character dragged Faust down to hell through the trapdoor, he collapsed and died soon afterwards.",
+    "zh": "英国歌剧演员弗雷德里克·贝克（艺名“费德里奇”）在公主剧院出演《浮士德》中的魔鬼梅菲斯特。在最后一幕，他饰演的角色拉着浮士德从活板门坠入地狱时，他倒下了，不久便去世。"
+   },
+   "body": {
+    "vi": [
+     "Theo Thư viện Bang Victoria, Federici tới Úc năm 1887 cùng đoàn opera Williamson, Garner và Musgrove. ⚠ Đêm diễn được ghi nhận là ngày 3/3/1888. Khi hai diễn viên chìm xuống, người ta thấy ông giơ tay bám vào sàn gỗ. Ông được đưa vào phòng nghỉ diễn viên và qua đời khoảng bốn mươi phút sau vì đau tim. Khán giả không hề biết có chuyện gì.",
+     "Báo The Argus đưa tin vào thứ Hai sau đó, và ông được an táng ở Nghĩa trang Melbourne General ngày 5/3. Từ đó, nhân viên và nghệ sĩ kể về đèn chập chờn, hành lang trống mà như có người, và bóng một người đàn ông cao, ăn mặc lịch sự, tóc hai bên thái dương điểm bạc, ngồi ở hàng ghế giữa tầng Dress Circle.",
+     "Đây là một câu chuyện dân gian của giới sân khấu hơn là một vụ án: cái chết được ghi nhận là do bệnh tim. Nhà hát vẫn giữ một truyền thống dễ thương: để trống một ghế ở tầng Dress Circle cho Federici trong mỗi đêm công diễn đầu tiên, và việc \"thấy\" ông được coi là điềm may cho vở diễn."
+    ],
+    "en": [
+     "According to the State Library Victoria, Federici arrived in Australia in 1887 with Williamson, Garner and Musgrove's opera company. ⚠ The performance is recorded as 3 March 1888. As the two performers sank, he was seen to put out his hands and clutch the boards. He was taken to the green room and died about forty minutes later of a heart attack. The audience had no idea anything was wrong.",
+     "The Argus reported the death the following Monday, and he was buried at Melbourne General Cemetery on 5 March. Since then, staff and performers have told of flickering lights, empty corridors that feel occupied, and a tall, well-dressed man with greying temples sitting in the middle rows of the Dress Circle.",
+     "This is theatre folklore more than a crime: the death was put down to heart disease. The theatre keeps a gentle tradition: a seat in the Dress Circle is left empty for Federici on every opening night, and \"seeing\" him is considered good luck for the show."
+    ],
+    "zh": [
+     "据维多利亚州立图书馆，费德里奇于1887年随威廉森、加纳和马斯格雷夫歌剧团来到澳洲。⚠ 这场演出据记载是在1888年3月3日。两位演员下沉时，有人看见他伸手抓住了地板。他被抬到演员休息室，约四十分钟后因心脏病发作去世。观众完全不知道发生了什么。",
+     "《The Argus》报于随后的星期一报道了他的死讯，他于3月5日安葬在墨尔本总公墓。此后，剧院员工和演员常说起闪烁的灯光、空荡却仿佛有人的走廊，以及一个高个子、衣着讲究、两鬓斑白的男子坐在二楼楼座中间几排。",
+     "这与其说是案件，不如说是剧场传说：死因记载为心脏病。剧院保留着一个温馨的传统：每个首演夜都在二楼楼座为费德里奇留一个空座，“看见”他被视为演出的好兆头。"
+    ]
+   },
+   "lesson": {
+    "vi": "Không phải kỳ án nào cũng có thủ phạm; đôi khi đó là cách một cộng đồng tưởng nhớ người đã khuất.",
+    "en": "Not every strange case has a culprit; sometimes it is how a community remembers someone who has died.",
+    "zh": "并非每个奇案都有凶手；有时那是一个群体怀念逝者的方式。"
+   },
+   "src": [
+    {
+     "t": "State Library Victoria: Federici's ghost",
+     "u": "https://blogs.slv.vic.gov.au/such-was-life/federicis-ghost/",
+     "gov": true
+    },
+    {
+     "t": "⚠ Wikipedia: Frederick Federici",
+     "u": "https://en.wikipedia.org/wiki/Frederick_Federici",
+     "gov": false
+    }
+   ]
   }
  ]
 }

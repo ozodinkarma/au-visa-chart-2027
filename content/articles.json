@@ -493,9 +493,910 @@
   "austrade_wine": {
    "title": "Austrade: Southeast Asia raises a toast to Australian wines",
    "url": "https://www.austrade.gov.au/en/news-and-analysis/news/southeast-asia-raises-a-toast-to-australian-wines"
+  },
+  "treasury_firb": {
+   "title": "Treasury ministers: Clamping down on foreign purchases of established homes (16 Feb 2025)",
+   "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/albanese-government-clamping-down-foreign-purchase"
+  },
+  "firb_ban": {
+   "title": "Foreign Investment Review Board: Changes to foreign purchases of established dwellings",
+   "url": "https://foreigninvestment.gov.au/news-and-reports/news/changes-foreign-purchases-established-dwellings"
+  },
+  "ha_english": {
+   "title": "Home Affairs: Competent English (tests taken on or after 7 August 2025)",
+   "url": "https://immi.homeaffairs.gov.au/supporting/Pages/competent-english.aspx"
+  },
+  "emb_hcmc_scam": {
+   "title": "Australian Consulate-General Ho Chi Minh City: Stay safe from visa scams",
+   "url": "https://hcmc.vietnam.embassy.gov.au/hchi/HomeAffairs14Nov25.html"
+  },
+  "ha_scams": {
+   "title": "Home Affairs: Visa scams",
+   "url": "https://immi.homeaffairs.gov.au/help-support/visa-scams"
+  },
+  "pm_seaiff": {
+   "title": "Prime Minister: $2 billion investment facility to support business engagement with Southeast Asia (5 Mar 2024)",
+   "url": "https://pm.gov.au/media/2-billion-investment-facility-support-business-engagement-southeast-asia"
+  },
+  "efa_invest": {
+   "title": "Export Finance Australia: Investment",
+   "url": "https://exportfinance.gov.au/investment"
+  },
+  "austrade_lp": {
+   "title": "Austrade: Landing Pads locations",
+   "url": "https://www.austrade.gov.au/landingpads/locations"
+  },
+  "austrade_edtech": {
+   "title": "Austrade: Australian edtech boosts Vietnam's digital learning future",
+   "url": "https://www.austrade.gov.au/en/news-and-analysis/news/australian-edtech-boosts-vietnams-digital-learning-future"
+  },
+  "jsa_ivi_jun26": {
+   "title": "Jobs and Skills Australia: Vacancy Report, June 2026",
+   "url": "https://www.jobsandskills.gov.au/sites/default/files/2026-07/vacancy_report_-_june_2026_-_jobs_and_skills_australia.pdf"
+  },
+  "ha_494": {
+   "title": "Home Affairs: Skilled Employer Sponsored Regional (Provisional) visa 494",
+   "url": "https://immi.homeaffairs.gov.au/Visa-subsite/Pages/work/494-skilled-employer-regional-landing.aspx"
+  },
+  "nt_494": {
+   "title": "NT Government: Subclass 494 visa eligibility",
+   "url": "https://dtbar.nt.gov.au/workforce/skilled-employer-sponsored-regional-provisional-subclass-494-visa/eligibility"
+  },
+  "efa_vdb": {
+   "title": "Export Finance Australia: EFA and Vietnam Development Bank partner to deepen trade and investment (26 Jun 2025)",
+   "url": "https://exportfinance.gov.au/newsroom/export-finance-australia-and-vietnam-development-bank-partner-to-deepen-trade-and-investment/"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-firb",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "pin",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Lệnh cấm người nước ngoài mua nhà cũ tới 31/3/2027: sinh viên và lao động tạm trú người Việt cần biết gì",
+    "en": "Foreign buyers banned from established homes until 31 March 2027: what Vietnamese students and temporary workers should know",
+    "zh": "2027年3月31日前禁止外国人购买二手住宅：越南留学生和临时工作者须知"
+   },
+   "lede": {
+    "vi": "Từ 1/4/2025 tới 31/3/2027, người nước ngoài, kể cả người có visa tạm trú và công ty do nước ngoài sở hữu, không được mua nhà đã xây sẵn (nhà \"cũ\") ở Úc, trừ một số ngoại lệ hẹp.",
+    "en": "From 1 April 2025 to 31 March 2027, foreign persons, including temporary visa holders and foreign-owned companies, cannot buy established (existing) homes in Australia, apart from narrow exceptions.",
+    "zh": "自2025年4月1日至2027年3月31日，外国人（包括临时签证持有人和外资公司）不得在澳洲购买已建成的（二手）住宅，少数例外除外。"
+   },
+   "body": {
+    "vi": [
+     "Bộ Tài chính công bố biện pháp này ngày 16/2/2025 nhằm đưa nhà ở có sẵn về tay người mua trong nước. Ngoại lệ được nêu là các khoản đầu tư làm tăng đáng kể nguồn cung nhà ở và chương trình lao động Thái Bình Dương PALM. Chính phủ sẽ xem xét có gia hạn lệnh cấm sau năm 2027 hay không.",
+     "Cùng lúc, Sở Thuế (ATO) và Bộ Tài chính siết \"ôm đất\" (land banking): người nước ngoài mua đất trống phải đáp ứng điều kiện xây dựng trong thời hạn hợp lý. Ngân sách tuân thủ là A$5,7 triệu trong bốn năm cho ATO và A$8,9 triệu trong bốn năm cho việc chống ôm đất, từ 2025–26.",
+     "Với cộng đồng người Việt, nhiều gia đình có con đi du học hoặc lao động theo visa 482/SID từng nghĩ tới việc mua căn hộ cũ để ở. Trong thời gian cấm, lựa chọn thực tế là thuê nhà hoặc tìm hiểu quy định riêng cho nhà mới qua trang FIRB. Thường trú nhân và công dân Úc không thuộc diện \"người nước ngoài\" theo nghĩa này. Đây là thông tin chung; luật đầu tư nước ngoài phức tạp, hãy hỏi luật sư hoặc trang FIRB trước khi xuống tiền."
+    ],
+    "en": [
+     "Treasury announced the measure on 16 February 2025 to free up existing homes for local buyers. The stated exceptions are investments that significantly increase housing supply and the Pacific Australia Labour Mobility (PALM) scheme. The government will review whether to extend the ban beyond 2027.",
+     "At the same time, the ATO and Treasury are cracking down on land banking: foreign buyers of vacant land must meet development conditions within reasonable timeframes. Funding is A$5.7 million over four years for ATO compliance and A$8.9 million over four years for land-banking compliance, from 2025–26.",
+     "For the Vietnamese community, many families with children studying here, or relatives on 482/SID visas, once thought of buying an existing flat to live in. During the ban the practical options are renting, or checking the separate rules for new dwellings on the FIRB website. Permanent residents and citizens are not \"foreign persons\" in this sense. This is general information; foreign investment law is complex, so ask a lawyer or FIRB before you commit money."
+    ],
+    "zh": [
+     "财政部于2025年2月16日宣布这项措施，目的是把现有住房留给本地买家。公布的例外是能显著增加住房供应的投资以及太平洋劳工流动计划（PALM）。政府将评估是否在2027年后延长禁令。",
+     "与此同时，税务局（ATO）和财政部严查“囤地”：外国人购买空地必须在合理期限内满足开发条件。自2025–26年度起，ATO合规经费为四年570万澳元，打击囤地经费为四年890万澳元。",
+     "在越南社区，不少有孩子在澳留学或亲属持482/SID签证的家庭，曾考虑买二手公寓自住。禁令期间，现实的选择是租房，或在FIRB网站了解新房的单独规定。永久居民和公民不属于这里所说的“外国人”。本文为一般信息；外国投资法很复杂，付款前请咨询律师或FIRB。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Visa tạm trú không cho phép mua nhà cũ tới hết 31/3/2027; hãy kiểm tra FIRB trước khi mua bất cứ bất động sản nào.",
+    "en": "A temporary visa does not let you buy an established home until 31 March 2027; check FIRB before buying any property.",
+    "zh": "2027年3月31日前，临时签证持有人不能买二手房；买任何房产前请先查FIRB。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Bắt đầu cấm",
+      "en": "Ban starts",
+      "zh": "禁令开始"
+     },
+     "value": {
+      "vi": "1/4/2025",
+      "en": "1 Apr 2025",
+      "zh": "2025年4月1日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hết hạn (có thể gia hạn)",
+      "en": "Ends (may be extended)",
+      "zh": "结束（可能延长）"
+     },
+     "value": {
+      "vi": "31/3/2027",
+      "en": "31 Mar 2027",
+      "zh": "2027年3月31日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngân sách tuân thủ ATO",
+      "en": "ATO compliance funding",
+      "zh": "ATO合规经费"
+     },
+     "value": {
+      "vi": "A$5,7 tr",
+      "en": "A$5.7m",
+      "zh": "570万澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngân sách chống ôm đất",
+      "en": "Land-banking funding",
+      "zh": "打击囤地经费"
+     },
+     "value": {
+      "vi": "A$8,9 tr",
+      "en": "A$8.9m",
+      "zh": "890万澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Kiểm tra mình có là \"người nước ngoài\"",
+     "en": "Check if you are a \"foreign person\"",
+     "zh": "确认自己是否属于“外国人”"
+    },
+    {
+     "vi": "Nhà cũ: tạm cấm tới 2027",
+     "en": "Established home: banned until 2027",
+     "zh": "二手房：禁至2027年"
+    },
+    {
+     "vi": "Nhà mới: xem quy định FIRB",
+     "en": "New home: check FIRB rules",
+     "zh": "新房：查看FIRB规定"
+    },
+    {
+     "vi": "Hỏi luật sư trước khi ký",
+     "en": "Ask a lawyer before signing",
+     "zh": "签约前咨询律师"
+    }
+   ],
+   "src": [
+    "treasury_firb",
+    "firb_ban",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-english25",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "naati",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Điểm tiếng Anh mới từ 7/8/2025: IELTS 6 hay PTE 47–54 mới đạt \"Competent English\"",
+    "en": "New English scores from 7 August 2025: what 'Competent English' now means in IELTS and PTE",
+    "zh": "2025年8月7日起的新英语分数：雅思6分或PTE 47–54才算“合格英语”"
+   },
+   "lede": {
+    "vi": "Bộ Nội vụ chuẩn hoá lại thang điểm tiếng Anh cho visa với các bài thi làm từ 7/8/2025. Với nhiều người Việt thi PTE, mức \"Competent\" giờ là Nghe 47, Đọc 48, Viết 51, Nói 54.",
+    "en": "Home Affairs reset the English score tables for visas for tests taken on or after 7 August 2025. For the many Vietnamese who sit PTE, 'Competent' is now Listening 47, Reading 48, Writing 51, Speaking 54.",
+    "zh": "内政部对2025年8月7日及以后参加的考试重新制定了签证英语分数标准。对许多考PTE的越南考生来说，“合格”现在是听力47、阅读48、写作51、口语54。"
+   },
+   "body": {
+    "vi": [
+     "Danh sách bài thi được chấp nhận gồm IELTS (Academic hoặc General), PTE Academic, TOEFL iBT, Cambridge C1 Advanced, OET, CELPIP General, Michigan English Test (MET) và LANGUAGECERT Academic. Mức Competent của IELTS vẫn là 6 mỗi kỹ năng; TOEFL iBT là 16/16/19/19.",
+     "Bài thi làm từ 7/8/2025 có giá trị 3 năm trước ngày nộp hồ sơ, tuỳ loại visa. Bài thi làm tới hết 6/8/2025 dùng thang điểm cũ và có thể dùng tới 6/8/2028. Các bài thi hoàn toàn trực tuyến tại nhà (như IELTS Online, TOEFL iBT Home Edition) không được chấp nhận.",
+     "Vì sao chuyện này liên quan tới thương mại? Những ngành đang thiếu người, từ chăm sóc người cao tuổi tới kỹ sư, đều cần tiếng Anh đạt chuẩn để xin visa tay nghề, và điểm tiếng Anh cao hơn còn cộng điểm trong thang điểm di trú. Trước khi đăng ký thi, hãy xem đúng bảng điểm trên trang Bộ Nội vụ cho visa bạn định xin. Đây là thông tin chung, không phải tư vấn di trú cá nhân."
+    ],
+    "en": [
+     "The accepted tests are IELTS (Academic or General), PTE Academic, TOEFL iBT, Cambridge C1 Advanced, OET, CELPIP General, the Michigan English Test (MET) and LANGUAGECERT Academic. IELTS Competent stays at 6 in each skill; TOEFL iBT is 16/16/19/19.",
+     "Tests taken from 7 August 2025 are valid for 3 years before you apply, depending on the visa. Tests taken up to 6 August 2025 use the old scores and may be used until 6 August 2028. Fully online at-home tests (such as IELTS Online and TOEFL iBT Home Edition) are not accepted.",
+     "Why does this matter for trade? The occupations in shortage, from aged care to engineering, all need the right English level for a skilled visa, and higher English scores also earn points in the points test. Before you book a test, check the exact table on the Home Affairs page for the visa you plan to apply for. This is general information, not personal migration advice."
+    ],
+    "zh": [
+     "认可的考试包括雅思（学术类或培训类）、PTE学术英语、托福iBT、剑桥C1高级、OET、CELPIP通用、密歇根英语考试（MET）和LANGUAGECERT学术英语。雅思“合格”仍是每项6分；托福iBT为16/16/19/19。",
+     "2025年8月7日起参加的考试，在递交申请前3年内有效（视签证而定）。2025年8月6日及以前的考试沿用旧分数，可用至2028年8月6日。完全居家线上的考试（如IELTS Online、TOEFL iBT Home Edition）不被接受。",
+     "这与贸易有何关系？从养老护理到工程师，紧缺职业申请技术签证都需要达标的英语，英语分数越高在打分系统中加分也越多。报名考试前，请在内政部网站核对你要申请的签证对应的分数表。本文为一般信息，不构成个人移民建议。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Thi từ 7/8/2025: PTE Competent = 47/48/51/54, IELTS = 6; không chấp nhận thi tại nhà.",
+    "en": "Tests from 7 Aug 2025: PTE Competent = 47/48/51/54, IELTS = 6; at-home tests not accepted.",
+    "zh": "2025年8月7日起：PTE合格=47/48/51/54，雅思=6；不接受居家考试。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "IELTS Competent",
+      "en": "IELTS Competent",
+      "zh": "雅思合格"
+     },
+     "value": {
+      "vi": "6 · 6 · 6 · 6",
+      "en": "6 · 6 · 6 · 6",
+      "zh": "6 · 6 · 6 · 6"
+     }
+    },
+    {
+     "label": {
+      "vi": "PTE Competent (N/Đ/V/N)",
+      "en": "PTE Competent (L/R/W/S)",
+      "zh": "PTE合格（听/读/写/说）"
+     },
+     "value": {
+      "vi": "47 · 48 · 51 · 54",
+      "en": "47 · 48 · 51 · 54",
+      "zh": "47 · 48 · 51 · 54"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hiệu lực bài thi mới",
+      "en": "New test validity",
+      "zh": "新考试有效期"
+     },
+     "value": {
+      "vi": "3 năm",
+      "en": "3 years",
+      "zh": "3年"
+     }
+    },
+    {
+     "label": {
+      "vi": "Điểm cũ dùng tới",
+      "en": "Old scores usable until",
+      "zh": "旧分数可用至"
+     },
+     "value": {
+      "vi": "6/8/2028",
+      "en": "6 Aug 2028",
+      "zh": "2028年8月6日"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Xem visa cần mức nào",
+     "en": "Check the level your visa needs",
+     "zh": "查看签证所需等级"
+    },
+    {
+     "vi": "Chọn bài thi tại trung tâm",
+     "en": "Choose a test-centre exam",
+     "zh": "选择考点考试"
+    },
+    {
+     "vi": "Đạt điểm từng kỹ năng",
+     "en": "Meet each skill score",
+     "zh": "各项分数达标"
+    },
+    {
+     "vi": "Nộp trong thời hạn hiệu lực",
+     "en": "Apply while it's valid",
+     "zh": "在有效期内递交"
+    }
+   ],
+   "src": [
+    "ha_english",
+    "ha_points",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-scams",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "check",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "10 dấu hiệu lừa đảo visa mà Lãnh sự quán Úc tại TP.HCM cảnh báo người Việt",
+    "en": "10 visa-scam warning signs the Australian Consulate in Ho Chi Minh City wants Vietnamese to know",
+    "zh": "澳大利亚驻胡志明市总领馆提醒越南人的10个签证诈骗信号"
+   },
+   "lede": {
+    "vi": "Theo Lãnh sự quán Úc tại TP.HCM, mỗi năm có hàng nghìn người Việt bị \"cò\" giả mạo lừa với lời hứa đường tắt sang Úc. Nhu cầu lao động càng lớn thì kẻ gian càng lợi dụng.",
+    "en": "According to the Australian Consulate-General in Ho Chi Minh City, thousands of Vietnamese are deceived every year by fake agents promising an easy route to Australia. The bigger the demand for workers, the more scammers exploit it.",
+    "zh": "据澳大利亚驻胡志明市总领馆，每年有数以千计的越南人被假中介以“去澳捷径”欺骗。劳动力需求越大，骗子越会钻空子。"
+   },
+   "body": {
+    "vi": [
+     "Mười dấu hiệu được nêu: liên hệ qua mạng xã hội hoặc Zalo, WhatsApp, Messenger; \"bảo đảm\" có visa; đòi đặt cọc lớn hoặc trả tiền sau khi sang Úc; phí cao hơn nhiều so với lệ phí chính thức; nói có thể đi làm bằng visa du lịch hoặc đổi sang visa du học sau khi tới; hứa có việc ngay; không cho xem hồ sơ trên ImmiAccount; đòi thêm tiền để \"đẩy nhanh\" sinh trắc học; đề nghị đi vòng qua nước thứ ba ở Đông Nam Á; và tự xưng đã đăng ký nhưng không có số MARN hay không có tên trên sổ OMARA.",
+     "Hậu quả rất nặng: mất tiền, bị đánh cắp danh tính, bị bóc lột lao động, và nếu hồ sơ có thông tin sai, người nộp có thể bị cấm xin visa Úc, thậm chí ảnh hưởng tới visa nước khác. Visa bảo vệ (protection) không phải là cách để ở lại đi làm; hồ sơ bị từ chối sẽ nằm vĩnh viễn trong lý lịch di trú.",
+     "Quy tắc số 1: chỉ tin Đại sứ quán Úc, Bộ Nội vụ và đại lý có tên trên sổ OMARA. ImmiAccount là cổng nộp hồ sơ chính thức duy nhất. Có thể báo cáo nặc danh qua Border Watch. Ứng dụng này chỉ cung cấp thông tin chung; khi cần tư vấn cá nhân, hãy tra số MARN trên sổ OMARA trước."
+    ],
+    "en": [
+     "The ten signs listed: contact through social media or Zalo, WhatsApp or Messenger; a \"guaranteed\" visa; a large upfront payment or payment after arrival; fees far above the official charge; claims you can work on a visitor visa or switch to a student visa after arriving; a guaranteed job on arrival; refusing to show you the application in ImmiAccount; extra money to \"speed up\" biometrics; offers to travel via a third Southeast Asian country; and claiming to be registered without a MARN or without appearing on the OMARA register.",
+     "The consequences are serious: lost money, stolen identity, labour exploitation, and if the application contains false information, the applicant can be barred from Australian visas and even visas to other countries. A protection visa is not a way to stay and work; a refusal stays on your immigration record permanently.",
+     "Rule number 1: trust only the Australian Embassy, Home Affairs and agents listed on the OMARA register. ImmiAccount is the only official application portal. Suspected scams can be reported anonymously through Border Watch. This app gives general information only; when you need personal advice, look up the MARN on the OMARA register first."
+    ],
+    "zh": [
+     "列出的十个信号：通过社交媒体或Zalo、WhatsApp、Messenger联系；“保证”拿签；要求大额预付或到澳后付款；收费远高于官方费用；声称可持旅游签证工作或到澳后转学生签证；保证落地就有工作；拒绝让你在ImmiAccount查看申请；额外收钱“加快”生物识别；提议经第三个东南亚国家绕道；以及自称注册却没有MARN号码或不在OMARA名册上。",
+     "后果很严重：损失钱财、身份被盗、遭受劳动剥削；若申请含虚假信息，申请人可能被禁止申请澳洲签证，甚至影响其他国家的签证。保护签证不是留下工作的途径；被拒记录会永久留在移民档案中。",
+     "第一条规则：只相信澳大利亚使馆、内政部和OMARA名册上的代理。ImmiAccount是唯一官方申请平台。可通过Border Watch匿名举报可疑诈骗。本应用只提供一般信息；需要个人建议时，请先在OMARA名册上查询MARN。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Không ai \"bảo đảm\" được visa. Tra số MARN trên sổ OMARA và chỉ nộp qua ImmiAccount.",
+    "en": "Nobody can guarantee a visa. Look up the MARN on the OMARA register and apply only through ImmiAccount.",
+    "zh": "没有人能“保证”签证。请在OMARA名册上查MARN，只通过ImmiAccount申请。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Dấu hiệu cảnh báo",
+      "en": "Warning signs",
+      "zh": "警示信号"
+     },
+     "value": {
+      "vi": "10",
+      "en": "10",
+      "zh": "10"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cổng nộp chính thức",
+      "en": "Official portal",
+      "zh": "官方平台"
+     },
+     "value": {
+      "vi": "ImmiAccount",
+      "en": "ImmiAccount",
+      "zh": "ImmiAccount"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mã số đại lý",
+      "en": "Agent number",
+      "zh": "代理编号"
+     },
+     "value": {
+      "vi": "MARN",
+      "en": "MARN",
+      "zh": "MARN"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nạn nhân mỗi năm",
+      "en": "Victims each year",
+      "zh": "每年受骗者"
+     },
+     "value": {
+      "vi": "Hàng nghìn",
+      "en": "Thousands",
+      "zh": "数以千计"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Nhận lời mời \"đi Úc dễ\"",
+     "en": "Get an 'easy Australia' offer",
+     "zh": "收到“轻松去澳”邀约"
+    },
+    {
+     "vi": "Tra MARN trên sổ OMARA",
+     "en": "Look up the MARN on OMARA",
+     "zh": "在OMARA查MARN"
+    },
+    {
+     "vi": "Đối chiếu lệ phí chính thức",
+     "en": "Compare with official fees",
+     "zh": "对照官方费用"
+    },
+    {
+     "vi": "Báo Border Watch nếu nghi ngờ",
+     "en": "Report to Border Watch",
+     "zh": "可疑就向Border Watch举报"
+    }
+   ],
+   "src": [
+    "emb_hcmc_scam",
+    "ha_scams",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-seaiff",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "coin",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Quỹ A$2 tỷ cho Đông Nam Á: tiền cho năng lượng sạch, hạ tầng và việc làm cho kỹ sư song ngữ",
+    "en": "A A$2 billion fund for Southeast Asia: finance for clean energy and infrastructure, and work for bilingual engineers",
+    "zh": "20亿澳元东南亚投资基金：资助清洁能源与基础设施，也为双语工程师带来机会"
+   },
+   "lede": {
+    "vi": "Ngày 5/3/2024 tại Hội nghị Đặc biệt ASEAN–Úc ở Melbourne, Thủ tướng công bố Quỹ Tài trợ Đầu tư Đông Nam Á (SEAIFF) trị giá A$2 tỷ, do Export Finance Australia quản lý.",
+    "en": "On 5 March 2024, at the ASEAN-Australia Special Summit in Melbourne, the Prime Minister announced the A$2 billion Southeast Asia Investment Financing Facility (SEAIFF), managed by Export Finance Australia.",
+    "zh": "2024年3月5日，在墨尔本东盟-澳大利亚特别峰会上，总理宣布设立20亿澳元的东南亚投资融资基金（SEAIFF），由澳大利亚出口融资署管理。"
+   },
+   "body": {
+    "vi": [
+     "SEAIFF cấp khoản vay, bảo lãnh, vốn cổ phần và bảo hiểm cho dự án giúp tăng thương mại và đầu tư của Úc ở Đông Nam Á, tập trung vào chuyển đổi năng lượng sạch và phát triển hạ tầng. Cùng gói này có A$140 triệu trong bốn năm cho chương trình Partnerships for Infrastructure, 10 \"Đại sứ doanh nghiệp\" và Landing Pad công nghệ ở Jakarta và TP.HCM.",
+     "Gói này còn có thay đổi visa: visa Doanh nhân thăm Úc cho công dân ASEAN được kéo dài từ 3 lên 5 năm, và diện Khách thường xuyên 10 năm được mở cho các nước ASEAN đủ điều kiện và Timor-Leste. Theo cùng thông cáo, đầu tư hai chiều Úc–ASEAN năm 2022 đạt A$307 tỷ và thương mại hai chiều A$178 tỷ, tức 15% thương mại của Úc.",
+     "Với người Việt ở Úc, các dự án năng lượng tái tạo, giao thông và hạ tầng số ở Việt Nam cần kỹ sư, chuyên viên tài chính dự án và người quản lý hợp đồng hiểu cả hai thị trường. Đây là cơ hội nghề nghiệp, không phải con đường visa riêng: muốn làm việc ở Úc vẫn phải đáp ứng điều kiện visa thông thường."
+    ],
+    "en": [
+     "SEAIFF provides loans, guarantees, equity and insurance for projects that boost Australian trade and investment in Southeast Asia, focusing on the clean energy transition and infrastructure. The same package included A$140 million over four years for Partnerships for Infrastructure, 10 Business Champions and technology Landing Pads in Jakarta and Ho Chi Minh City.",
+     "It also changed visas: Business Visitor visas for ASEAN nationals were extended from three to five years, and the ten-year Frequent Traveller stream was opened to eligible ASEAN members and Timor-Leste. The same release put two-way Australia–ASEAN investment at A$307 billion in 2022 and two-way trade at A$178 billion, or 15% of Australia's trade.",
+     "For Vietnamese in Australia, renewable energy, transport and digital infrastructure projects in Vietnam need engineers, project finance specialists and contract managers who understand both markets. It is a career opportunity, not a visa pathway of its own: working in Australia still means meeting the normal visa requirements."
+    ],
+    "zh": [
+     "SEAIFF为能促进澳洲在东南亚贸易与投资的项目提供贷款、担保、股权投资和保险，重点是清洁能源转型和基础设施。同一揽子计划还包括四年1.4亿澳元的“基础设施伙伴关系”项目、10位“商业大使”，以及雅加达和胡志明市的科技Landing Pad。",
+     "签证方面也有调整：东盟公民的商务访问签证有效期由三年延长至五年，十年期“常旅客”类别向符合条件的东盟成员国和东帝汶开放。同一新闻稿显示，2022年澳洲与东盟双向投资达3070亿澳元，双边贸易1780亿澳元，占澳洲贸易的15%。",
+     "对在澳越南人来说，越南的可再生能源、交通和数字基础设施项目需要懂两个市场的工程师、项目融资专家和合同经理。这是职业机会，而不是专门的签证通道：在澳工作仍须满足常规签证要求。"
+    ]
+   },
+   "takeaway": {
+    "vi": "A$2 tỷ cho năng lượng sạch và hạ tầng Đông Nam Á; visa doanh nhân ASEAN lên 5 năm.",
+    "en": "A$2 billion for Southeast Asian clean energy and infrastructure; ASEAN business visitor visas now up to 5 years.",
+    "zh": "20亿澳元投向东南亚清洁能源与基础设施；东盟商务访问签证延至5年。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Quy mô quỹ SEAIFF",
+      "en": "SEAIFF size",
+      "zh": "SEAIFF规模"
+     },
+     "value": {
+      "vi": "A$2 tỷ",
+      "en": "A$2b",
+      "zh": "20亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Partnerships for Infrastructure",
+      "en": "Partnerships for Infrastructure",
+      "zh": "基础设施伙伴关系"
+     },
+     "value": {
+      "vi": "A$140 tr",
+      "en": "A$140m",
+      "zh": "1.4亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Visa doanh nhân ASEAN",
+      "en": "ASEAN business visitor visa",
+      "zh": "东盟商务访问签证"
+     },
+     "value": {
+      "vi": "3 → 5 năm",
+      "en": "3 → 5 years",
+      "zh": "3 → 5年"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thương mại Úc–ASEAN 2022",
+      "en": "Australia–ASEAN trade 2022",
+      "zh": "2022澳东盟贸易"
+     },
+     "value": {
+      "vi": "A$178 tỷ",
+      "en": "A$178b",
+      "zh": "1780亿澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Dự án năng lượng, hạ tầng",
+     "en": "Energy or infrastructure project",
+     "zh": "能源或基础设施项目"
+    },
+    {
+     "vi": "EFA thẩm định tài trợ",
+     "en": "EFA assesses finance",
+     "zh": "EFA评估融资"
+    },
+    {
+     "vi": "Doanh nghiệp Úc tham gia",
+     "en": "Australian firms take part",
+     "zh": "澳洲企业参与"
+    },
+    {
+     "vi": "Cần kỹ sư, người song ngữ",
+     "en": "Engineers and bilinguals needed",
+     "zh": "需要工程师和双语人才"
+    }
+   ],
+   "src": [
+    "pm_seaiff",
+    "efa_invest",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-edtech",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "spark",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "16 công ty edtech Úc tới TP.HCM và Hà Nội: giáo dục số mở ra nghề gì cho người song ngữ?",
+    "en": "16 Australian edtech firms in Ho Chi Minh City and Hanoi: what jobs does digital education open for bilinguals?",
+    "zh": "16家澳洲教育科技公司赴胡志明市和河内：数字教育为双语人才带来哪些工作？"
+   },
+   "lede": {
+    "vi": "Austrade đưa 16 doanh nghiệp công nghệ giáo dục Úc sang Việt Nam trong chương trình Landing Pad ba ngày. Mỗi buổi bàn tròn thu hút hơn 100 người tham dự.",
+    "en": "Austrade took 16 Australian education-technology businesses to Vietnam on a three-day Landing Pad immersion program. Each roundtable drew more than 100 participants.",
+    "zh": "澳贸委带16家澳洲教育科技企业赴越南参加为期三天的Landing Pad考察项目，每场圆桌会议都有100多人参加。"
+   },
+   "body": {
+    "vi": [
+     "Đoàn gồm các nền tảng học trực tuyến, công cụ thiết kế bài giảng và khảo thí, ứng dụng học tiếng Anh và an toàn mạng cho học sinh. Theo Austrade, Việt Nam có chương trình từ 2023 chống \"mù chữ số\", ưu tiên học trực tuyến trong lộ trình giáo dục 2025–2030, và đặt mục tiêu nâng chất lượng dạy tiếng Anh ở trường công tới năm 2035.",
+     "Landing Pad TP.HCM là một trong năm điểm Landing Pad của Austrade (cùng Jakarta, Singapore, San Francisco và Anh). Austrade liệt kê các lĩnh vực có nhu cầu ở TP.HCM: công nghệ khí hậu, AI, an ninh mạng, điện toán đám mây, trung tâm dữ liệu, fintech, định danh số và hạ tầng thông minh.",
+     "Những dòng chảy này cần người hiểu cả lớp học Việt Nam lẫn sản phẩm Úc: chuyên viên bản địa hoá nội dung, quản lý đối tác, kỹ sư phần mềm và giáo viên tiếng Anh. Sinh viên Việt đang học ở Úc có thể nhắm tới vị trí ở doanh nghiệp Úc mở rộng sang Việt Nam. Đây là thông tin chung về xu hướng, không phải lời hứa việc làm hay visa."
+    ],
+    "en": [
+     "The cohort included online learning platforms, lesson design and assessment tools, English-learning apps and cyber-safety products for students. According to Austrade, Vietnam launched a program in 2023 to tackle digital illiteracy, prioritises online learning in its 2025–2030 education roadmap, and aims to improve English teaching in public schools by 2035.",
+     "The Ho Chi Minh City Landing Pad is one of Austrade's five Landing Pads (with Jakarta, Singapore, San Francisco and the UK). Austrade lists the areas of demand in Ho Chi Minh City as climate tech, AI, cybersecurity, cloud, data centres, fintech, digital identity and smart infrastructure.",
+     "These flows need people who understand both a Vietnamese classroom and an Australian product: content localisers, partnership managers, software engineers and English teachers. Vietnamese students in Australia can aim for roles at Australian firms expanding into Vietnam. This is general information about trends, not a promise of a job or a visa."
+    ],
+    "zh": [
+     "代表团包括在线学习平台、课程设计与测评工具、英语学习应用和面向学生的网络安全产品。据澳贸委介绍，越南自2023年推行消除“数字文盲”计划，在2025–2030年教育路线图中优先发展在线学习，并计划到2035年提升公立学校英语教学质量。",
+     "胡志明市Landing Pad是澳贸委五个Landing Pad之一（另有雅加达、新加坡、旧金山和英国）。澳贸委列出胡志明市的需求领域：气候科技、人工智能、网络安全、云计算、数据中心、金融科技、数字身份和智慧基础设施。",
+     "这些合作需要既懂越南课堂又懂澳洲产品的人：内容本地化专员、合作伙伴经理、软件工程师和英语教师。在澳越南留学生可以瞄准正向越南扩张的澳洲企业。本文为趋势方面的一般信息，不代表工作或签证承诺。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Giáo dục số và công nghệ là cầu nối mới Úc–Việt; kỹ năng song ngữ cộng công nghệ đang được săn đón.",
+    "en": "Digital education and tech are a new Australia–Vietnam bridge; bilingual plus tech skills are in demand.",
+    "zh": "数字教育和科技是澳越新桥梁；“双语+技术”人才受欢迎。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Doanh nghiệp edtech Úc",
+      "en": "Australian edtech firms",
+      "zh": "澳洲教育科技企业"
+     },
+     "value": {
+      "vi": "16",
+      "en": "16",
+      "zh": "16"
+     }
+    },
+    {
+     "label": {
+      "vi": "Người dự mỗi bàn tròn",
+      "en": "Attendees per roundtable",
+      "zh": "每场圆桌人数"
+     },
+     "value": {
+      "vi": "100+",
+      "en": "100+",
+      "zh": "100+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Điểm Landing Pad toàn cầu",
+      "en": "Landing Pads worldwide",
+      "zh": "全球Landing Pad"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mục tiêu tiếng Anh trường công",
+      "en": "Public-school English goal",
+      "zh": "公立学校英语目标"
+     },
+     "value": {
+      "vi": "2035",
+      "en": "2035",
+      "zh": "2035"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Doanh nghiệp Úc có sản phẩm",
+     "en": "Australian firm has a product",
+     "zh": "澳企有产品"
+    },
+    {
+     "vi": "Landing Pad TP.HCM kết nối",
+     "en": "HCMC Landing Pad connects",
+     "zh": "胡志明市Landing Pad牵线"
+    },
+    {
+     "vi": "Bản địa hoá cho Việt Nam",
+     "en": "Localise for Vietnam",
+     "zh": "为越南本地化"
+    },
+    {
+     "vi": "Tuyển người song ngữ",
+     "en": "Hire bilingual staff",
+     "zh": "招聘双语员工"
+    }
+   ],
+   "src": [
+    "austrade_edtech",
+    "austrade_lp",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-494",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffcd00",
+   "icon": "map",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa 494: chủ lao động ở vùng bảo lãnh, 5 năm sống và làm việc ngoài thành phố lớn",
+    "en": "The 494 visa: regional employers sponsor, five years living and working outside the big cities",
+    "zh": "494签证：偏远地区雇主担保，五年在大城市以外生活工作"
+   },
+   "lede": {
+    "vi": "Visa Skilled Employer Sponsored Regional (494) cho phép sống, làm việc và học tập chỉ trong vùng được chỉ định trong 5 năm, với chủ lao động ở vùng đứng ra bảo lãnh.",
+    "en": "The Skilled Employer Sponsored Regional (494) visa lets you live, work and study only in a designated regional area for 5 years, sponsored by a regional employer.",
+    "zh": "技术雇主担保偏远地区（494）签证允许持有人在指定偏远地区生活、工作和学习5年，由当地雇主担保。"
+   },
+   "body": {
+    "vi": [
+     "Theo trang của Chính phủ Lãnh thổ Bắc Úc (NT), người được bảo lãnh nói chung phải chưa tới 45 tuổi, có 3 năm kinh nghiệm liên quan sau khi có bằng cấp, có thẩm định tay nghề đạt từ cơ quan thẩm định, và tiếng Anh tương đương IELTS 6 mỗi kỹ năng (có ngoại lệ hạn chế). Vị trí phải toàn thời gian, lâu dài, trả không thấp hơn mức lương thị trường và mức sàn hiện hành. ⚠ Mức lương sàn ghi trên trang NT có thể chưa cập nhật; hãy đối chiếu trang Bộ Nội vụ.",
+     "Visa 494 là visa tạm trú. Người giữ visa có thể tìm hiểu visa thường trú Skilled Regional (191) khi đáp ứng các điều kiện về thời gian sống ở vùng và thu nhập do Bộ Nội vụ quy định. Báo cáo tuyển dụng tháng 6/2026 của JSA cho thấy tin tuyển dụng ở vùng tăng 1,8% trong năm trong khi thủ phủ giảm, nên nhu cầu ở vùng là có thật.",
+     "Nhiều doanh nghiệp ở vùng gắn với thương mại Úc–Việt: trang trại, nhà máy chế biến thịt, bông, ngũ cốc, và nhà hàng ở thị trấn nhỏ. Với họ, người lao động song ngữ là lợi thế. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA trước khi nhận lời bảo lãnh."
+    ],
+    "en": [
+     "According to the Northern Territory Government, sponsored workers generally must be under 45, have 3 years of relevant work experience after qualifying, hold a positive skills assessment, and have English equivalent to IELTS 6 in each band (with limited exceptions). The position must be full-time and ongoing, paying no less than the market rate and the current salary floor. ⚠ The salary floor quoted on the NT page may be out of date; check Home Affairs.",
+     "The 494 is a provisional visa. Holders can look at the permanent Skilled Regional (191) visa once they meet the regional residence and income conditions set by Home Affairs. JSA's June 2026 Vacancy Report shows regional job ads up 1.8% over the year while capitals fell, so regional demand is real.",
+     "Many regional businesses are linked to Australia–Vietnam trade: farms, meat processing plants, cotton and grain, and restaurants in small towns. For them, bilingual workers are an asset. This is general information, not personal migration advice; ask an OMARA-registered agent before accepting a sponsorship offer."
+    ],
+    "zh": [
+     "据北领地政府网站，受担保人一般须未满45岁，取得资格后有3年相关工作经验，持有职业评估机构的正面评估，英语相当于雅思每项6分（少数例外）。职位必须为全职长期，薪资不低于市场水平和现行最低薪资标准。⚠ 北领地网页上的最低薪资可能未更新，请核对内政部网站。",
+     "494是临时签证。持有人在满足内政部规定的偏远地区居住和收入条件后，可考虑永久性的技术偏远地区（191）签证。就业与技能署2026年6月报告显示，地区招聘广告全年增长1.8%，而首府城市下降，说明地区需求真实存在。",
+     "许多地区企业与澳越贸易相关：农场、肉类加工厂、棉花和谷物，以及小镇餐馆。对他们来说，双语员工是优势。本文为一般信息，不构成个人移民建议；接受担保前请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "494 = 5 năm ở vùng với chủ lao động bảo lãnh; con đường thường trú là visa 191 nếu đủ điều kiện.",
+    "en": "494 = five regional years with a sponsoring employer; the permanent path is the 191 if you qualify.",
+    "zh": "494=在偏远地区跟随担保雇主五年；符合条件可走191永居。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Thời hạn visa",
+      "en": "Visa length",
+      "zh": "签证期限"
+     },
+     "value": {
+      "vi": "5 năm",
+      "en": "5 years",
+      "zh": "5年"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tuổi (thường)",
+      "en": "Age (generally)",
+      "zh": "年龄（一般）"
+     },
+     "value": {
+      "vi": "< 45",
+      "en": "< 45",
+      "zh": "< 45"
+     }
+    },
+    {
+     "label": {
+      "vi": "Kinh nghiệm",
+      "en": "Work experience",
+      "zh": "工作经验"
+     },
+     "value": {
+      "vi": "3 năm",
+      "en": "3 years",
+      "zh": "3年"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tin tuyển dụng vùng, 1 năm",
+      "en": "Regional job ads, 1 year",
+      "zh": "地区招聘，一年"
+     },
+     "value": {
+      "vi": "+1,8%",
+      "en": "+1.8%",
+      "zh": "+1.8%"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chủ lao động vùng tìm người",
+     "en": "Regional employer seeks staff",
+     "zh": "地区雇主招人"
+    },
+    {
+     "vi": "Thẩm định tay nghề, tiếng Anh",
+     "en": "Skills assessment, English",
+     "zh": "职业评估、英语"
+    },
+    {
+     "vi": "Sống, làm việc ở vùng",
+     "en": "Live and work regionally",
+     "zh": "在地区生活工作"
+    },
+    {
+     "vi": "Tìm hiểu visa 191",
+     "en": "Look into the 191",
+     "zh": "了解191签证"
+    }
+   ],
+   "src": [
+    "ha_494",
+    "nt_494",
+    "ha_191",
+    "jsa_ivi_jun26",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-efavdb",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#8e8e93",
+   "icon": "globe",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Export Finance Australia bắt tay Ngân hàng Phát triển Việt Nam: năng lượng tái tạo, giao thông, hạ tầng số",
+    "en": "Export Finance Australia teams up with Vietnam Development Bank: renewables, transport and digital infrastructure",
+    "zh": "澳大利亚出口融资署携手越南发展银行：可再生能源、交通和数字基础设施"
+   },
+   "lede": {
+    "vi": "Ngày 26/6/2025 tại Hà Nội, Export Finance Australia (EFA) và Ngân hàng Phát triển Việt Nam (VDB) ký biên bản ghi nhớ (MoU) về đồng tài trợ và chia sẻ chuyên môn cho thương mại, đầu tư và hạ tầng bền vững.",
+    "en": "On 26 June 2025 in Hanoi, Export Finance Australia (EFA) and Vietnam Development Bank (VDB) signed a memorandum of understanding (MoU) on joint financing and sharing expertise for trade, investment and sustainable infrastructure.",
+    "zh": "2025年6月26日，澳大利亚出口融资署（EFA）与越南发展银行（VDB）在河内签署谅解备忘录，就贸易、投资和可持续基础设施开展联合融资与经验分享。"
+   },
+   "body": {
+    "vi": [
+     "Ba lĩnh vực được nêu rõ là năng lượng tái tạo, giao thông và hạ tầng số. EFA gọi Việt Nam là \"một trong những thị trường ưu tiên cao nhất\". Biên bản này nối tiếp việc hai nước nâng quan hệ lên Đối tác Chiến lược Toàn diện (7/3/2024) và phục vụ Chiến lược Kinh tế Đông Nam Á tới 2040 của Úc. Thông cáo không nêu số tiền cụ thể.",
+     "Một MoU không phải hợp đồng vay, nhưng nó mở đường cho các dự án mà doanh nghiệp Úc có thể tham gia: tư vấn thiết kế, cung cấp thiết bị, vận hành và đào tạo. Thương mại hai chiều Úc–Việt đã đạt A$28,5 tỷ năm 2024–25 và đầu tư hai chiều A$1,8 tỷ năm 2024 (DFAT), nên còn nhiều dư địa cho đầu tư.",
+     "Về nghề nghiệp, các dự án này cần kỹ sư điện, kỹ sư giao thông, chuyên gia mạng và trung tâm dữ liệu, chuyên viên tài chính dự án và luật sư hợp đồng. Người Việt được đào tạo ở Úc, hiểu tiêu chuẩn Úc và văn hoá kinh doanh Việt, có lợi thế rõ ràng. Đây là thông tin chung về xu hướng, không phải lời khuyên đầu tư hay di trú."
+    ],
+    "en": [
+     "The three sectors named are renewable energy, transport and digital infrastructure. EFA called Vietnam \"one of our highest priority markets\". The MoU follows the upgrade to a Comprehensive Strategic Partnership (7 March 2024) and supports Australia's Southeast Asia Economic Strategy to 2040. The release gives no dollar figure.",
+     "An MoU is not a loan contract, but it opens the way for projects Australian firms can join: design consulting, equipment supply, operations and training. Two-way Australia–Vietnam trade reached A$28.5 billion in 2024–25 and two-way investment A$1.8 billion in 2024 (DFAT), so there is plenty of room for investment to grow.",
+     "In career terms, these projects need electrical and transport engineers, network and data-centre specialists, project finance analysts and contract lawyers. Vietnamese trained in Australia, who know Australian standards and Vietnamese business culture, have a clear edge. This is general information about trends, not investment or migration advice."
+    ],
+    "zh": [
+     "明确列出的三个领域是可再生能源、交通和数字基础设施。EFA称越南是其“最优先的市场之一”。这份备忘录是在两国关系提升为全面战略伙伴关系（2024年3月7日）之后签署的，并服务于澳洲《至2040年东南亚经济战略》。新闻稿未披露具体金额。",
+     "谅解备忘录不是贷款合同，但为澳洲企业参与项目铺路：设计咨询、设备供应、运营和培训。据DFAT，2024–25年澳越双边贸易额达285亿澳元，2024年双向投资为18亿澳元，投资增长空间很大。",
+     "就职业而言，这些项目需要电气和交通工程师、网络与数据中心专家、项目融资分析师和合同律师。在澳洲受训、熟悉澳洲标准又懂越南商业文化的越南人优势明显。本文为趋势方面的一般信息，不构成投资或移民建议。"
+    ]
+   },
+   "takeaway": {
+    "vi": "EFA–VDB mở đường cho dự án năng lượng, giao thông, hạ tầng số; kỹ sư song ngữ là người hưởng lợi.",
+    "en": "EFA–VDB paves the way for energy, transport and digital projects; bilingual engineers stand to gain.",
+    "zh": "EFA与VDB为能源、交通、数字项目铺路；双语工程师受益。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Ngày ký MoU",
+      "en": "MoU signed",
+      "zh": "备忘录签署"
+     },
+     "value": {
+      "vi": "26/6/2025",
+      "en": "26 Jun 2025",
+      "zh": "2025年6月26日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lĩnh vực ưu tiên",
+      "en": "Priority sectors",
+      "zh": "重点领域"
+     },
+     "value": {
+      "vi": "3",
+      "en": "3",
+      "zh": "3"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thương mại hai chiều 2024–25",
+      "en": "Two-way trade 2024–25",
+      "zh": "2024–25双边贸易"
+     },
+     "value": {
+      "vi": "A$28,5 tỷ",
+      "en": "A$28.5b",
+      "zh": "285亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đầu tư hai chiều 2024",
+      "en": "Two-way investment 2024",
+      "zh": "2024双向投资"
+     },
+     "value": {
+      "vi": "A$1,8 tỷ",
+      "en": "A$1.8b",
+      "zh": "18亿澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Hai ngân hàng ký MoU",
+     "en": "Two lenders sign an MoU",
+     "zh": "两家机构签署备忘录"
+    },
+    {
+     "vi": "Chọn dự án hạ tầng",
+     "en": "Pick infrastructure projects",
+     "zh": "筛选基础设施项目"
+    },
+    {
+     "vi": "Doanh nghiệp Úc tham gia",
+     "en": "Australian firms join in",
+     "zh": "澳企参与"
+    },
+    {
+     "vi": "Cần kỹ sư, luật sư song ngữ",
+     "en": "Bilingual engineers, lawyers needed",
+     "zh": "需要双语工程师、律师"
+    }
+   ],
+   "src": [
+    "efa_vdb",
+    "dfat_vn",
+    "pm_seaiff"
+   ]
+  },
   {
    "id": "vn-trade-ivi2606",
    "date": "2026-12-06",
