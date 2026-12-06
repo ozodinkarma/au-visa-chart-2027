@@ -461,9 +461,1014 @@
   "firb": {
    "title": "Australian Government: Foreign investment in Australia (FIRB)",
    "url": "https://foreigninvestment.gov.au/"
+  },
+  "jsa_ivi2606": {
+   "title": "Jobs and Skills Australia: Vacancy Report, June 2026 (Internet Vacancy Index)",
+   "url": "https://www.jobsandskills.gov.au/sites/default/files/2026-07/vacancy_report_-_june_2026_-_jobs_and_skills_australia.pdf"
+  },
+  "emb_agri26": {
+   "title": "Australian Embassy Vietnam: Austrade Agrifood Connections Mission, 20 March 2026",
+   "url": "https://vietnam.embassy.gov.au/hnoi/MR260320.html"
+  },
+  "tiq_vn": {
+   "title": "Trade and Investment Queensland: Vietnam market profile",
+   "url": "https://tiq.qld.gov.au/export/market-profiles/vietnam"
+  },
+  "jsa_care": {
+   "title": "Jobs and Skills Australia: Care Workforce Labour Market Study, report summary (2023)",
+   "url": "https://www.jobsandskills.gov.au/sites/default/files/2023-11/care_workforce_labour_market_study_-_report_summary.pdf"
+  },
+  "jsa_osl25news": {
+   "title": "Jobs and Skills Australia: Shortages ease, gaps persist (2025 Occupation Shortage List)",
+   "url": "https://www.jobsandskills.gov.au/news/shortages-ease-gaps-persist-2025-occupation-shortage-list"
+  },
+  "daff_lobster": {
+   "title": "DAFF Market Access Advice MAA2023-09: live Eastern rock lobster to Vietnam",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/export/controlled-goods/fish/fish-notices/2023/2023-09"
+  },
+  "dfat_eees_agri": {
+   "title": "DFAT EEES: Agriculture, forestry and fisheries opportunities",
+   "url": "https://www.dfat.gov.au/australia-vietnam/eees/en/strategy/opportunities/agriculture-forestry-and-fisheries.html"
+  },
+  "austrade_wine": {
+   "title": "Austrade: Southeast Asia raises a toast to Australian wines",
+   "url": "https://www.austrade.gov.au/en/news-and-analysis/news/southeast-asia-raises-a-toast-to-australian-wines"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-ivi2606",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "chart",
+   "tag": {
+    "vi": "Việc làm & nghề",
+    "en": "Jobs & occupations",
+    "zh": "就业与职业"
+   },
+   "title": {
+    "vi": "205.400 tin tuyển dụng tháng 6/2026: vùng regional tăng, thủ phủ giảm",
+    "en": "205,400 job ads in June 2026: regional areas up, capital cities down",
+    "zh": "2026年6月招聘广告205,400条：地区增长，首府下降"
+   },
+   "lede": {
+    "vi": "Chỉ số tin tuyển dụng trực tuyến (IVI) của Jobs and Skills Australia ghi nhận 205.400 tin (đã điều chỉnh mùa vụ) trong tháng 6/2026, tăng 0,7% so với tháng trước nhưng giảm 3,9% so với cùng kỳ. Trong 12 tháng, tin ở vùng regional tăng 1,8% còn ở các thủ phủ giảm 3,2%.",
+    "en": "Jobs and Skills Australia's Internet Vacancy Index (IVI) counted 205,400 online job ads (seasonally adjusted) in June 2026, up 0.7% on the month but down 3.9% over the year. Over 12 months, regional ads rose 1.8% while capital city ads fell 3.2%.",
+    "zh": "据澳洲就业与技能局(JSA)网络职位空缺指数(IVI)，2026年6月线上招聘广告为205,400条（经季节调整），环比增长0.7%，同比下降3.9%。过去12个月，地区招聘广告增长1.8%，首府城市下降3.2%。"
+   },
+   "body": {
+    "vi": [
+     "Nhóm tăng mạnh nhất trong tháng là Lái máy và lái xe (+4,0%) và Nhân viên dịch vụ cộng đồng và cá nhân (+2,2%), nhóm có nhiều nghề chăm sóc. Theo trình độ, nghề cần chứng chỉ Certificate II hoặc III (Skill Level 4) tăng 2,9%. Ngược lại, cả năm qua tin cho nhân viên bán hàng giảm 9,4% và nhân viên văn phòng giảm 8,8%. Tây Úc là bang duy nhất có số tin tăng so với năm trước (+2,7%).",
+     "Liên hệ với giao thương Úc–Việt: theo DFAT, những mặt hàng Úc xuất sang Việt Nam nhiều nhất năm 2023–24 là than (A$3,9 tỷ), bông (A$1,4 tỷ), quặng sắt (A$1,3 tỷ) và lúa mì (A$0,7 tỷ), đều đến từ mỏ và nông trại ở vùng regional. Dù 70,2% tin tuyển dụng vẫn nằm ở các thủ phủ, xu hướng 12 tháng cho thấy vùng regional đang giữ nhịp tốt hơn. Đây là lý do các visa vùng như 491, 494 và yêu cầu làm việc vùng của visa 462 đáng để người Việt tìm hiểu.",
+     "Lưu ý: số tin tuyển dụng không phải danh sách nghề cho visa. Một nghề có nhiều tin đăng chưa chắc nằm trong danh sách nghề của visa bạn định nộp, và ngược lại. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "The biggest monthly gains were Machinery Operators and Drivers (+4.0%) and Community and Personal Service Workers (+2.2%), a group with many care roles. By skill level, jobs needing a Certificate II or III (Skill Level 4) rose 2.9%. Over the year, ads for Sales Workers fell 9.4% and Clerical and Administrative Workers 8.8%. Western Australia was the only state or territory with more ads than a year earlier (+2.7%).",
+     "The trade link: according to DFAT, Australia's top exports to Vietnam in 2023–24 were coal (A$3.9 billion), cotton (A$1.4 billion), iron ore (A$1.3 billion) and wheat (A$0.7 billion), all from regional mines and farms. Although 70.2% of job ads are still in capital cities, the 12-month trend shows regional Australia holding up better. That is why regional visas such as the 491 and 494, and the regional work rules of the 462 visa, are worth understanding.",
+     "A caution: job ad counts are not a visa occupation list. An occupation with many ads may not be on the list for the visa you have in mind, and the reverse is also true. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "当月增幅最大的是机械操作员和司机（+4.0%）以及社区和个人服务人员（+2.2%），后者包含大量护理岗位。按技能等级，需要II级或III级证书（技能等级4）的岗位增长2.9%。全年来看，销售人员广告下降9.4%，文职和行政人员下降8.8%。西澳是唯一一个广告数量同比增加的州（+2.7%）。",
+     "与澳越贸易的联系：据DFAT，2023–24年澳洲对越南出口最多的是煤炭（39亿澳元）、棉花（14亿澳元）、铁矿石（13亿澳元）和小麦（7亿澳元），全部来自地区的矿山和农场。虽然70.2%的招聘广告仍在首府城市，但12个月的趋势显示地区表现更稳。因此491、494等地区签证以及462签证的地区工作要求值得越南人了解。",
+     "注意：招聘广告数量不等于签证职业清单。广告多的职业不一定在你打算申请的签证清单上，反之亦然。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Tin tuyển dụng giảm nhẹ cả nước nhưng tăng ở vùng regional, nơi có mỏ và nông trại phục vụ xuất khẩu sang Việt Nam.",
+    "en": "Job ads are down slightly nationally but up in regional Australia, home to the mines and farms that export to Vietnam.",
+    "zh": "全国招聘广告略降，但地区增长，而那里正是对越出口的矿山和农场所在地。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Tin tuyển dụng 6/2026",
+      "en": "Job ads, June 2026",
+      "zh": "2026年6月招聘广告"
+     },
+     "value": {
+      "vi": "205.400",
+      "en": "205,400",
+      "zh": "205,400"
+     }
+    },
+    {
+     "label": {
+      "vi": "So với cùng kỳ",
+      "en": "Change over the year",
+      "zh": "同比变化"
+     },
+     "value": {
+      "vi": "−3,9%",
+      "en": "−3.9%",
+      "zh": "−3.9%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Vùng regional, 12 tháng",
+      "en": "Regional ads, 12 months",
+      "zh": "地区广告（12个月）"
+     },
+     "value": {
+      "vi": "+1,8%",
+      "en": "+1.8%",
+      "zh": "+1.8%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tây Úc, 12 tháng",
+      "en": "Western Australia, 12 months",
+      "zh": "西澳（12个月）"
+     },
+     "value": {
+      "vi": "+2,7%",
+      "en": "+2.7%",
+      "zh": "+2.7%"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Theo dõi chỉ số IVI hằng tháng",
+     "en": "Watch the monthly IVI",
+     "zh": "每月关注IVI指数"
+    },
+    {
+     "vi": "Đối chiếu nghề với danh sách visa",
+     "en": "Check your occupation against visa lists",
+     "zh": "将职业与签证清单对照"
+    },
+    {
+     "vi": "Cân nhắc làm việc ở vùng regional",
+     "en": "Consider a regional location",
+     "zh": "考虑去地区工作"
+    },
+    {
+     "vi": "Hỏi đại lý đăng ký OMARA",
+     "en": "Ask an OMARA-registered agent",
+     "zh": "咨询OMARA注册代理"
+    }
+   ],
+   "src": [
+    "jsa_ivi2606",
+    "dfat_vn_cef",
+    "ha_491",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-agrimission26",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "globe",
+   "tag": {
+    "vi": "Nông sản & thực phẩm",
+    "en": "Agrifood",
+    "zh": "农食产品"
+   },
+   "title": {
+    "vi": "28 doanh nghiệp nông sản Úc sang Việt Nam (3/2026): những nghề đứng sau chuỗi cung ứng thực phẩm",
+    "en": "28 Australian agribusinesses in Vietnam (March 2026): the jobs behind the food supply chain",
+    "zh": "28家澳洲农企访越（2026年3月）：食品供应链背后的职业"
+   },
+   "lede": {
+    "vi": "Từ 16 đến 20/3/2026, Austrade cùng chính quyền các bang đưa 28 doanh nghiệp nông nghiệp Úc đến TP.HCM, Hà Nội và Phnom Penh, một trong những đoàn lớn nhất từng sang hai nước, theo thông cáo của Đại sứ quán Úc.",
+    "en": "From 16 to 20 March 2026, Austrade and state and territory governments took 28 Australian agribusinesses to Ho Chi Minh City, Hanoi and Phnom Penh, one of the largest such delegations to visit the two countries, according to the Australian Embassy.",
+    "zh": "据澳洲驻越南大使馆，2026年3月16日至20日，澳大利亚贸易投资委员会(Austrade)与各州政府带领28家澳洲农企前往胡志明市、河内和金边，是到访两国规模最大的农企代表团之一。"
+   },
+   "body": {
+    "vi": [
+     "Đoàn chia hai nhóm. Nhóm Thực phẩm và Đồ uống mang theo thịt cao cấp, hải sản, sữa, rau quả, rượu vang và thực phẩm đóng gói. Nhóm Chuỗi cung ứng giới thiệu giống vật nuôi, thức ăn chăn nuôi, công nghệ nông nghiệp, nuôi trồng thuỷ sản và hệ thống truy xuất nguồn gốc. Thông cáo cho biết nhu cầu của Việt Nam đang tăng với giống chất lượng cao, ngũ cốc làm thức ăn chăn nuôi và giải pháp công nghệ cao.",
+     "Mỗi container thịt, sữa hay trái cây gửi sang Việt Nam cần một chuỗi người làm ở Úc: nông dân và công nhân trang trại, công nhân chế biến thịt, kỹ sư thực phẩm, nhân viên kho lạnh và vận tải, người làm chứng từ xuất khẩu và kiểm dịch. Nhân viên nói được tiếng Việt và hiểu thị trường giúp doanh nghiệp đàm phán với nhà bán lẻ Việt. Muốn biết nghề nào đang thiếu người, hãy xem Danh sách nghề thiếu hụt (OSL) mới nhất của Jobs and Skills Australia.",
+     "Chuyến đi thuộc chương trình A-SEABX, chương trình chủ lực của chính phủ Úc để tăng thương mại hai chiều với Đông Nam Á, gồm 10 thị trường và 10 ngành ưu tiên. Doanh nhân Việt sang Úc gặp đối tác thường dùng visa Business Visitor 600, visa này không cho phép làm việc. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "The delegation had two streams. Food and Beverage brought premium meat, seafood, dairy, horticulture, wine and packaged foods. Food Supply Chain showcased genetics, feed, agtech, aquaculture and traceability systems. The release says Vietnam's demand is growing for high-quality genetics, feed grains and high-tech solutions.",
+     "Every container of meat, dairy or fruit sent to Vietnam relies on a chain of workers in Australia: farmers and farm hands, meat processing workers, food technologists, cold storage and transport staff, and export documentation and biosecurity officers. Staff who speak Vietnamese and understand the market help businesses deal with Vietnamese retailers. To see which of these roles are currently in shortage, check the latest Jobs and Skills Australia Occupation Shortage List (OSL).",
+     "The mission ran under A-SEABX, the Australian Government's flagship program to grow two-way trade with Southeast Asia, covering 10 markets and 10 priority sectors. Vietnamese business people visiting Australian partners often use the subclass 600 Business Visitor visa, which does not allow work. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "代表团分两组。食品饮料组带来了高端肉类、海鲜、乳制品、果蔬、葡萄酒和包装食品；食品供应链组展示了种畜遗传、饲料、农业科技、水产养殖和溯源系统。新闻稿称，越南对优质种源、饲料谷物和高科技解决方案的需求正在增长。",
+     "每一个运往越南的肉类、乳制品或水果集装箱，背后都是澳洲的一条用工链：农场主和农场工人、肉类加工工人、食品技术员、冷库和运输人员、出口单证和检疫人员。会说越南语、了解市场的员工能帮企业与越南零售商打交道。想知道哪些岗位紧缺，请查看澳洲就业与技能局最新的职业短缺清单(OSL)。",
+     "此行属于A-SEABX项目，这是澳洲政府促进与东南亚双向贸易的旗舰项目，覆盖10个市场和10个重点行业。越南商人来澳拜访合作伙伴通常使用600商务访客签证，该签证不允许工作。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Xuất khẩu nông sản sang Việt Nam tạo việc làm dọc chuỗi cung ứng ở Úc, từ trang trại đến kho lạnh và cảng.",
+    "en": "Agrifood exports to Vietnam support jobs along Australia's supply chain, from farms to cold stores and ports.",
+    "zh": "对越农食出口带动澳洲供应链上的就业，从农场到冷库和港口。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Doanh nghiệp tham gia",
+      "en": "Agribusinesses",
+      "zh": "参团农企"
+     },
+     "value": {
+      "vi": "28",
+      "en": "28",
+      "zh": "28"
+     }
+    },
+    {
+     "label": {
+      "vi": "Số ngày",
+      "en": "Days in market",
+      "zh": "在市场天数"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thị trường A-SEABX",
+      "en": "A-SEABX markets",
+      "zh": "A-SEABX市场"
+     },
+     "value": {
+      "vi": "10",
+      "en": "10",
+      "zh": "10"
+     }
+    },
+    {
+     "label": {
+      "vi": "Ngành ưu tiên",
+      "en": "Priority sectors",
+      "zh": "重点行业"
+     },
+     "value": {
+      "vi": "10",
+      "en": "10",
+      "zh": "10"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Austrade tổ chức đoàn",
+     "en": "Austrade leads a mission",
+     "zh": "Austrade组团"
+    },
+    {
+     "vi": "Gặp nhà bán lẻ Việt Nam",
+     "en": "Meet Vietnamese retailers",
+     "zh": "会见越南零售商"
+    },
+    {
+     "vi": "Đơn hàng và chuỗi cung ứng",
+     "en": "Orders and supply chains",
+     "zh": "订单与供应链"
+    },
+    {
+     "vi": "Việc làm ở trang trại, nhà máy, cảng",
+     "en": "Jobs on farms, in plants and ports",
+     "zh": "农场、工厂和港口的就业"
+    }
+   ],
+   "src": [
+    "emb_agri26",
+    "dfat_vn",
+    "ha_600bv",
+    "jsa_osl26"
+   ]
+  },
+  {
+   "id": "vn-trade-qld25",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "map",
+   "tag": {
+    "vi": "Bang & vùng",
+    "en": "States & regions",
+    "zh": "州与地区"
+   },
+   "title": {
+    "vi": "Queensland chiếm 36,2% hàng Úc xuất sang Việt Nam năm 2025",
+    "en": "Queensland supplied 36.2% of Australia's exports to Vietnam in 2025",
+    "zh": "2025年昆州占澳洲对越出口的36.2%"
+   },
+   "lede": {
+    "vi": "Theo Trade and Investment Queensland (TIQ), Việt Nam là đối tác thương mại hàng hoá lớn thứ 8 của Queensland năm 2025, tăng từ hạng 24 năm 2012–13. Queensland chiếm 36,2% tổng hàng Úc xuất sang Việt Nam, cao nhất trong các bang và lãnh thổ.",
+    "en": "According to Trade and Investment Queensland (TIQ), Vietnam was Queensland's 8th largest goods trading partner in 2025, up from 24th in 2012–13. Queensland accounted for 36.2% of Australia's exports to Vietnam, the highest of any state or territory.",
+    "zh": "据昆士兰贸易投资局(TIQ)，2025年越南是昆州第8大货物贸易伙伴，较2012–13年的第24位大幅上升。昆州占澳洲对越出口的36.2%，居各州和领地之首。"
+   },
+   "body": {
+    "vi": [
+     "Than chiếm phần lớn với A$2,7 tỷ năm 2025, tiếp theo là thịt với A$104,5 triệu. TIQ có văn phòng ở cả Hà Nội và TP.HCM. Các ngành TIQ xem là cơ hội gồm năng lượng và khoáng sản (kể cả khoáng sản thiết yếu và năng lượng tái tạo), nông sản thực phẩm, giáo dục, công nghệ y tế, du lịch và sản xuất tiên tiến.",
+     "Chiều ngược lại, Việt Nam là thị trường du học sinh lớn thứ 11 của Queensland với 3.486 lượt ghi danh tính đến tháng 12/2025. Sinh viên, khách du lịch và người lao động Việt tạo ra nhu cầu về giáo viên, nhân viên khách sạn, phiên dịch và dịch vụ cộng đồng nói tiếng Việt ở Brisbane, Gold Coast và các thành phố vùng.",
+     "Với người muốn định cư, Queensland có chương trình đề cử tiểu bang (visa 190 và 491) với danh sách nghề và điều kiện thay đổi theo từng năm tài chính; hãy xem trang Migration Queensland và Bộ Nội vụ trước khi lên kế hoạch. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "Coal dominates at A$2.7 billion in 2025, followed by meat at A$104.5 million. TIQ has offices in both Hanoi and Ho Chi Minh City. The sectors it sees as opportunities include energy and minerals (including critical minerals and renewables), agrifood, education, medtech, tourism and advanced manufacturing.",
+     "In the other direction, Vietnam is Queensland's 11th largest source of international students, with 3,486 enrolments as at December 2025. Students, visitors and workers from Vietnam create demand for teachers, hospitality staff, interpreters and Vietnamese-speaking community services in Brisbane, the Gold Coast and regional cities.",
+     "For people hoping to settle, Queensland runs state nomination (subclass 190 and 491) with occupation lists and criteria that change each financial year; check Migration Queensland and Home Affairs before making plans. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "煤炭占主导，2025年达27亿澳元，其次是肉类1.045亿澳元。TIQ在河内和胡志明市都设有办事处。其看好的行业包括能源和矿产（含关键矿产和可再生能源）、农食产品、教育、医疗科技、旅游和先进制造业。",
+     "反方向看，越南是昆州第11大国际学生来源地，截至2025年12月有3,486人次注册。越南学生、游客和工人带动了布里斯班、黄金海岸及地区城市对教师、酒店员工、口译员和越南语社区服务的需求。",
+     "想定居的人可关注昆州州担保（190和491签证），其职业清单和条件每个财年都会调整；制定计划前请查看Migration Queensland和内政部网站。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Queensland là bang xuất khẩu sang Việt Nam lớn nhất, chủ yếu than và thịt; sinh viên Việt là chiều ngược lại.",
+    "en": "Queensland is the biggest exporter to Vietnam, mainly coal and meat, with Vietnamese students flowing the other way.",
+    "zh": "昆州是对越出口最多的州，主要是煤炭和肉类，越南学生则是反方向的流动。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Tỷ trọng xuất khẩu Úc sang VN",
+      "en": "Share of Australian exports to Vietnam",
+      "zh": "占澳洲对越出口"
+     },
+     "value": {
+      "vi": "36,2%",
+      "en": "36.2%",
+      "zh": "36.2%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Than Qld sang VN 2025",
+      "en": "Qld coal to Vietnam 2025",
+      "zh": "2025年昆州对越煤炭"
+     },
+     "value": {
+      "vi": "A$2,7 tỷ",
+      "en": "A$2.7b",
+      "zh": "27亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hạng đối tác của Qld",
+      "en": "Rank as Qld partner",
+      "zh": "昆州贸易伙伴排名"
+     },
+     "value": {
+      "vi": "24 → 8",
+      "en": "24 → 8",
+      "zh": "24 → 8"
+     }
+    },
+    {
+     "label": {
+      "vi": "Du học sinh Việt ở Qld",
+      "en": "Vietnamese student enrolments in Qld",
+      "zh": "在昆州越南学生注册"
+     },
+     "value": {
+      "vi": "3.486",
+      "en": "3,486",
+      "zh": "3,486"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Than và thịt từ Queensland",
+     "en": "Coal and meat from Queensland",
+     "zh": "昆州的煤炭和肉类"
+    },
+    {
+     "vi": "Nhà máy và bếp ở Việt Nam",
+     "en": "Factories and kitchens in Vietnam",
+     "zh": "越南的工厂和厨房"
+    },
+    {
+     "vi": "Sinh viên và du khách sang Úc",
+     "en": "Students and visitors to Australia",
+     "zh": "学生和游客来澳"
+    },
+    {
+     "vi": "Việc làm ở vùng Queensland",
+     "en": "Jobs in regional Queensland",
+     "zh": "昆州地区的就业"
+    }
+   ],
+   "src": [
+    "tiq_vn",
+    "dfat_vn",
+    "ha_491",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-care",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "heart",
+   "tag": {
+    "vi": "Nghề chăm sóc",
+    "en": "Care jobs",
+    "zh": "护理职业"
+   },
+   "title": {
+    "vi": "40% người làm nghề chăm sóc sinh ra ở nước ngoài, và dự báo thiếu 211.430 vị trí toàn thời gian vào 2049–50",
+    "en": "40% of care workers were born overseas, and a 211,430 full-time gap is projected by 2049–50",
+    "zh": "40%护理人员出生于海外，预计到2049–50年缺口达211,430个全职岗位"
+   },
+   "lede": {
+    "vi": "Nghiên cứu Thị trường lao động ngành chăm sóc của Jobs and Skills Australia ước tính khoảng 460.000 người làm chăm sóc và hỗ trợ (tháng 2/2021, chưa tính sức khoẻ tâm thần), tăng nhanh gấp ba tổng việc làm. Nhu cầu dự kiến tăng khoảng gấp đôi vào 2049–50.",
+    "en": "Jobs and Skills Australia's Care Workforce Labour Market Study estimates around 460,000 care and support workers (February 2021, excluding mental health), growing three times faster than total employment. Demand is expected to roughly double by 2049–50.",
+    "zh": "澳洲就业与技能局的《护理劳动力市场研究》估计，护理和支持人员约46万人（2021年2月，不含心理健康领域），增速是总体就业的三倍。预计到2049–50年需求将约翻一番。"
+   },
+   "body": {
+    "vi": [
+     "Khoảng 40% (183.000 người) sinh ra ở nước ngoài, so với 32% của toàn bộ lực lượng lao động Úc, và tỷ lệ này tăng đều trong 15 năm. Khoảng 79% là phụ nữ. Nghiên cứu bao quát 15 nghề, từ nhân viên chăm sóc cá nhân, điều dưỡng, chuyên viên y tế liên ngành đến quản lý dịch vụ. Khoảng cách cung cầu được dự báo khoảng 211.430 vị trí toàn thời gian vào 2049–50 và xuất hiện ngay trong ngắn hạn.",
+     "Nghiên cứu ghi nhận nhiều người lao động chăm sóc sinh ra ở nước ngoài vào Úc qua các diện \"không phải kinh tế\" như gia đình, du học hay nhân đạo, và các nước OECD đang cạnh tranh nhau để thu hút họ. Với cộng đồng gốc Việt đang già đi, nhu cầu người chăm sóc nói tiếng Việt là có thật; Bộ Nội vụ cũng có Thỏa thuận lao động ngành chăm sóc người cao tuổi (Aged Care Industry Labour Agreement) cho phép cơ sở đủ điều kiện bảo lãnh lao động.",
+     "Nghề chăm sóc đòi hỏi chứng chỉ phù hợp (ví dụ Certificate III hoặc IV), kiểm tra lý lịch và tiếng Anh. Không phải ai làm chăm sóc cũng có lộ trình visa; điều kiện tuỳ từng diện. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "Around 40% (183,000) were born overseas, compared with 32% of the whole Australian workforce, and that share has risen steadily for 15 years. About 79% are women. The study covers 15 occupations, from personal care workers and registered nurses to allied health professionals and managers. The projected gap is about 211,430 full-time equivalent positions by 2049–50, and it starts to emerge in the short term.",
+     "The study notes that many overseas-born care workers come to Australia through \"non-economic\" channels such as family, student or humanitarian visas, and that OECD countries are increasingly competing for them. With the Vietnam-born community ageing, the need for Vietnamese-speaking carers is real; Home Affairs also has an Aged Care Industry Labour Agreement that lets eligible providers sponsor workers.",
+     "Care work needs the right qualifications (for example a Certificate III or IV), background checks and English. Not every care job leads to a visa; requirements depend on the stream. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "约40%（18.3万人）出生于海外，而全澳劳动力这一比例为32%，且过去15年持续上升。约79%为女性。研究涵盖15个职业，从个人护理员、注册护士到专职医疗人员和管理人员。预计到2049–50年缺口约为211,430个全职当量岗位，而且短期内就会出现。",
+     "研究指出，许多海外出生的护理人员是通过家庭、学生或人道等\"非经济类\"签证来澳的，而经合组织国家正在争夺这类人才。随着越南裔社区老龄化，对会讲越南语的护理人员确有需求；内政部还设有养老行业劳工协议(Aged Care Industry Labour Agreement)，符合条件的机构可担保员工。",
+     "护理工作需要相应资格（如III级或IV级证书）、背景审查和英语能力。并非所有护理工作都有签证途径，条件因类别而异。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Ngành chăm sóc phụ thuộc nhiều vào người sinh ra ở nước ngoài và sẽ còn thiếu người trong nhiều thập kỷ.",
+    "en": "The care sector relies heavily on overseas-born workers and faces shortages for decades to come.",
+    "zh": "护理行业高度依赖海外出生的员工，未来几十年仍将缺人。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Người làm chăm sóc (2021)",
+      "en": "Care workers (2021)",
+      "zh": "护理人员（2021年）"
+     },
+     "value": {
+      "vi": "~460.000",
+      "en": "~460,000",
+      "zh": "~460,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Sinh ra ở nước ngoài",
+      "en": "Born overseas",
+      "zh": "海外出生"
+     },
+     "value": {
+      "vi": "40%",
+      "en": "40%",
+      "zh": "40%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Phụ nữ",
+      "en": "Women",
+      "zh": "女性"
+     },
+     "value": {
+      "vi": "79%",
+      "en": "79%",
+      "zh": "79%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thiếu hụt dự báo 2049–50 (FTE)",
+      "en": "Projected gap 2049–50 (FTE)",
+      "zh": "2049–50预计缺口（全职当量）"
+     },
+     "value": {
+      "vi": "211.430",
+      "en": "211,430",
+      "zh": "211,430"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Dân số già đi",
+     "en": "Population ages",
+     "zh": "人口老龄化"
+    },
+    {
+     "vi": "Nhu cầu chăm sóc tăng",
+     "en": "Care demand rises",
+     "zh": "护理需求上升"
+    },
+    {
+     "vi": "Đào tạo tại chỗ và tuyển người di cư",
+     "en": "Train locally and recruit migrants",
+     "zh": "本地培训加招募移民"
+    },
+    {
+     "vi": "Chăm sóc song ngữ cho cộng đồng",
+     "en": "Bilingual care for communities",
+     "zh": "为社区提供双语护理"
+    }
+   ],
+   "src": [
+    "jsa_care",
+    "ha_agedcare",
+    "abs_vnborn21",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-osl3yr",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "trend",
+   "tag": {
+    "vi": "Việc làm & nghề",
+    "en": "Jobs & occupations",
+    "zh": "就业与职业"
+   },
+   "title": {
+    "vi": "Tỷ lệ nghề thiếu người giảm ba năm liền: 36% → 33% → 29%",
+    "en": "Shortages ease three years running: 36% → 33% → 29% of occupations",
+    "zh": "职业短缺连续三年缓解：36% → 33% → 29%"
+   },
+   "lede": {
+    "vi": "Theo Danh sách nghề thiếu hụt 2025 của Jobs and Skills Australia, 29% số nghề đang thiếu người, giảm từ 33% năm 2024 và 36% năm 2023. Nhưng gần một nửa nghề kỹ thuật (trades) vẫn thiếu.",
+    "en": "Jobs and Skills Australia's 2025 Occupation Shortage List found 29% of occupations in shortage, down from 33% in 2024 and 36% in 2023. Yet nearly half of trade occupations are still short.",
+    "zh": "据澳洲就业与技能局2025年职业短缺清单，29%的职业处于短缺，低于2024年的33%和2023年的36%。但近一半技工职业仍然短缺。"
+   },
+   "body": {
+    "vi": [
+     "Thiếu hụt tập trung ở y tế, giáo dục và xây dựng. Khoảng hai trên năm nghề chuyên môn (professional) vẫn thiếu người. Với các nghề chăm sóc và dịch vụ, JSA gắn tình trạng thiếu với lương thấp, điều kiện làm việc và khó giữ chân người lao động. Các nghề nam giới chiếm đa số, nhất là trades, được mô tả là khó tuyển kéo dài.",
+     "Báo cáo về nguyên nhân thiếu hụt (OSD) cho thấy trong kỹ thuật, khoa học và quản lý, chủ lao động phản ánh ứng viên dù đủ bằng cấp vẫn thiếu kỹ năng làm việc và kinh nghiệm. Với sinh viên và kỹ sư Việt Nam, đây là tín hiệu rõ: bằng cấp chưa đủ, kinh nghiệm tại Úc, tiếng Anh và giấy phép hành nghề (ví dụ thợ điện) mới tạo khác biệt. Dự án Aus4Skills của DFAT cũng đang hỗ trợ đào tạo nghề tại Việt Nam theo chuẩn công nghiệp.",
+     "Nhớ rằng danh sách nghề thiếu hụt không phải danh sách nghề cho visa. Visa Skills in Demand dùng Danh sách nghề kỹ năng cốt lõi (CSOL), còn visa định cư tay nghề dùng các danh sách khác. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "Shortages are concentrated in health, education and construction. About two in five professional occupations are still short. For care and service roles, JSA links shortages to low pay, poor conditions and retention problems. Male-dominated roles, especially trades, are described as persistently hard to fill.",
+     "The Occupation Shortage Drivers (OSD) report found that in engineering, science and management, employers report gaps in employability skills and experience even among qualified candidates. For Vietnamese students and engineers the message is clear: a degree is not enough; Australian experience, English and occupational licences (for example for electricians) make the difference. DFAT's Aus4Skills program also supports industry-standard vocational training in Vietnam.",
+     "Remember that the shortage list is not a visa occupation list. The Skills in Demand visa uses the Core Skills Occupation List (CSOL), and skilled permanent visas use other lists. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "短缺集中在医疗、教育和建筑领域。约五分之二的专业职业仍然短缺。对于护理和服务岗位，JSA认为短缺与低薪、工作条件差和留人难有关。以男性为主的职业，尤其是技工，被描述为长期难招。",
+     "职业短缺成因(OSD)报告发现，在工程、科学和管理领域，雇主反映即使有资格的候选人也缺乏职场技能和经验。对越南学生和工程师来说信号很明确：光有学历不够，澳洲工作经验、英语和执业执照（如电工）才是关键。DFAT的Aus4Skills项目也在越南支持符合行业标准的职业培训。",
+     "请记住，短缺清单不是签证职业清单。Skills in Demand签证使用核心技能职业清单(CSOL)，技术永居签证则使用其他清单。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Thiếu hụt đang dịu dần, nhưng trades, y tế, giáo dục và xây dựng vẫn cần người có kinh nghiệm và giấy phép tại Úc.",
+    "en": "Shortages are easing, but trades, health, education and construction still need people with Australian experience and licences.",
+    "zh": "短缺正在缓解，但技工、医疗、教育和建筑仍需要有澳洲经验和执照的人。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Nghề thiếu người 2025",
+      "en": "Occupations in shortage 2025",
+      "zh": "2025年短缺职业"
+     },
+     "value": {
+      "vi": "29%",
+      "en": "29%",
+      "zh": "29%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Năm 2024",
+      "en": "2024",
+      "zh": "2024年"
+     },
+     "value": {
+      "vi": "33%",
+      "en": "33%",
+      "zh": "33%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Năm 2023",
+      "en": "2023",
+      "zh": "2023年"
+     },
+     "value": {
+      "vi": "36%",
+      "en": "36%",
+      "zh": "36%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nghề trades còn thiếu",
+      "en": "Trades still in shortage",
+      "zh": "仍短缺的技工职业"
+     },
+     "value": {
+      "vi": "~½",
+      "en": "~½",
+      "zh": "~½"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "JSA công bố OSL hằng năm",
+     "en": "JSA publishes the OSL each year",
+     "zh": "JSA每年发布OSL"
+    },
+    {
+     "vi": "Xem mức thiếu của nghề bạn",
+     "en": "Check your occupation's rating",
+     "zh": "查看你职业的短缺评级"
+    },
+    {
+     "vi": "Bù khoảng trống kỹ năng và kinh nghiệm",
+     "en": "Close skills and experience gaps",
+     "zh": "弥补技能和经验差距"
+    },
+    {
+     "vi": "Đối chiếu danh sách nghề visa (CSOL)",
+     "en": "Check the visa list (CSOL)",
+     "zh": "对照签证清单(CSOL)"
+    }
+   ],
+   "src": [
+    "jsa_osl25news",
+    "jsa_csol24",
+    "dfat_aus4skills",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-lobster",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "globe",
+   "tag": {
+    "vi": "Hải sản",
+    "en": "Seafood",
+    "zh": "海鲜"
+   },
+   "title": {
+    "vi": "Tôm hùm Úc sống bay sang Việt Nam: bốn loài được phép, thêm tôm hùm đá miền Đông từ 10/2023",
+    "en": "Live Aussie rock lobster to Vietnam: four species approved, with Eastern rock lobster added in October 2023",
+    "zh": "澳洲活龙虾飞往越南：四个品种获准，2023年10月新增东部岩龙虾"
+   },
+   "lede": {
+    "vi": "Thông báo MAA2023-09 của Bộ Nông nghiệp, Thuỷ sản và Lâm nghiệp (DAFF) ngày 24/10/2023 cho biết Việt Nam đã chấp thuận nhập tôm hùm đá miền Đông (Eastern rock lobster) sống từ Úc, bổ sung vào ba loài đã được phép: tôm hùm bông (Ornate), tôm hùm miền Nam và miền Tây.",
+    "en": "DAFF Market Access Advice MAA2023-09, issued on 24 October 2023, said Vietnam had approved imports of live Eastern rock lobster from Australia, adding to existing access for live Ornate, Southern and Western rock lobster.",
+    "zh": "澳洲农业、渔业和林业部(DAFF)2023年10月24日发布的市场准入通知MAA2023-09称，越南已批准进口澳洲活的东部岩龙虾，此前已准入的有锦绣龙虾、南部岩龙虾和西部岩龙虾。"
+   },
+   "body": {
+    "vi": [
+     "Theo chiến lược EEES của DFAT, đầu năm 2021 Việt Nam đã đưa tôm hùm đá miền Tây và miền Nam vào danh sách nhập khẩu sống. DAFF nhắc nhà xuất khẩu phối hợp chặt với nhà nhập khẩu để đáp ứng mọi yêu cầu của Việt Nam, và cập nhật Sổ tay yêu cầu của nước nhập khẩu (Micor).",
+     "Một con tôm hùm từ vùng biển Tây Úc, Nam Úc, Tasmania hay NSW đến bàn tiệc ở Hà Nội cần nhiều người làm: ngư dân và thuyền viên, công nhân sơ chế, nhân viên kho lạnh, vận chuyển hàng không, nhân viên chứng từ và kiểm dịch xuất khẩu. Nhiều việc này nằm ở các thị trấn ven biển, nơi cộng đồng người Việt đã gắn bó với nghề cá từ lâu.",
+     "Thương mại hải sản đi cả hai chiều: theo DFAT, Việt Nam là nguồn cung tôm lớn nhất cho Úc năm 2019 và 2020. Đánh bắt hải sản ở Úc cần giấy phép và tuân thủ hạn ngạch của từng bang. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "According to DFAT's EEES strategy, in early 2021 Vietnam added Western and Southern rock lobster to its list of approved live imports. DAFF advises exporters to work closely with importers to meet all of Vietnam's requirements, and updates its Manual of Importing Country Requirements (Micor).",
+     "A lobster travelling from the waters of WA, SA, Tasmania or NSW to a banquet table in Hanoi relies on many workers: fishers and deckhands, processing staff, cold storage workers, air freight handlers, and export documentation and biosecurity officers. Many of these jobs are in coastal towns, where Vietnamese Australians have long worked in the fishing industry.",
+     "Seafood trade runs both ways: according to DFAT, Vietnam was Australia's largest supplier of prawns in 2019 and 2020. Commercial fishing in Australia needs licences and follows each state's quotas. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "据DFAT的EEES战略，越南在2021年初已把西部和南部岩龙虾列入活体进口许可名单。DAFF建议出口商与进口商密切合作，确保满足越南的全部要求，并会更新进口国要求手册(Micor)。",
+     "一只龙虾从西澳、南澳、塔州或新州海域来到河内的宴席，需要很多人参与：渔民和船员、加工工人、冷库员工、空运人员以及出口单证和检疫人员。其中许多工作在沿海小镇，那里的越南裔澳洲人长期从事渔业。",
+     "海鲜贸易是双向的：据DFAT，越南在2019和2020年是澳洲最大的虾类供应国。在澳洲从事商业捕捞需要执照并遵守各州配额。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Tôm hùm sống là một trong những mặt hàng cao cấp Úc xuất sang Việt Nam, kéo theo việc làm ở các thị trấn ven biển.",
+    "en": "Live rock lobster is a premium Aussie export to Vietnam, supporting jobs in coastal towns.",
+    "zh": "活龙虾是澳洲对越出口的高端产品，带动沿海小镇的就业。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Loài tôm hùm sống được phép",
+      "en": "Live lobster species approved",
+      "zh": "获准的活龙虾品种"
+     },
+     "value": {
+      "vi": "4",
+      "en": "4",
+      "zh": "4"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thêm tôm hùm đá miền Đông",
+      "en": "Eastern rock lobster added",
+      "zh": "新增东部岩龙虾"
+     },
+     "value": {
+      "vi": "24/10/2023",
+      "en": "24 Oct 2023",
+      "zh": "2023年10月24日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thêm miền Tây và miền Nam",
+      "en": "Western and Southern added",
+      "zh": "新增西部和南部"
+     },
+     "value": {
+      "vi": "2021",
+      "en": "2021",
+      "zh": "2021"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nguồn tôm số 1 của Úc",
+      "en": "Australia's No. 1 prawn supplier",
+      "zh": "澳洲第一大虾类供应国"
+     },
+     "value": {
+      "vi": "Việt Nam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Đánh bắt ở vùng biển Úc",
+     "en": "Caught in Australian waters",
+     "zh": "在澳洲海域捕捞"
+    },
+    {
+     "vi": "Chứng nhận xuất khẩu (DAFF)",
+     "en": "Export certification (DAFF)",
+     "zh": "出口认证（DAFF）"
+    },
+    {
+     "vi": "Bay sống sang Việt Nam",
+     "en": "Flown live to Vietnam",
+     "zh": "活体空运到越南"
+    },
+    {
+     "vi": "Nhà hàng ở Việt Nam",
+     "en": "Restaurants in Vietnam",
+     "zh": "越南餐厅"
+    }
+   ],
+   "src": [
+    "daff_lobster",
+    "dfat_eees_agri",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-wine",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffcd00",
+   "icon": "spark",
+   "tag": {
+    "vi": "Rượu vang",
+    "en": "Wine",
+    "zh": "葡萄酒"
+   },
+   "title": {
+    "vi": "Rượu vang Úc ở Việt Nam: A$9,4 triệu trong 12 tháng đến 6/2024",
+    "en": "Australian wine in Vietnam: A$9.4 million in the year to June 2024",
+    "zh": "澳洲葡萄酒在越南：截至2024年6月的12个月达940万澳元"
+   },
+   "lede": {
+    "vi": "Austrade dẫn số liệu của Wine Australia: trong 12 tháng đến tháng 6/2024, Úc xuất A$9,4 triệu rượu vang sang Việt Nam, trong tổng A$225,3 triệu sang Đông Nam Á. Thái Lan là thị trường lớn nhất trong nhóm với A$58,3 triệu.",
+    "en": "Austrade, citing Wine Australia, reports that in the 12 months to June 2024 Australia exported A$9.4 million of wine to Vietnam, out of A$225.3 million to Southeast Asia. Thailand was the largest of the markets listed at A$58.3 million.",
+    "zh": "Austrade引用澳洲葡萄酒管理局(Wine Australia)数据：截至2024年6月的12个月，澳洲向越南出口葡萄酒940万澳元，占对东南亚出口2.253亿澳元的一部分。所列市场中泰国最大，为5830万澳元。"
+   },
+   "body": {
+    "vi": [
+     "Rượu xuất sang Việt Nam chủ yếu là Shiraz, Shiraz pha trộn và Cabernet Sauvignon, trong khi Chardonnay, Riesling và Moscato đang tăng. Tháng 10/2024, Hà Nội và TP.HCM là hai trong năm thành phố tổ chức Triển lãm Rượu vang Úc, với gần 800 người trong ngành tham dự ở cả năm nơi.",
+     "Sau mỗi chai rượu là việc làm ở vùng regional của Úc: công nhân vườn nho, người hái và tỉa nho theo mùa, nhà làm rượu, nhân viên hầm rượu và cửa hàng tại vườn (cellar door), vận tải và xuất khẩu. Với người giữ visa 462, công việc trồng trọt ở vùng quy định có thể được tính vào thời gian làm việc để xin năm thứ hai; hãy xem danh sách vùng và loại việc trên trang Bộ Nội vụ.",
+     "Ở Việt Nam, rượu vang Úc đến tay khách qua nhà nhập khẩu, khách sạn và nhà hàng, nơi cần nhân viên hiểu sản phẩm và nói được hai thứ tiếng. Hãy uống có trách nhiệm. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "Exports to Vietnam are mostly Shiraz, Shiraz blends and Cabernet Sauvignon, while Chardonnay, Riesling and Moscato are growing. In October 2024 Hanoi and Ho Chi Minh City were two of five cities hosting the Australian Wine Showcase, which drew nearly 800 industry professionals across the five.",
+     "Behind every bottle are jobs in regional Australia: vineyard hands, seasonal pickers and pruners, winemakers, cellar door staff, transport and export workers. For 462 visa holders, plant cultivation work in specified areas may count towards a second-year visa; check the list of areas and work types on the Home Affairs website.",
+     "In Vietnam, Australian wine reaches customers through importers, hotels and restaurants, which need staff who understand the product and speak both languages. Please drink responsibly. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "出口到越南的主要是西拉、西拉混酿和赤霞珠，霞多丽、雷司令和莫斯卡托增长较快。2024年10月，河内和胡志明市是举办澳洲葡萄酒展的五个城市中的两个，五地共吸引近800名业内人士。",
+     "每一瓶酒背后都是澳洲地区的就业：葡萄园工人、季节性采摘和修枝工、酿酒师、酒窖门店员工以及运输和出口人员。对于462签证持有人，在指定地区从事种植工作可能计入申请第二年签证的工作时间；请在内政部网站查看地区和工种清单。",
+     "在越南，澳洲葡萄酒通过进口商、酒店和餐厅到达消费者手中，这些地方需要懂产品、会双语的员工。请理性饮酒。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Rượu vang Úc là thị trường nhỏ nhưng tăng ở Việt Nam, gắn với việc làm theo mùa ở vùng trồng nho.",
+    "en": "Australian wine is a small but growing market in Vietnam, linked to seasonal jobs in wine regions.",
+    "zh": "澳洲葡萄酒在越南市场虽小但在增长，并与产区的季节性就业相连。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Xuất sang Việt Nam (12 tháng đến 6/2024)",
+      "en": "To Vietnam (year to June 2024)",
+      "zh": "对越出口（截至2024年6月）"
+     },
+     "value": {
+      "vi": "A$9,4 triệu",
+      "en": "A$9.4m",
+      "zh": "940万澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Sang Đông Nam Á",
+      "en": "To Southeast Asia",
+      "zh": "对东南亚出口"
+     },
+     "value": {
+      "vi": "A$225,3 triệu",
+      "en": "A$225.3m",
+      "zh": "2.253亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thái Lan",
+      "en": "Thailand",
+      "zh": "泰国"
+     },
+     "value": {
+      "vi": "A$58,3 triệu",
+      "en": "A$58.3m",
+      "zh": "5830万澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Khách ngành dự triển lãm 2024",
+      "en": "Showcase attendees 2024",
+      "zh": "2024年展会业内人士"
+     },
+     "value": {
+      "vi": "~800",
+      "en": "~800",
+      "zh": "~800"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Vườn nho vùng regional",
+     "en": "Regional vineyards",
+     "zh": "地区葡萄园"
+    },
+    {
+     "vi": "Đóng chai và xuất khẩu",
+     "en": "Bottling and export",
+     "zh": "装瓶与出口"
+    },
+    {
+     "vi": "Triển lãm ở Hà Nội và TP.HCM",
+     "en": "Showcases in Hanoi and HCMC",
+     "zh": "河内和胡志明市展会"
+    },
+    {
+     "vi": "Khách sạn, nhà hàng Việt Nam",
+     "en": "Hotels and restaurants in Vietnam",
+     "zh": "越南酒店和餐厅"
+    }
+   ],
+   "src": [
+    "austrade_wine",
+    "ha_462sw",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-agri-imports",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "coin",
+   "tag": {
+    "vi": "Nông sản & thực phẩm",
+    "en": "Agrifood",
+    "zh": "农食产品"
+   },
+   "title": {
+    "vi": "Việt Nam là nguồn tôm lớn nhất của Úc: dòng nông sản chiều ngược lại",
+    "en": "Vietnam is Australia's biggest prawn supplier: the farm trade flowing the other way",
+    "zh": "越南是澳洲最大的虾类供应国：反向流动的农产品贸易"
+   },
+   "lede": {
+    "vi": "Theo chiến lược EEES của DFAT (số liệu năm 2020), Úc nhập gần A$800 triệu nông sản từ Việt Nam. Nhiều nhất là trái cây và hạt (A$176 triệu), giáp xác như tôm (A$119 triệu), hải sản chế biến (A$115 triệu), cá tươi và đông lạnh (A$79 triệu) và cà phê (A$52 triệu).",
+    "en": "According to DFAT's EEES strategy (2020 data), Australia imported almost A$800 million of agricultural products from Vietnam. The largest were fruits and nuts (A$176 million), crustaceans such as prawns (A$119 million), prepared seafood (A$115 million), fresh and frozen fish (A$79 million) and coffee (A$52 million).",
+    "zh": "据DFAT的EEES战略（2020年数据），澳洲从越南进口了近8亿澳元的农产品。最多的是水果和坚果（1.76亿澳元）、虾等甲壳类（1.19亿澳元）、加工海产品（1.15亿澳元）、鲜冻鱼（7900万澳元）和咖啡（5200万澳元）。"
+   },
+   "body": {
+    "vi": [
+     "DFAT cho biết Việt Nam là nguồn cung tôm và sản phẩm tôm lớn nhất cho Úc trong cả năm 2019 và 2020. Thanh long, nhãn, vải và xoài Việt Nam cũng có mặt trên kệ hàng Úc sau khi qua quy trình kiểm dịch, có nơi chiếu xạ ở Hà Nội và Merrifield (gần Melbourne) để rút ngắn thời gian và chi phí.",
+     "Dòng hàng này tạo việc làm ngay tại Úc: nhân viên kiểm dịch tại biên giới, nhà nhập khẩu và phân phối, kho lạnh, các tiệm tạp hoá và nhà hàng Việt, quán cà phê dùng cà phê Việt. Tôm sống chưa nấu nhập vào Úc phải đáp ứng điều kiện an toàn sinh học nghiêm ngặt để bảo vệ ngành thuỷ sản trong nước. Nhiều doanh nghiệp nhỏ của người Úc gốc Việt sống nhờ chuỗi cung ứng này.",
+     "Còn nhiều dư địa: cũng theo DFAT, Việt Nam nhập US$26,9 tỷ nông sản nhưng chỉ 4,7% đến từ Úc. Số liệu trên là mốc năm 2020 trong chiến lược EEES; hãy xem trang DFAT để có số mới nhất. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "DFAT says Vietnam was Australia's largest supplier of prawns and prawn products in both 2019 and 2020. Vietnamese dragon fruit, longan, lychee and mango also reach Australian shelves after biosecurity processes, with irradiation facilities in Hanoi and Merrifield (near Melbourne) cutting time and cost.",
+     "This trade creates jobs here in Australia: biosecurity officers at the border, importers and distributors, cold storage, Vietnamese grocers and restaurants, and cafés using Vietnamese coffee. Imported uncooked prawns must meet strict biosecurity conditions to protect Australia's own aquaculture. Many small businesses run by Vietnamese Australians depend on this supply chain.",
+     "There is room to grow: DFAT also notes Vietnam imported US$26.9 billion of agricultural products, with only 4.7% from Australia. These figures are the 2020 baseline in the EEES strategy; check DFAT for the latest numbers. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "DFAT称，越南在2019和2020年都是澳洲最大的虾及虾制品供应国。越南火龙果、龙眼、荔枝和芒果经过检疫流程后也进入澳洲货架，河内和墨尔本附近Merrifield的辐照设施缩短了时间、降低了成本。",
+     "这条贸易链在澳洲本地创造就业：边境检疫官员、进口商和分销商、冷库、越南杂货店和餐馆，以及使用越南咖啡的咖啡馆。进口的生虾必须符合严格的生物安全条件，以保护澳洲本土水产养殖业。许多越南裔澳洲人经营的小企业依靠这条供应链。",
+     "增长空间仍大：DFAT还指出，越南进口农产品269亿美元，其中仅4.7%来自澳洲。以上是EEES战略中的2020年基准数据，最新数字请查看DFAT网站。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Thương mại nông sản Úc–Việt chạy cả hai chiều; tôm, trái cây và cà phê Việt nuôi sống nhiều doanh nghiệp nhỏ ở Úc.",
+    "en": "Australia–Vietnam farm trade runs both ways; Vietnamese prawns, fruit and coffee sustain many small businesses in Australia.",
+    "zh": "澳越农产品贸易是双向的；越南的虾、水果和咖啡养活了澳洲许多小企业。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Nông sản Úc nhập từ VN (2020)",
+      "en": "Agri imports from Vietnam (2020)",
+      "zh": "自越南进口农产品（2020）"
+     },
+     "value": {
+      "vi": "~A$800 triệu",
+      "en": "~A$800m",
+      "zh": "约8亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Trái cây và hạt",
+      "en": "Fruits and nuts",
+      "zh": "水果和坚果"
+     },
+     "value": {
+      "vi": "A$176 triệu",
+      "en": "A$176m",
+      "zh": "1.76亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Giáp xác (tôm)",
+      "en": "Crustaceans (prawns)",
+      "zh": "甲壳类（虾）"
+     },
+     "value": {
+      "vi": "A$119 triệu",
+      "en": "A$119m",
+      "zh": "1.19亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cà phê",
+      "en": "Coffee",
+      "zh": "咖啡"
+     },
+     "value": {
+      "vi": "A$52 triệu",
+      "en": "A$52m",
+      "zh": "5200万澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Ao nuôi và vườn ở Việt Nam",
+     "en": "Vietnamese ponds and orchards",
+     "zh": "越南的鱼塘和果园"
+    },
+    {
+     "vi": "Kiểm dịch tại biên giới Úc",
+     "en": "Biosecurity checks at the border",
+     "zh": "澳洲边境检疫"
+    },
+    {
+     "vi": "Nhà phân phối và tạp hoá Việt",
+     "en": "Distributors and Vietnamese grocers",
+     "zh": "分销商和越南杂货店"
+    },
+    {
+     "vi": "Bếp ăn gia đình Úc",
+     "en": "Australian kitchens",
+     "zh": "澳洲家庭厨房"
+    }
+   ],
+   "src": [
+    "dfat_eees_agri",
+    "daff_dragon",
+    "dfat_vn"
+   ]
+  },
   {
    "id": "vn-trade-parent",
    "date": "2026-12-06",

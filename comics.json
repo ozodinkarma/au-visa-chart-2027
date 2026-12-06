@@ -1765,6 +1765,299 @@
     "en": "Sharing your culture helps friends understand each other and grow closer.",
     "zh": "分享自己的文化，能让朋友更了解彼此、更亲近。"
    }
+  },
+  {
+   "id": "how-ya-going",
+   "title": {
+    "vi": "\"How ya going?\"",
+    "en": "\"How ya going?\"",
+    "zh": "\"How ya going?\""
+   },
+   "panels": [
+    {
+     "scene": "shop",
+     "chars": [
+      "roo",
+      "me"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Chào chị! How ya going?",
+      "en": "G'day! How ya going?",
+      "zh": "你好！How ya going?"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "me",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Tôi đi... bằng xe buýt số 12 ạ.",
+      "en": "I'm going... on the number 12 bus.",
+      "zh": "我是……坐12路公交车去的。"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "be",
+      "me"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Mẹ ơi, câu đó nghĩa là \"Chị khoẻ không?\" thôi!",
+      "en": "Mum, it just means \"How are you?\"!",
+      "zh": "妈妈，那句话只是\"你好吗？\"的意思！"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "roo",
+      "me",
+      "be"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "À! Good, thanks! Còn anh going thế nào?",
+      "en": "Ah! Good, thanks! And how are YOU going?",
+      "zh": "啊！很好，谢谢！那你going得怎么样？"
+     },
+     "props": [
+      "heart"
+     ]
+    }
+   ],
+   "moral": {
+    "vi": "Câu chào hỏi kiểu Úc thường không cần trả lời dài, chỉ cần cười và hỏi lại.",
+    "en": "Aussie greetings rarely need a long answer: smile and ask back.",
+    "zh": "澳式问候不用长篇回答，笑一笑再反问一句就好。"
+   }
+  },
+  {
+   "id": "citizenship-day",
+   "title": {
+    "vi": "Ngày nhập quốc tịch",
+    "en": "Citizenship day",
+    "zh": "入籍日"
+   },
+   "panels": [
+    {
+     "scene": "park",
+     "chars": [
+      "ba",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Mẹ ơi, hôm nay con đọc lời tuyên thệ, run quá!",
+      "en": "Mum, I read the pledge today. I'm so nervous!",
+      "zh": "妈，今天我要宣誓，好紧张！"
+     },
+     "props": [
+      "flags"
+     ]
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "noi",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Học thuộc ba tháng rồi, đọc to lên cho mẹ nghe!",
+      "en": "You've practised for three months. Say it loud!",
+      "zh": "背了三个月了，大声念给我听！"
+     },
+     "props": [
+      "flags"
+     ]
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "roo",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Chúc mừng! Hội đồng tặng anh một cây bản địa nè.",
+      "en": "Congratulations! The council gives you a native plant.",
+      "zh": "恭喜！市政府送你一棵本土植物。"
+     },
+     "props": [
+      "flags"
+     ]
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "ba",
+      "noi",
+      "be"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Trồng cạnh cây khế từ quê. Hai cây, một nhà.",
+      "en": "Plant it next to our starfruit tree. Two trees, one home.",
+      "zh": "种在家乡带来的杨桃树旁边。两棵树，一个家。"
+     },
+     "props": [
+      "heart"
+     ]
+    }
+   ],
+   "moral": {
+    "vi": "Trở thành công dân Úc không có nghĩa là quên quê hương; hai nguồn cội cùng lớn lên.",
+    "en": "Becoming Australian doesn't mean forgetting home: both roots can grow together.",
+    "zh": "成为澳洲公民并不意味着忘记故乡，两个根可以一起成长。"
+   }
+  },
+  {
+   "id": "first-footy",
+   "title": {
+    "vi": "Trận footy đầu tiên",
+    "en": "The first footy match",
+    "zh": "第一次看澳式足球"
+   },
+   "panels": [
+    {
+     "scene": "park",
+     "chars": [
+      "ba",
+      "be"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Ba ơi, mình đi xem footy nha!",
+      "en": "Dad, let's go and watch the footy!",
+      "zh": "爸爸，我们去看footy吧！"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "ba",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Sao họ đá bóng bằng tay? Rồi đấm bóng nữa?",
+      "en": "Why are they kicking with their hands? And punching the ball?",
+      "zh": "为什么用手拍球？还用拳头打球？"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "kiki",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Đó là handball! Còn ông trọng tài kia đang múa đó.",
+      "en": "That's a handball! And that umpire is dancing.",
+      "zh": "那叫手传球！那个裁判在跳舞呢。"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "ba",
+      "be",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ba chưa hiểu luật, nhưng ba đã thuộc bài hát của đội!",
+      "en": "I don't get the rules yet, but I know the team song!",
+      "zh": "规则我还没搞懂，但队歌我已经会唱了！"
+     },
+     "props": [
+      "heart"
+     ]
+    }
+   ],
+   "moral": {
+    "vi": "Không cần hiểu hết luật mới vui được; cổ vũ cùng hàng xóm là cách hoà nhập nhanh nhất.",
+    "en": "You don't need every rule to have fun: cheering with neighbours is the quickest way in.",
+    "zh": "不用懂所有规则也能开心，和邻居一起加油是最快的融入方式。"
+   }
+  },
+  {
+   "id": "tooth-fairy",
+   "title": {
+    "vi": "Cái răng sữa",
+    "en": "The baby tooth",
+    "zh": "乳牙"
+   },
+   "panels": [
+    {
+     "scene": "home",
+     "chars": [
+      "be",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Bà ơi, con rụng răng rồi! Bạn con nói để dưới gối.",
+      "en": "Grandma, my tooth fell out! My friend says put it under the pillow.",
+      "zh": "奶奶，我掉牙了！同学说要放在枕头下面。"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ở quê mình ném lên mái nhà cho răng mọc thẳng!",
+      "en": "Back home we throw it on the roof so the new one grows straight!",
+      "zh": "在老家我们把牙扔到屋顶上，新牙才长得直！"
+     }
+    },
+    {
+     "scene": "night",
+     "chars": [
+      "me",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Tiên răng tới đổi đồng xu! Mẹ đừng quên nha!",
+      "en": "The tooth fairy swaps it for a coin! Don't forget, Mum!",
+      "zh": "牙仙会来换硬币！妈妈别忘了哦！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "be",
+      "noi",
+      "me"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Có xu dưới gối, còn răng thì bà đã ném lên mái!",
+      "en": "A coin under my pillow, and Grandma threw the tooth on the roof!",
+      "zh": "枕头下有硬币，牙也被奶奶扔上屋顶了！"
+     },
+     "props": [
+      "heart"
+     ]
+    }
+   ],
+   "moral": {
+    "vi": "Hai phong tục có thể cùng tồn tại, và trẻ con thì thích được cả hai.",
+    "en": "Two customs can live side by side, and kids love getting both.",
+    "zh": "两种习俗可以并存，孩子们两样都喜欢。"
+   }
   }
  ]
 }

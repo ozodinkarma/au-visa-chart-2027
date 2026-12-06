@@ -2,6 +2,1556 @@
  "_readme": "Original culture-shock stories (vi/en/zh), written for this app. Keep them kind: laugh with Australia, never at a group of people. Fields: emoji, topic (lang/life/nature/politics/work/food), scene (beach/outback/home/office/shop/bbq/school/road/sport), props (3 emoji for the illustration), title, joke (paragraphs split by \\n), tip. Goal: 1000 stories, added in daily batches.",
  "items": [
   {
+   "emoji": "☂️",
+   "topic": "lang",
+   "scene": "road",
+   "props": [
+    "☂️",
+    "🥦",
+    "🌧️"
+   ],
+   "title": {
+    "vi": "Mang theo brolly",
+    "en": "Grab a brolly",
+    "zh": "带上brolly"
+   },
+   "joke": {
+    "vi": "Đồng nghiệp dặn chị Mai: \"Chiều nay mưa, nhớ grab a brolly nhé.\"\nChị nghe thành \"broccoli\", tan làm ghé siêu thị mua hai cây bông cải, cầm đứng chờ xe buýt dưới mưa.\nĐồng nghiệp chạy tới che dù cho chị: \"Brolly là cái này nè.\" Chị Mai gật: \"Vậy tối nay nhà tôi ăn canh bông cải, còn cái brolly thì lần sau.\"",
+    "en": "A colleague told Mai: \"It'll rain this arvo, grab a brolly.\"\nShe heard \"broccoli\", stopped at the supermarket after work and stood at the bus stop in the rain holding two heads of it.\nHer colleague ran over with an umbrella: \"This is a brolly.\" Mai nodded: \"Then tonight it's broccoli soup, and the brolly next time.\"",
+    "zh": "同事提醒阿梅：\"下午要下雨，记得grab a brolly。\"\n她听成了\"broccoli\"，下班去超市买了两颗西兰花，拿着站在雨里等公交。\n同事撑伞跑过来：\"这个才是brolly。\"阿梅点头：\"那今晚喝西兰花汤，brolly下次再说。\""
+   },
+   "tip": {
+    "vi": "Brolly là cái ô (dù). Thời tiết Úc đổi nhanh, xem dự báo của Cục Khí tượng (BOM) trước khi ra khỏi nhà.",
+    "en": "A brolly is an umbrella. Aussie weather changes fast, so check the Bureau of Meteorology forecast before heading out.",
+    "zh": "Brolly就是雨伞。澳洲天气变化快，出门前看看气象局(BOM)的预报。"
+   }
+  },
+  {
+   "emoji": "🚤",
+   "topic": "lang",
+   "scene": "beach",
+   "props": [
+    "🚤",
+    "🥫",
+    "🎣"
+   ],
+   "title": {
+    "vi": "Đi câu bằng tinnie",
+    "en": "Fishing in a tinnie",
+    "zh": "坐tinnie去钓鱼"
+   },
+   "joke": {
+    "vi": "Anh Tuấn được rủ: \"Cuối tuần đi câu bằng tinnie của tao nha.\"\nAnh tra từ điển thấy tinnie là \"lon bia\", lo lắng cả tuần không biết làm sao ngồi vừa trong một cái lon.\nĐến bến, thấy chiếc thuyền nhôm nhỏ, anh thở phào: \"May quá, cái lon này có động cơ.\"",
+    "en": "Tuấn was invited: \"Come fishing in my tinnie this weekend.\"\nHe looked it up, found \"tinnie = a can of beer\" and spent all week wondering how he'd fit inside a can.\nAt the ramp he saw a little aluminium boat and sighed with relief: \"Good, this can has an engine.\"",
+    "zh": "阿俊被邀请：\"周末坐我的tinnie去钓鱼吧。\"\n他一查，tinnie是\"一罐啤酒\"，整个星期都在担心自己怎么钻进罐子里。\n到了码头，看到一艘小铝船，他松了口气：\"还好，这个罐子有发动机。\""
+   },
+   "tip": {
+    "vi": "Tinnie là thuyền nhôm nhỏ (cũng là tiếng lóng chỉ lon bia). Lái thuyền có động cơ thường cần bằng lái tàu thuyền; xem quy định của bang bạn.",
+    "en": "A tinnie is a small aluminium boat (also slang for a can of beer). Driving a powered boat usually needs a boat licence; check your state's rules.",
+    "zh": "Tinnie是小铝船（也是啤酒罐的俚语）。驾驶机动船一般需要船只驾照，请查看所在州的规定。"
+   }
+  },
+  {
+   "emoji": "🎁",
+   "topic": "lang",
+   "scene": "office",
+   "props": [
+    "🎁",
+    "😄",
+    "📜"
+   ],
+   "title": {
+    "vi": "Rapt chứ không phải wrapped",
+    "en": "Rapt, not wrapped",
+    "zh": "是rapt不是wrapped"
+   },
+   "joke": {
+    "vi": "Sếp báo chị Mai được lên chức, chị nói: \"I'm rapt!\"\nCậu đồng nghiệp mới tưởng là \"wrapped\", lén mua giấy gói quà, quấn quanh ghế của chị cho đúng tinh thần.\nChị Mai về chỗ, cười ngất: \"Rapt là vui sướng. Nhưng thôi, giờ chị vừa vui vừa được gói quà.\"",
+    "en": "When the boss told Mai she'd been promoted, she said: \"I'm rapt!\"\nThe new colleague thought she said \"wrapped\" and secretly bought wrapping paper to wrap her chair in the spirit of things.\nMai came back to her desk laughing: \"Rapt means thrilled. But fine, now I'm thrilled and gift-wrapped.\"",
+    "zh": "老板告诉阿梅她升职了，她说：\"I'm rapt!\"\n新同事以为她说的是\"wrapped\"，偷偷买了包装纸，把她的椅子包了起来应景。\n阿梅回到座位笑翻了：\"Rapt是非常高兴的意思。不过也好，现在我既高兴又被包装好了。\""
+   },
+   "tip": {
+    "vi": "Rapt nghĩa là rất vui. Khi được khen hay thăng chức, nói \"I'm rapt\" hoặc \"I'm stoked\" nghe rất Úc.",
+    "en": "Rapt means delighted. \"I'm rapt\" or \"I'm stoked\" sounds very Aussie when you get good news.",
+    "zh": "Rapt表示非常高兴。听到好消息时说\"I'm rapt\"或\"I'm stoked\"很地道。"
+   }
+  },
+  {
+   "emoji": "📱",
+   "topic": "lang",
+   "scene": "home",
+   "props": [
+    "📱",
+    "🪦",
+    "🔌"
+   ],
+   "title": {
+    "vi": "Cái điện thoại đã cark it",
+    "en": "The phone that carked it",
+    "zh": "手机carked it了"
+   },
+   "joke": {
+    "vi": "Thằng Bin buồn bã: \"Mẹ ơi, điện thoại con cark it rồi.\"\nMẹ Lan nghe \"cark\" giống \"chết\", lập tức thắp nhang, đặt chiếc điện thoại lên bàn, khấn cho nó siêu thoát.\nBin cắm sạc, máy sáng lên. Mẹ chắp tay: \"Linh thật. Mới khấn đã sống lại.\"",
+    "en": "Bin sighed: \"Mum, my phone's carked it.\"\nMum Lan heard \"carked\" meant \"died\", lit incense, laid the phone on the altar and prayed for its peaceful journey.\nBin plugged in the charger and the screen lit up. Mum pressed her palms together: \"Powerful prayers. Back from the dead already.\"",
+    "zh": "小斌叹气：\"妈，我的手机carked it了。\"\n兰妈听说carked就是\"死了\"，立刻点香，把手机放在供桌上，为它超度。\n小斌插上充电器，屏幕亮了。兰妈双手合十：\"真灵，刚拜完就复活了。\""
+   },
+   "tip": {
+    "vi": "\"Cark it\" là hỏng hoặc chết. Đồ mới hỏng sớm thì theo Luật Người tiêu dùng Úc bạn có quyền yêu cầu sửa, đổi hoặc hoàn tiền.",
+    "en": "\"Cark it\" means die or break down. If something new breaks too soon, the Australian Consumer Law gives you rights to a repair, replacement or refund.",
+    "zh": "\"Cark it\"指坏掉或死掉。新买的东西太快坏了，按《澳大利亚消费者法》你有权要求维修、更换或退款。"
+   }
+  },
+  {
+   "emoji": "📣",
+   "topic": "lang",
+   "scene": "school",
+   "props": [
+    "📣",
+    "🍎",
+    "🙊"
+   ],
+   "title": {
+    "vi": "Dob in là mách lẻo?",
+    "en": "Is \"dob in\" telling tales?",
+    "zh": "Dob in是打小报告吗？"
+   },
+   "joke": {
+    "vi": "Cô giáo nói với lớp: \"No one likes a dobber.\" Bé Na về nhà quyết không bao giờ báo cô chuyện gì nữa.\nHôm sau thấy bạn trèo lên mái nhà kho, Na đứng im, khổ sở vì không biết có được \"dob\" không.\nCuối cùng Na chạy đi gọi cô. Cô khen: \"Báo chuyện nguy hiểm không phải dob, đó là giúp bạn.\" Na thở phào: \"Vậy con chỉ dob chuyện vui thôi.\"",
+    "en": "The teacher told the class: \"No one likes a dobber.\" Na went home determined never to tell the teacher anything again.\nThe next day a classmate climbed onto the shed roof. Na stood frozen, unsure whether she was allowed to \"dob\".\nFinally she ran for the teacher, who praised her: \"Reporting danger isn't dobbing, it's looking after a mate.\" Na sighed: \"Then I'll only dob about happy things.\"",
+    "zh": "老师对全班说：\"No one likes a dobber.\"小娜回家决定再也不向老师报告任何事。\n第二天有同学爬上了仓库屋顶，小娜站着不动，不知道能不能\"dob\"。\n最后她跑去叫老师。老师表扬她：\"报告危险不是打小报告，是照顾朋友。\"小娜松了口气：\"那我以后只报告开心的事。\""
+   },
+   "tip": {
+    "vi": "\"Dob in\" là báo/mách ai đó. Chuyện nhỏ người Úc ngại mách, nhưng chuyện an toàn hay lừa đảo thì nên báo (ví dụ Scamwatch).",
+    "en": "To \"dob in\" is to report someone. Aussies frown on dobbing over small stuff, but safety issues and scams should be reported (e.g. to Scamwatch).",
+    "zh": "\"Dob in\"是举报某人。小事澳洲人不爱告状，但安全问题和诈骗应该举报（比如向Scamwatch）。"
+   }
+  },
+  {
+   "emoji": "🕔",
+   "topic": "lang",
+   "scene": "office",
+   "props": [
+    "🕔",
+    "👜",
+    "🏷️"
+   ],
+   "title": {
+    "vi": "Giờ knock-off",
+    "en": "Knock-off time",
+    "zh": "Knock-off时间"
+   },
+   "joke": {
+    "vi": "Bốn giờ rưỡi, anh tổ trưởng hô: \"Knock-off time, everyone!\"\nAnh Tuấn mới vào làm, nghe \"knock-off\" giống \"hàng nhái\", tưởng có chợ đồ giả mở sau giờ làm, rủ cả nhóm đi tìm.\nTổ trưởng cười: \"Knock-off là giờ tan ca.\" Anh Tuấn gật gù: \"Hèn chi ai cũng chạy nhanh, hàng thật mà.\"",
+    "en": "At 4:30 the supervisor called: \"Knock-off time, everyone!\"\nNew starter Tuấn knew \"knock-off\" meant fake goods and thought a counterfeit market opened after work. He asked the crew where it was.\nThe supervisor laughed: \"Knock-off means home time.\" Tuấn nodded: \"No wonder everyone runs. It's the genuine article.\"",
+    "zh": "四点半，组长喊：\"Knock-off time, everyone!\"\n新来的阿俊知道knock-off是\"仿冒品\"，以为下班后有个假货市场，还问大家在哪儿。\n组长笑了：\"Knock-off就是收工。\"阿俊点头：\"难怪大家跑得那么快，这可是正品。\""
+   },
+   "tip": {
+    "vi": "Knock off là tan làm. Nếu thường xuyên bị giữ lại sau giờ mà không được trả, hãy xem quyền lợi trên trang Fair Work Ombudsman.",
+    "en": "To knock off is to finish work. If you're regularly kept back unpaid, check your rights with the Fair Work Ombudsman.",
+    "zh": "Knock off就是下班。如果经常被留下加班却没工资，可以去公平工作监察专员(Fair Work Ombudsman)网站查看权益。"
+   }
+  },
+  {
+   "emoji": "😩",
+   "topic": "lang",
+   "scene": "home",
+   "props": [
+    "😩",
+    "🌧️",
+    "🏆"
+   ],
+   "title": {
+    "vi": "Giải vô địch whinge",
+    "en": "The whingeing championship",
+    "zh": "抱怨冠军赛"
+   },
+   "joke": {
+    "vi": "Bà Tư than trời lạnh, than giá rau, than tivi toàn quảng cáo. Thằng cháu nói: \"Bà whinge giỏi quá.\"\nBà tưởng \"whinge\" là một môn thể thao, hỏi đăng ký thi ở đâu, đòi cháu chở đi tập.\nCháu cười: \"Whinge là than phiền.\" Bà nghĩ một lúc: \"Vậy càng tốt, môn này bà tập sáu mươi năm rồi, khỏi tập thêm.\"",
+    "en": "Grandma Tư complained about the cold, the price of vegetables and the TV ads. Her grandson said: \"You're a champion whinger, Bà.\"\nShe thought whingeing was a sport, asked where to register and wanted a lift to training.\nHe laughed: \"Whingeing means complaining.\" She thought for a moment: \"Even better. I've trained sixty years, no practice needed.\"",
+    "zh": "四婆抱怨天冷、菜贵、电视全是广告。孙子说：\"婆婆你真是whinge冠军。\"\n她以为whinge是一项运动，问哪里报名，还要孙子载她去训练。\n孙子笑道：\"Whinge就是发牢骚。\"四婆想了想：\"那更好，我练了六十年，不用再练了。\""
+   },
+   "tip": {
+    "vi": "Whinge là than vãn. Muốn khiếu nại chính thức về hàng hoá, dịch vụ thì liên hệ cơ quan Fair Trading hoặc Consumer Affairs của bang.",
+    "en": "To whinge is to whine. For a formal complaint about goods or services, contact your state's Fair Trading or Consumer Affairs office.",
+    "zh": "Whinge是发牢骚。要正式投诉商品或服务，可联系所在州的公平交易局或消费者事务局。"
+   }
+  },
+  {
+   "emoji": "🫖",
+   "topic": "lang",
+   "scene": "home",
+   "props": [
+    "🫖",
+    "🍪",
+    "🛋️"
+   ],
+   "title": {
+    "vi": "Fancy a cuppa?",
+    "en": "Fancy a cuppa?",
+    "zh": "Fancy a cuppa?"
+   },
+   "joke": {
+    "vi": "Bà hàng xóm qua chơi hỏi bà Tư: \"Fancy a cuppa?\"\nBà Tư nghe \"fancy\" tưởng là thứ gì sang trọng lắm, vội vào thay áo dài, đeo vòng, ra ngồi nghiêm chỉnh.\nHoá ra chỉ là một tách trà. Bà hàng xóm khen áo đẹp quá, tuần sau cũng mặc váy dạ hội qua uống trà đáp lễ.",
+    "en": "The neighbour popped over and asked Grandma Tư: \"Fancy a cuppa?\"\nGrandma heard \"fancy\", assumed it was something posh, changed into her áo dài, put on her bangles and sat up straight.\nIt was just a cup of tea. The neighbour loved the outfit and came over the next week in an evening gown to return the favour.",
+    "zh": "邻居太太过来问四婆：\"Fancy a cuppa?\"\n四婆听到fancy，以为是什么高级的东西，赶紧换上奥黛、戴上手镯，端坐好。\n原来只是一杯茶。邻居太太夸衣服漂亮，下周穿着晚礼服来回请喝茶。"
+   },
+   "tip": {
+    "vi": "Cuppa là tách trà (hoặc cà phê). Mời \"a cuppa\" là cách người Úc mở lời làm quen, nhận lời là đủ thân thiện.",
+    "en": "A cuppa is a cup of tea (or coffee). Offering a cuppa is how many Aussies break the ice; saying yes is friendly enough.",
+    "zh": "Cuppa就是一杯茶（或咖啡）。请人喝cuppa是澳洲人打开话匣子的方式，答应就很友好了。"
+   }
+  },
+  {
+   "emoji": "💋",
+   "topic": "lang",
+   "scene": "school",
+   "props": [
+    "💋",
+    "🚗",
+    "⏱️"
+   ],
+   "title": {
+    "vi": "Khu Kiss and Drop",
+    "en": "The Kiss and Drop zone",
+    "zh": "Kiss and Drop区"
+   },
+   "joke": {
+    "vi": "Ngày đầu đưa con đi học, ba Hùng thấy biển \"Kiss and Drop\".\nBa nghiêm túc hôn con một cái thật kêu, rồi đặt con xuống, đứng chờ xem có ai kiểm tra không, xe sau bấm còi inh ỏi.\nCô giáo chạy ra: \"Anh chỉ được dừng hai phút thôi!\" Ba Hùng chạy về xe: \"Kiss xong rồi, drop xong rồi, giờ là run.\"",
+    "en": "On the first school day, Dad Hùng saw the sign \"Kiss and Drop\".\nHe solemnly gave his son a loud kiss, set him down and waited to see if anyone would check, while the cars behind tooted.\nA teacher ran out: \"Two minutes only!\" Dad sprinted to the car: \"Kiss done, drop done, now it's run.\"",
+    "zh": "开学第一天，雄爸看到牌子\"Kiss and Drop\"。\n他认真地亲了儿子一口，把他放下，站着等看有没有人检查，后面的车喇叭响成一片。\n老师跑出来：\"只能停两分钟！\"雄爸冲回车上：\"亲完了，放下了，现在该跑了。\""
+   },
+   "tip": {
+    "vi": "Kiss and Drop là khu dừng nhanh để thả con, thường giới hạn khoảng 2 phút, không được đỗ hay rời xe. Có camera và phạt ở nhiều nơi.",
+    "en": "Kiss and Drop zones are for quick drop-offs, often limited to about 2 minutes; you can't park or leave the car. Many are monitored and fined.",
+    "zh": "Kiss and Drop区只供快速送孩子下车，通常限停约2分钟，不能泊车或离开车辆，很多地方有监控和罚款。"
+   }
+  },
+  {
+   "emoji": "🔥",
+   "topic": "lang",
+   "scene": "outback",
+   "props": [
+    "🔥",
+    "⭐",
+    "📺"
+   ],
+   "title": {
+    "vi": "Xem bush telly",
+    "en": "Watching bush telly",
+    "zh": "看bush telly"
+   },
+   "joke": {
+    "vi": "Đi cắm trại, anh bạn Úc nói: \"Tối nay mình xem bush telly.\"\nBà Tư mừng, mang theo cái ghế xếp, hỏi ổ cắm ở đâu để cắm tivi, còn dặn phải có kênh phim bộ.\nTối đến, cả nhóm ngồi quanh đống lửa ngắm than hồng. Bà Tư ngồi xem hai tiếng, khen: \"Phim này không có quảng cáo, hay hơn phim bộ.\"",
+    "en": "On a camping trip, the Aussie friend said: \"Tonight we're watching bush telly.\"\nGrandma Tư was delighted, brought her folding chair, asked where to plug in the TV and hoped for her drama channel.\nAt night everyone sat round the campfire watching the embers. Grandma watched for two hours: \"No ads. Better than my dramas.\"",
+    "zh": "露营时，澳洲朋友说：\"今晚我们看bush telly。\"\n四婆很高兴，带上折叠椅，问插座在哪儿接电视，还希望有连续剧频道。\n晚上大家围着篝火看炭火。四婆看了两个小时：\"没有广告，比连续剧好看。\""
+   },
+   "tip": {
+    "vi": "Bush telly là ngồi ngắm lửa trại. Luôn kiểm tra lệnh cấm lửa (fire ban) của bang trước khi đốt lửa ngoài trời.",
+    "en": "Bush telly means watching the campfire. Always check your state's fire bans before lighting one outdoors.",
+    "zh": "Bush telly就是看篝火。户外生火前一定要查看所在州的禁火令。"
+   }
+  },
+  {
+   "emoji": "💰",
+   "topic": "work",
+   "scene": "office",
+   "props": [
+    "💰",
+    "🕯️",
+    "🏦"
+   ],
+   "title": {
+    "vi": "Salary sacrifice không cần cúng",
+    "en": "Salary sacrifice needs no altar",
+    "zh": "Salary sacrifice不用供品"
+   },
+   "joke": {
+    "vi": "Phòng nhân sự hỏi chị Mai có muốn \"salary sacrifice\" vào quỹ hưu không.\nChị nghe \"sacrifice\" là \"hiến tế\", về nhà hỏi mẹ có phải mang lễ vật lên công ty không, mẹ chuẩn bị luôn mâm trái cây.\nNhân sự giải thích là trích lương trước thuế vào super. Chị Mai đem mâm trái cây chia cho cả phòng: \"Coi như cúng cho quỹ hưu của mọi người.\"",
+    "en": "HR asked Mai if she'd like to salary sacrifice into her super.\nShe heard \"sacrifice\", went home and asked Mum if she needed to bring offerings to work. Mum prepared a fruit platter.\nHR explained it means putting pre-tax pay into super. Mai shared the fruit with the team: \"An offering for everyone's retirement.\"",
+    "zh": "人事部问阿梅要不要salary sacrifice到养老金。\n她听到sacrifice是\"献祭\"，回家问妈妈要不要带供品去公司，妈妈准备了一盘水果。\n人事解释是把税前工资存进养老金。阿梅把水果分给全组：\"就当是给大家的养老金上供。\""
+   },
+   "tip": {
+    "vi": "Salary sacrifice là trích một phần lương trước thuế vào super. Có hạn mức hằng năm; xem ato.gov.au hoặc hỏi người tư vấn tài chính có giấy phép.",
+    "en": "Salary sacrificing puts part of your pre-tax pay into super. There's a yearly cap; check ato.gov.au or ask a licensed financial adviser.",
+    "zh": "Salary sacrifice是把部分税前工资存入养老金，每年有上限；请查看ato.gov.au或咨询持牌财务顾问。"
+   }
+  },
+  {
+   "emoji": "🏅",
+   "topic": "work",
+   "scene": "office",
+   "props": [
+    "🏅",
+    "📄",
+    "💵"
+   ],
+   "title": {
+    "vi": "Award không phải giải thưởng",
+    "en": "The award that isn't a prize",
+    "zh": "Award不是奖"
+   },
+   "joke": {
+    "vi": "Anh Tuấn hỏi lương, quản lý nói: \"You're paid under the award.\"\nAnh tưởng mình được giải thưởng, mua áo sơ mi mới, tập bài phát biểu cảm ơn, chờ lễ trao giải.\nĐồng nghiệp giải thích \"award\" là bảng lương tối thiểu theo ngành. Anh Tuấn vẫn đọc bài phát biểu ở bữa trưa: \"Cảm ơn Fair Work đã cho tôi mức lương này.\"",
+    "en": "Tuấn asked about his pay. The manager said: \"You're paid under the award.\"\nHe thought he'd won something, bought a new shirt, practised a thank-you speech and waited for the ceremony.\nA colleague explained an award is the minimum pay table for an industry. Tuấn gave the speech at lunch anyway: \"Thank you, Fair Work, for this pay rate.\"",
+    "zh": "阿俊问工资，经理说：\"You're paid under the award.\"\n他以为自己得奖了，买了新衬衫，练好感谢词，等着颁奖典礼。\n同事解释award是行业最低工资标准。阿俊午饭时照样发表感言：\"感谢Fair Work给我这个工资。\""
+   },
+   "tip": {
+    "vi": "Modern award quy định lương và điều kiện tối thiểu cho từng ngành. Tra mức lương của bạn bằng công cụ Pay Calculator của Fair Work Ombudsman.",
+    "en": "Modern awards set minimum pay and conditions for each industry. Check your rate with the Fair Work Ombudsman's Pay Calculator.",
+    "zh": "现代行业裁定(modern award)规定各行业的最低工资和条件，可用公平工作监察专员的工资计算器查询。"
+   }
+  },
+  {
+   "emoji": "⏰",
+   "topic": "work",
+   "scene": "shop",
+   "props": [
+    "⏰",
+    "📅",
+    "💵"
+   ],
+   "title": {
+    "vi": "Penalty rates không phải tiền phạt",
+    "en": "Penalty rates aren't fines",
+    "zh": "Penalty rates不是罚款"
+   },
+   "joke": {
+    "vi": "Quản lý quán cà phê hỏi chị Mai có làm Chủ nhật không, \"penalty rates apply\".\nChị nghe \"penalty\" là \"phạt\", từ chối ngay vì sợ đi làm Chủ nhật bị trừ tiền.\nĐồng nghiệp cho xem phiếu lương: Chủ nhật được trả cao hơn. Chị Mai đăng ký liền ba Chủ nhật: \"Kiểu phạt này cứ phạt tôi thoải mái.\"",
+    "en": "The café manager asked Mai to work Sunday: \"Penalty rates apply.\"\nShe heard \"penalty\" and said no straight away, worried she'd be docked for working Sundays.\nA colleague showed her a payslip: Sundays pay more. Mai signed up for three Sundays: \"Penalise me like that any time.\"",
+    "zh": "咖啡馆经理问阿梅周日能不能上班：\"Penalty rates apply.\"\n她听到penalty是\"罚\"，马上拒绝，怕周日上班被扣钱。\n同事给她看工资单：周日工资更高。阿梅立刻报了三个周日：\"这种罚款尽管罚我。\""
+   },
+   "tip": {
+    "vi": "Penalty rates là mức trả cao hơn khi làm cuối tuần, ngày lễ, ca tối. Mức cụ thể tuỳ award; kiểm tra trên trang Fair Work.",
+    "en": "Penalty rates are higher pay for weekends, public holidays and late shifts. The exact rate depends on your award; check Fair Work.",
+    "zh": "Penalty rates是周末、公众假期和夜班的加成工资，具体比例看你的行业裁定，可查Fair Work网站。"
+   }
+  },
+  {
+   "emoji": "🧍",
+   "topic": "work",
+   "scene": "office",
+   "props": [
+    "🧍",
+    "🖥️",
+    "🪑"
+   ],
+   "title": {
+    "vi": "Bàn làm việc đứng",
+    "en": "The standing desk",
+    "zh": "站立式办公桌"
+   },
+   "joke": {
+    "vi": "Công ty phát cho anh Tuấn chiếc bàn đứng, bấm nút là bàn nâng lên hạ xuống.\nAnh mê quá, cứ năm phút bấm một lần, cả buổi sáng đứng lên ngồi xuống như tập thể dục, đồng nghiệp tưởng anh đang tập squat.\nCuối ngày anh mỏi chân hơn đi làm công trường: \"Bàn này tốt cho lưng, nhưng không ai nói nó hại cho đùi.\"",
+    "en": "The company gave Tuấn a standing desk that rises and lowers at the press of a button.\nHe loved it and pressed it every five minutes, up and down all morning. His colleagues thought he was doing squats.\nBy evening his legs ached more than after a building site shift: \"Good for the back. Nobody warned me about the thighs.\"",
+    "zh": "公司给阿俊配了站立式办公桌，按个按钮就能升降。\n他太喜欢了，每五分钟按一次，一上午站起坐下，同事以为他在做深蹲。\n下班时他的腿比在工地干活还酸：\"对腰好，可没人说对大腿不好。\""
+   },
+   "tip": {
+    "vi": "Đứng hay ngồi đều nên đổi tư thế vừa phải và nghỉ giãn cơ. Nơi làm việc có trách nhiệm về an toàn sức khoẻ (WHS), cứ hỏi nếu cần hỗ trợ.",
+    "en": "Mix sitting and standing in moderation and take stretch breaks. Employers have work health and safety (WHS) duties, so ask if you need support.",
+    "zh": "坐站交替要适度，记得起身伸展。雇主有职业健康安全(WHS)责任，需要帮助就提出来。"
+   }
+  },
+  {
+   "emoji": "🔇",
+   "topic": "work",
+   "scene": "office",
+   "props": [
+    "🔇",
+    "💻",
+    "🎤"
+   ],
+   "title": {
+    "vi": "Anh đang tắt mic",
+    "en": "You're on mute",
+    "zh": "你静音了"
+   },
+   "joke": {
+    "vi": "Họp online, sếp nói say sưa mười phút. Cả nhóm nhắn: \"You're on mute!\"\nSếp không đọc tin nhắn, vẫn nói tiếp, mọi người ra dấu tay như xem kịch câm, chị Mai giơ tấm giấy ghi chữ MUTE to tướng.\nCuối cùng sếp bật mic: \"Mọi người thấy kế hoạch thế nào?\" Cả nhóm đồng thanh: \"Rất... im lặng ạ.\"",
+    "en": "In the online meeting the boss talked passionately for ten minutes. The team typed: \"You're on mute!\"\nHe didn't read the chat. Everyone waved like a mime show and Mai held up a sheet of paper saying MUTE in huge letters.\nFinally he unmuted: \"So what does everyone think of the plan?\" The team answered together: \"Very... quiet.\"",
+    "zh": "线上会议，老板激情讲了十分钟。大家在聊天框打：\"You're on mute!\"\n他没看聊天框，继续讲，大家像看哑剧一样比划，阿梅举起一张写着大大MUTE的纸。\n最后老板打开麦克风：\"大家觉得这个计划怎么样？\"大家齐声说：\"非常……安静。\""
+   },
+   "tip": {
+    "vi": "Họp online: kiểm tra mic trước, tắt mic khi không nói. Câu \"You're on mute\" là câu nói phổ biến nhất văn phòng Úc thời làm việc từ xa.",
+    "en": "Online meetings: test your mic first and mute when you're not speaking. \"You're on mute\" might be the most-said office phrase of the remote era.",
+    "zh": "线上会议：先测试麦克风，不说话时静音。\"You're on mute\"大概是远程办公时代最常说的一句话。"
+   }
+  },
+  {
+   "emoji": "🚪",
+   "topic": "work",
+   "scene": "office",
+   "props": [
+    "🚪",
+    "📝",
+    "🤝"
+   ],
+   "title": {
+    "vi": "Phỏng vấn khi nghỉ việc",
+    "en": "The exit interview",
+    "zh": "离职面谈"
+   },
+   "joke": {
+    "vi": "Chị Mai xin nghỉ để chuyển việc. Nhân sự hẹn \"exit interview\".\nChị chuẩn bị như phỏng vấn xin việc: in CV, tập trả lời điểm mạnh điểm yếu, mặc vest chỉnh tề.\nNhân sự chỉ hỏi chị góp ý gì cho công ty. Chị nói mãi một tiếng, cuối cùng nhân sự hỏi: \"Hay chị ở lại làm trưởng phòng cải tiến?\"",
+    "en": "Mai resigned for a new job. HR booked an exit interview.\nShe prepared as if for a job interview: printed her CV, practised strengths and weaknesses, wore her best suit.\nHR only asked for feedback on the company. She talked for an hour, until HR asked: \"Would you stay on as head of improvement?\"",
+    "zh": "阿梅辞职换工作，人事安排了离职面谈。\n她像求职面试一样准备：打印简历，练习优缺点，穿上最好的西装。\n人事只问她对公司有什么建议。她讲了一个小时，最后人事问：\"要不你留下来当改进部主管？\""
+   },
+   "tip": {
+    "vi": "Exit interview là để công ty nghe góp ý, không phải để chấm điểm bạn. Góp ý lịch sự, cụ thể, và giữ quan hệ tốt vì sau này còn cần người tham chiếu.",
+    "en": "An exit interview is for the company to hear feedback, not to assess you. Be polite and specific, and leave on good terms; you may need a referee later.",
+    "zh": "离职面谈是公司听取意见，不是考核你。礼貌具体地提建议，好聚好散，以后可能还需要推荐人。"
+   }
+  },
+  {
+   "emoji": "🧾",
+   "topic": "work",
+   "scene": "office",
+   "props": [
+    "🧾",
+    "⏳",
+    "🔢"
+   ],
+   "title": {
+    "vi": "Giờ làm \"bình thường\"",
+    "en": "The \"ordinary\" hours",
+    "zh": "\"普通\"工时"
+   },
+   "joke": {
+    "vi": "Anh Tuấn đọc phiếu lương thấy dòng \"Ordinary hours: 38\".\nAnh buồn: mình làm hăng say thế mà công ty bảo giờ làm của mình chỉ \"bình thường\". Tuần sau anh làm hăng gấp đôi để được ghi \"Extraordinary hours\".\nKế toán giải thích giờ ngoài 38 tiếng là overtime. Anh Tuấn gật: \"Vậy overtime là giờ phi thường, phải trả phi thường.\"",
+    "en": "Tuấn read his payslip: \"Ordinary hours: 38.\"\nHe was hurt. He worked so hard, yet the company called his hours merely \"ordinary\". The next week he worked twice as hard to get \"extraordinary hours\".\nThe pay officer explained hours beyond 38 are overtime. Tuấn nodded: \"So overtime is extraordinary, and it pays extraordinarily.\"",
+    "zh": "阿俊看工资单写着：\"Ordinary hours: 38\"。\n他很受伤：自己那么拼，公司却说他的工时只是\"普通\"。下一周他加倍努力，想得到\"非凡工时\"。\n会计解释超过38小时的是加班。阿俊点头：\"那加班就是非凡工时，要付非凡的钱。\""
+   },
+   "tip": {
+    "vi": "Tuần làm việc tiêu chuẩn toàn thời gian ở Úc tối đa 38 giờ cộng giờ làm thêm hợp lý. Mức trả overtime tuỳ award hoặc hợp đồng.",
+    "en": "The standard full-time week in Australia is up to 38 hours plus reasonable additional hours. Overtime rates depend on your award or agreement.",
+    "zh": "澳洲全职标准工时最多每周38小时外加合理的额外工时，加班费按行业裁定或协议计算。"
+   }
+  },
+  {
+   "emoji": "🪑",
+   "topic": "work",
+   "scene": "office",
+   "props": [
+    "🪑",
+    "📏",
+    "🧘"
+   ],
+   "title": {
+    "vi": "Người đo cái ghế",
+    "en": "The chair inspector",
+    "zh": "来量椅子的人"
+   },
+   "joke": {
+    "vi": "Công ty cử người đến \"ergonomic assessment\" cho chị Mai, đo chiều cao bàn, góc màn hình, độ cao ghế.\nChị tưởng bị kiểm tra ngồi sai, ngồi thẳng lưng cứng đơ suốt buổi, không dám thở mạnh.\nNgười đánh giá dặn: \"Chị thả lỏng, đây là để chị thoải mái hơn.\" Chị Mai thở phào, chiếc ghế cũng kêu \"kẹt\" một tiếng như thở theo.",
+    "en": "The company sent someone to do an ergonomic assessment for Mai: desk height, screen angle, chair height.\nShe thought she was being tested for bad posture and sat bolt upright all session, barely breathing.\nThe assessor said: \"Relax, this is to make you comfortable.\" Mai exhaled, and the chair creaked as if it sighed too.",
+    "zh": "公司派人来给阿梅做人体工学评估：量桌子高度、屏幕角度、椅子高度。\n她以为是检查坐姿错误，整场都挺直腰板，连大气都不敢喘。\n评估员说：\"放松，这是为了让你更舒服。\"阿梅松了口气，椅子也\"吱\"一声好像跟着叹气。"
+   },
+   "tip": {
+    "vi": "Đánh giá công thái học (ergonomic) giúp ngăn đau lưng, cổ, cổ tay. Nếu đau khi làm việc, báo sớm cho quản lý.",
+    "en": "An ergonomic assessment helps prevent back, neck and wrist pain. If work is causing you pain, tell your manager early.",
+    "zh": "人体工学评估能预防腰、颈、手腕疼痛。工作导致疼痛要尽早告诉经理。"
+   }
+  },
+  {
+   "emoji": "💳",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "💳",
+    "👪",
+    "🏥"
+   ],
+   "title": {
+    "vi": "Cả nhà trên một thẻ Medicare",
+    "en": "The whole family on one card",
+    "zh": "全家一张Medicare卡"
+   },
+   "joke": {
+    "vi": "Thẻ Medicare về, ba Hùng thấy tên cả nhà in chung một thẻ: ba, mẹ, bé Na, thằng Bin.\nBa lo: \"Vậy đi khám phải đi cả bốn người à?\" Lần đầu Bin bị ho, cả nhà kéo nhau vào phòng khám.\nBác sĩ ngạc nhiên thấy bốn người ngồi chờ. Ba Hùng giải thích: \"Thẻ chung mà, đi khám cũng phải chung.\"",
+    "en": "The Medicare card arrived with the whole family on it: Dad, Mum, Na and Bin.\nDad worried: \"So do all four of us have to go to the doctor together?\" The first time Bin had a cough, the whole family went.\nThe doctor was surprised to see four people in the waiting room. Dad explained: \"One card, one visit.\"",
+    "zh": "Medicare卡寄来了，雄爸看到全家人的名字都印在一张卡上：爸爸、妈妈、小娜和小斌。\n他担心：\"那看病要四个人一起去？\"小斌第一次咳嗽，全家都去了诊所。\n医生看到候诊室坐着四个人很惊讶。雄爸解释：\"一张卡，一起看。\""
+   },
+   "tip": {
+    "vi": "Một thẻ Medicare có thể ghi nhiều người trong gia đình; mỗi người có số thứ tự riêng trên thẻ, đi khám riêng được.",
+    "en": "One Medicare card can list several family members; each has their own number on the card and can see the doctor separately.",
+    "zh": "一张Medicare卡可以登记多名家庭成员，每人在卡上有自己的序号，可以单独看病。"
+   }
+  },
+  {
+   "emoji": "🚇",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🚇",
+    "💳",
+    "🗺️"
+   ],
+   "title": {
+    "vi": "Mỗi thành phố một cái thẻ",
+    "en": "A different card in every city",
+    "zh": "每个城市一张卡"
+   },
+   "joke": {
+    "vi": "Ba Hùng đi công tác vòng quanh nước Úc, ví dày cộp thẻ đi tàu xe.\nSydney gọi Opal, Melbourne gọi Myki, Brisbane gọi go card, Perth gọi SmartRider. Ba về nhà xếp thẻ ra bàn như chơi bài.\nBà Tư nhìn một lúc: \"Úc có tám bang lãnh thổ mà con mới có bốn lá, chưa đủ bộ, đi tiếp đi.\"",
+    "en": "Dad Hùng travelled around Australia for work, and his wallet filled up with transport cards.\nSydney has Opal, Melbourne has myki, Brisbane has go card, Perth has SmartRider. At home he laid them out like a hand of cards.\nGrandma studied them: \"Eight states and territories and you've only got four. Not a full set yet. Keep travelling.\"",
+    "zh": "雄爸在澳洲各地出差，钱包里塞满了交通卡。\n悉尼叫Opal，墨尔本叫myki，布里斯班叫go card，珀斯叫SmartRider。他回家把卡摊在桌上像打牌。\n四婆看了半天：\"八个州和领地，你才四张，还没凑齐，继续出差吧。\""
+   },
+   "tip": {
+    "vi": "Mỗi thành phố có hệ thống thẻ riêng; nhiều nơi giờ cho chạm thẻ ngân hàng hoặc điện thoại. Kiểm tra trang giao thông công cộng của bang.",
+    "en": "Each city has its own card; many now also let you tap a bank card or phone. Check the state's public transport website.",
+    "zh": "每个城市有自己的交通卡，很多地方现在也可以直接刷银行卡或手机，请查看所在州的公共交通网站。"
+   }
+  },
+  {
+   "emoji": "💡",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "💡",
+    "🧾",
+    "❓"
+   ],
+   "title": {
+    "vi": "Tiền điện khi không dùng điện",
+    "en": "Paying for power you didn't use",
+    "zh": "没用电也要交电费"
+   },
+   "joke": {
+    "vi": "Cả nhà về Việt Nam ăn Tết một tháng, tắt hết điện. Về Úc vẫn nhận hoá đơn điện.\nBa Hùng gọi tổng đài phàn nàn, được giải thích là \"supply charge\", phí duy trì đường dây mỗi ngày.\nBa tính toán rồi tuyên bố: \"Vậy năm sau mình mang cả công tơ về Việt Nam ăn Tết cho nó đỡ tủi.\"",
+    "en": "The family spent a month in Vietnam for Tết with everything switched off. Back in Australia, a power bill was waiting.\nDad rang to complain and learned about the \"supply charge\", a daily fee to keep you connected.\nHe did the maths and announced: \"Next year the meter comes to Vietnam with us, so it doesn't feel left out.\"",
+    "zh": "全家回越南过年一个月，电全关了。回到澳洲还是收到电费单。\n雄爸打电话投诉，才知道有\"供电费\"(supply charge)，每天收取的接入费。\n他算了算宣布：\"明年把电表也带回越南过年，免得它孤单。\""
+   },
+   "tip": {
+    "vi": "Hoá đơn điện, gas thường gồm phí cung cấp theo ngày và phí theo lượng dùng. So sánh giá trên trang Energy Made Easy của chính phủ (hoặc trang của bang Victoria).",
+    "en": "Power and gas bills usually have a daily supply charge plus usage charges. Compare offers on the government's Energy Made Easy site (Victoria has its own).",
+    "zh": "电费和燃气费通常包括每日供电费和用量费，可在政府的Energy Made Easy网站比较方案（维州有自己的网站）。"
+   }
+  },
+  {
+   "emoji": "📡",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "📡",
+    "🕗",
+    "🪑"
+   ],
+   "title": {
+    "vi": "Chờ thợ internet từ 8 đến 12",
+    "en": "Waiting for the internet tech, 8 till 12",
+    "zh": "等网络技师：8点到12点"
+   },
+   "joke": {
+    "vi": "Nhà mới, ba Hùng hẹn thợ lắp internet \"giữa 8 giờ sáng và 12 giờ trưa\".\nBa ngồi trước cửa từ 7 giờ 45, không dám đi vệ sinh, bà Tư mang cơm ra tận cửa, cả nhà thay phiên canh gác.\n11 giờ 58 thợ tới, làm 15 phút là xong. Ba Hùng bắt tay: \"Anh đến đúng giờ quá, đúng giây cuối cùng.\"",
+    "en": "At the new house Dad booked the internet installer \"between 8 a.m. and 12 noon\".\nHe sat by the door from 7:45, too scared to go to the loo. Grandma brought his lunch to the doorstep and the family took turns on watch.\nThe tech arrived at 11:58 and was done in fifteen minutes. Dad shook his hand: \"Right on time. To the very last second.\"",
+    "zh": "搬了新家，雄爸约了装网络的技师\"上午8点到中午12点之间\"。\n他7点45就坐在门口，连厕所都不敢上，四婆把饭送到门口，全家轮流站岗。\n11点58分技师来了，15分钟就装好。雄爸握手：\"你真准时，准到最后一秒。\""
+   },
+   "tip": {
+    "vi": "Hẹn kỹ thuật viên thường theo khung giờ. Lưu số điện thoại của nhà cung cấp và hỏi họ có nhắn tin báo trước khi đến không.",
+    "en": "Technician bookings usually come in time windows. Save your provider's number and ask if they text before arriving.",
+    "zh": "技师预约通常是一个时间段。存好服务商电话，问问他们到之前会不会发短信。"
+   }
+  },
+  {
+   "emoji": "🔨",
+   "topic": "life",
+   "scene": "home",
+   "props": [
+    "🔨",
+    "🏠",
+    "🙊"
+   ],
+   "title": {
+    "vi": "Căn nhà \"passed in\"",
+    "en": "The house that was \"passed in\"",
+    "zh": "被\"passed in\"的房子"
+   },
+   "joke": {
+    "vi": "Đi xem đấu giá nhà, ba Hùng nghe người điều phối hô: \"This property is passed in!\"\nBa tưởng \"passed\" là căn nhà đã \"qua đời\", rùng mình, kéo cả nhà về ngay, dặn không ai được mua nhà đó.\nHôm sau đọc tin mới biết là không đạt giá sàn nên chưa bán được. Ba Hùng gọi lại môi giới: \"Căn nhà sống lại chưa? Tôi trả giá.\"",
+    "en": "At an auction Dad Hùng heard the auctioneer call: \"This property is passed in!\"\nHe thought \"passed\" meant the house had passed away, shuddered and dragged the family home, swearing no one would buy it.\nThe next day he learned it just hadn't reached the reserve. He rang the agent: \"Has the house come back to life? I'd like to make an offer.\"",
+    "zh": "雄爸去看房屋拍卖，听到拍卖师喊：\"This property is passed in!\"\n他以为passed是房子\"去世\"了，打了个冷颤，拉着全家就走，发誓谁也不许买那套房。\n第二天才知道只是没达到底价没卖出去。他给中介打电话：\"房子复活了吗？我想出个价。\""
+   },
+   "tip": {
+    "vi": "\"Passed in\" là căn nhà không đạt giá sàn (reserve) trong buổi đấu giá; người trả giá cao nhất thường được thương lượng trước. Luật đấu giá khác nhau theo bang.",
+    "en": "\"Passed in\" means the property didn't reach its reserve at auction; the highest bidder usually gets first chance to negotiate. Auction rules vary by state.",
+    "zh": "\"Passed in\"指房产在拍卖中未达到底价，最高出价者通常有优先议价权，拍卖规则各州不同。"
+   }
+  },
+  {
+   "emoji": "🚗",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🚗",
+    "🔧",
+    "📋"
+   ],
+   "title": {
+    "vi": "Giấy roadworthy",
+    "en": "The roadworthy certificate",
+    "zh": "车况合格证"
+   },
+   "joke": {
+    "vi": "Ba Hùng mua xe cũ, người bán nói: \"Comes with a roadworthy.\"\nBa tưởng là kèm theo một người \"đáng tin trên đường\", hỏi người đó ngồi ghế nào, có biết đường đi chợ không.\nNgười bán đưa tờ giấy kiểm định. Ba Hùng gấp cẩn thận bỏ vào hộp xe: \"Thôi, không có người dẫn đường thì có giấy này cũng yên tâm.\"",
+    "en": "Dad Hùng was buying a used car. The seller said: \"Comes with a roadworthy.\"\nHe thought it meant a trustworthy road companion and asked which seat that person sat in and whether they knew the way to the market.\nThe seller handed over the inspection certificate. Dad folded it into the glovebox: \"No guide, but at least the car's been checked.\"",
+    "zh": "雄爸买二手车，卖家说：\"Comes with a roadworthy.\"\n他以为是送一位\"靠谱的路伴\"，问那人坐哪个座位，认不认识去市场的路。\n卖家递来一张检测证书。雄爸叠好放进手套箱：\"没有向导，有这张纸也放心。\""
+   },
+   "tip": {
+    "vi": "Ở một số bang (như Victoria, Queensland), bán xe đã đăng ký thường cần giấy chứng nhận an toàn/roadworthy. Kiểm tra quy định của bang và tra lịch sử xe trên PPSR.",
+    "en": "In some states (e.g. Victoria, Queensland) selling a registered car usually needs a roadworthy or safety certificate. Check your state's rules and search the PPSR for finance owing.",
+    "zh": "部分州（如维州、昆州）出售注册车辆通常需要车况合格或安全证书。查看所在州规定，并在PPSR查询车辆是否有欠款。"
+   }
+  },
+  {
+   "emoji": "🚦",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🚦",
+    "🖱️",
+    "⚠️"
+   ],
+   "title": {
+    "vi": "Bài thi nhận biết nguy hiểm",
+    "en": "The hazard perception test",
+    "zh": "危险感知测试"
+   },
+   "joke": {
+    "vi": "Chị Mai thi Hazard Perception Test, nhìn video giao thông, thấy nguy hiểm thì bấm.\nChị cẩn thận quá, con chim bay qua cũng bấm, lá rơi cũng bấm, đèn đỏ ở xa cũng bấm.\nMáy báo trượt vì bấm quá nhiều. Chị Mai phàn nàn: \"Ở quê, cái gì trên đường cũng nguy hiểm, tôi chỉ quen cẩn thận.\"",
+    "en": "Mai sat the Hazard Perception Test: watch traffic videos and click when you see danger.\nShe was very careful. She clicked at a passing bird, a falling leaf, a red light far away.\nThe computer failed her for clicking too much. Mai protested: \"Back home everything on the road is a hazard. I'm just being careful.\"",
+    "zh": "阿梅参加危险感知测试：看交通视频，看到危险就点击。\n她特别小心，飞过一只鸟也点，飘下一片叶子也点，远处的红灯也点。\n电脑说她点太多不及格。阿梅抗议：\"在老家路上什么都危险，我只是习惯小心。\""
+   },
+   "tip": {
+    "vi": "Bài thi nhận biết nguy hiểm chấm cả thời điểm bấm, không phải bấm càng nhiều càng tốt. Luyện thử miễn phí trên trang của cơ quan giao thông bang.",
+    "en": "The hazard perception test scores your timing, not how many times you click. Practise free on your state transport agency's website.",
+    "zh": "危险感知测试看的是点击时机，不是点得越多越好。可在所在州交通部门网站免费练习。"
+   }
+  },
+  {
+   "emoji": "🚐",
+   "topic": "life",
+   "scene": "outback",
+   "props": [
+    "🚐",
+    "📅",
+    "⛺"
+   ],
+   "title": {
+    "vi": "Đặt chỗ caravan trước một năm",
+    "en": "Booking the caravan park a year ahead",
+    "zh": "提前一年订房车营地"
+   },
+   "joke": {
+    "vi": "Ba Hùng rủ cả nhà đi caravan dịp Giáng sinh, gọi đặt chỗ vào đầu tháng 12.\nCông viên caravan báo: \"Sorry, chỗ Giáng sinh năm nay đã kín từ năm ngoái.\" Ba gọi mười chỗ, chỗ nào cũng thế.\nBa tức quá, đặt luôn cho Giáng sinh năm sau, năm sau nữa. Giờ lịch nhà ba đã kín đến năm 2029.",
+    "en": "Dad Hùng wanted a Christmas caravan trip and rang to book in early December.\nThe caravan park said: \"Sorry, Christmas was booked out last year.\" He rang ten parks; all the same.\nSo he booked next Christmas, and the one after. The family calendar is now full until 2029.",
+    "zh": "雄爸想圣诞节全家开房车旅行，十二月初打电话预订。\n营地说：\"抱歉，今年圣诞的位置去年就订满了。\"他打了十家，全都一样。\n他一气之下把明年、后年的圣诞都订了。现在全家日历排到了2029年。"
+   },
+   "tip": {
+    "vi": "Kỳ nghỉ hè và lễ ở Úc rất đông, nhiều công viên caravan và khu cắm trại quốc gia mở đặt chỗ sớm nhiều tháng. Đặt sớm và đọc kỹ điều khoản huỷ.",
+    "en": "Summer and holiday periods are packed; many caravan parks and national park campsites open bookings months ahead. Book early and read the cancellation terms.",
+    "zh": "澳洲暑假和节日人很多，不少房车营地和国家公园营地提前几个月开放预订，早订并看清取消条款。"
+   }
+  },
+  {
+   "emoji": "📗",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "📗",
+    "🚗",
+    "🛡️"
+   ],
+   "title": {
+    "vi": "Green slip không phải phiếu xanh",
+    "en": "The green slip isn't a leaf",
+    "zh": "Green slip不是绿叶"
+   },
+   "joke": {
+    "vi": "Ở Sydney, đồng nghiệp nhắc ba Hùng: \"Nhớ mua green slip trước khi gia hạn rego.\"\nBa nghe \"green slip\" tưởng là tờ giấy xanh, ra tiệm văn phòng phẩm mua một xấp giấy xanh, đem lên cơ quan giao thông.\nNhân viên lắc đầu: \"Đó là bảo hiểm bắt buộc CTP.\" Ba Hùng gói xấp giấy xanh về cho bé Na vẽ: \"Ít ra cũng có người dùng.\"",
+    "en": "In Sydney a colleague reminded Dad Hùng: \"Get your green slip before you renew your rego.\"\nHe thought it meant a green piece of paper, bought a stack from the newsagent and took it to the service centre.\nThe staff shook their heads: \"It's compulsory CTP insurance.\" Dad took the paper home for Na to draw on: \"At least someone can use it.\"",
+    "zh": "在悉尼，同事提醒雄爸：\"续车牌前记得买green slip。\"\n他以为是绿色的纸条，去文具店买了一沓绿纸，拿到交通服务中心。\n工作人员摇头：\"那是强制第三者人身伤害保险(CTP)。\"雄爸把绿纸带回家给小娜画画：\"至少有人用得上。\""
+   },
+   "tip": {
+    "vi": "CTP (ở NSW gọi green slip) là bảo hiểm thương tật bắt buộc khi đăng ký xe. Cách mua khác nhau theo bang; nhiều bang đã gộp vào phí rego.",
+    "en": "CTP (called a green slip in NSW) is compulsory injury insurance for registering a car. How you buy it differs by state; many include it in rego.",
+    "zh": "CTP（新州称green slip）是车辆注册必须的人身伤害保险，购买方式各州不同，很多州已含在注册费里。"
+   }
+  },
+  {
+   "emoji": "🎈",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🎈",
+    "👮",
+    "🌙"
+   ],
+   "title": {
+    "vi": "Thổi vào ống ở trạm RBT",
+    "en": "Blowing into the tube at an RBT",
+    "zh": "随机呼气检测"
+   },
+   "joke": {
+    "vi": "Tối về nhà, ba Hùng bị chặn ở trạm kiểm tra nồng độ cồn ngẫu nhiên. Cảnh sát nói: \"Count to ten into this, please.\"\nBa hồi hộp quá, đếm bằng tiếng Việt, rồi tiếng Anh, rồi đếm luôn sang hai mươi cho chắc.\nCảnh sát cười: \"Đủ rồi, anh qua.\" Ba Hùng hỏi: \"Có cần tôi đếm ngược lại không? Tôi tập kỹ lắm.\"",
+    "en": "Driving home, Dad Hùng was pulled over at a random breath test. The officer said: \"Count to ten into this, please.\"\nNervous, he counted in Vietnamese, then English, then kept going to twenty to be safe.\nThe officer smiled: \"That's plenty, you're right to go.\" Dad asked: \"Should I count backwards too? I've practised.\"",
+    "zh": "晚上回家，雄爸在随机呼气检测点被拦下。警察说：\"请对着这个数到十。\"\n他太紧张了，先用越南语数，再用英语，又一路数到二十保险。\n警察笑了：\"够了，可以走了。\"雄爸问：\"要不要我倒着数？我练过的。\""
+   },
+   "tip": {
+    "vi": "Kiểm tra hơi thở ngẫu nhiên (RBT) có thể diễn ra bất cứ lúc nào. Giới hạn nồng độ cồn với bằng đầy đủ là 0.05; bằng L và P phải là 0.",
+    "en": "Random breath testing (RBT) can happen any time. The limit for full licence holders is 0.05; learner and P-platers must be zero.",
+    "zh": "随机呼气检测随时可能遇到。正式驾照持有人酒精限量为0.05，学车和P牌司机必须为零。"
+   }
+  },
+  {
+   "emoji": "⛽",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "⛽",
+    "🔢",
+    "🚗"
+   ],
+   "title": {
+    "vi": "Xăng 91, 95 hay 98?",
+    "en": "Unleaded 91, 95 or 98?",
+    "zh": "91、95还是98号汽油？"
+   },
+   "joke": {
+    "vi": "Lần đầu đổ xăng ở Úc, ba Hùng thấy ba vòi: 91, 95, 98.\nBa nghĩ số càng cao xe càng khoẻ, đổ 98 rồi đi khoe với hàng xóm là xe mình đang \"uống sâm\".\nÔng hàng xóm xem sổ xe: \"Xe anh chỉ cần 91.\" Ba Hùng gật gù: \"Vậy hôm nay nó được ăn tiệc, mai lại ăn cơm thường.\"",
+    "en": "At his first Aussie servo Dad Hùng saw three nozzles: 91, 95, 98.\nHe figured higher means stronger, filled up with 98 and told the neighbour his car was \"on ginseng\".\nThe neighbour checked the manual: \"Your car only needs 91.\" Dad nodded: \"Then today it had a banquet. Tomorrow back to rice.\"",
+    "zh": "雄爸第一次在澳洲加油，看到三个油枪：91、95、98。\n他以为数字越大车越有劲，加了98，还跟邻居炫耀自己的车在\"喝人参\"。\n邻居看了看车主手册：\"你的车只需要91。\"雄爸点头：\"那今天它吃了顿大餐，明天回去吃家常饭。\""
+   },
+   "tip": {
+    "vi": "Dùng loại xăng theo khuyến nghị trong sổ hướng dẫn hoặc nắp bình xăng. Đổ chỉ số cao hơn cho xe không cần thường không lợi thêm.",
+    "en": "Use the octane your owner's manual or fuel cap recommends. Higher octane in a car that doesn't need it usually gives no extra benefit.",
+    "zh": "按车主手册或油箱盖上推荐的标号加油。车子不需要的话，加高标号通常没有额外好处。"
+   }
+  },
+  {
+   "emoji": "🐕",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🐕",
+    "🛻",
+    "🌾"
+   ],
+   "title": {
+    "vi": "Con chó ngồi thùng xe ute",
+    "en": "The dog in the back of the ute",
+    "zh": "皮卡车斗里的狗"
+   },
+   "joke": {
+    "vi": "Về vùng quê, bà Tư thấy chiếc ute chạy qua, con chó đứng sau thùng, tai bay phấp phới.\nBà lo con chó bị phạt vì không thắt dây an toàn, đứng chặn đường hỏi tài xế.\nTài xế chỉ sợi dây buộc con chó vào móc. Bà Tư gật: \"Có dây là được. Nhưng sao nó được ngồi chỗ gió mát, còn tôi phải ngồi trong?\"",
+    "en": "Out in the country Grandma Tư saw a ute go by with a dog standing in the back, ears flapping.\nShe worried the dog would be fined for no seatbelt and flagged down the driver to ask.\nThe driver showed her the tether clipped to the tray. Grandma nodded: \"Good, a belt. But why does he get the breezy seat while I'm stuck inside?\"",
+    "zh": "在乡下，四婆看到一辆皮卡开过，狗站在车斗里，耳朵随风飘。\n她担心狗没系安全带会被罚，拦下司机问。\n司机指了指拴在车斗挂钩上的绳子。四婆点头：\"有绳就好。可为什么它坐吹风的位置，我得坐里面？\""
+   },
+   "tip": {
+    "vi": "Chở chó ở thùng xe hở thường phải buộc dây an toàn cho chó; quy định cụ thể theo bang. Người thì không được ngồi thùng xe.",
+    "en": "Dogs on an open ute tray generally must be restrained; exact rules vary by state. People must not ride in the tray.",
+    "zh": "狗在敞开的皮卡车斗里一般必须拴好，具体规定各州不同。人不可以坐车斗。"
+   }
+  },
+  {
+   "emoji": "🛴",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🛴",
+    "⛑️",
+    "🏙️"
+   ],
+   "title": {
+    "vi": "Bà đi xe scooter điện",
+    "en": "Grandma on an e-scooter",
+    "zh": "四婆骑电动滑板车"
+   },
+   "joke": {
+    "vi": "Bà Tư thấy thanh niên đi scooter điện thuê trên phố, quyết tâm thử, cháu dặn phải đội mũ bảo hiểm.\nBà đội luôn nón lá bên ngoài mũ bảo hiểm cho \"đủ lớp\", chạy chậm như rùa giữa vỉa hè, ai đi bộ cũng vượt.\nCháu hỏi sao bà đi chậm vậy. Bà đáp: \"Bà đâu có đi scooter, bà đang đi dạo có bánh xe.\"",
+    "en": "Grandma Tư saw young people on hire e-scooters and wanted a go. Her grandson said she must wear a helmet.\nShe put her nón lá over the helmet for \"extra layers\" and rolled along at a snail's pace. Pedestrians overtook her.\nHer grandson asked why so slow. Grandma said: \"I'm not scootering. I'm going for a walk on wheels.\"",
+    "zh": "四婆看到年轻人在街上骑共享电动滑板车，决定试试。孙子说一定要戴头盔。\n她在头盔外面又戴了斗笠，说\"多一层\"，慢得像乌龟，走路的人都超过她。\n孙子问她为什么这么慢。四婆说：\"我不是在骑车，我是在带轮子散步。\""
+   },
+   "tip": {
+    "vi": "Luật scooter điện khác nhau rất nhiều giữa các bang (đội mũ, tuổi tối thiểu, chỗ được đi, tốc độ). Xem trang giao thông của bang trước khi dùng.",
+    "en": "E-scooter laws differ a lot between states (helmets, minimum age, where you can ride, speed). Check your state transport site first.",
+    "zh": "电动滑板车法规各州差别很大（头盔、最低年龄、可骑行区域、速度），使用前先查看所在州交通网站。"
+   }
+  },
+  {
+   "emoji": "🚋",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🚋",
+    "🆓",
+    "🗺️"
+   ],
+   "title": {
+    "vi": "Khu tàu điện miễn phí",
+    "en": "The free tram zone",
+    "zh": "免费电车区"
+   },
+   "joke": {
+    "vi": "Ở Melbourne, bà Tư biết đi tram trong khu trung tâm là miễn phí.\nBà vui quá, ngồi tram từ sáng đến chiều, đi hết vòng này đến vòng khác, quen luôn cả tài xế ba ca.\nCuối ngày cháu đến đón, bà khoe: \"Hôm nay bà đi du lịch thành phố cả ngày, tốn đúng một ổ bánh mì.\"",
+    "en": "In Melbourne Grandma Tư found out trams in the city centre are free.\nThrilled, she rode from morning to afternoon, loop after loop, and got to know drivers from three shifts.\nWhen her grandson picked her up she beamed: \"A full-day city tour, and it cost me one bánh mì.\"",
+    "zh": "在墨尔本，四婆知道市中心坐电车免费。\n她高兴极了，从早坐到下午，一圈又一圈，三个班次的司机都认识了。\n孙子来接她时她炫耀：\"今天我游了一整天城市，只花了一个法棍。\""
+   },
+   "tip": {
+    "vi": "Melbourne có Free Tram Zone trong khu trung tâm; ra khỏi khu phải chạm thẻ myki. Xem bản đồ trên trang Public Transport Victoria.",
+    "en": "Melbourne has a Free Tram Zone in the CBD; outside it you need to touch on with myki. See the map on the Public Transport Victoria site.",
+    "zh": "墨尔本市中心有免费电车区，出了区域要刷myki卡，地图见维州公共交通(PTV)网站。"
+   }
+  },
+  {
+   "emoji": "🚌",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "🚌",
+    "🚫",
+    "🙋"
+   ],
+   "title": {
+    "vi": "Xe buýt \"Not in Service\"",
+    "en": "The bus that's \"Not in Service\"",
+    "zh": "\"不载客\"的公交车"
+   },
+   "joke": {
+    "vi": "Bà Tư đứng chờ xe buýt, thấy xe chạy qua với bảng \"Not in Service\".\nBà tưởng tài xế đang \"không phục vụ\" vì giận ai, hôm sau mang theo hộp bánh để làm lành, vẫy từng chiếc xe \"Not in Service\".\nMột tài xế dừng lại giải thích xe đang về bến. Bà vẫn tặng hộp bánh: \"Vậy cho con ăn trên đường về, lần sau nhớ đón bà.\"",
+    "en": "Grandma Tư was waiting at the stop when a bus passed showing \"Not in Service\".\nShe thought the driver was refusing service because he was upset, so the next day she brought cakes to make peace and waved at every \"Not in Service\" bus.\nOne driver stopped to explain it was heading back to the depot. She gave him the cakes anyway: \"For the drive home. Pick me up next time.\"",
+    "zh": "四婆在车站等车，一辆公交开过，牌子写着\"Not in Service\"。\n她以为司机生气了不肯服务，第二天带了一盒糕点去和解，见到\"不载客\"的车就招手。\n一位司机停下来解释车是回车场的。她还是把糕点送给他：\"路上吃，下次记得载我。\""
+   },
+   "tip": {
+    "vi": "\"Not in Service\" là xe đang về bến hoặc chuyển tuyến, không đón khách. Xem giờ xe thực tế trên ứng dụng giao thông của bang.",
+    "en": "\"Not in Service\" means the bus is returning to depot or changing routes and won't pick up. Check real-time info in your state's transport app.",
+    "zh": "\"Not in Service\"表示车辆回车场或换线路，不载客。可在所在州交通应用查看实时信息。"
+   }
+  },
+  {
+   "emoji": "☕",
+   "topic": "life",
+   "scene": "road",
+   "props": [
+    "☕",
+    "🛣️",
+    "😴"
+   ],
+   "title": {
+    "vi": "Cà phê miễn phí trên xa lộ",
+    "en": "Free coffee on the highway",
+    "zh": "高速公路上的免费咖啡"
+   },
+   "joke": {
+    "vi": "Lái xe đường dài dịp lễ, ba Hùng thấy biển \"Stop. Revive. Survive. Free coffee\".\nBa dừng ở mọi điểm có biển, uống bảy ly cà phê trên đường từ Sydney lên Brisbane.\nĐến nơi ba tỉnh như sáo, ba ngày không ngủ được. Mẹ Lan lắc đầu: \"Người ta bảo dừng để nghỉ, không phải dừng để sưu tập.\"",
+    "en": "On a long holiday drive, Dad Hùng saw the sign: \"Stop. Revive. Survive. Free coffee.\"\nHe stopped at every single one and drank seven coffees between Sydney and Brisbane.\nHe arrived wide awake and couldn't sleep for three days. Mum Lan shook her head: \"They said stop to rest, not stop to collect.\"",
+    "zh": "节假日开长途，雄爸看到牌子：\"Stop. Revive. Survive. Free coffee.\"\n他每个点都停，从悉尼到布里斯班喝了七杯咖啡。\n到了之后精神抖擞，三天睡不着。兰妈摇头：\"人家说停下来休息，不是停下来集邮。\""
+   },
+   "tip": {
+    "vi": "Lái xe đường dài nên nghỉ ít nhất mỗi 2 giờ. Các điểm Driver Reviver phục vụ đồ uống miễn phí vào dịp lễ ở nhiều tuyến đường.",
+    "en": "On long drives, take a break at least every 2 hours. Driver Reviver stops offer free drinks on many routes during holidays.",
+    "zh": "长途驾驶至少每2小时休息一次。节假日许多路段的Driver Reviver休息点提供免费饮品。"
+   }
+  },
+  {
+   "emoji": "💇",
+   "topic": "life",
+   "scene": "school",
+   "props": [
+    "💇",
+    "🌈",
+    "😱"
+   ],
+   "title": {
+    "vi": "Ngày tóc điên",
+    "en": "Crazy Hair Day",
+    "zh": "疯狂发型日"
+   },
+   "joke": {
+    "vi": "Trường báo thứ Sáu là \"Crazy Hair Day\". Mẹ Lan tưởng là ngày kiểm tra tóc, cắt tóc gọn gàng cho bé Na, chải bóng mượt.\nĐến trường, cả lớp tóc xanh đỏ dựng đứng như pháo hoa, chỉ có Na tóc ngay ngắn như đi chụp ảnh thẻ.\nCô giáo trao giải \"tóc điên nhất\" cho Na: \"Ở đây, tóc gọn gàng mới là điên nhất.\"",
+    "en": "The school announced Friday was Crazy Hair Day. Mum Lan thought it was a hair inspection, gave Na a neat trim and combed it glossy.\nAt school everyone had red and green hair sticking up like fireworks. Only Na looked ready for a passport photo.\nThe teacher gave Na the \"craziest hair\" award: \"Around here, neat is the craziest look of all.\"",
+    "zh": "学校通知周五是疯狂发型日。兰妈以为是检查头发，给小娜剪得整整齐齐，梳得油亮。\n到了学校，全班头发红红绿绿竖得像烟花，只有小娜像要拍证件照。\n老师把\"最疯狂发型奖\"颁给小娜：\"在这里，整齐才是最疯狂的。\""
+   },
+   "tip": {
+    "vi": "Trường Úc hay có ngày đặc biệt (Crazy Hair, Mufti, Book Week) để gây quỹ hoặc vui chơi, thường có đóng góp nhỏ. Đọc kỹ thông báo trên app trường.",
+    "en": "Aussie schools often have special days (Crazy Hair, mufti, Book Week) for fun or fundraising, usually with a small donation. Read the school app notices carefully.",
+    "zh": "澳洲学校常有特别日（疯狂发型、便装日、读书周），为了好玩或募捐，通常要捐一点钱。请仔细看学校应用的通知。"
+   }
+  },
+  {
+   "emoji": "📝",
+   "topic": "life",
+   "scene": "school",
+   "props": [
+    "📝",
+    "🏫",
+    "⏳"
+   ],
+   "title": {
+    "vi": "Luyện thi trường chọn từ lớp Một",
+    "en": "Selective school prep from Year 1",
+    "zh": "从一年级备考精英中学"
+   },
+   "joke": {
+    "vi": "Mẹ Lan nghe nói có trường trung học tuyển chọn, liền mua sách luyện thi cho thằng Bin, khi đó Bin mới lớp Một.\nMỗi tối Bin làm đề toán tư duy, cuối tuần học thêm. Bin hỏi: \"Mẹ ơi, bao giờ con được thi?\" Mẹ: \"Năm năm nữa.\"\nBin thở dài, vẽ một cái lịch đếm ngược 1.800 ngày. Mẹ Lan khen: \"Thấy chưa, giỏi toán rồi đó.\"",
+    "en": "Mum Lan heard about selective high schools and bought test prep books for Bin. He was in Year 1.\nEvery night he did reasoning problems, with tutoring at weekends. Bin asked: \"When is the test?\" Mum: \"In five years.\"\nBin sighed and drew a countdown calendar of 1,800 days. Mum Lan beamed: \"See? Your maths is already great.\"",
+    "zh": "兰妈听说有精英中学，马上给小斌买了备考书，那时小斌才上一年级。\n每晚做思维题，周末补课。小斌问：\"妈，什么时候考试？\"妈妈：\"五年后。\"\n小斌叹气，画了一个1800天的倒计时日历。兰妈夸道：\"看，数学已经很棒了。\""
+   },
+   "tip": {
+    "vi": "Mỗi bang có quy trình thi vào trường chọn khác nhau; xem trang Bộ Giáo dục của bang. Con vẫn cần thời gian chơi và nghỉ ngơi.",
+    "en": "Each state runs selective school entry differently; check your state education department. Kids still need time to play and rest.",
+    "zh": "各州精英中学的入学流程不同，请查看所在州教育部网站。孩子也需要玩耍和休息的时间。"
+   }
+  },
+  {
+   "emoji": "📚",
+   "topic": "life",
+   "scene": "school",
+   "props": [
+    "📚",
+    "🤷",
+    "🌳"
+   ],
+   "title": {
+    "vi": "Bài tập về nhà không bắt buộc",
+    "en": "Homework is optional?",
+    "zh": "作业是选做的？"
+   },
+   "joke": {
+    "vi": "Cô giáo lớp Hai nói ở buổi họp: \"Homework is optional. Đọc sách và chơi ngoài trời là đủ.\"\nBa Hùng tưởng nghe nhầm, hỏi lại ba lần, rồi về nhà tự soạn bài tập cho bé Na, mỗi tối hai trang.\nNa mang bài làm lên khoe cô. Cô khen rồi gửi lại một tờ: \"Bài tập cho ba: đưa con ra công viên chơi.\"",
+    "en": "At the info night the Year 2 teacher said: \"Homework is optional. Reading and outdoor play are enough.\"\nDad Hùng thought he'd misheard, asked three times, then went home and wrote two pages of homework a night for Na himself.\nNa proudly showed the teacher, who praised her and sent back a sheet: \"Homework for Dad: take your child to the park.\"",
+    "zh": "家长会上，二年级老师说：\"作业是选做的，读书和户外玩耍就够了。\"\n雄爸以为听错了，问了三遍，回家自己给小娜出作业，每晚两页。\n小娜拿去给老师看，老师表扬了她，又发回一张：\"爸爸的作业：带孩子去公园玩。\""
+   },
+   "tip": {
+    "vi": "Chính sách bài tập về nhà do từng trường quyết định. Ở tiểu học, nhiều trường khuyến khích đọc sách hằng ngày hơn là làm nhiều bài tập.",
+    "en": "Homework policies are set by each school. Many primary schools encourage daily reading over lots of worksheets.",
+    "zh": "作业政策由各校自定。很多小学更鼓励每天阅读，而不是大量作业。"
+   }
+  },
+  {
+   "emoji": "🎓",
+   "topic": "life",
+   "scene": "school",
+   "props": [
+    "🎓",
+    "📖",
+    "☕"
+   ],
+   "title": {
+    "vi": "Tute không phải gia sư",
+    "en": "A tute is not a tutor",
+    "zh": "Tute不是家教"
+   },
+   "joke": {
+    "vi": "Thằng Bin vào đại học, kêu: \"Mai con có tute.\"\nMẹ Lan tưởng con thuê gia sư, lo tiền, gói sẵn bánh trái để gửi thầy, còn dặn phải lễ phép.\nBin mang túi bánh vào lớp tutorial hai mươi người, chia cho cả lớp. Từ đó nhóm tute của Bin là nhóm đông người đi học nhất.",
+    "en": "Bin started uni and said: \"I've got a tute tomorrow.\"\nMum Lan thought he'd hired a tutor, worried about the cost and packed cakes and fruit for the teacher with a lecture on manners.\nBin carried the bag into a twenty-student tutorial and shared it round. His tute now has the best attendance in the course.",
+    "zh": "小斌上了大学，说：\"明天有tute。\"\n兰妈以为他请了家教，担心花钱，还准备了糕点水果送老师，叮嘱要有礼貌。\n小斌把一袋糕点带进二十人的辅导课分给大家。从此他那个tute出勤率全课程最高。"
+   },
+   "tip": {
+    "vi": "Ở đại học Úc, lecture là bài giảng lớn, tutorial (tute) là lớp nhỏ để thảo luận. Đi tute đều giúp hiểu bài và quen bạn.",
+    "en": "At Aussie unis, lectures are big talks and tutorials (tutes) are small discussion classes. Going regularly helps you learn and make friends.",
+    "zh": "澳洲大学的lecture是大课，tutorial（tute）是小组讨论课，按时上能帮助理解课程和交朋友。"
+   }
+  },
+  {
+   "emoji": "🎪",
+   "topic": "life",
+   "scene": "school",
+   "props": [
+    "🎪",
+    "🎒",
+    "🍕"
+   ],
+   "title": {
+    "vi": "Tuần O-Week và túi đồ miễn phí",
+    "en": "O-Week freebies",
+    "zh": "迎新周的免费礼品"
+   },
+   "joke": {
+    "vi": "Tuần định hướng ở đại học, chị Mai thấy gian hàng nào cũng phát đồ miễn phí: bút, túi, kẹo, pizza.\nChị đi ba vòng, về nhà với bốn túi vải, mười hai cây bút, một cái ô và thẻ thành viên của câu lạc bộ cờ vua, câu lạc bộ phô mai và câu lạc bộ quidditch.\nChị không biết chơi cờ vua, không ăn phô mai, càng không biết quidditch. \"Nhưng tôi có bút để viết đơn xin rút.\"",
+    "en": "At O-Week Mai found every stall giving away freebies: pens, bags, lollies, pizza.\nShe did three laps and went home with four tote bags, twelve pens, an umbrella and memberships of the chess club, the cheese club and the quidditch club.\nShe can't play chess, doesn't eat cheese and has no idea what quidditch is. \"But I've got pens to write my resignation letters.\"",
+    "zh": "大学迎新周，阿梅发现每个摊位都发免费礼品：笔、袋子、糖果、披萨。\n她逛了三圈，带回家四个帆布袋、十二支笔、一把伞，还加入了国际象棋社、奶酪社和魁地奇社。\n她不会下棋，不吃奶酪，更不知道魁地奇是什么。\"不过我有笔可以写退社申请。\""
+   },
+   "tip": {
+    "vi": "O-Week là tuần định hướng đầu năm học, có hướng dẫn học tập, dịch vụ hỗ trợ sinh viên quốc tế và các câu lạc bộ. Ghé gian dịch vụ sinh viên để biết quyền lợi.",
+    "en": "O-Week is orientation week, with study info, international student support and clubs. Visit the student services stalls to learn what help is available.",
+    "zh": "迎新周有学习指导、国际学生支持服务和社团。去学生服务摊位了解可获得的帮助。"
+   }
+  },
+  {
+   "emoji": "👟",
+   "topic": "life",
+   "scene": "school",
+   "props": [
+    "👟",
+    "👕",
+    "📅"
+   ],
+   "title": {
+    "vi": "Nhầm ngày mặc đồ thể thao",
+    "en": "Sports uniform on the wrong day",
+    "zh": "运动服穿错日子"
+   },
+   "joke": {
+    "vi": "Trường của bé Na có lịch: thứ Ba, thứ Năm mặc đồ thể thao, các ngày khác mặc đồng phục.\nBa Hùng ghi lịch lên tủ lạnh nhưng ghi ngược, cả tuần Na mặc đồ thể thao vào ngày học và váy đồng phục vào ngày chạy nhảy.\nThứ Năm Na chạy tiếp sức trong váy, vẫn về nhất. Cô giáo khen: \"Đồng phục mới của trường đây rồi.\"",
+    "en": "Na's school has a timetable: sports uniform Tuesdays and Thursdays, formal uniform the rest.\nDad wrote it on the fridge backwards. All week Na wore sports gear on class days and her dress on PE days.\nOn Thursday she ran the relay in her school dress and still came first. The teacher said: \"There's our new uniform.\"",
+    "zh": "小娜的学校规定：周二周四穿运动服，其他日子穿校服。\n雄爸把时间表写在冰箱上，却写反了，一整周小娜上课日穿运动服，体育日穿校服裙。\n周四她穿着裙子跑接力，照样第一。老师说：\"学校的新制服就是它了。\""
+   },
+   "tip": {
+    "vi": "Lịch đồng phục, thể thao, bơi lội thường có trên app hoặc bản tin trường. Lưu vào lịch điện thoại cho khỏi quên.",
+    "en": "Uniform, sport and swimming days are usually in the school app or newsletter. Put them in your phone calendar.",
+    "zh": "校服、体育和游泳日一般在学校应用或通讯里，记到手机日历上就不会忘。"
+   }
+  },
+  {
+   "emoji": "🍖",
+   "topic": "food",
+   "scene": "home",
+   "props": [
+    "🍖",
+    "🍚",
+    "🥔"
+   ],
+   "title": {
+    "vi": "Bữa thịt nướng Chủ nhật và nồi cơm điện",
+    "en": "The Sunday roast and the rice cooker",
+    "zh": "周日烤肉和电饭煲"
+   },
+   "joke": {
+    "vi": "Gia đình hàng xóm mời cả nhà sang ăn \"Sunday roast\": thịt cừu nướng, khoai tây, bí đỏ, nước sốt.\nBà Tư lo không có cơm, ôm luôn nồi cơm điện sang, cắm ngay cạnh lò nướng của nhà người ta.\nCuối bữa, nồi cơm hết sạch trước cả khoai tây. Hàng xóm hỏi mua nồi cơm, giờ Chủ nhật nào cũng là \"roast and rice\".",
+    "en": "The neighbours invited the family for a Sunday roast: lamb, potatoes, pumpkin and gravy.\nGrandma Tư worried there'd be no rice, so she carried the rice cooker over and plugged it in next to their oven.\nThe rice ran out before the potatoes. The neighbours bought a rice cooker, and now every Sunday is \"roast and rice\".",
+    "zh": "邻居请全家去吃周日烤肉：烤羊肉、土豆、南瓜和肉汁。\n四婆担心没有米饭，把电饭煲抱过去，插在人家烤箱旁边。\n结果米饭比土豆先吃完。邻居也买了电饭煲，现在每个周日都是\"烤肉配米饭\"。"
+   },
+   "tip": {
+    "vi": "Sunday roast là truyền thống ăn cuối tuần của nhiều gia đình Úc. Mang một món nhà mình đến góp là cách làm quen rất được quý.",
+    "en": "The Sunday roast is a weekend tradition in many Aussie homes. Bringing a dish from your own culture is a much-loved way to connect.",
+    "zh": "周日烤肉是很多澳洲家庭的周末传统，带一道自己家乡的菜去分享是很受欢迎的交友方式。"
+   }
+  },
+  {
+   "emoji": "🥗",
+   "topic": "food",
+   "scene": "shop",
+   "props": [
+    "🥗",
+    "🍽️",
+    "❓"
+   ],
+   "title": {
+    "vi": "Entrée là món chính?",
+    "en": "Is the entrée the main?",
+    "zh": "Entrée是主菜吗？"
+   },
+   "joke": {
+    "vi": "Đi nhà hàng ở Úc, chị Mai biết bạn Mỹ gọi \"entrée\" là món chính, nên gọi ba món entrée cho cả nhà ăn no.\nBồi bàn mang ra ba đĩa nhỏ xíu: vài con sò, mấy lát cá, một chén súp. Cả nhà nhìn nhau.\nChị Mai gọi thêm: \"Cho chúng tôi xin... món chính của món chính.\"",
+    "en": "At a restaurant in Australia, Mai remembered her American friend calling the main course the \"entrée\", so she ordered three entrées to feed the family.\nThe waiter brought three tiny plates: a few scallops, slices of fish, a cup of soup. The family looked at each other.\nMai ordered again: \"Could we please have... the main of the mains?\"",
+    "zh": "在澳洲餐厅，阿梅记得美国朋友把主菜叫\"entrée\"，就点了三份entrée给全家吃饱。\n服务员端上三个小盘：几只扇贝、几片鱼、一碗汤。全家面面相觑。\n阿梅又点：\"请给我们……主菜里的主菜。\""
+   },
+   "tip": {
+    "vi": "Ở Úc, entrée là món khai vị, main là món chính. Thực đơn thường ghi rõ hai mục này.",
+    "en": "In Australia an entrée is a starter and a main is the main course. Menus usually label both.",
+    "zh": "在澳洲，entrée是前菜，main才是主菜，菜单上通常写得很清楚。"
+   }
+  },
+  {
+   "emoji": "🧀",
+   "topic": "food",
+   "scene": "home",
+   "props": [
+    "🧀",
+    "🍇",
+    "🤨"
+   ],
+   "title": {
+    "vi": "Đậu phụ trên đĩa phô mai",
+    "en": "The tofu on the cheese platter",
+    "zh": "奶酪拼盘上的\"豆腐\""
+   },
+   "joke": {
+    "vi": "Ở tiệc của hàng xóm, bà Tư thấy đĩa phô mai với nho, bánh quy và vài miếng trắng mềm.\nBà tưởng là đậu phụ, chấm vào nước tương mang theo trong túi, cắn một miếng to. Mùi phô mai brie xộc lên mũi.\nBà nuốt xong, nghiêm túc nói: \"Đậu phụ Úc mạnh thật, chắc đậu nành ở đây tập gym.\"",
+    "en": "At the neighbours' party Grandma Tư saw a platter of cheese with grapes, crackers and some soft white wedges.\nShe thought it was tofu, dipped it in the soy sauce she carries in her bag and took a big bite. Brie hit her nose.\nShe swallowed and said solemnly: \"Aussie tofu is strong. The soybeans here must go to the gym.\"",
+    "zh": "在邻居的派对上，四婆看到奶酪拼盘上有葡萄、饼干和几块软软的白色东西。\n她以为是豆腐，蘸了随身带的酱油，咬了一大口，布里奶酪的味道直冲鼻子。\n她咽下去，严肃地说：\"澳洲的豆腐真猛，这里的黄豆肯定去健身房。\""
+   },
+   "tip": {
+    "vi": "Đĩa phô mai (cheese platter) phổ biến ở tiệc Úc. Không chắc là gì thì cứ hỏi, nhất là nếu có dị ứng hoặc ăn kiêng.",
+    "en": "Cheese platters are common at Aussie parties. If you're not sure what something is, just ask, especially with allergies or dietary needs.",
+    "zh": "奶酪拼盘在澳洲聚会很常见。不确定是什么就问一下，尤其是有过敏或饮食禁忌时。"
+   }
+  },
+  {
+   "emoji": "🍜",
+   "topic": "food",
+   "scene": "shop",
+   "props": [
+    "🍜",
+    "🗺️",
+    "⚔️"
+   ],
+   "title": {
+    "vi": "Cuộc chiến phở giữa hai vùng",
+    "en": "The great phở suburb debate",
+    "zh": "两个区的河粉之争"
+   },
+   "joke": {
+    "vi": "Ở bữa tiệc, một người từ Melbourne nói phở ngon nhất ở Footscray, người từ Sydney cãi phải là Cabramatta.\nHai bên tranh luận về nước dùng, rau thơm, độ dai của bánh phở, đến nửa đêm vẫn chưa ai chịu thua.\nBà Tư nghe hết rồi phán: \"Phở ngon nhất là phở người khác nấu và mình không phải rửa nồi.\" Cả hai bên đồng ý ngay.",
+    "en": "At a party someone from Melbourne said the best phở is in Footscray; someone from Sydney insisted it's Cabramatta.\nThey argued about broth, herbs and the chewiness of the noodles until midnight. Nobody gave in.\nGrandma Tư listened, then ruled: \"The best phở is the one someone else cooked and you don't have to wash the pot.\" Both sides agreed at once.",
+    "zh": "聚会上，一位墨尔本人说最好吃的河粉在Footscray，一位悉尼人坚持是Cabramatta。\n两边从汤底、香草争到粉的嚼劲，到半夜谁都不服。\n四婆听完裁定：\"最好吃的河粉是别人煮的、自己不用洗锅的。\"双方立刻同意。"
+   },
+   "tip": {
+    "vi": "Cộng đồng gốc Việt góp phần làm nên ẩm thực nhiều khu phố Úc như Footscray, Cabramatta, Springvale, Richmond, Inala. Thưởng thức ở đâu cũng là ủng hộ doanh nghiệp nhỏ.",
+    "en": "Vietnamese Australians have shaped the food scene of suburbs like Footscray, Cabramatta, Springvale, Richmond and Inala. Eating anywhere supports small business.",
+    "zh": "越南裔澳洲人塑造了Footscray、Cabramatta、Springvale、Richmond、Inala等地的美食文化，在哪里吃都是支持小商家。"
+   }
+  },
+  {
+   "emoji": "🦞",
+   "topic": "food",
+   "scene": "beach",
+   "props": [
+    "🦞",
+    "🐛",
+    "🍽️"
+   ],
+   "title": {
+    "vi": "Con bọ vịnh Moreton",
+    "en": "The Moreton Bay bug",
+    "zh": "莫顿湾\"虫\""
+   },
+   "joke": {
+    "vi": "Ở Brisbane, bạn mời ba Hùng ăn \"Moreton Bay bugs\". Ba nghe \"bugs\" là côn trùng, lịch sự từ chối: \"Cảm ơn, tôi không ăn sâu bọ.\"\nĐến khi món ăn được mang ra: một đĩa tôm hùm dẹt nướng bơ tỏi, thơm lừng.\nBa Hùng ăn hết nửa đĩa, xin công thức, rồi tuyên bố: \"Nếu sâu bọ ở Úc như thế này, tôi xin ăn sâu bọ cả đời.\"",
+    "en": "In Brisbane a friend offered Dad Hùng \"Moreton Bay bugs\". He politely declined: \"Thanks, I don't eat insects.\"\nThen the dish arrived: a platter of flat little lobsters grilled with garlic butter, smelling wonderful.\nDad ate half the plate, asked for the recipe and declared: \"If Aussie bugs are like this, I'll eat bugs for life.\"",
+    "zh": "在布里斯班，朋友请雄爸吃\"Moreton Bay bugs\"。他礼貌拒绝：\"谢谢，我不吃虫子。\"\n结果端上来的是一盘蒜香黄油烤扁龙虾，香气扑鼻。\n雄爸吃了半盘，要了配方，宣布：\"澳洲的虫子要是这样，我愿意吃一辈子。\""
+   },
+   "tip": {
+    "vi": "Moreton Bay bug là một loại tôm hùm dẹt (slipper lobster), đặc sản hải sản của Queensland. Mua ở chợ cá có nguồn gốc rõ ràng.",
+    "en": "The Moreton Bay bug is a slipper lobster, a Queensland seafood favourite. Buy from fishmongers with clear sourcing.",
+    "zh": "莫顿湾虫其实是一种扁龙虾（琵琶虾），是昆州名产海鲜，请在来源清楚的海鲜店购买。"
+   }
+  },
+  {
+   "emoji": "😷",
+   "topic": "nature",
+   "scene": "home",
+   "props": [
+    "😷",
+    "🔥",
+    "📱"
+   ],
+   "title": {
+    "vi": "Ứng dụng chất lượng không khí",
+    "en": "The air quality app",
+    "zh": "空气质量应用"
+   },
+   "joke": {
+    "vi": "Mùa cháy rừng, khói bay về thành phố. Ba Hùng cài ứng dụng chất lượng không khí, năm phút xem một lần.\nỨng dụng đỏ thì cả nhà đóng cửa, ứng dụng vàng thì hé cửa sổ, ứng dụng xanh thì ba hô cả nhà ra hít thở.\nBà Tư bảo: \"Hồi xưa bà nhìn trời mà biết.\" Ba Hùng đưa điện thoại: \"Giờ trời có app rồi mẹ.\"",
+    "en": "During bushfire season, smoke drifted over the city. Dad Hùng installed an air quality app and checked it every five minutes.\nRed: shut the house. Yellow: open a window a crack. Green: Dad marched everyone outside to breathe.\nGrandma said: \"In my day I just looked at the sky.\" Dad handed her the phone: \"Now the sky has an app, Mum.\"",
+    "zh": "山火季节，烟飘到了城里。雄爸装了空气质量应用，每五分钟看一次。\n红色就关门闭户，黄色就开一点窗，绿色雄爸就叫全家出去呼吸。\n四婆说：\"以前我看天就知道。\"雄爸把手机递过去：\"现在天也有应用了，妈。\""
+   },
+   "tip": {
+    "vi": "Khi có khói cháy rừng, theo dõi chỉ số chất lượng không khí trên trang của cơ quan môi trường bang và hạn chế ra ngoài nếu có bệnh hô hấp.",
+    "en": "When there's bushfire smoke, follow air quality readings on your state environment agency's site and limit time outdoors if you have breathing conditions.",
+    "zh": "有山火烟雾时，关注所在州环保部门网站的空气质量指数，有呼吸道疾病的人要减少外出。"
+   }
+  },
+  {
+   "emoji": "😈",
+   "topic": "nature",
+   "scene": "outback",
+   "props": [
+    "😈",
+    "🌙",
+    "⛺"
+   ],
+   "title": {
+    "vi": "Tiếng thét giữa đêm ở Tasmania",
+    "en": "The midnight scream in Tasmania",
+    "zh": "塔州的午夜尖叫"
+   },
+   "joke": {
+    "vi": "Cắm trại ở Tasmania, nửa đêm cả nhà nghe tiếng gào rú rợn người ngoài lều.\nBà Tư cầm đèn pin và cái chảo xông ra, sẵn sàng đánh nhau với ma. Đèn rọi vào một con vật đen nhỏ bằng con chó con, tai đỏ hồng.\nKiểm lâm hôm sau giải thích đó là quỷ Tasmania, rất nhút nhát. Bà Tư gật: \"Nhỏ vậy mà la to, giống thằng Bin hồi hai tuổi.\"",
+    "en": "Camping in Tasmania, the family heard a blood-curdling scream outside the tent at midnight.\nGrandma Tư charged out with a torch and a frying pan, ready to fight a ghost. The torch lit up a small black animal the size of a puppy, with pink ears.\nThe ranger explained it was a Tasmanian devil, and quite shy. Grandma nodded: \"So small, so loud. Like Bin at two.\"",
+    "zh": "在塔斯马尼亚露营，半夜全家听到帐篷外一声瘆人的尖叫。\n四婆拿着手电筒和平底锅冲出去，准备跟鬼打一架。手电照到一只小狗大小的黑色动物，耳朵粉红。\n第二天护林员解释那是袋獾（塔斯马尼亚恶魔），其实很胆小。四婆点头：\"这么小叫这么大声，跟小斌两岁时一样。\""
+   },
+   "tip": {
+    "vi": "Quỷ Tasmania là loài thú có túi đang được bảo tồn. Khi cắm trại, cất đồ ăn kỹ và không cho động vật hoang dã ăn.",
+    "en": "Tasmanian devils are a protected marsupial. When camping, store food securely and never feed wildlife.",
+    "zh": "袋獾是受保护的有袋动物。露营时要把食物收好，不要喂野生动物。"
+   }
+  },
+  {
+   "emoji": "🐢",
+   "topic": "nature",
+   "scene": "beach",
+   "props": [
+    "🐢",
+    "🌙",
+    "🔦"
+   ],
+   "title": {
+    "vi": "Đêm xem rùa con ra biển",
+    "en": "The night of the turtle hatchlings",
+    "zh": "看小海龟入海之夜"
+   },
+   "joke": {
+    "vi": "Cả nhà đi xem rùa con nở ở bãi biển gần Bundaberg, kiểm lâm dặn: \"Không đèn pin, không flash.\"\nBa Hùng cẩn thận dán băng keo đen lên điện thoại, bà Tư mang theo nón lá che luôn ánh trăng cho rùa đỡ chói.\nRùa con lũ lượt bò ra biển. Bà Tư vẫy tay: \"Đi đi, nhớ gọi về nhà.\" Kiểm lâm nói đó là câu chúc hay nhất họ từng nghe.",
+    "en": "The family went to watch turtles hatch near Bundaberg. The ranger said: \"No torches, no flash.\"\nDad taped black tape over his phone. Grandma brought her nón lá to shade even the moonlight for the babies.\nThe hatchlings scrambled to the sea. Grandma waved: \"Off you go. Remember to call home.\" The ranger said it was the best farewell she'd ever heard.",
+    "zh": "全家去班达伯格附近看小海龟孵化，护林员说：\"不准用手电，不准开闪光灯。\"\n雄爸用黑胶带把手机贴住，四婆还带了斗笠，想替小海龟挡一挡月光。\n小海龟成群爬向大海。四婆挥手：\"去吧，记得打电话回家。\"护林员说这是她听过最好的送别。"
+   },
+   "tip": {
+    "vi": "Mùa rùa nở ở Mon Repos (Queensland) thường từ khoảng tháng 1 đến tháng 3, có tour do kiểm lâm hướng dẫn phải đặt trước. Ánh sáng làm rùa con lạc hướng.",
+    "en": "Turtle hatching season at Mon Repos (Queensland) runs roughly January to March, with ranger-guided tours you book ahead. Light confuses hatchlings.",
+    "zh": "昆州Mon Repos的海龟孵化季大约在1月至3月，有需提前预订的护林员导览。灯光会让小海龟迷失方向。"
+   }
+  },
+  {
+   "emoji": "🐠",
+   "topic": "nature",
+   "scene": "beach",
+   "props": [
+    "🐠",
+    "🤿",
+    "🪸"
+   ],
+   "title": {
+    "vi": "Đi tìm con cá hề",
+    "en": "Looking for the clownfish",
+    "zh": "寻找小丑鱼"
+   },
+   "joke": {
+    "vi": "Lặn ống thở ở rạn san hô, thằng Bin quyết tìm cho được con cá hề màu cam sọc trắng.\nCả buổi Bin thấy cá vẹt, cá đuối, rùa biển, nhưng cá hề trốn mãi trong cụm hải quỳ. Bin nổi lên than với hướng dẫn viên.\nHướng dẫn viên cười: \"Cá hề không trốn đâu, nó ở nhà thôi.\" Bin gật: \"Giống ba con, cuối tuần cũng ở nhà.\"",
+    "en": "Snorkelling on the reef, Bin was determined to find an orange-and-white clownfish.\nHe saw parrotfish, a ray and a sea turtle, but the clownfish stayed hidden in its anemone. Bin surfaced to complain to the guide.\nThe guide laughed: \"It's not hiding, it's just at home.\" Bin nodded: \"Like my dad on weekends.\"",
+    "zh": "在珊瑚礁浮潜，小斌决心要找到橙白条纹的小丑鱼。\n他看到了鹦嘴鱼、鳐鱼和海龟，可小丑鱼一直躲在海葵里。小斌浮上来跟导游抱怨。\n导游笑了：\"它没躲，它只是在家。\"小斌点头：\"跟我爸周末一样。\""
+   },
+   "tip": {
+    "vi": "Khi lặn ở Rạn san hô Great Barrier, không chạm vào san hô, dùng kem chống nắng thân thiện với rạn và đi với nhà điều hành được cấp phép.",
+    "en": "On the Great Barrier Reef, don't touch the coral, use reef-friendly sunscreen and go with a permitted operator.",
+    "zh": "在大堡礁浮潜时不要触碰珊瑚，使用对珊瑚友好的防晒霜，选择持证运营商。"
+   }
+  },
+  {
+   "emoji": "🌊",
+   "topic": "nature",
+   "scene": "beach",
+   "props": [
+    "🌊",
+    "📅",
+    "🚗"
+   ],
+   "title": {
+    "vi": "Triều cường vua",
+    "en": "The king tide",
+    "zh": "国王潮"
+   },
+   "joke": {
+    "vi": "Tin tức báo cuối tuần có \"king tide\". Bà Tư tưởng có vua đến thăm bờ biển, mặc áo dài đẹp, ra bờ biển đứng chờ.\nĐợi mãi không thấy vua, chỉ thấy nước dâng cao tràn lên lối đi bộ, ướt cả gấu áo.\nBà Tư về nhà: \"Vua không tới, nhưng gửi nước tới thăm. Lần sau bà đi dép tông.\"",
+    "en": "The news said there'd be a king tide at the weekend. Grandma Tư thought a king was visiting the coast, put on her best áo dài and waited on the foreshore.\nNo king came, but the water rose over the footpath and soaked her hem.\nShe came home: \"The king didn't come, but he sent the sea to say hello. Next time I'll wear thongs.\"",
+    "zh": "新闻说周末有\"king tide\"。四婆以为有国王来海边视察，穿上最漂亮的奥黛去海边等。\n国王没来，海水倒是涨上步行道，打湿了她的衣摆。\n她回家说：\"国王没来，派海水来问候了。下次穿人字拖去。\""
+   },
+   "tip": {
+    "vi": "King tide là đợt triều cao nhất trong năm. Tránh lái xe hay đi bộ qua đường ngập nước và theo dõi cảnh báo của Cục Khí tượng (BOM).",
+    "en": "A king tide is one of the highest tides of the year. Avoid driving or walking through flooded roads and follow Bureau of Meteorology warnings.",
+    "zh": "国王潮是一年中最高的潮水之一。不要开车或步行穿过积水路段，留意气象局的预警。"
+   }
+  },
+  {
+   "emoji": "🐫",
+   "topic": "nature",
+   "scene": "outback",
+   "props": [
+    "🐫",
+    "🏜️",
+    "😲"
+   ],
+   "title": {
+    "vi": "Lạc đà ở nước Úc",
+    "en": "Camels in Australia?",
+    "zh": "澳洲有骆驼？"
+   },
+   "joke": {
+    "vi": "Đi du lịch vùng hoang mạc, ba Hùng gọi về khoe: \"Con vừa thấy một đàn lạc đà!\"\nBà Tư không tin, bảo con nhầm với chuột túi to. Ba gửi ảnh, bà phóng to, phóng nhỏ, rồi hỏi: \"Úc nhập lạc đà từ khi nào?\"\nBa giải thích người ta mang lạc đà đến từ thế kỷ 19 để chở hàng, giờ chúng sống hoang. Bà Tư phán: \"Vậy lạc đà cũng là dân nhập cư, ở lâu hơn cả mình.\"",
+    "en": "On an outback trip Dad Hùng rang home: \"I just saw a herd of camels!\"\nGrandma didn't believe him and said it must be a big kangaroo. He sent a photo; she zoomed in and out: \"When did Australia import camels?\"\nHe explained they were brought in the 1800s to carry goods, and now many live wild. Grandma ruled: \"So the camels are migrants too, and they've been here longer than us.\"",
+    "zh": "去内陆旅游，雄爸打电话回家：\"我刚看到一群骆驼！\"\n四婆不信，说肯定是大袋鼠。他发了照片，四婆放大缩小，问：\"澳洲什么时候进口骆驼的？\"\n他解释19世纪人们引进骆驼运货，现在很多变成野生的。四婆裁定：\"原来骆驼也是移民，比我们来得还早。\""
+   },
+   "tip": {
+    "vi": "Lạc đà được đưa vào Úc từ thế kỷ 19 cùng những người dắt lạc đà từ Nam Á và Trung Á, góp phần mở mang vùng nội địa. Nay lạc đà hoang được quản lý như loài xâm lấn.",
+    "en": "Camels came to Australia in the 1800s with cameleers from South and Central Asia, who helped open up the inland. Feral camels are now managed as an invasive species.",
+    "zh": "骆驼于19世纪随南亚和中亚的驼夫来到澳洲，帮助开发内陆。如今野骆驼被当作入侵物种管理。"
+   }
+  },
+  {
+   "emoji": "🦢",
+   "topic": "nature",
+   "scene": "outback",
+   "props": [
+    "🦢",
+    "🖤",
+    "📷"
+   ],
+   "title": {
+    "vi": "Con thiên nga sai màu",
+    "en": "The swan in the wrong colour",
+    "zh": "颜色不对的天鹅"
+   },
+   "joke": {
+    "vi": "Đến Perth, bà Tư thấy thiên nga đen bơi trên sông, bà dụi mắt: \"Thiên nga này bị ai sơn?\"\nBà chụp ảnh gửi về quê. Họ hàng bàn tán cả tuần, người bảo chim bị bẩn, người bảo ảnh bị lỗi màu.\nCháu giải thích thiên nga đen là biểu tượng của bang Tây Úc. Bà Tư nhắn lại họ hàng: \"Không phải lỗi màu, ở đây áo đen mới là đồng phục.\"",
+    "en": "In Perth Grandma Tư saw black swans on the river and rubbed her eyes: \"Who painted this swan?\"\nShe sent a photo home. The relatives debated all week: the bird was dirty, or the photo's colours were off.\nHer grandson explained the black swan is Western Australia's emblem. Grandma texted back: \"It's not a colour error. Here, black is the uniform.\"",
+    "zh": "到了珀斯，四婆看到河上游着黑天鹅，揉揉眼睛：\"谁把天鹅涂黑了？\"\n她拍照发回老家，亲戚们议论了一星期，有人说鸟脏了，有人说照片偏色。\n孙子解释黑天鹅是西澳州的象征。四婆回复亲戚：\"不是偏色，在这里黑色才是制服。\""
+   },
+   "tip": {
+    "vi": "Thiên nga đen là biểu tượng của bang Tây Úc. Đừng cho thiên nga ăn bánh mì; quan sát từ xa là tốt nhất.",
+    "en": "The black swan is Western Australia's state emblem. Don't feed swans bread; watching from a distance is best.",
+    "zh": "黑天鹅是西澳州的州鸟。不要喂天鹅面包，远观最好。"
+   }
+  },
+  {
+   "emoji": "🎣",
+   "topic": "nature",
+   "scene": "beach",
+   "props": [
+    "🎣",
+    "🐟",
+    "😢"
+   ],
+   "title": {
+    "vi": "Câu xong lại thả",
+    "en": "Catch and release",
+    "zh": "钓了又放"
+   },
+   "joke": {
+    "vi": "Bà Tư đi câu với ông hàng xóm. Ông câu được con cá to, chụp ảnh xong lại thả xuống nước.\nBà Tư sững sờ: \"Câu cả buổi để chụp ảnh à?\" Ông giải thích là \"catch and release\". Bà không nói gì.\nLần sau bà câu được con cá, chụp ảnh, rồi... bỏ vào xô. \"Tôi cũng catch and release, nhưng release vào nồi canh chua.\"",
+    "en": "Grandma Tư went fishing with the neighbour. He caught a big fish, took a photo and let it go.\nShe was stunned: \"All morning for a photo?\" He explained \"catch and release\". She said nothing.\nNext time she caught one, took a photo, then popped it in the bucket: \"I do catch and release too. Release into the sour soup.\"",
+    "zh": "四婆和邻居去钓鱼。邻居钓到一条大鱼，拍完照又放回水里。\n四婆愣住了：\"钓一上午就为了拍照？\"邻居解释这叫\"钓了再放\"。她没说话。\n下一次她钓到鱼，拍了照，然后放进桶里：\"我也钓了再放，放进酸汤锅里。\""
+   },
+   "tip": {
+    "vi": "Mỗi bang quy định kích thước tối thiểu, số lượng được giữ và loài được bảo vệ. Cá quá nhỏ hoặc vượt giới hạn phải thả lại.",
+    "en": "Each state sets minimum sizes, bag limits and protected species. Undersized fish or anything over the limit must go back.",
+    "zh": "各州规定最小尺寸、捕获数量和保护物种。尺寸不足或超出数量的鱼必须放回。"
+   }
+  },
+  {
+   "emoji": "⛵",
+   "topic": "nature",
+   "scene": "beach",
+   "props": [
+    "⛵",
+    "🎄",
+    "🏁"
+   ],
+   "title": {
+    "vi": "Đua thuyền ngày Boxing Day",
+    "en": "The Boxing Day yacht race",
+    "zh": "节礼日帆船赛"
+   },
+   "joke": {
+    "vi": "Ngày 26 tháng 12, ba Hùng thấy hàng trăm du thuyền giương buồm ra khỏi cảng Sydney, cả thành phố đứng xem.\nBa hỏi đua đến đâu, được bảo là đến Hobart. Ba mở bản đồ: \"Hơn một ngàn cây số? Tôi lái xe còn mệt.\"\nVài ngày sau đọc tin thuyền về đích, ba Hùng gật gù: \"Người ta đua thuyền qua biển, còn tôi đua với hàng giảm giá ở siêu thị. Ai cũng có Boxing Day riêng.\"",
+    "en": "On 26 December Dad Hùng watched hundreds of yachts sail out of Sydney Harbour while the whole city looked on.\nHe asked where they were racing to: Hobart. He opened the map: \"Over a thousand kilometres? I get tired driving that.\"\nDays later he read that the boats had finished and nodded: \"They race across the sea, I race the Boxing Day sales. Everyone has their own Boxing Day.\"",
+    "zh": "12月26日，雄爸看着几百艘帆船驶出悉尼港，全城都在观看。\n他问比赛终点在哪，答案是霍巴特。他打开地图：\"一千多公里？我开车都累。\"\n几天后看到新闻说船都到了终点，他点头说：\"他们在海上比赛，我在超市抢减价货。人人都有自己的节礼日。\""
+   },
+   "tip": {
+    "vi": "Cuộc đua thuyền buồm Sydney–Hobart xuất phát ngày Boxing Day (26/12) hằng năm. Xem từ bờ cần đến sớm và theo hướng dẫn giao thông.",
+    "en": "The Sydney to Hobart yacht race starts every Boxing Day (26 December). If you watch from the foreshore, arrive early and follow transport advice.",
+    "zh": "悉尼至霍巴特帆船赛每年节礼日（12月26日）出发。在岸边观赛要早到，并留意交通安排。"
+   }
+  },
+  {
+   "emoji": "🏃",
+   "topic": "nature",
+   "scene": "road",
+   "props": [
+    "🏃",
+    "🌊",
+    "🏅"
+   ],
+   "title": {
+    "vi": "Chạy 14 cây số cho vui",
+    "en": "Running 14 km for fun",
+    "zh": "为了好玩跑14公里"
+   },
+   "joke": {
+    "vi": "Đồng nghiệp rủ anh Tuấn chạy City2Surf, từ trung tâm Sydney ra biển Bondi, 14 cây số.\nAnh hỏi giải thưởng bao nhiêu tiền. \"Không có, mình còn phải đóng phí.\" Anh Tuấn tưởng nghe nhầm.\nChạy xong, mệt rã rời nhưng cả đội đứng ăn kem ngắm biển, cười toe toét. Anh Tuấn kết luận: \"Trả tiền để mệt, nhưng cái mệt này đáng tiền.\"",
+    "en": "A colleague asked Tuấn to run the City2Surf, 14 km from the Sydney CBD to Bondi Beach.\nHe asked about the prize money. \"There isn't any. We pay an entry fee.\" Tuấn thought he'd misheard.\nAfterwards, exhausted, the team ate ice cream by the sea, grinning. Tuấn concluded: \"Paying to be tired, but this tired is worth the money.\"",
+    "zh": "同事邀阿俊跑City2Surf，从悉尼市中心跑到邦迪海滩，14公里。\n他问奖金多少。\"没有，我们还得交报名费。\"阿俊以为听错了。\n跑完累瘫了，大家站在海边吃冰淇淋，笑得合不拢嘴。阿俊总结：\"花钱买累，但这份累值这个价。\""
+   },
+   "tip": {
+    "vi": "Nhiều giải chạy cộng đồng ở Úc gây quỹ từ thiện. Tập luyện dần, uống đủ nước và đăng ký sớm.",
+    "en": "Many community fun runs in Australia raise money for charity. Train gradually, stay hydrated and register early.",
+    "zh": "澳洲很多社区长跑活动为慈善募款。循序渐进训练，多喝水，早报名。"
+   }
+  },
+  {
+   "emoji": "⛓️",
+   "topic": "politics",
+   "scene": "office",
+   "props": [
+    "⛓️",
+    "🏛️",
+    "✨"
+   ],
+   "title": {
+    "vi": "Sợi dây chuyền của ngài thị trưởng",
+    "en": "The mayor's golden chain",
+    "zh": "市长的金项链"
+   },
+   "joke": {
+    "vi": "Ở lễ nhập quốc tịch, bà Tư thấy ông thị trưởng đeo sợi dây chuyền vàng to bản trên vai.\nBà thì thầm với cháu: \"Ông này giàu ghê, đeo cả kho vàng.\" Cháu giải thích đó là dây chuyền chức vụ của hội đồng.\nCuối buổi bà xin chụp ảnh, rồi hỏi nhỏ ông thị trưởng: \"Nặng không con? Đeo cả ngày chắc mỏi cổ.\" Ông cười: \"Nặng nhất là trách nhiệm ạ.\"",
+    "en": "At the citizenship ceremony Grandma Tư saw the mayor wearing a heavy gold chain over his shoulders.\nShe whispered: \"He must be rich, wearing a whole gold shop.\" Her grandson explained it's the council's chain of office.\nAfterwards she asked for a photo and whispered: \"Is it heavy, dear? Your neck must ache.\" The mayor smiled: \"The heaviest part is the responsibility.\"",
+    "zh": "在入籍仪式上，四婆看到市长肩上挂着一条又宽又重的金链子。\n她小声说：\"这人真有钱，挂着一整家金店。\"孙子解释那是市政府的职务链。\n结束后她要求合影，小声问市长：\"重不重？挂一天脖子会酸吧。\"市长笑着说：\"最重的是责任。\""
+   },
+   "tip": {
+    "vi": "Dây chuyền chức vụ (mayoral chain) thuộc về hội đồng địa phương, thị trưởng đeo trong nghi lễ như lễ nhập quốc tịch.",
+    "en": "The mayoral chain of office belongs to the council and is worn at ceremonies such as citizenship ceremonies.",
+    "zh": "市长职务链属于地方政府，在入籍仪式等典礼上佩戴。"
+   }
+  },
+  {
+   "emoji": "🦸",
+   "topic": "politics",
+   "scene": "office",
+   "props": [
+    "🦸",
+    "📨",
+    "⚖️"
+   ],
+   "title": {
+    "vi": "Ombudsman không phải siêu anh hùng",
+    "en": "The Ombudsman is not a superhero",
+    "zh": "监察专员不是超级英雄"
+   },
+   "joke": {
+    "vi": "Ba Hùng chờ hồ sơ ở một cơ quan nhà nước quá lâu, được khuyên: \"Complain to the Ombudsman.\"\nBa nghe tên lạ, tưởng là một siêu anh hùng mặc áo choàng, tối đó còn kể cho bé Na nghe chuyện \"Người Ombud\".\nBa gửi đơn trên mạng, vài tuần sau được trả lời rõ ràng. Na hỏi: \"Người Ombud có bay không ba?\" Ba: \"Không bay, nhưng giải quyết nhanh hơn bay.\"",
+    "en": "Dad Hùng had been waiting too long on a government agency and was told: \"Complain to the Ombudsman.\"\nThe name sounded like a caped superhero; that night he told Na bedtime stories about \"Ombud-Man\".\nHe lodged a complaint online and got a clear reply weeks later. Na asked: \"Can Ombud-Man fly?\" Dad: \"No, but he sorts things out faster than flying.\"",
+    "zh": "雄爸在一个政府部门等得太久，有人建议：\"去找Ombudsman投诉。\"\n他觉得这名字像个披斗篷的超级英雄，晚上还给小娜讲\"监察侠\"的故事。\n他在网上提交了投诉，几周后得到清楚的回复。小娜问：\"监察侠会飞吗？\"雄爸：\"不会飞，但办事比飞还快。\""
+   },
+   "tip": {
+    "vi": "Commonwealth Ombudsman và Ombudsman các bang nhận khiếu nại miễn phí về cơ quan chính phủ. Thường nên khiếu nại với chính cơ quan đó trước.",
+    "en": "The Commonwealth Ombudsman and state Ombudsmen handle free complaints about government agencies. Usually you complain to the agency itself first.",
+    "zh": "联邦和各州监察专员免费受理针对政府部门的投诉，通常应先向该部门本身投诉。"
+   }
+  },
+  {
+   "emoji": "📂",
+   "topic": "politics",
+   "scene": "office",
+   "props": [
+    "📂",
+    "🔍",
+    "📮"
+   ],
+   "title": {
+    "vi": "Xin hồ sơ của chính mình",
+    "en": "Asking for my own file",
+    "zh": "申请查看自己的档案"
+   },
+   "joke": {
+    "vi": "Bạn của chị Mai làm luật nói: \"Chị có thể xin bản sao hồ sơ của chị theo luật FOI.\"\nChị tưởng phải quen biết, chuẩn bị quà cáp, viết thư năn nỉ ba trang gửi cơ quan.\nCơ quan trả lời: chỉ cần điền mẫu đơn. Chị Mai đọc lại thư năn nỉ của mình, thấy tiếc: \"Thư hay vậy mà không ai cần đọc.\"",
+    "en": "Mai's lawyer friend said: \"You can request a copy of your file under FOI.\"\nShe assumed she'd need connections, prepared a gift and wrote a three-page pleading letter to the department.\nThe department replied: just fill in the form. Mai reread her letter wistfully: \"Such a good letter, and nobody needed it.\"",
+    "zh": "阿梅的律师朋友说：\"你可以根据信息自由法(FOI)申请自己档案的副本。\"\n她以为得找关系，准备了礼物，写了三页恳求信寄给部门。\n部门回复：填表就行。阿梅重读自己的恳求信，有点可惜：\"写得这么好，竟然没人需要看。\""
+   },
+   "tip": {
+    "vi": "Theo luật Tự do Thông tin (FOI), bạn có quyền yêu cầu tài liệu từ cơ quan chính phủ, gồm cả hồ sơ cá nhân của mình. Hướng dẫn có trên trang của từng cơ quan và OAIC.",
+    "en": "Under Freedom of Information (FOI) laws you can request documents from government agencies, including your own personal records. Each agency and the OAIC explain how.",
+    "zh": "根据信息自由(FOI)法，你可以向政府部门申请文件，包括自己的个人档案。各部门和信息专员办公室(OAIC)网站有说明。"
+   }
+  },
+  {
+   "emoji": "💼",
+   "topic": "politics",
+   "scene": "home",
+   "props": [
+    "💼",
+    "📺",
+    "🔢"
+   ],
+   "title": {
+    "vi": "Đêm công bố ngân sách",
+    "en": "Budget night",
+    "zh": "预算之夜"
+   },
+   "joke": {
+    "vi": "Đêm công bố ngân sách liên bang, ba Hùng ngồi trước tivi với giấy bút như xem xổ số.\nBộ trưởng Ngân khố đọc từng con số, ba ghi chép, tính toán xem nhà mình \"thắng\" hay \"thua\".\nCuối buổi ba tuyên bố: \"Nhà mình được giảm vài đồng tiền điện, mất vài đồng tiền thuốc lá.\" Mẹ Lan: \"Anh có hút thuốc đâu?\" Ba: \"Vậy là thắng.\"",
+    "en": "On federal Budget night Dad Hùng sat in front of the TV with pen and paper as if watching the lottery.\nThe Treasurer read out figure after figure while Dad calculated whether the family were winners or losers.\nAt the end he announced: \"We save a bit on power and lose a bit on cigarettes.\" Mum Lan: \"You don't smoke.\" Dad: \"Then we won.\"",
+    "zh": "联邦预算之夜，雄爸拿着纸笔坐在电视前，像看彩票开奖。\n财长一个个念数字，雄爸一边记一边算全家是\"赢家\"还是\"输家\"。\n最后他宣布：\"电费省一点，烟钱多一点。\"兰妈：\"你又不抽烟。\"雄爸：\"那就是赢了。\""
+   },
+   "tip": {
+    "vi": "Ngân sách liên bang thường công bố vào tháng 5 (có năm khác). Tóm tắt chính thức có trên budget.gov.au; báo chí hay gọi là \"winners and losers\".",
+    "en": "The federal Budget is usually delivered in May (some years differ). Official summaries are on budget.gov.au; the media love a \"winners and losers\" list.",
+    "zh": "联邦预算通常在5月公布（个别年份不同），官方摘要见budget.gov.au，媒体喜欢列\"赢家和输家\"。"
+   }
+  },
+  {
+   "emoji": "👤",
+   "topic": "politics",
+   "scene": "home",
+   "props": [
+    "👤",
+    "🌑",
+    "🏛️"
+   ],
+   "title": {
+    "vi": "Bộ trưởng bóng tối không phải ma",
+    "en": "The shadow minister isn't a ghost",
+    "zh": "影子部长不是鬼"
+   },
+   "joke": {
+    "vi": "Tivi giới thiệu \"Shadow Minister for Immigration\". Bà Tư nghe \"shadow\" là bóng, sợ hãi bật hết đèn trong nhà.\nBà hỏi: \"Úc có bộ trưởng ma à? Ông ấy có hiện ra ban đêm không?\" Thằng cháu cười lăn.\nCháu giải thích đó là người phát ngôn của phe đối lập. Bà Tư thở phào, nhưng vẫn để đèn hành lang: \"Cẩn thận vẫn hơn.\"",
+    "en": "The TV introduced the \"Shadow Minister for Immigration\". Grandma Tư heard \"shadow\" and switched on every light in the house.\nShe asked: \"Australia has a ghost minister? Does he appear at night?\" Her grandson fell about laughing.\nHe explained it's the opposition's spokesperson for that area. Grandma relaxed, but left the hall light on: \"Better safe.\"",
+    "zh": "电视介绍\"影子移民部长\"。四婆听到shadow就害怕，把家里的灯全打开了。\n她问：\"澳洲有鬼部长？他晚上会出现吗？\"孙子笑得打滚。\n孙子解释那是反对党负责该领域的发言人。四婆松了口气，但还是开着走廊灯：\"小心为上。\""
+   },
+   "tip": {
+    "vi": "Bộ trưởng bóng tối (shadow minister) là người của phe đối lập theo dõi một bộ ngành và đề xuất chính sách thay thế. Danh sách có trên aph.gov.au.",
+    "en": "A shadow minister is an opposition member who scrutinises a portfolio and offers alternative policy. The list is on aph.gov.au.",
+    "zh": "影子部长是反对党中负责监督某个部门并提出替代政策的议员，名单见aph.gov.au。"
+   }
+  },
+  {
+   "emoji": "👑",
+   "topic": "politics",
+   "scene": "office",
+   "props": [
+    "👑",
+    "🏛️",
+    "📜"
+   ],
+   "title": {
+    "vi": "Ai là Toàn quyền?",
+    "en": "Who is the Governor-General?",
+    "zh": "总督是谁？"
+   },
+   "joke": {
+    "vi": "Bài kiểm tra quốc tịch hỏi về Toàn quyền. Ba Hùng học thuộc: \"Người đại diện của Nhà vua tại Úc.\"\nBà Tư nghe xong hỏi: \"Vậy Nhà vua có đến Úc ăn Tết không?\" Ba bảo thỉnh thoảng có thăm.\nBà Tư lập tức chuẩn bị bánh chưng dư một cái \"phòng khi vua tới\". Năm nào cái bánh cũng được bà ăn hết.",
+    "en": "The citizenship test covers the Governor-General. Dad Hùng memorised: \"The King's representative in Australia.\"\nGrandma asked: \"Does the King come to Australia for Tết?\" Dad said he visits now and then.\nGrandma immediately made one extra bánh chưng \"in case the King drops in\". Every year she eats it herself.",
+    "zh": "入籍考试考到了总督。雄爸背下来：\"国王在澳洲的代表。\"\n四婆问：\"那国王来澳洲过年吗？\"雄爸说偶尔会来访问。\n四婆马上多包了一个粽子\"以防国王来\"。每年都是她自己吃掉。"
+   },
+   "tip": {
+    "vi": "Toàn quyền đại diện Nhà vua tại Úc, thực hiện các nhiệm vụ hiến định như phê chuẩn luật. Kiến thức này có trong tài liệu ôn thi \"Australian Citizenship: Our Common Bond\".",
+    "en": "The Governor-General represents the King in Australia and performs constitutional duties such as giving assent to laws. It's covered in \"Australian Citizenship: Our Common Bond\".",
+    "zh": "总督代表国王在澳洲履行宪法职责，例如批准法律。入籍考试资料《Australian Citizenship: Our Common Bond》有介绍。"
+   }
+  },
+  {
+   "emoji": "🔎",
+   "topic": "politics",
+   "scene": "office",
+   "props": [
+    "🔎",
+    "📚",
+    "⚖️"
+   ],
+   "title": {
+    "vi": "Ủy ban Hoàng gia không có hoàng gia",
+    "en": "A royal commission with no royals",
+    "zh": "没有王室的皇家调查委员会"
+   },
+   "joke": {
+    "vi": "Tin tức nói chính phủ lập \"Royal Commission\". Bà Tư tưởng hoàng gia Anh sắp sang Úc, mua cờ nhỏ chuẩn bị đón.\nCháu giải thích đó là cuộc điều tra công khai độc lập, có quyền triệu tập nhân chứng, chẳng có ai đội vương miện.\nBà Tư gấp cờ cất đi: \"Không có vua, nhưng có người hỏi cho ra lẽ. Vậy còn quý hơn.\"",
+    "en": "The news said the government had set up a Royal Commission. Grandma Tư thought the royals were coming and bought little flags to welcome them.\nHer grandson explained it's an independent public inquiry that can summon witnesses. Nobody wears a crown.\nGrandma folded the flags away: \"No king, but someone getting to the bottom of things. That's worth more.\"",
+    "zh": "新闻说政府成立了皇家调查委员会。四婆以为英国王室要来澳洲，买了小旗子准备欢迎。\n孙子解释那是独立的公开调查，可以传召证人，没有人戴王冠。\n四婆把旗子收起来：\"没有国王，但有人把事情问清楚，这更珍贵。\""
+   },
+   "tip": {
+    "vi": "Royal commission là cuộc điều tra công khai độc lập với quyền hạn mạnh, lập ra cho những vấn đề nghiêm trọng. Báo cáo cuối cùng thường được công bố.",
+    "en": "A royal commission is an independent public inquiry with strong powers, set up for serious issues. Final reports are usually made public.",
+    "zh": "皇家调查委员会是拥有强大权力的独立公开调查，用于重大问题，最终报告一般会公开。"
+   }
+  },
+  {
    "emoji": "🎡",
    "topic": "lang",
    "scene": "office",
