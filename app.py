@@ -418,8 +418,10 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .mc{background:#fff;border-radius:12px;padding:6px 4px;text-align:center;min-height:52px}.mc b{display:block;font-size:16px}.mc span{font-size:11px;color:#8e8e93}.mc.out{background:transparent}
 .mc.g{background:#fff4e0}.mc.g b:after{content:" ☀️";font-size:9px}.mc.first span{color:#b3261e;font-weight:700}.mc.sel{outline:2px solid #b3261e}
 .state{background:#fff;border-radius:20px;padding:14px 16px;margin:6px 0}
-.st-key-aichat{position:fixed;right:16px;bottom:18px;z-index:1000;width:auto!important}
-.st-key-aichat button{border-radius:999px!important;font-weight:700!important;box-shadow:0 10px 24px rgba(0,0,0,.25);padding:10px 18px!important}
+.st-key-aichat{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:calc(112px + env(safe-area-inset-bottom));z-index:1000;width:auto!important}
+.block-container{padding-bottom:170px!important}
+@media (min-width:820px){.st-key-aichat{bottom:96px;right:28px}}
+.st-key-aichat button{border-radius:999px!important;font-weight:700!important;box-shadow:0 10px 24px rgba(0,0,0,.25);padding:12px 20px!important;min-height:52px!important;font-size:16px!important}
 div[data-testid="stPopoverBody"]{width:min(440px,94vw)!important;max-width:94vw!important}
 div[data-testid="stPopoverBody"] button{background:revert;color:revert}
 .st-key-drivebox{background:rgba(48,177,88,.08);border-radius:22px;padding:12px}
