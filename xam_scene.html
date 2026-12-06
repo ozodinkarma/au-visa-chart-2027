@@ -58,17 +58,18 @@ function pad(fs,t,dur){fs.forEach(f=>{for(const det of[-4,4]){const o=AC.createO
 function flute(f,t,len,vol=.045){const o=AC.createOscillator(),g=AC.createGain(),v=AC.createOscillator(),vg=AC.createGain(),o2=AC.createOscillator(),g2=AC.createGain();o.type="sine";o.frequency.setValueAtTime(f*.985,t);o.frequency.linearRampToValueAtTime(f,t+.18);
  v.frequency.value=4.8;vg.gain.setValueAtTime(0,t);vg.gain.linearRampToValueAtTime(f*.006,t+len*.5);v.connect(vg).connect(o.frequency);o2.type="sine";o2.frequency.value=f*2;g2.gain.value=.12;o2.connect(g2).connect(g);
  g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(vol,t+.25);g.gain.setValueAtTime(vol,t+len*.7);g.gain.linearRampToValueAtTime(.0001,t+len);o.connect(g);out(g,.6);[o,v,o2].forEach(n=>{n.start(t);n.stop(t+len+.05)})}
-// calm pentatonic melody (D, F, G, A, C) over a soft pad and zither notes; no wind, no waves, no chanting
-const PENT=[293.66,349.23,392,440,523.25,587.33,698.46];
-const CH=[[146.83,220,293.66],[130.81,196,261.63],[116.54,174.61,233.08],[130.81,196,261.63]];
+// gentle piano + bamboo flute, major pentatonic; no drone, no bells, no chant-like sounds
+const PENT=[261.63,293.66,329.63,392,440,523.25,587.33,659.25];
+const PROG=[[130.81,196,261.63,329.63],[110,164.81,220,261.63],[87.31,130.81,174.61,220],[98,146.83,196,246.94]];
 function startMusic(){if(!ac())return;if(AC.state==="suspended")AC.resume();if(musicOn)return;musicOn=true;const t0=AC.currentTime+.2;
- let bar=0,next=t0,pos=3;const BAR=7.2;bowl(146.83,.07,t0);
+ let bar=0,next=t0,pos=4;const BAR=6;
  musicT=setInterval(()=>{if(!musicOn)return;const now=AC.currentTime;
-  while(next<now+.6){const c=bar%4;pad(CH[c],next,BAR);
-   // a slow phrase of 3-4 flute notes moving by small steps
-   let tt=next+.4;const nn=3+Math.floor(Math.random()*2);for(let k=0;k<nn;k++){pos=Math.max(0,Math.min(PENT.length-1,pos+[-1,0,1,1,-1,2,-2][Math.floor(Math.random()*7)]));const len=1.2+Math.random()*1.4;flute(PENT[pos],tt,len);tt+=len+.15}
-   if(bar%2===1){pluck(PENT[Math.floor(Math.random()*4)]/2,next+.1,.035);pluck(PENT[Math.floor(Math.random()*5)],next+BAR*.55,.03)}
-   if(bar%4===3)bowl(Math.random()<.5?146.83:196,.05,next+BAR-1);bar++;next+=BAR}
+  while(next<now+.6){const c=PROG[bar%4];
+   // soft piano: bass note then a slow broken chord
+   keyN(c[0],next,.045,5);c.slice(1).forEach((f,i)=>keyN(f*2,next+.75*(i+1),.026,4));keyN(c[1]*2,next+3.2,.02,3);
+   // flute phrase every other bar
+   if(bar%2===0){let tt=next+.6;for(let k=0;k<3;k++){pos=Math.max(2,Math.min(PENT.length-1,pos+[-1,1,1,-1,2,-2,0][Math.floor(Math.random()*7)]));const len=1.3+Math.random()*1.1;flute(PENT[pos],tt,len,.04);tt+=len+.2}}
+   bar++;next+=BAR}
  },250);updBtn()}
 function stopMusic(){musicOn=false;clearInterval(musicT);if(AC){const t=AC.currentTime;drone.forEach(n=>{try{if(n.gain){n.gain.cancelScheduledValues(t);n.gain.setValueAtTime(n.gain.value,t);n.gain.linearRampToValueAtTime(0,t+.6)}else n.stop(t+.7)}catch(e){}})}drone=[];updBtn()}
 const btn=document.getElementById("snd");function updBtn(){const live=AC&&AC.state==="running"&&musicOn;btn.textContent=live?TX.on:TX.off;btn.style.display=N?"block":"none"}
