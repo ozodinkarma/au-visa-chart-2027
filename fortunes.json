@@ -18,7 +18,7 @@
     "zh": "鍾離成道、宋太祖黃袍加身"
    },
    "verse": {
-    "vi": "Trời đất mở ra kết duyên lành\nNgày tốt giờ hay việc vẹn thành\nĐược quẻ này đâu điều nhỏ mọn\nNgười ngay chính trực rạng công danh",
+    "vi": "Đất mở trời khai kết thiện duyên\nNgày lành giờ tốt việc đều yên\nXăm này rút được nào đâu nhỏ\nBước thẳng đường ngay ắt đế tuyên",
     "en": "",
     "zh": ""
    },
@@ -37,7 +37,8 @@
    },
    "giai_prose": {
     "vi": "\"Thiên khai địa tịch\" là lúc trời đất mới mở, muôn vật bắt đầu; \"nhật cát thời lương\" là ngày lành giờ tốt hội đủ. Hai câu đầu nói thời vận đã chín. Câu ba nhắc rằng được quẻ này \"chẳng phải chuyện nhỏ\", còn câu kết đặt điều kiện: người \"hành trung chính\" thì mới được bậc trên vời dùng, như Tống Thái Tổ khoác hoàng bào. Lời bàn: phúc lớn không đến với kẻ cầu may mà đến với người giữ đạo trung. Thời đã tới, chỉ còn xem lòng mình có ngay thẳng để đón lấy hay không."
-   }
+   },
+   "verse_v1": "Trời đất mở ra kết duyên lành\nNgày tốt giờ hay việc vẹn thành\nĐược quẻ này đâu điều nhỏ mọn\nNgười ngay chính trực rạng công danh"
   },
   {
    "no": 2,
@@ -55,7 +56,7 @@
     "zh": "蘇秦不第、姜太公渭水垂釣"
    },
    "verse": {
-    "vi": "Cá kình chưa hoá giữ sông hồ\nChưa thể vươn lên khỏi sóng xô\nNgày khác vẻ vang thân biến hoá\nVũ Môn một vượt đến cung đô",
+    "vi": "Cá kình chưa hoá náu giang hồ\nChưa được tung mình rẽ sóng xô\nNgày khác vẻ vang thân biến hoá\nVũ Môn một vượt tới thiên đô",
     "en": "",
     "zh": ""
    },
@@ -74,7 +75,8 @@
    },
    "giai_prose": {
     "vi": "Cá kình chưa hoá rồng thì còn phải ở sông hồ, chưa được rời sóng biếc mà bay lên. Nhưng \"dị nhật tranh vanh\" là một ngày kia sẽ đổi khác hẳn, một lần nhảy qua cửa Vũ Môn. Tích xưa Khương Thái Công ngồi câu bên sông Vị đến tuổi già mới gặp Văn Vương. Lời bàn: chưa đến lúc không có nghĩa là không bao giờ. Người quân tử lúc ẩn thì dưỡng sức, lúc hiện thì dốc lòng. Hãy coi quãng chờ đợi này là mùa tích luỹ, đừng coi là thất bại."
-   }
+   },
+   "verse_v1": "Cá kình chưa hoá giữ sông hồ\nChưa thể vươn lên khỏi sóng xô\nNgày khác vẻ vang thân biến hoá\nVũ Môn một vượt đến cung đô"
   },
   {
    "no": 3,
@@ -92,7 +94,7 @@
     "zh": "董永遇仙、董永賣身"
    },
    "verse": {
-    "vi": "Đội gió dầm mưa đi lại về\nThân như chim én nhọc trăm bề\nNgậm bùn xây tổ vừa xong đó\nTổ đổ bùn tan lại bộn bề",
+    "vi": "Đội gió xông mưa lại trở về\nNhọc nhằn tựa én dạ không nề\nNgậm bùn đắp tổ vừa nên chốn\nTổ vỡ bùn tan trở đất quê",
     "en": "",
     "zh": ""
    },
@@ -111,7 +113,8 @@
    },
    "giai_prose": {
     "vi": "Đội gió dầm mưa, đi rồi lại về, nhọc nhằn như con én tha từng miếng bùn. Tổ vừa xây xong lại đổ, bùn trở về bùn. Hình ảnh nói về công sức bỏ ra chưa có chỗ dựa vững. Lời bàn: nhà Phật dạy vạn pháp vô thường, nhưng không vì thế mà buông tay. Biết tổ dễ đổ thì chọn cành chắc mà làm. Quẻ này không bảo đừng làm, mà nhắc hãy xem lại nền móng, bớt việc dàn trải, dồn sức vào một nơi cho bền."
-   }
+   },
+   "verse_v1": "Đội gió dầm mưa đi lại về\nThân như chim én nhọc trăm bề\nNgậm bùn xây tổ vừa xong đó\nTổ đổ bùn tan lại bộn bề"
   },
   {
    "no": 4,
@@ -129,7 +132,7 @@
     "zh": "玉蓮會十朋"
    },
    "verse": {
-    "vi": "Gương vỡ hoa lăng lại vẹn tròn\nGái tìm chồng mới, trai tái hôn\nTừ nay cửa ngõ thay hình mới\nPhúc lộc dồi dào đến cháu con",
+    "vi": "Gương vỡ hoa lăng lại vẹn tròn\nDuyên xưa nối lại giữ lòng son\nTừ đây gia đạo đều thay mới\nPhúc lộc thêm dày đến cháu con",
     "en": "",
     "zh": ""
    },
@@ -148,7 +151,8 @@
    },
    "giai_prose": {
     "vi": "Gương lăng hoa vỡ rồi lại lành, gái lại tìm chồng, trai lại thành gia thất. Từ đây cổng ngõ đổi mới, phúc lộc thêm cho con cháu. Tích Ngọc Liên gặp lại Thập Bằng là chuyện đôi lứa ly tán mà tái hợp. Lời bàn: đời người có vỡ có lành, như trăng có khuyết có tròn. Điều đã mất chưa hẳn mất hẳn, nếu lòng còn thành. Biết tha thứ, biết làm lại, ấy là cái đức để nhà được yên và phúc để lại đời sau."
-   }
+   },
+   "verse_v1": "Gương vỡ hoa lăng lại vẹn tròn\nGái tìm chồng mới, trai tái hôn\nTừ nay cửa ngõ thay hình mới\nPhúc lộc dồi dào đến cháu con"
   },
   {
    "no": 5,
@@ -166,7 +170,7 @@
     "zh": "劉晨遇仙"
    },
    "verse": {
-    "vi": "Một cuốc đào sâu tìm mạch tuyền\nGắng công tìm kiếm được đầu tiên\nVô tình bỗng gặp người tri kỷ\nGặp nhau tay nắm bước lên thiên",
+    "vi": "Một cuốc đào sâu quyết tới tuyền\nGắng công tìm kiếm được đầu tiên\nVô tình bỗng gặp người tri kỷ\nTay nắm cùng nhau vượt cửu thiên",
     "en": "",
     "zh": ""
    },
@@ -185,7 +189,8 @@
    },
    "giai_prose": {
     "vi": "Cầm cuốc đào đất tìm mạch nước, gắng sức thì được trước người. Bỗng không hẹn mà gặp tri kỷ, cùng nắm tay lên trời xanh. Tích Lưu Thần vào núi gặp tiên. Lời bàn: người xưa nói \"tận nhân lực, tri thiên mệnh\", phải đào trước thì nước mới ra, phải đi trước thì duyên mới tới. Quý nhân thường xuất hiện khi ta đang chăm chỉ với việc của mình, không phải khi ta ngồi chờ."
-   }
+   },
+   "verse_v1": "Một cuốc đào sâu tìm mạch tuyền\nGắng công tìm kiếm được đầu tiên\nVô tình bỗng gặp người tri kỷ\nGặp nhau tay nắm bước lên thiên"
   },
   {
    "no": 6,
@@ -203,7 +208,7 @@
     "zh": "仁貴遇主、藺相如完璧歸趙"
    },
    "verse": {
-    "vi": "Gieo mình dưới núi nuôi hùm đói\nBậc trượng phu mới được thế này\nQuên mình vì kẻ đâu dễ có\nKhắp cõi trần gian hiếm kẻ tày",
+    "vi": "Gieo thân xuống vực cứu hùm con\nĐấy mới trượng phu dạ sắt son\nXả kỷ vì người đâu dễ được\nKhắp trời thiên hạ hỏi ai còn",
     "en": "",
     "zh": ""
    },
@@ -222,7 +227,8 @@
    },
    "giai_prose": {
     "vi": "Gieo mình xuống vách núi cho hổ đói ăn, đó là bậc đại trượng phu. Xả thân như vậy khó có lần hai, khắp thiên hạ không ai bằng. Tích Phật tiền thân cứu hổ và Lạn Tương Như giữ ngọc. Lời bàn: lòng từ bi và khí phách là quý, nhưng nhà Phật cũng dạy \"trí tuệ đi cùng từ bi\". Giúp người mà quên mình thì cũng là thiếu trí. Hãy giữ lòng tốt, nhưng biết lượng sức, để còn giúp được lâu dài."
-   }
+   },
+   "verse_v1": "Gieo mình dưới núi nuôi hùm đói\nBậc trượng phu mới được thế này\nQuên mình vì kẻ đâu dễ có\nKhắp cõi trần gian hiếm kẻ tày"
   },
   {
    "no": 7,
@@ -240,7 +246,7 @@
     "zh": "蘇娘走難"
    },
    "verse": {
-    "vi": "Bôn ba khó nhọc hiểm muôn trùng\nLội nước lấm bùn lại vượt ngàn\nLại lo đất khách tìm nghề mới\nNghìn non vạn nước chửa về an",
+    "vi": "Bôn ba vất vả bước gian nan\nLội nước kéo bùn lại vượt san\nLại tính phương xa tìm kế khác\nNghìn non muôn nước chửa hồi hoàn",
     "en": "",
     "zh": ""
    },
@@ -259,7 +265,8 @@
    },
    "giai_prose": {
     "vi": "Bôn ba vất vả, lớp lớp hiểm nguy, lội nước kéo bùn lại vượt núi. Lại còn lo sang phương khác tìm việc khác, nghìn núi vạn sông chưa về được. Lời bàn: Lão Tử nói \"người đi nhón gót thì không đứng lâu, người bước dài thì không đi xa\". Khi đường còn nhiều chướng ngại, chạy thêm chỉ thêm mệt. Hãy dừng lại, sửa soạn hành trang, chọn một hướng rõ ràng rồi đi từng bước chắc. Hiểm trở là thầy dạy sự cẩn trọng."
-   }
+   },
+   "verse_v1": "Bôn ba khó nhọc hiểm muôn trùng\nLội nước lấm bùn lại vượt ngàn\nLại lo đất khách tìm nghề mới\nNghìn non vạn nước chửa về an"
   },
   {
    "no": 8,
@@ -277,7 +284,7 @@
     "zh": "范文正公斷虀畫粥"
    },
    "verse": {
-    "vi": "Tùng bách đông hàn khéo vun bồi\nTuyết sương mưa gió chẳng hề lui\nNgày sau ắt sẽ thành tài lớn\nRường cột công danh rạng một đời",
+    "vi": "Tùng bách gặp hàn vẫn chẳng phai\nGió sương mưa tuyết mấy năm dài\nNgày kia trọng dụng làm rường cột\nRạng tiếng công danh xứng bậc tài",
     "en": "",
     "zh": ""
    },
@@ -296,7 +303,8 @@
    },
    "giai_prose": {
     "vi": "Tùng bách trong giá rét được vun trồng từ lâu, mưa tuyết gió sương không quật ngã nổi. Ngày khác ắt thành đại dụng, làm rường cột cho công danh. Tích Phạm Trọng Yêm thuở nghèo cắt dưa nấu cháo mà vẫn học. Lời bàn: Khổng Tử nói \"trời lạnh rồi mới biết tùng bách rụng lá sau cùng\". Gian khó không bẻ gãy người có chí, mà chỉ làm lộ ra cái cốt cách ấy. Cứ bền lòng, rường cột không mọc trong một mùa."
-   }
+   },
+   "verse_v1": "Tùng bách đông hàn khéo vun bồi\nTuyết sương mưa gió chẳng hề lui\nNgày sau ắt sẽ thành tài lớn\nRường cột công danh rạng một đời"
   },
   {
    "no": 9,
@@ -314,7 +322,7 @@
     "zh": "孔明點將、三顧草廬"
    },
    "verse": {
-    "vi": "Nhọc người hỏi chuyện tận đáy lòng\nÝ này nên nói thẳng cùng ông\nMột tấm linh đài trong tựa kính\nNhư vầng trăng sáng giữa tầng không",
+    "vi": "Phiền người hỏi chuyện tấm lòng trong\nÝ ấy nên đem tỏ với công\nMột tấm linh đài trong tựa kính\nKhác nào trăng sáng giữa tầng không",
     "en": "",
     "zh": ""
    },
@@ -333,7 +341,8 @@
    },
    "giai_prose": {
     "vi": "Nhọc lòng bạn hỏi chuyện trong tâm, ý ấy nên nói thẳng cùng người. Một tấm linh đài sáng như gương, như trăng sáng giữa trời. Tích Gia Cát Lượng ba lần được mời ra. Lời bàn: tâm sáng thì việc sáng. Thiền gia ví lòng người như mặt gương, bụi bám thì mờ, lau đi thì tỏ. Đừng giấu ý nghĩ, đừng lo trước sợ sau; nói điều ngay, làm việc thật, người khác tự tin mình và việc tự thành."
-   }
+   },
+   "verse_v1": "Nhọc người hỏi chuyện tận đáy lòng\nÝ này nên nói thẳng cùng ông\nMột tấm linh đài trong tựa kính\nNhư vầng trăng sáng giữa tầng không"
   },
   {
    "no": 10,
@@ -351,7 +360,7 @@
     "zh": "龐涓觀陣"
    },
    "verse": {
-    "vi": "Báu vật trong rương quý ngọc trầm\nLại đi đất khách mải mê tầm\nKhác nào cầm đuốc đi tìm lửa\nChi bằng an tĩnh chớ nhọc tâm",
+    "vi": "Báu ngọc vô song cất sẵn rương\nLại đi tìm kiếm tận tha phương\nKhác nào cầm đuốc đi tìm lửa\nYên tĩnh chi bằng giữ đạo thường",
     "en": "",
     "zh": ""
    },
@@ -370,7 +379,8 @@
    },
    "giai_prose": {
     "vi": "Rương cất của báu vô giá, vậy mà cứ đi tìm ở xứ người. Chẳng khác cầm đèn đi tìm lửa, chi bằng yên tĩnh đừng nhọc lòng. Lời bàn: Thiền có câu \"cưỡi trâu đi tìm trâu\". Thứ ta khao khát nhiều khi đã ở ngay trong nhà, trong tay, trong chính mình. Hãy tĩnh lại mà nhìn: tài năng, gia đình, những mối quan hệ sẵn có. Biết quý cái mình có là bước đầu để có thêm."
-   }
+   },
+   "verse_v1": "Báu vật trong rương quý ngọc trầm\nLại đi đất khách mải mê tầm\nKhác nào cầm đuốc đi tìm lửa\nChi bằng an tĩnh chớ nhọc tâm"
   },
   {
    "no": 11,
@@ -388,7 +398,7 @@
     "zh": "劉先主入贅東吳"
    },
    "verse": {
-    "vi": "Muốn cầu việc tốt mừng khác thường\nĐôi bên mai mối tạm vấn vương\nRốt cuộc trước sau thành việc tốt\nQuý nhân dẫn tới chốn hiền lương",
+    "vi": "Mưu cầu việc tốt hỉ phi thường\nMai mối tranh nhau tạm bận vương\nRốt cuộc trước sau thành việc tốt\nQuý nhân dẫn bước tới quê hương",
     "en": "",
     "zh": ""
    },
@@ -407,7 +417,8 @@
    },
    "giai_prose": {
     "vi": "Muốn cầu việc tốt, vui mừng khác thường; chuyện nhân duyên chỉ bận rộn đôi chút. Rốt cuộc việc thành, quý nhân dắt đến chốn quý nhân. Tích Lưu Bị sang Đông Ngô cưới vợ, ngỡ hiểm mà thành duyên. Lời bàn: việc lớn nào cũng có lúc rối, như nước trước khi trong phải qua lúc đục. Đừng vì chút bận rộn mà nản. Giữ lòng thành và lễ độ, người tốt sẽ tìm đến người tốt."
-   }
+   },
+   "verse_v1": "Muốn cầu việc tốt mừng khác thường\nĐôi bên mai mối tạm vấn vương\nRốt cuộc trước sau thành việc tốt\nQuý nhân dẫn tới chốn hiền lương"
   },
   {
    "no": 12,
@@ -425,7 +436,7 @@
     "zh": "武吉遇師"
    },
    "verse": {
-    "vi": "Bĩ đã tận cùng thái sẽ lai\nPhấn chấn vươn ra khỏi trần ai\nNếu gặp Dần Mão tin vui tới\nLập chí bền lòng việc thuận hài",
+    "vi": "Thời đến bĩ cùng thái ắt lai\nTinh thần phấn khởi thoát trần ai\nNăm Dần năm Mão tin lành tới\nLập chí bền lòng việc thuận hài",
     "en": "",
     "zh": ""
    },
@@ -444,7 +455,8 @@
    },
    "giai_prose": {
     "vi": "Vận bĩ đã cùng thì thái đến, hãy phấn chấn bước ra khỏi chốn tối. Gặp tháng Dần, Mão sẽ có tin vui, lập chí thì việc hoà hợp. Lời bàn: Kinh Dịch dạy \"bĩ cực thái lai\", đêm dài nhất cũng phải đến bình minh. Nhưng ánh sáng chỉ soi người đã mở cửa. Khi vận đổi, điều quan trọng là mình đã sẵn sàng: rũ bụi, đặt chí hướng rõ ràng và bước ra."
-   }
+   },
+   "verse_v1": "Bĩ đã tận cùng thái sẽ lai\nPhấn chấn vươn ra khỏi trần ai\nNếu gặp Dần Mão tin vui tới\nLập chí bền lòng việc thuận hài"
   },
   {
    "no": 13,
@@ -462,7 +474,7 @@
     "zh": "羅通拜帥"
    },
    "verse": {
-    "vi": "Sinh ra từ thuở phú quý gia\nTrước mắt muôn việc thảy xa hoa\nĐược vua ban túi kim ngư đó\nBốn biển truyền danh đáng ngợi ca",
+    "vi": "Từ thuở lọt lòng phú quý gia\nTrước sau muôn việc thảy xa hoa\nVua ban túi cá vàng đeo ngực\nBốn biển danh truyền đáng ngợi ca",
     "en": "",
     "zh": ""
    },
@@ -481,7 +493,8 @@
    },
    "giai_prose": {
     "vi": "Từ nhỏ sinh trong nhà phú quý, việc trước mắt thảy đều sung túc. Lại được ban túi cá vàng, tên tuổi vang bốn biển. Lời bàn: người xưa nói \"phú quý bất năng dâm\", giàu sang mà không buông thả mới giữ được giàu sang. Quẻ báo danh lợi đến, nhưng danh càng cao thì lòng càng phải khiêm, như bông lúa càng chín càng cúi đầu."
-   }
+   },
+   "verse_v1": "Sinh ra từ thuở phú quý gia\nTrước mắt muôn việc thảy xa hoa\nĐược vua ban túi kim ngư đó\nBốn biển truyền danh đáng ngợi ca"
   },
   {
    "no": 14,
@@ -499,7 +512,7 @@
     "zh": "子牙棄官"
    },
    "verse": {
-    "vi": "Tựa như hạc tiên thoát khỏi lồng\nRũ bỏ dây ràng chốn chốn thông\nNam bắc đông tây không cản trở\nMặc người bay thẳng chín tầng không",
+    "vi": "Khác nào hạc trắng thoát song lồng\nCởi hết buộc ràng khắp lối thông\nNam bắc đông tây không vướng ngại\nMặc người bay vút chín tầng không",
     "en": "",
     "zh": ""
    },
@@ -518,7 +531,8 @@
    },
    "giai_prose": {
     "vi": "Như hạc tiên ra khỏi lồng, thoát mọi ràng buộc, đâu đâu cũng thông. Đông tây nam bắc không trở ngại, mặc sức bay thẳng lên chín tầng mây. Tích Khương Tử Nha bỏ quan về ẩn. Lời bàn: tự do thật không chỉ là thoát khỏi lồng bên ngoài mà còn là cởi được lồng trong lòng: sợ hãi, tham cầu, so đo. Khi lòng nhẹ, đường tự rộng. Đây là lúc tốt để đi xa, đổi mới, mở lối."
-   }
+   },
+   "verse_v1": "Tựa như hạc tiên thoát khỏi lồng\nRũ bỏ dây ràng chốn chốn thông\nNam bắc đông tây không cản trở\nMặc người bay thẳng chín tầng không"
   },
   {
    "no": 15,
@@ -536,7 +550,7 @@
     "zh": "蘇秦得志"
    },
    "verse": {
-    "vi": "Lời nói chạm lòng khó nuốt trôi\nBỗng dưng tai hoạ đến tận nhà\nTrứng vỡ tổ không đâu chỗ ngủ\nGiữ lòng vững chãi mới an hoà",
+    "vi": "Lời người chạm dạ nuốt khôn trôi\nBỗng chốc tai ương đến cửa rồi\nTrứng vỡ tổ không nơi trú ngụ\nLặng lòng giữ vững mới yên thôi",
     "en": "",
     "zh": ""
    },
@@ -555,7 +569,8 @@
    },
    "giai_prose": {
     "vi": "Lời người chạm vào khó nuốt, bỗng có tai ương đến cửa. Trứng vỡ tổ trống không chỗ trú, nên giữ lòng vững vàng mới yên. Lời bàn: Khổng Tử dạy \"họa tòng khẩu xuất\", tai hoạ thường ra từ lời nói. Gặp lời khó nghe, nhịn một câu là tránh trăm điều. Quẻ không báo hoạ chắc chắn, mà nhắc ta giữ miệng, giữ lòng, thì tổ vẫn nguyên, trứng vẫn lành."
-   }
+   },
+   "verse_v1": "Lời nói chạm lòng khó nuốt trôi\nBỗng dưng tai hoạ đến tận nhà\nTrứng vỡ tổ không đâu chỗ ngủ\nGiữ lòng vững chãi mới an hoà"
   },
   {
    "no": 16,
@@ -573,7 +588,7 @@
     "zh": "葉夢熊朝帝"
    },
    "verse": {
-    "vi": "Mày chau lo nghĩ tạm thời khai\nGang tấc mây tan ánh nhật lai\nTựa như ngọc quý trong bùn lấp\nThợ giỏi một tay thoát trần ai",
+    "vi": "Chau mày lo nghĩ tạm thời khai\nGang tấc mây tan ánh nhật lai\nTựa ngọc vùi trong bùn đất bẩn\nThợ tài một chạm thoát trần ai",
     "en": "",
     "zh": ""
    },
@@ -592,7 +607,8 @@
    },
    "giai_prose": {
     "vi": "Chau mày lo nghĩ rồi cũng tạm giãn, gang tấc mây tan thấy mặt trời. Như ngọc trong bùn, thợ giỏi một lần nhấc ra khỏi bụi trần. Lời bàn: ngọc nằm trong bùn vẫn là ngọc. Người có thực tài chẳng sợ bị vùi lâu, chỉ sợ tự mình bỏ mài giũa. Hãy kiên nhẫn giữ phẩm chất, \"người thợ giỏi\" sẽ đến đúng lúc."
-   }
+   },
+   "verse_v1": "Mày chau lo nghĩ tạm thời khai\nGang tấc mây tan ánh nhật lai\nTựa như ngọc quý trong bùn lấp\nThợ giỏi một tay thoát trần ai"
   },
   {
    "no": 17,
@@ -610,7 +626,7 @@
     "zh": "曹操話梅止渴"
    },
    "verse": {
-    "vi": "Chớ nghe chuyện vặt với thị phi\nSớm hôm chỉ niệm Phật A Di\nNếu đem lời hão cho là thật\nBánh vẽ no lòng được mấy khi",
+    "vi": "Thị phi nhàn thoại chớ nghe chi\nSáng tối nên chăm niệm Phật trì\nNếu lấy lời hư làm sự thật\nNhư tranh vẽ bánh chẳng no gì",
     "en": "",
     "zh": ""
    },
@@ -629,7 +645,8 @@
    },
    "giai_prose": {
     "vi": "Chớ nghe lời nhàn đàm thị phi, sớm tối chỉ nên niệm A Di Đà. Nếu lấy lời hão làm thật, vẽ bánh sao chữa được đói. Tích Tào Tháo chỉ rừng mai cho quân đỡ khát. Lời bàn: lời đồn như gió, nghe nhiều thì lòng chao đảo. Người tu giữ tâm bằng câu niệm, người đời giữ tâm bằng việc thật. Bánh vẽ không no, lời hứa không thay được hành động; hãy tin vào điều tận mắt và tận tay."
-   }
+   },
+   "verse_v1": "Chớ nghe chuyện vặt với thị phi\nSớm hôm chỉ niệm Phật A Di\nNếu đem lời hão cho là thật\nBánh vẽ no lòng được mấy khi"
   },
   {
    "no": 18,
@@ -647,7 +664,7 @@
     "zh": "曹國舅為仙"
    },
    "verse": {
-    "vi": "Ác vàng tây lặn thỏ đông lâm\nNgày tháng tuần hoàn suốt cổ kim\nTăng đạo được này đều thuận lợi\nSĩ nông công thương thảy vui tâm",
+    "vi": "Ác vàng tây lặn thỏ đông lên\nNhật nguyệt tuần hoàn mãi vững bền\nTăng đạo xin về đều thuận lợi\nSĩ nông công cổ việc đều nên",
     "en": "",
     "zh": ""
    },
@@ -666,7 +683,8 @@
    },
    "giai_prose": {
     "vi": "Mặt trời lặn tây, thỏ ngọc mọc đông, ngày đêm xoay vần từ xưa đến nay. Tăng đạo được quẻ đều lợi, sĩ nông công thương ai cũng vui. Lời bàn: đạo trời có nhịp, ngày rồi đêm, đêm rồi ngày. Người thuận theo nhịp ấy thì việc gì cũng xuôi. Quẻ rất tốt, nhưng cái tốt đến từ sự đều đặn: làm đúng lúc, nghỉ đúng lúc, không vội không trễ."
-   }
+   },
+   "verse_v1": "Ác vàng tây lặn thỏ đông lâm\nNgày tháng tuần hoàn suốt cổ kim\nTăng đạo được này đều thuận lợi\nSĩ nông công thương thảy vui tâm"
   },
   {
    "no": 19,
@@ -684,7 +702,7 @@
     "zh": "子儀封王"
    },
    "verse": {
-    "vi": "Ghềnh nước chảy xiết thả thuyền đi\nGió dữ nổi sóng biết làm gì\nHãy đợi sóng yên khi gió lặng\nChở thuyền về bến chẳng nguy chi",
+    "vi": "Ghềnh xiết đầu khe thả mảng đi\nCuồng phong nổi sóng muốn làm chi\nChờ khi sóng lặng yên cơn gió\nVững lái thuyền về chẳng hiểm nguy",
     "en": "",
     "zh": ""
    },
@@ -703,7 +721,8 @@
    },
    "giai_prose": {
     "vi": "Thả thuyền nơi đầu ghềnh nước xiết, gió dữ sóng to biết làm sao. Đợi khi sóng lặng gió dừng, chở thuyền về vững không còn nguy. Lời bàn: Binh pháp nói \"biết lúc nào nên đánh, lúc nào không nên đánh thì thắng\". Can đảm không phải là lao vào bão, mà là biết chờ. Giữ thuyền chắc, giữ lòng bình, sóng nào rồi cũng lặng."
-   }
+   },
+   "verse_v1": "Ghềnh nước chảy xiết thả thuyền đi\nGió dữ nổi sóng biết làm gì\nHãy đợi sóng yên khi gió lặng\nChở thuyền về bến chẳng nguy chi"
   },
   {
    "no": 20,
@@ -721,7 +740,7 @@
     "zh": "姜太公遇文王"
    },
    "verse": {
-    "vi": "Mưa xuân dai dẳng mới vừa tạnh\nThỏ ngọc ác vàng dần rạng minh\nViệc cũ đã xong việc mới thuận\nMột bước nhảy vào cõi Bồng Doanh",
+    "vi": "Mưa xuân dằng dặc mới trời thanh\nThỏ ngọc ác vàng rạng tốt lành\nViệc cũ đã xong việc mới toại\nPhút giây một bước tới Bồng Doanh",
     "en": "",
     "zh": ""
    },
@@ -740,7 +759,8 @@
    },
    "giai_prose": {
     "vi": "Mùa xuân mưa dầm nay vừa tạnh, trăng sao dần sáng tỏ. Việc cũ đã xong, việc mới cũng thành, chẳng mấy chốc nhảy vào cõi tiên Bồng Lai. Tích Khương Thái Công gặp Văn Vương. Lời bàn: sau cơn mưa trời lại sáng, đó là lẽ thường của tạo hoá. Người kiên nhẫn qua mùa mưa sẽ được hưởng nắng. Đây là lúc khép lại chuyện cũ và mạnh dạn mở trang mới."
-   }
+   },
+   "verse_v1": "Mưa xuân dai dẳng mới vừa tạnh\nThỏ ngọc ác vàng dần rạng minh\nViệc cũ đã xong việc mới thuận\nMột bước nhảy vào cõi Bồng Doanh"
   },
   {
    "no": 21,
@@ -758,7 +778,7 @@
     "zh": "李旦龍鳳配合"
    },
    "verse": {
-    "vi": "Âm dương hoà hợp bởi do thiên\nGái gả trai cưới há ngẫu nhiên\nHãy xem rồng rắn đang chuyển động\nGấu bi báo mộng hỷ đoàn viên",
+    "vi": "Âm dương hợp đạo bởi do thiên\nNữ giá nam hôn há ngẫu nhiên\nHãy đợi năm rồng năm rắn đến\nGấu bi báo mộng hỉ đoàn viên",
     "en": "",
     "zh": ""
    },
@@ -777,7 +797,8 @@
    },
    "giai_prose": {
     "vi": "Âm dương hợp đạo đều do trời, trai cưới gái gả đâu phải ngẫu nhiên. Hãy xem rồng rắn chuyển động, mộng gấu báo tin vui đoàn viên. Lời bàn: Trung Dung nói đạo quân tử bắt đầu từ đạo vợ chồng. Duyên là trời định, nhưng giữ duyên là việc của người. Quẻ rất tốt cho hôn nhân, gia đạo; hãy trân trọng và vun đắp bằng sự tôn trọng mỗi ngày."
-   }
+   },
+   "verse_v1": "Âm dương hoà hợp bởi do thiên\nGái gả trai cưới há ngẫu nhiên\nHãy xem rồng rắn đang chuyển động\nGấu bi báo mộng hỷ đoàn viên"
   },
   {
    "no": 22,
@@ -795,7 +816,7 @@
     "zh": "六郎逢救"
    },
    "verse": {
-    "vi": "Ruộng nương bốn phía khô nứt nẻ\nHạn lâu bỗng đổ trận mưa dầm\nHoa trái cỏ non đều tươi mát\nMới biết giọt mưa giá vạn kim",
+    "vi": "Đồng ruộng bốn bề khô nứt nẻ\nHạn lâu bỗng gặp trận cam lâm\nHoa màu cây cỏ đều tươi thắm\nMới biết mưa lành quý tựa trầm",
     "en": "",
     "zh": ""
    },
@@ -814,7 +835,8 @@
    },
    "giai_prose": {
     "vi": "Ruộng đồng bốn phía khô cằn, hạn lâu bỗng có mưa ba ngày. Hoa trái cỏ cây đều tươi tốt, mới biết một trận mưa đáng nghìn vàng. Tích Lục Lang được cứu. Lời bàn: khi khó khăn nhất cũng là lúc sự giúp đỡ quý nhất. Đừng tuyệt vọng giữa mùa hạn. Và khi đã được mưa, hãy nhớ mình cũng có thể làm \"trận mưa\" cho người khác."
-   }
+   },
+   "verse_v1": "Ruộng nương bốn phía khô nứt nẻ\nHạn lâu bỗng đổ trận mưa dầm\nHoa trái cỏ non đều tươi mát\nMới biết giọt mưa giá vạn kim"
   },
   {
    "no": 23,
@@ -832,7 +854,7 @@
     "zh": "懷德招親"
    },
    "verse": {
-    "vi": "Muốn vin cành quế cõi cung trăng\nLo chi cửa trời chẳng mở toang\nMưu cầu mọi việc tin vui tốt\nCao nhân tự đến giúp sẵn sàng",
+    "vi": "Muốn vin cành quế cung trăng đến\nHá sợ thiên môn chẳng mở khai\nMưu tính mọi đường tin tức tốt\nCao nhân đưa đến tự non lai",
     "en": "",
     "zh": ""
    },
@@ -851,7 +873,8 @@
    },
    "giai_prose": {
     "vi": "Muốn vin cành quế lên cung trăng, lo gì cửa trời không mở. Mưu cầu đều có tin tốt, người tài tự đưa đến đầu non. Lời bàn: chí cao là tốt, nhưng thang phải đặt từng bậc. Người xưa \"bẻ quế cung trăng\" là đỗ đạt sau mười năm đèn sách. Chuẩn bị đầy đủ thì cửa tự mở, người giúp tự đến."
-   }
+   },
+   "verse_v1": "Muốn vin cành quế cõi cung trăng\nLo chi cửa trời chẳng mở toang\nMưu cầu mọi việc tin vui tốt\nCao nhân tự đến giúp sẵn sàng"
   },
   {
    "no": 24,
@@ -869,7 +892,7 @@
     "zh": "殷郊遇師"
    },
    "verse": {
-    "vi": "Chẳng thành xóm giềng chẳng thành gia\nBọt nước người si tựa hoa phai\nNếu hỏi ơn trên khó cậy sức\nRốt cuộc rối bời tựa sợi gai",
+    "vi": "Láng giềng chẳng được chẳng nên gia\nBọt nước người si tựa rụng hoa\nNếu hỏi ơn trên khôn cậy sức\nĐến cùng muôn sự rối như ma",
     "en": "",
     "zh": ""
    },
@@ -888,7 +911,8 @@
    },
    "giai_prose": {
     "vi": "Chẳng thành xóm, chẳng thành nhà, như bọt nước, như hoa rơi. Hỏi đến ơn trên khó được sức, rốt cuộc việc rối như gai. Lời bàn: nhà Phật nói mọi khổ đều do duyên chưa đủ. Khi việc rối như tơ vò, kéo mạnh chỉ thêm rối. Hãy ngồi yên, gỡ từng mối một, xét lại những mối quan hệ và kế hoạch. Gỡ được một nút là nhẹ được một phần."
-   }
+   },
+   "verse_v1": "Chẳng thành xóm giềng chẳng thành gia\nBọt nước người si tựa hoa phai\nNếu hỏi ơn trên khó cậy sức\nRốt cuộc rối bời tựa sợi gai"
   },
   {
    "no": 25,
@@ -906,7 +930,7 @@
     "zh": "伍子胥過昭關"
    },
    "verse": {
-    "vi": "Đã vượt hiểm nguy biết mấy trùng\nTừ nay trải bước chẳng còn hung\nLòng khoan tự có mưu khoan khoái\nGặp được cao nhân giúp vẹn công",
+    "vi": "Qua khỏi hiểm nguy biết mấy trùng\nTừ nay vững bước chẳng còn hung\nKhoan tâm tự có khoan tâm kế\nGặp được cao nhân giúp sức cùng",
     "en": "",
     "zh": ""
    },
@@ -925,7 +949,8 @@
    },
    "giai_prose": {
     "vi": "Đã qua không biết bao lớp lo nguy, từ nay trở đi không còn hung hiểm. Lòng rộng tự có kế rộng, được người cao giúp giữ công lành. Tích Ngũ Tử Tư qua ải Chiêu Quan. Lời bàn: người qua được cơn nguy thường trưởng thành hơn. \"Tâm khoan thì kế khoan\": lòng rộng mở thì lối ra cũng mở. Hãy giữ lạc quan và biết ơn những người đã đứng bên mình."
-   }
+   },
+   "verse_v1": "Đã vượt hiểm nguy biết mấy trùng\nTừ nay trải bước chẳng còn hung\nLòng khoan tự có mưu khoan khoái\nGặp được cao nhân giúp vẹn công"
   },
   {
    "no": 26,
@@ -943,7 +968,7 @@
     "zh": "鍾馗得道"
    },
    "verse": {
-    "vi": "Trên dưới truyền tin thảy mịt mù\nChân trời nhận được một phong thư\nTrong thư hứa hẹn công danh việc\nChờ đến cuối cùng chỉ hão hư",
+    "vi": "Trên dưới truyền tin việc thảy hư\nChân trời nhận được một phong thư\nTrong thư hứa chuyện công danh lớn\nRốt lại sau cùng chẳng có dư",
     "en": "",
     "zh": ""
    },
@@ -962,7 +987,8 @@
    },
    "giai_prose": {
     "vi": "Tin tức trên dưới truyền đến đều hư, chân trời nhận được một phong thư. Thư hứa cho công danh, nhưng chờ đến cuối vẫn là không. Tích Chung Quỳ đắc đạo. Lời bàn: Phật dạy chớ chấp vào lời, hãy nhìn vào việc. Lời hứa chưa thành việc thì chỉ là mây. Đừng xây nhà trên lời hứa; hãy tự mình gây dựng, có thêm ai giúp thì là phúc, không có thì mình vẫn đứng vững."
-   }
+   },
+   "verse_v1": "Trên dưới truyền tin thảy mịt mù\nChân trời nhận được một phong thư\nTrong thư hứa hẹn công danh việc\nChờ đến cuối cùng chỉ hão hư"
   },
   {
    "no": 27,
@@ -980,7 +1006,7 @@
     "zh": "劉基諫主"
    },
    "verse": {
-    "vi": "Một mưu một dụng một thời cơ\nLo trước ngờ sau chẳng dám đi\nThời đến tự nhiên gặp quý trợ\nVách sắt tường đồng chẳng ngại gì",
+    "vi": "Một mưu một dụng một lần cơ\nLo trước ngờ sau dạ ngẩn ngơ\nThời đến tự nhiên người quý giúp\nTường đồng vách sắt chốn nương nhờ",
     "en": "",
     "zh": ""
    },
@@ -999,7 +1025,8 @@
    },
    "giai_prose": {
     "vi": "Một mưu, một dụng, một lần cơ hội; lo sau ngờ trước chẳng dám làm. Thời đến tự nhiên gặp quý nhân, như tường bạc vách sắt ở yên. Tích Lưu Cơ can vua. Lời bàn: người xưa nói \"do dự là kẻ thù của thành công\". Suy tính là tốt, nhưng tính mãi thì lỡ thời. Đã chuẩn bị kỹ thì cứ quyết, thời và người sẽ tới giúp."
-   }
+   },
+   "verse_v1": "Một mưu một dụng một thời cơ\nLo trước ngờ sau chẳng dám đi\nThời đến tự nhiên gặp quý trợ\nVách sắt tường đồng chẳng ngại gì"
   },
   {
    "no": 28,
@@ -1017,7 +1044,7 @@
     "zh": "包公尋李后"
    },
    "verse": {
-    "vi": "Phương đông trăng mọc đẹp thiền quyên\nChốc lát mây che khuyết nửa bên\nChớ bảo tròn rồi lại khuyết mãi\nChỗ khuyết rồi ra lại vẹn tuyền",
+    "vi": "Phương đông trăng mọc đẹp thuyền quyên\nKhoảnh khắc mây che khuyết nửa biên\nChớ bảo tròn rồi lại khuyết mãi\nNên hay khuyết đó lại tròn viên",
     "en": "",
     "zh": ""
    },
@@ -1036,7 +1063,8 @@
    },
    "giai_prose": {
     "vi": "Trăng mọc phương đông đang đẹp, bỗng chốc mây che nửa vầng. Chớ nói tròn rồi lại khuyết, chỗ khuyết rồi sẽ lại tròn. Tích Bao Công tìm Lý hậu. Lời bàn: mây không giết được trăng, chỉ che đi một lúc. Cái khuyết trong đời là tạm, cái tròn mới là bản chất. Giữ lòng kiên nhẫn như trăng, đi hết đường mây thì sáng lại vẹn toàn."
-   }
+   },
+   "verse_v1": "Phương đông trăng mọc đẹp thiền quyên\nChốc lát mây che khuyết nửa bên\nChớ bảo tròn rồi lại khuyết mãi\nChỗ khuyết rồi ra lại vẹn tuyền"
   },
   {
    "no": 29,
@@ -1054,7 +1082,7 @@
     "zh": "趙子龍救阿斗"
    },
    "verse": {
-    "vi": "Kiếm quý rời bao sáng rực trời\nTrong bao chẳng để bụi hoen chi\nQuý nhân tận tay nâng đỡ dậy\nGiữ mình vững chắc chớ hồ nghi",
+    "vi": "Kiếm báu hào quang thoát vỏ thì\nTrong bao nào để bụi trần khi\nQuý nhân thân thủ đề huề dậy\nHộ thể phòng thân chớ ngại nghi",
     "en": "",
     "zh": ""
    },
@@ -1073,7 +1101,8 @@
    },
    "giai_prose": {
     "vi": "Kiếm báu toả sáng khi ra khỏi hộp, trong hộp chẳng hề bị bụi lấn. Quý nhân tự tay nâng đỡ, cứ yên tâm phòng thân, đừng ngờ vực. Tích Triệu Tử Long cứu A Đẩu. Lời bàn: kiếm tốt được rèn lâu ngày trong lò. Khi đã đủ tài thì đừng tự giấu mình mãi; ra khỏi hộp đúng lúc là biết dùng thời. Có người dìu dắt, hãy tự tin mà bước."
-   }
+   },
+   "verse_v1": "Kiếm quý rời bao sáng rực trời\nTrong bao chẳng để bụi hoen chi\nQuý nhân tận tay nâng đỡ dậy\nGiữ mình vững chắc chớ hồ nghi"
   },
   {
    "no": 30,
@@ -1091,7 +1120,7 @@
     "zh": "楚懷王入秦武關"
    },
    "verse": {
-    "vi": "Khuyên người chớ có cậy người cầu\nNhư hạc bay vào tên nấp sâu\nNhư đi đốn củi rắn rình cỏ\nSợ gặp tay độc cũng đáng âu",
+    "vi": "Khuyên người chớ hướng kẻ ngoài cầu\nHạc mới bay về gặp tiễn đầu\nKiếm củi lên rừng xà ẩn cỏ\nE người độc thủ đáng âu sầu",
     "en": "",
     "zh": ""
    },
@@ -1110,7 +1139,8 @@
    },
    "giai_prose": {
     "vi": "Khuyên bạn chớ cầu xin người khác, như hạc bay đến gặp tên ngầm. Như đi hái củi, rắn nấp trong cỏ, sợ gặp độc thủ cũng đáng lo. Lời bàn: Lão Tử dạy \"tri túc bất nhục\", biết đủ thì không nhục. Khi cầu cạnh nơi không rõ, dễ gặp điều không lành. Quẻ khuyên cẩn trọng, tự lực, kiểm chứng trước khi tin. Thận trọng hôm nay là bình an ngày mai."
-   }
+   },
+   "verse_v1": "Khuyên người chớ có cậy người cầu\nNhư hạc bay vào tên nấp sâu\nNhư đi đốn củi rắn rình cỏ\nSợ gặp tay độc cũng đáng âu"
   },
   {
    "no": 31,
@@ -1128,7 +1158,7 @@
     "zh": "佛印會東坡、達摩面壁"
    },
    "verse": {
-    "vi": "Thanh nhàn vô sự lặng yên ngồi\nĐói ăn mệt ngủ thế là thôi\nBuông nhẹ thân tâm đừng vội vã\nẮt chẳng tai ương hoạ đến nơi",
+    "vi": "Thanh nhàn vô sự tĩnh ngồi yên\nĐói đến thì ăn mỏi ngủ liền\nBuông bỏ thân tâm đừng vội vã\nẮt không tai hoạ đến làm phiền",
     "en": "",
     "zh": ""
    },
@@ -1147,7 +1177,8 @@
    },
    "giai_prose": {
     "vi": "Thanh nhàn vô sự ngồi chốn tĩnh, đói thì ăn, mệt thì nằm. Buông thân tâm xuống chẳng cần vội, ắt không gặp tai ương. Tích Đạt Ma diện bích, Phật Ấn gặp Tô Đông Pha. Lời bàn: đây là quẻ của Thiền. Thiền sư nói \"đói ăn mệt ngủ\", đạo ở ngay trong đời thường. Có lúc tiến không bằng dừng, làm không bằng nghỉ. Hãy cho thân tâm được thở, sức sẽ hồi lại."
-   }
+   },
+   "verse_v1": "Thanh nhàn vô sự lặng yên ngồi\nĐói ăn mệt ngủ thế là thôi\nBuông nhẹ thân tâm đừng vội vã\nẮt chẳng tai ương hoạ đến nơi"
   },
   {
    "no": 32,
@@ -1165,7 +1196,7 @@
     "zh": "劉備求賢"
    },
    "verse": {
-    "vi": "Đường trước mênh mang việc đáng nghi\nNgọc ẩn trong đá có ai tri\nMột sớm thợ hay bổ rõ rệt\nMới hay ngọc biếc quý vô bì",
+    "vi": "Mịt mịt đường xa việc đáng nghi\nNgọc tàng trong đá có ai tri\nMột mai thợ giỏi ra tay bổ\nMới thấy bên trong ngọc biếc kỳ",
     "en": "",
     "zh": ""
    },
@@ -1184,7 +1215,8 @@
    },
    "giai_prose": {
     "vi": "Đường phía trước mênh mang đáng ngờ, ngọc giấu trong đá ai hay. Một sớm bề tôi giỏi bổ ra, mới biết bên trong là ngọc biếc lạ. Tích Lưu Bị cầu hiền. Lời bàn: viên ngọc chưa được mài thì người ta chỉ thấy đá. Đừng buồn khi chưa được biết đến; hãy tìm đến người hiểu nghề, người có con mắt tinh. Giá trị thật sớm muộn cũng lộ."
-   }
+   },
+   "verse_v1": "Đường trước mênh mang việc đáng nghi\nNgọc ẩn trong đá có ai tri\nMột sớm thợ hay bổ rõ rệt\nMới hay ngọc biếc quý vô bì"
   },
   {
    "no": 33,
@@ -1202,7 +1234,7 @@
     "zh": "鮑叔進管仲"
    },
    "verse": {
-    "vi": "Đá giấu ngọc lành ở giữa tâm\nCó người chỉ lối chẳng cần tầm\nĐợi bậc cao nhân về giảng giải\nNhư mưa lành mát rửa lo thầm",
+    "vi": "Đá giữ ngọc lành ở giữa tâm\nCó người chỉ lối há ngoài tầm\nCao nhân đến lúc ra tay mổ\nNhư trận mưa thiêng gội sạch khâm",
     "en": "",
     "zh": ""
    },
@@ -1221,7 +1253,8 @@
    },
    "giai_prose": {
     "vi": "Đá chứa ngọc đẹp ở giữa lòng, đã được chỉ thì cần gì tìm bên ngoài. Đợi người cao đến mổ xẻ, như mưa thiêng rửa sạch phiền muộn. Tích Bào Thúc tiến cử Quản Trọng. Lời bàn: câu trả lời đã ở trong ta, chỉ thiếu một người giúp nhìn rõ. Biết lắng nghe lời khuyên đúng, như Quản Trọng gặp Bào Thúc, thì phiền não tan như được mưa gội."
-   }
+   },
+   "verse_v1": "Đá giấu ngọc lành ở giữa tâm\nCó người chỉ lối chẳng cần tầm\nĐợi bậc cao nhân về giảng giải\nNhư mưa lành mát rửa lo thầm"
   },
   {
    "no": 34,
@@ -1239,7 +1272,7 @@
     "zh": "桃園結義"
    },
    "verse": {
-    "vi": "Ra vào hành xử lễ nghĩa cung\nLời ắt trung lương nghe ắt thông\nTrong dạ rõ ràng đều thấu suốt\nSáng như vầng nhật giữa tầng không",
+    "vi": "Ra vào lễ nghĩa giữ khiêm cung\nNói ắt trung lương nghe ắt thông\nDạ đã sáng soi đều thấu suốt\nQuang minh như nhật giữa tầng không",
     "en": "",
     "zh": ""
    },
@@ -1258,7 +1291,8 @@
    },
    "giai_prose": {
     "vi": "Ra vào hành xử đều lễ nghĩa cung kính, nói thì trung lương, nghe thì sáng suốt. Trong lòng thông suốt mọi lẽ, sáng như mặt trời giữa trưa. Tích kết nghĩa vườn đào. Lời bàn: Nho gia lấy nhân, nghĩa, lễ, trí, tín làm gốc. Người sống đủ năm điều ấy thì đi đâu cũng sáng. Quẻ rất tốt, nhắc ta rằng phúc lành không ở ngoài, mà ở cách mình đối đãi với người."
-   }
+   },
+   "verse_v1": "Ra vào hành xử lễ nghĩa cung\nLời ắt trung lương nghe ắt thông\nTrong dạ rõ ràng đều thấu suốt\nSáng như vầng nhật giữa tầng không"
   },
   {
    "no": 35,
@@ -1276,7 +1310,7 @@
     "zh": "唐僧取經"
    },
    "verse": {
-    "vi": "Áo mũ chỉnh tề nếp tổ tông\nTưởng là vô ích lại nên công\nQuét sạch gai góc trên đường cản\nBa người bàn bạc ý chung lòng",
+    "vi": "Áo mũ chỉnh tề nối tổ phong\nTưởng rằng vô ích lại thành công\nĐường đi quét sạch bao gai góc\nBa kẻ bàn chung ý thảy đồng",
     "en": "",
     "zh": ""
    },
@@ -1295,7 +1329,8 @@
    },
    "giai_prose": {
     "vi": "Chỉnh lại áo mũ giữ nếp xưa, tưởng không công mà hoá có công. Quét sạch gai góc trên đường, ba người cùng bàn việc thành. Tích Đường Tăng thỉnh kinh. Lời bàn: Đường Tăng một mình không tới được Tây Thiên, phải có đồng hành. Việc lớn cần nhiều người cùng chí hướng. Giữ gìn nề nếp, tôn trọng người cùng làm, gai góc nào cũng dọn được."
-   }
+   },
+   "verse_v1": "Áo mũ chỉnh tề nếp tổ tông\nTưởng là vô ích lại nên công\nQuét sạch gai góc trên đường cản\nBa người bàn bạc ý chung lòng"
   },
   {
    "no": 36,
@@ -1313,7 +1348,7 @@
     "zh": "湘子遇寶"
    },
    "verse": {
-    "vi": "Bệnh tật kiện tụng chớ lo âu\nCủa cải đất thực cứ việc cầu\nNhư vượn bị xích vừa tháo khoá\nVề nơi động tiên mặc chơi đâu",
+    "vi": "Bệnh tật kiện thưa chẳng phải âu\nRuộng vườn của cải thảy nên cầu\nKhoá vàng buộc vượn nay vừa tháo\nTrở lại động tiên mặc dạo đâu",
     "en": "",
     "zh": ""
    },
@@ -1332,7 +1367,8 @@
    },
    "giai_prose": {
     "vi": "Bệnh tật, kiện tụng trước mắt chẳng cần lo, tiền của chốn thực có thể cầu. Như vượn được tháo khoá vàng, được về động tiên thong dong đi lại. Tích Tương Tử gặp báu. Lời bàn: tâm như con vượn, khi bị trói thì vùng vẫy khổ sở, khi được cởi thì an nhiên. Lo âu sắp được tháo, hãy biết thả lỏng, hưởng điều tốt một cách bình thản."
-   }
+   },
+   "verse_v1": "Bệnh tật kiện tụng chớ lo âu\nCủa cải đất thực cứ việc cầu\nNhư vượn bị xích vừa tháo khoá\nVề nơi động tiên mặc chơi đâu"
   },
   {
    "no": 37,
@@ -1350,7 +1386,7 @@
     "zh": "李靖歸山"
    },
    "verse": {
-    "vi": "Muốn hỏi thân an vận thái khi\nNgọn đèn trước gió chẳng hợp gì\nChi bằng thu xếp vào nhà kín\nLửa khỏi chao nghiêng đợi lúc thì",
+    "vi": "Muốn hỏi thân yên vận thái thì\nĐèn chong trước gió chẳng tương nghi\nChi bằng thu xếp vào nhà kín\nKhỏi để đèn lay lặng đợi kỳ",
     "en": "",
     "zh": ""
    },
@@ -1369,7 +1405,8 @@
    },
    "giai_prose": {
     "vi": "Muốn hỏi khi nào thân yên vận tốt, như ngọn đèn trước gió chẳng nên. Chi bằng thu xếp ngồi trong nhà sâu, mong tránh lửa lay, đợi nơi tĩnh lặng. Tích Lý Tĩnh về núi. Lời bàn: ngọn đèn muốn sáng lâu phải tránh gió. Có lúc giữ là khôn hơn tiến. Lùi về để giữ sức không phải hèn nhát, mà là biết thời. Tĩnh rồi mới định, định rồi mới an."
-   }
+   },
+   "verse_v1": "Muốn hỏi thân an vận thái khi\nNgọn đèn trước gió chẳng hợp gì\nChi bằng thu xếp vào nhà kín\nLửa khỏi chao nghiêng đợi lúc thì"
   },
   {
    "no": 38,
@@ -1387,7 +1424,7 @@
     "zh": "淮陰侯背楚歸漢"
    },
    "verse": {
-    "vi": "Gương trăng giữa trời vừa khỏi hộp\nChốc lát mây mù tối mê ly\nYên lòng chờ đợi mây trôi hết\nĐổi lối cho vừa ắt có thì",
+    "vi": "Gương nguyệt giữa trời mới hiện thì\nPhút giây mây phủ tối mê ly\nKhoan tâm chờ đợi mây tan hết\nĐổi mới hợp thời việc ắt vi",
     "en": "",
     "zh": ""
    },
@@ -1406,7 +1443,8 @@
    },
    "giai_prose": {
     "vi": "Trăng như gương ra khỏi hộp, chốc lát mây mù mờ mịt. Yên lòng chờ mây trôi qua, đổi cách cho hợp thì có thể mong. Tích Hàn Tín bỏ Sở theo Hán. Lời bàn: Hàn Tín không được trọng dụng ở Sở nhưng thành danh ở Hán. Khi đường này mờ, có thể là lúc thay đổi cách làm. Đừng nản vì mây, hãy điều chỉnh mà đi tiếp."
-   }
+   },
+   "verse_v1": "Gương trăng giữa trời vừa khỏi hộp\nChốc lát mây mù tối mê ly\nYên lòng chờ đợi mây trôi hết\nĐổi lối cho vừa ắt có thì"
   },
   {
    "no": 39,
@@ -1424,7 +1462,7 @@
     "zh": "姜女尋夫"
    },
    "verse": {
-    "vi": "Tin tức chân trời khó hỏi han\nChớ đem lòng riêng cố mong cầu\nNếu đem hòn đá mài thành kính\nUổng phí tinh thần chẳng được đâu",
+    "vi": "Tin tức phương xa hỏi được đâu\nLòng riêng chớ gượng cố mong cầu\nNếu đem đá cục mài làm kính\nUổng phí tinh thần khổ dạ sầu",
     "en": "",
     "zh": ""
    },
@@ -1443,7 +1481,8 @@
    },
    "giai_prose": {
     "vi": "Tin tức nơi chân trời khó hỏi, chớ vì lòng riêng mà cố cầu. Nếu đem đá mài làm gương, uổng phí tinh thần một phen. Tích Mạnh Khương tìm chồng. Lời bàn: nhà Phật nói khổ vì \"cầu bất đắc\", cầu mà không được. Có những điều không phải do sức mình quyết. Biết buông điều không thể, để dồn sức cho điều có thể, ấy là trí tuệ."
-   }
+   },
+   "verse_v1": "Tin tức chân trời khó hỏi han\nChớ đem lòng riêng cố mong cầu\nNếu đem hòn đá mài thành kính\nUổng phí tinh thần chẳng được đâu"
   },
   {
    "no": 40,
@@ -1461,7 +1500,7 @@
     "zh": "武則天登位"
    },
    "verse": {
-    "vi": "Vầng hồng tây lặn thỏ đông sinh\nÂm trưởng dương tiêu ấy hai hình\nNếu là phụ nữ gieo quẻ ấy\nThêm phúc thêm lộc thoả tâm tình",
+    "vi": "Vầng hồng tây lặn thỏ đông sinh\nÂm thịnh dương suy ấy lưỡng hình\nNếu được nữ nhân xin quẻ ấy\nThêm phần phúc lộc thoả tâm tình",
     "en": "",
     "zh": ""
    },
@@ -1480,7 +1519,8 @@
    },
    "giai_prose": {
     "vi": "Vầng hồng lặn tây, thỏ ngọc mọc đông, âm lớn dương lui là hai hình thái. Nếu là phụ nữ được quẻ này, thêm phúc lộc vừa ý. Tích Võ Tắc Thiên lên ngôi. Lời bàn: âm dương thay nhau là lẽ trời. Có lúc cần cứng, có lúc cần mềm. Quẻ thuận cho nữ giới và những việc đòi hỏi sự khéo léo, tinh tế, nhẫn nại. Mềm mà không yếu, ấy là sức mạnh."
-   }
+   },
+   "verse_v1": "Vầng hồng tây lặn thỏ đông sinh\nÂm trưởng dương tiêu ấy hai hình\nNếu là phụ nữ gieo quẻ ấy\nThêm phúc thêm lộc thoả tâm tình"
   },
   {
    "no": 41,
@@ -1498,7 +1538,7 @@
     "zh": "董卓收呂布"
    },
    "verse": {
-    "vi": "Muôn việc tốt lành người phải nhớ\nKẻo như nhận giặc làm cháu con\nChớ tham trước mắt chút ngọt ngào\nLo sau này lại chịu héo hon",
+    "vi": "Muôn điều tốt lắm nhớ cho tròn\nChớ nhận giặc gian tưởng đứa con\nTrước mắt chớ tham chút ngọt nhỏ\nMai sau cay đắng mấy cho mòn",
     "en": "",
     "zh": ""
    },
@@ -1517,7 +1557,8 @@
    },
    "giai_prose": {
     "vi": "Bao điều tốt bạn nên ghi nhớ, như nhận giặc làm con. Chớ tham chút ngọt trước mắt, kẻo sau này phải chịu khổ. Tích Đổng Trác nhận Lã Bố. Lời bàn: Đổng Trác tin Lã Bố vì chút lợi, cuối cùng mất mạng vì chính người ấy. Ngọt ngào quá thường giấu điều đắng. Hãy nhìn xa, xét người qua việc làm lâu dài, chớ qua lời ngon."
-   }
+   },
+   "verse_v1": "Muôn việc tốt lành người phải nhớ\nKẻo như nhận giặc làm cháu con\nChớ tham trước mắt chút ngọt ngào\nLo sau này lại chịu héo hon"
   },
   {
    "no": 42,
@@ -1535,7 +1576,7 @@
     "zh": "溫公入相"
    },
    "verse": {
-    "vi": "Ơn vua rưới khắp thấm vô biên\nCầu khấn chở che chẳng thiên riêng\nHết thảy chúng sinh đều hưởng phúc\nCùng chia lợi lạc vẹn đôi bên",
+    "vi": "Ơn người ban xuống thấm vô biên\nKhấn nguyện chở che chẳng lệch thiên\nMuôn vật hữu tình đều hưởng thụ\nCùng chung lợi lạc thảy chu tuyền",
     "en": "",
     "zh": ""
    },
@@ -1554,7 +1595,8 @@
    },
    "giai_prose": {
     "vi": "Ơn vua rưới khắp không bờ, cầu khấn không thiên lệch ai. Mọi loài hữu tình đều thụ hưởng, cùng được lợi lạc vẹn toàn. Tích Tư Mã Ôn Công làm tướng. Lời bàn: như mưa xuống không chọn ruộng ai, phúc lành lan khắp. Quẻ rất tốt, và nhắc rằng khi được hưởng phúc, hãy chia cho người quanh mình; phúc chia ra thì phúc càng lớn."
-   }
+   },
+   "verse_v1": "Ơn vua rưới khắp thấm vô biên\nCầu khấn chở che chẳng thiên riêng\nHết thảy chúng sinh đều hưởng phúc\nCùng chia lợi lạc vẹn đôi bên"
   },
   {
    "no": 43,
@@ -1572,7 +1614,7 @@
     "zh": "行者得道"
    },
    "verse": {
-    "vi": "Đất trời giao thái vạn vật tân\nMuôn hình muôn sắc vui tinh thần\nMuôn vàn cảnh vật đều tươi đẹp\nViệc việc hài hoà vừa ý nhân",
+    "vi": "Trời đất giao hoà vạn vật tân\nHình nào sắc nấy tự di thần\nSum la vạn tượng đều tươi đẹp\nViệc việc thuận hoà vừa ý nhân",
     "en": "",
     "zh": ""
    },
@@ -1591,7 +1633,8 @@
    },
    "giai_prose": {
     "vi": "Trời đất giao hoà, vạn vật đổi mới; tự hình tự sắc, tự vui tinh thần. Muôn hình vạn tượng đều rực rỡ, việc việc hài hoà vừa lòng người. Tích Hành Giả đắc đạo. Lời bàn: Kinh Dịch gọi quẻ Thái là trời đất giao hoà. Đây là lúc mọi điều thuận, như mùa xuân muôn hoa cùng nở. Hãy khởi sự việc tốt, giữ lòng hoà để cái thuận được lâu."
-   }
+   },
+   "verse_v1": "Đất trời giao thái vạn vật tân\nMuôn hình muôn sắc vui tinh thần\nMuôn vàn cảnh vật đều tươi đẹp\nViệc việc hài hoà vừa ý nhân"
   },
   {
    "no": 44,
@@ -1609,7 +1652,7 @@
     "zh": "周郎赤壁敗曹軍"
    },
    "verse": {
-    "vi": "Cờ gặp đối thủ phải giấu mưu\nĐen trắng trên bàn chửa phân chi\nMuốn biết rốt cùng ai thắng bại\nPhải đi trước một nước hợp thì",
+    "vi": "Cờ gặp tay ngang khéo giấu cơ\nTrên bàn đen trắng chửa phân cờ\nMuốn hay ai thắng ai thua đó\nNước trước nhìn thời liệu lúc chờ",
     "en": "",
     "zh": ""
    },
@@ -1628,7 +1671,8 @@
    },
    "giai_prose": {
     "vi": "Cờ gặp đối thủ phải giấu mưu, đen trắng trên bàn chưa phân định. Muốn biết rốt cuộc ai thắng thua, phải đi trước một nước hợp thời. Tích Chu Du phá Tào ở Xích Bích. Lời bàn: cạnh tranh không đáng sợ, đáng sợ là thiếu chuẩn bị. Bình tĩnh quan sát, giữ kín ý, chọn thời điểm. Người thắng không phải người mạnh nhất mà là người đi đúng lúc."
-   }
+   },
+   "verse_v1": "Cờ gặp đối thủ phải giấu mưu\nĐen trắng trên bàn chửa phân chi\nMuốn biết rốt cùng ai thắng bại\nPhải đi trước một nước hợp thì"
   },
   {
    "no": 45,
@@ -1646,7 +1690,7 @@
     "zh": "仁宗認母、張良受書"
    },
    "verse": {
-    "vi": "Dịu dàng vốn dĩ thắng cương cường\nNhà tích điều lành thật cát xương\nNếu ai được gặp quẻ này đó\nNhư khát gặp ngay chén quỳnh tương",
+    "vi": "Ôn nhu vốn dĩ thắng cường cương\nTích thiện nhà ai đại cát xương\nNếu có người xin được quẻ ấy\nKhác nào khát gặp nước quỳnh tương",
     "en": "",
     "zh": ""
    },
@@ -1665,7 +1709,8 @@
    },
    "giai_prose": {
     "vi": "Mềm mỏng tự nhiên thắng cứng rắn, nhà tích thiện rất tốt lành. Nếu có ai được quẻ này, như đang khát gặp được nước quỳnh. Tích Nhân Tông nhận mẹ, Trương Lương nhận sách. Lời bàn: Lão Tử nói \"nước mềm nhất mà thắng được đá cứng nhất\". Nhà nào tích thiện ắt có dư phúc. Quẻ rất tốt, phúc đến đúng lúc cần, nhờ cái đức hiền hoà đã gieo."
-   }
+   },
+   "verse_v1": "Dịu dàng vốn dĩ thắng cương cường\nNhà tích điều lành thật cát xương\nNếu ai được gặp quẻ này đó\nNhư khát gặp ngay chén quỳnh tương"
   },
   {
    "no": 46,
@@ -1683,7 +1728,7 @@
     "zh": "渭水釣魚"
    },
    "verse": {
-    "vi": "Khuyên người nhẫn nại giữ nghề nhà\nVững vàng thân tâm chớ nghe tà\nĐợi đến có người nhẹ giúp sức\nVườn đầy cây héo lại đơm hoa",
+    "vi": "Khuyên người nhẫn giữ nếp xưa nhà\nVững dạ bền tâm chớ ngả tà\nĐợi có người hiền ra sức nhẹ\nVườn đầy cây héo lại đơm hoa",
     "en": "",
     "zh": ""
    },
@@ -1702,7 +1747,8 @@
    },
    "giai_prose": {
     "vi": "Khuyên bạn nhẫn nại giữ nghề xưa, giữ vững thân tâm chớ nghe lời tà. Đợi khi có người nhẹ tay giúp sức, cả vườn cây khô lại trổ hoa. Tích Khương Thái Công câu cá sông Vị. Lời bàn: cây khô chưa chết, chỉ đang chờ xuân. Đừng vì sốt ruột mà bỏ gốc rễ. Kiên tâm với con đường đã chọn, đến lúc có người tiếp sức thì cả vườn hồi sinh."
-   }
+   },
+   "verse_v1": "Khuyên người nhẫn nại giữ nghề nhà\nVững vàng thân tâm chớ nghe tà\nĐợi đến có người nhẹ giúp sức\nVườn đầy cây héo lại đơm hoa"
   },
   {
    "no": 47,
@@ -1720,7 +1766,7 @@
     "zh": "梁灝登科"
    },
    "verse": {
-    "vi": "Gấm thêm hoa thắm sắc tươi nguyên\nVận đến lộc danh vẹn đôi bên\nNgười đời chớ lạ công danh muộn\nMột lần đỗ đạt bốn biển truyền",
+    "vi": "Gấm thêm hoa thắm sắc càng tươi\nVận tới lộc sang hỉ vẹn mười\nChớ lạ công danh sao đến muộn\nBảng vàng một đỗ nức lời người",
     "en": "",
     "zh": ""
    },
@@ -1739,7 +1785,8 @@
    },
    "giai_prose": {
     "vi": "Gấm thêm hoa sắc càng tươi, vận đến lộc với danh đều vui. Người đời chớ lạ công danh muộn, một lần đỗ đạt vang khắp bốn phương. Tích Lương Hạo tám mươi hai tuổi đỗ trạng. Lời bàn: hoa nở muộn vẫn là hoa. Mỗi người có mùa của mình, chớ so với ai. Kiên trì đến cùng, thành tựu đến muộn nhưng bền và rực rỡ."
-   }
+   },
+   "verse_v1": "Gấm thêm hoa thắm sắc tươi nguyên\nVận đến lộc danh vẹn đôi bên\nNgười đời chớ lạ công danh muộn\nMột lần đỗ đạt bốn biển truyền"
   },
   {
    "no": 48,
@@ -1757,7 +1804,7 @@
     "zh": "韓信掛帥、班超投筆從軍"
    },
    "verse": {
-    "vi": "Chim côn thu sáng hoá đại bàng\nBay lượn thoả lòng vút mây ngàn\nThẳng vượt muôn dặm ngoài mây biếc\nMuôn loài chim khác chẳng sánh ngang",
+    "vi": "Côn điểu thu sang hoá cánh bằng\nNgao du đắc ý thảy phi đằng\nMuôn trùng xông vút mây xanh biếc\nDẫu cả bầy chim cũng chẳng năng",
     "en": "",
     "zh": ""
    },
@@ -1776,7 +1823,8 @@
    },
    "giai_prose": {
     "vi": "Chim côn mùa thu hoá thành chim bằng, bay lượn đắc ý tung cánh. Thẳng vượt muôn dặm ngoài mây xanh, mặc cho muôn chim không theo kịp. Tích Hàn Tín làm nguyên soái, Ban Siêu bỏ bút tòng quân. Lời bàn: Trang Tử kể cá côn hoá chim bằng, bay chín vạn dặm. Biến hoá lớn cần thời và cần sức. Khi đã đủ lông cánh, hãy mạnh dạn bay cao, đừng sợ khác người."
-   }
+   },
+   "verse_v1": "Chim côn thu sáng hoá đại bàng\nBay lượn thoả lòng vút mây ngàn\nThẳng vượt muôn dặm ngoài mây biếc\nMuôn loài chim khác chẳng sánh ngang"
   },
   {
    "no": 49,
@@ -1794,7 +1842,7 @@
     "zh": "王祥求鯉"
    },
    "verse": {
-    "vi": "Mưu tính muôn việc tựa băng tan\nHà tất keo tham khổ làm chi\nChỉ nên tĩnh tâm ngồi chốn vắng\nĐợi khi thời đổi há còn nghi",
+    "vi": "Mưu tính muôn điều tựa tuyết tan\nCần chi xẻn tiếc nhọc lo toan\nChi bằng lặng lẽ ngồi nơi vắng\nĐợi vận chuyển xoay hãy chớ bàn",
     "en": "",
     "zh": ""
    },
@@ -1813,7 +1861,8 @@
    },
    "giai_prose": {
     "vi": "Mưu tính mọi việc như băng tan, cần gì keo kiệt, khổ sở làm chi. Chỉ nên tĩnh tâm ngồi chốn nhàn, chờ thời thế đổi, còn ngờ chi nữa. Tích Vương Tường nằm băng tìm cá chép. Lời bàn: băng không tan vì ta sốt ruột, mà tan khi xuân đến. Có những việc cần thời gian hơn là sức lực. Bớt bám víu, giữ lòng an, đợi lúc thuận mà làm."
-   }
+   },
+   "verse_v1": "Mưu tính muôn việc tựa băng tan\nHà tất keo tham khổ làm chi\nChỉ nên tĩnh tâm ngồi chốn vắng\nĐợi khi thời đổi há còn nghi"
   },
   {
    "no": 50,
@@ -1831,7 +1880,7 @@
     "zh": "陶朱歸五湖、三寶太監下西洋"
    },
    "verse": {
-    "vi": "Năm hồ bốn biển khắp đi thuyền\nBuồm cao lái vững chẳng ngả nghiêng\nMay được gió xuôi đi khắp chốn\nĐầy thuyền châu báu thoả tâm điền",
+    "vi": "Năm hồ bốn biển khắp buông thuyền\nTreo cánh buồm cao tay lái kiên\nMay được gió xuôi theo ý tới\nĐầy thuyền châu báu thoả tâm điền",
     "en": "",
     "zh": ""
    },
@@ -1850,7 +1899,8 @@
    },
    "giai_prose": {
     "vi": "Năm hồ bốn biển đều đi thuyền, buồm cao lái vững. May được gió thuận đưa đi khắp chốn, thuyền đầy châu báu vừa lòng. Tích Phạm Lãi về Ngũ Hồ, Trịnh Hoà xuống Tây Dương. Lời bàn: gió thuận chỉ giúp người đã giương buồm và giữ chắc tay lái. Quẻ rất tốt cho buôn bán, đi xa. Hãy chuẩn bị kỹ, giữ hướng, gió sẽ tới."
-   }
+   },
+   "verse_v1": "Năm hồ bốn biển khắp đi thuyền\nBuồm cao lái vững chẳng ngả nghiêng\nMay được gió xuôi đi khắp chốn\nĐầy thuyền châu báu thoả tâm điền"
   },
   {
    "no": 51,
@@ -1868,7 +1918,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Ngày hè mới tới nắng chói chang\nAi cũng than phiền nóng lạ thường\nÔng trời cũng hiểu lòng người thế\nNên sai gió mát đến bốn phương",
+    "vi": "Ngày hạ vừa sang nắng gắt thường\nMuôn người khổ não nóng khôn lường\nTrời xanh cũng thấu lòng nhân thế\nGửi gió nam về mát khắp phương",
     "en": "",
     "zh": ""
    },
@@ -1887,7 +1937,8 @@
    },
    "giai_prose": {
     "vi": "Mùa hè vừa đến ngày dài nắng gắt, người người khổ vì nóng. Trời cũng hiểu lòng người nên sai gió nồm đưa mát đến. Lời bàn: trời không bỏ ai, chỉ là phải đợi đúng lúc. Khi cả cộng đồng cùng khó, sự giúp đỡ thường đến cho tất cả. Giữ lòng nhẫn và tin rằng gió mát sắp thổi."
-   }
+   },
+   "verse_v1": "Ngày hè mới tới nắng chói chang\nAi cũng than phiền nóng lạ thường\nÔng trời cũng hiểu lòng người thế\nNên sai gió mát đến bốn phương"
   },
   {
    "no": 52,
@@ -1905,7 +1956,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Mò trăng đáy nước uổng công phu\nTốn hết sức lực vẫn hư vô\nChớ tin lời vặt cùng bàn hão\nPhí sức hao tâm khó thành đồ",
+    "vi": "Mò trăng đáy nước uổng công phu\nSức mỏi hơi tàn vẫn mịt mù\nLời nhảm bàn suông xin chớ tưởng\nHao tâm phí sức uổng ngày thu",
     "en": "",
     "zh": ""
    },
@@ -1924,7 +1975,8 @@
    },
    "giai_prose": {
     "vi": "Mò trăng đáy nước uổng công, tốn hết công phu rồi vẫn không. Chớ tin lời bàn suông, phí sức cũng khó thành. Lời bàn: trăng dưới nước là bóng, không phải trăng. Đời có nhiều thứ trông thật mà hư. Người khôn biết phân biệt bóng và hình, đổi hướng sang việc có thật thì công sức mới đơm hoa."
-   }
+   },
+   "verse_v1": "Mò trăng đáy nước uổng công phu\nTốn hết sức lực vẫn hư vô\nChớ tin lời vặt cùng bàn hão\nPhí sức hao tâm khó thành đồ"
   },
   {
    "no": 53,
@@ -1942,7 +1994,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Thất ý rồi ra đắc ý khi\nRồng ngâm hổ thét thảy hợp nghi\nMây xanh có lối rồi sẽ tới\nHứa hẹn công danh ắt có kỳ",
+    "vi": "Thất ý thành ra đắc ý thì\nRồng ngâm hổ thét thảy tương nghi\nĐường mây xanh biếc rồi nên tới\nHẹn chắc công danh đến có kỳ",
     "en": "",
     "zh": ""
    },
@@ -1961,7 +2013,8 @@
    },
    "giai_prose": {
     "vi": "Thất ý hoá thành đắc ý, rồng ngâm hổ gầm cùng hợp. Đường mây xanh rồi sẽ tới, công danh hẳn có ngày. Lời bàn: thất bại là cái đệm cho thành công. Rồng hổ cùng cất tiếng là lúc thời và sức gặp nhau. Hãy tiếp tục con đường, đừng vì một lần trượt chân mà quay đầu."
-   }
+   },
+   "verse_v1": "Thất ý rồi ra đắc ý khi\nRồng ngâm hổ thét thảy hợp nghi\nMây xanh có lối rồi sẽ tới\nHứa hẹn công danh ắt có kỳ"
   },
   {
    "no": 54,
@@ -1979,7 +2032,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Trong mộng được báu tỉnh trắng tay\nVu Sơn mộng ấy hão huyền chi\nNếu hỏi hôn nhân cùng bệnh kiện\nTìm đường khác mới hợp thời kỳ",
+    "vi": "Trong mộng được vàng tỉnh chẳng còn\nVu Sơn mây khói mộng hao mòn\nNếu xem duyên phận cùng tranh tụng\nHãy kiếm đường riêng mới vẹn tròn",
     "en": "",
     "zh": ""
    },
@@ -1998,7 +2051,8 @@
    },
    "giai_prose": {
     "vi": "Trong mộng được báu tỉnh dậy chẳng còn, như giấc Vu Sơn chỉ là hư ảo. Hỏi hôn nhân, bệnh tật, kiện tụng, nên tìm lối sống khác cho hợp. Lời bàn: Kinh Kim Cang nói mọi pháp hữu vi như mộng, như huyễn. Đừng ôm giấc mơ mà quên đời thật. Khi một cánh cửa đóng, hãy tìm cửa khác; đổi hướng không phải là thua."
-   }
+   },
+   "verse_v1": "Trong mộng được báu tỉnh trắng tay\nVu Sơn mộng ấy hão huyền chi\nNếu hỏi hôn nhân cùng bệnh kiện\nTìm đường khác mới hợp thời kỳ"
   },
   {
    "no": 55,
@@ -2016,7 +2070,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Đời đời truyền nối cháu con khen\nÁo cơm sung túc phúc do thiên\nNgựa vàng nhà ngọc người vui vẻ\nĐói thì ăn cơm mệt ngủ yên",
+    "vi": "Con cháu truyền đời tiếng mãi bền\nÁo cơm no đủ phúc trời đền\nNhà vàng điện ngọc người vui vẻ\nMỏi ngủ đói ăn khổ luỵ quên",
     "en": "",
     "zh": ""
    },
@@ -2035,7 +2089,8 @@
    },
    "giai_prose": {
     "vi": "Đời đời truyền nối, con cháu được khen; áo cơm đầy đủ, giàu sang do trời. Ngựa vàng thềm ngọc người vui, đói thì ăn, mệt thì ngủ. Lời bàn: phúc lớn nhất là bình an và biết đủ. Gia đạo ấm êm, con cháu nên người, ấy là cái giàu bền nhất. Hãy gìn giữ và truyền lại nếp nhà tốt."
-   }
+   },
+   "verse_v1": "Đời đời truyền nối cháu con khen\nÁo cơm sung túc phúc do thiên\nNgựa vàng nhà ngọc người vui vẻ\nĐói thì ăn cơm mệt ngủ yên"
   },
   {
    "no": 56,
@@ -2053,7 +2108,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Khe nhỏ đá thô nước réo vang\nGắng sức chèo chống sợ tổn thương\nPhải tìm lối thoát ra sông lớn\nGió yên sóng lặng chẳng ngại đường",
+    "vi": "Khe hẹp đá gồ nước réo vang\nGắng chèo e sợ tổn thân mang\nTìm đường ra lối sông dài đó\nGió lặng triều êm chẳng ngại ngàng",
     "en": "",
     "zh": ""
    },
@@ -2072,7 +2127,8 @@
    },
    "giai_prose": {
     "vi": "Khe nhỏ đá thô nước réo, gắng sức chèo chống sợ tổn thương. Phải tìm đường ra sông lớn phía trước, gió yên sóng lặng thì chẳng sao. Lời bàn: dòng hẹp thì nước dữ, sông rộng thì nước hiền. Khi đường đang gập ghềnh, hãy tìm lối rộng hơn thay vì cố chen. Chọn đúng dòng là đã đi được nửa đường."
-   }
+   },
+   "verse_v1": "Khe nhỏ đá thô nước réo vang\nGắng sức chèo chống sợ tổn thương\nPhải tìm lối thoát ra sông lớn\nGió yên sóng lặng chẳng ngại đường"
   },
   {
    "no": 57,
@@ -2090,7 +2146,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Nghe phải nghe trái gió qua tai\nÁo tốt lộc dày nắng giữa không\nNgười nên ghi nhớ chuyện năm tới\nÝ người cùng ý của ta đồng",
+    "vi": "Lời phải lời sai gió thoảng tai\nÁo lành lộc tốt nhật soi dài\nNgười nên ghi nhớ năm sau việc\nÝ bạn ý ta chẳng khác ai",
     "en": "",
     "zh": ""
    },
@@ -2109,7 +2165,8 @@
    },
    "giai_prose": {
     "vi": "Nghe phải nghe trái như gió qua tai, áo tốt lộc tốt như mặt trời giữa trưa. Bạn hãy nhớ lấy chuyện năm sau, ý bạn cũng giống ý ta. Lời bàn: Thiền gia dạy \"tám ngọn gió đời\" khen chê được mất đừng để lay động. Giữ lòng như núi trước gió, phúc lộc sẽ đến tự nhiên."
-   }
+   },
+   "verse_v1": "Nghe phải nghe trái gió qua tai\nÁo tốt lộc dày nắng giữa không\nNgười nên ghi nhớ chuyện năm tới\nÝ người cùng ý của ta đồng"
   },
   {
    "no": 58,
@@ -2127,7 +2184,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Lời ngay tiếng thiện người ghi nhớ\nChớ sang đất khác học nghề xa\nKhuyên người yên giữ nghề xưa cũ\nNgoài phần mình có thảy phù hoa",
+    "vi": "Lời ngay ý tốt nhớ lời khuyên\nChớ đến phương người học nghệ riêng\nGiữ vững nghề xưa yên phận cũ\nThừa ra chẳng phải hãy an nhiên",
     "en": "",
     "zh": ""
    },
@@ -2146,7 +2203,8 @@
    },
    "giai_prose": {
     "vi": "Lời ngay tiếng tốt bạn nên nhớ, chớ sang phương khác học nghề lạ. Khuyên bạn yên giữ nghề xưa, ngoài cái dư ra thì đều chẳng phải. Lời bàn: người xưa nói \"nhất nghệ tinh, nhất thân vinh\". Chạy theo nhiều nghề thì chẳng tinh nghề nào. Nghe lời khuyên chân thành, mài sâu việc mình giỏi, ấy là con đường bền."
-   }
+   },
+   "verse_v1": "Lời ngay tiếng thiện người ghi nhớ\nChớ sang đất khác học nghề xa\nKhuyên người yên giữ nghề xưa cũ\nNgoài phần mình có thảy phù hoa"
   },
   {
    "no": 59,
@@ -2164,7 +2222,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Lên thẳng lầu cao để lánh thân\nBốn bề gai góc mọc quanh gần\nAi hay tạo hoá đã an bài\nĐắc ý hoá thành thất ý nhân",
+    "vi": "Lên thẳng lầu cao để lánh thân\nBốn bề gai góc vướng muôn phần\nNào hay tạo hoá đà an định\nĐắc ý hoá ra thất ý nhân",
     "en": "",
     "zh": ""
    },
@@ -2183,7 +2241,8 @@
    },
    "giai_prose": {
     "vi": "Lên thẳng lầu cao để lánh thân, bốn bề vây quanh toàn gai góc. Nào ngờ tạo hoá đã an bài, đắc ý lại hoá thất ý. Lời bàn: trốn lên cao chưa chắc đã an, vì gai góc vẫn ở quanh. Né tránh vấn đề chỉ đổi chỗ cho nó. Hãy đối mặt, chuẩn bị chu đáo, thì giữ được điều đang có."
-   }
+   },
+   "verse_v1": "Lên thẳng lầu cao để lánh thân\nBốn bề gai góc mọc quanh gần\nAi hay tạo hoá đã an bài\nĐắc ý hoá thành thất ý nhân"
   },
   {
    "no": 60,
@@ -2201,7 +2260,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Ôm củi chữa cháy khói thêm lên\nThiêu cả ba nghìn lẫn đại thiên\nNếu hỏi mưu sự cùng đi lại\nChi bằng thu xếp chớ ưu phiền",
+    "vi": "Ôm củi cứu nhà lửa bén lan\nBa nghìn thế giới cháy tro tàn\nMưu toan đi lại nào nên hỏi\nThu xếp cho yên dạ mới an",
     "en": "",
     "zh": ""
    },
@@ -2220,7 +2279,8 @@
    },
    "giai_prose": {
     "vi": "Ôm củi đi chữa lửa, lửa càng thêm khói, đốt cả ba nghìn đại thiên thế giới. Hỏi mưu sự và đi lại, chi bằng thu xếp, đừng lo cháy thêm. Lời bàn: giận dữ mà xử việc như ôm củi chữa cháy. Nhà Phật gọi sân hận là lửa thiêu rụi công đức. Dừng lại, thở sâu, để lửa trong lòng tắt trước, rồi mới tính chuyện ngoài."
-   }
+   },
+   "verse_v1": "Ôm củi chữa cháy khói thêm lên\nThiêu cả ba nghìn lẫn đại thiên\nNếu hỏi mưu sự cùng đi lại\nChi bằng thu xếp chớ ưu phiền"
   },
   {
    "no": 61,
@@ -2238,7 +2298,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Ngày ngâm thơ phú tối ngân ca\nGặp cuộc vui chơi cười ha ha\nGặp gỡ chốn đông khôn giấu kín\nĐồng thanh reo hát liên lý la",
+    "vi": "Ngày ngâm thơ phú tối ngân ca\nTuỳ cảnh vui chơi cười hả hà\nGặp gỡ nơi đây khôn giấu kín\nĐồng thanh reo hát khắp gần xa",
     "en": "",
     "zh": ""
    },
@@ -2257,7 +2317,8 @@
    },
    "giai_prose": {
     "vi": "Ban ngày ngâm thơ, đêm trăng ca hát, gặp dịp vui chơi cười ha hả. Gặp nhau nơi hội khó mà giấu, cùng hò reo vang. Lời bàn: đời cần có lúc vui. Niềm vui chia sẻ làm lòng người gần nhau. Hãy tận hưởng, nhưng nhớ \"vui mà không loạn\", giữ chừng mực để niềm vui được lâu."
-   }
+   },
+   "verse_v1": "Ngày ngâm thơ phú tối ngân ca\nGặp cuộc vui chơi cười ha ha\nGặp gỡ chốn đông khôn giấu kín\nĐồng thanh reo hát liên lý la"
   },
   {
    "no": 62,
@@ -2275,7 +2336,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Sớm hôm nhờ cả Phật phù trì\nDẫu gặp hiểm nguy chẳng thấy nguy\nNếu được quý nhân về dẫn lối\nLúc này phúc lộc tự tương tuỳ",
+    "vi": "Sớm tối nhờ ơn Phật độ trì\nDẫu là gặp hiểm chẳng nguy chi\nQuý nhân nếu được ra tay dắt\nPhúc lộc từ đây đến tức thì",
     "en": "",
     "zh": ""
    },
@@ -2294,7 +2355,8 @@
    },
    "giai_prose": {
     "vi": "Sớm tối đều nhờ Phật phù trì, dù gặp nguy mà chẳng thấy nguy. Nếu được quý nhân đến dẫn dắt, lúc ấy phúc lộc tự theo. Lời bàn: lòng thành là tấm áo giáp vô hình. Người giữ tâm hướng thiện thì gặp nạn hoá lành. Quẻ báo có che chở; hãy mở lòng đón người giúp."
-   }
+   },
+   "verse_v1": "Sớm hôm nhờ cả Phật phù trì\nDẫu gặp hiểm nguy chẳng thấy nguy\nNếu được quý nhân về dẫn lối\nLúc này phúc lộc tự tương tuỳ"
   },
   {
    "no": 63,
@@ -2312,7 +2374,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Năm xưa đi thuyền rơi mất kim\nSáng nay vẫn cứ giữa biển tìm\nNếu như tìm được kim xưa ấy\nCũng tốn công phu lẫn nhọc tâm",
+    "vi": "Năm trước đi thuyền mất chiếc kim\nSáng nay giữa biển vẫn còn tìm\nDù cho tìm được kim xưa ấy\nCũng tốn công phu lẫn nhọc tim",
     "en": "",
     "zh": ""
    },
@@ -2331,7 +2393,8 @@
    },
    "giai_prose": {
     "vi": "Ngày trước đi thuyền đánh rơi kim, hôm nay vẫn tìm giữa biển. Nếu tìm lại được cây kim cũ, cũng tốn công lại tốn lòng. Lời bàn: chuyện \"khắc thuyền tìm kiếm\" nhắc ta đừng bám vào cái đã qua. Lấy lại điều đã mất có thể được, nhưng hãy cân nhắc giá phải trả; có khi bắt đầu lại còn nhẹ hơn."
-   }
+   },
+   "verse_v1": "Năm xưa đi thuyền rơi mất kim\nSáng nay vẫn cứ giữa biển tìm\nNếu như tìm được kim xưa ấy\nCũng tốn công phu lẫn nhọc tâm"
   },
   {
    "no": 64,
@@ -2349,7 +2412,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Ví như cá vàng thả sóng xanh\nNgấm ngầm lưới bủa bốn bề vây\nNghĩ mãi chẳng ra đường thoát thân\nNgặt nghèo đến lúc dạ buồn thay",
+    "vi": "Ví tựa cá vàng thả sóng xanh\nNgầm vương lưới chặn bốn bề quanh\nNghĩ suy không cách xoay mình thoát\nVận đến bờ nguy chớ vội đành",
     "en": "",
     "zh": ""
    },
@@ -2368,7 +2431,8 @@
    },
    "giai_prose": {
     "vi": "Như cá vàng bơi trong sóng biếc, ngầm bị lưới giăng bốn phía. Nghĩ mãi không cách thoát ra, đến cửa suối vàng khổ một mình. Lời bàn: lưới thường giăng ở nơi nước êm. Quẻ nhắc đừng để mình rơi vào thế bị động vì quá chủ quan. Biết sớm thì thoát sớm; hãy hỏi người hiểu chuyện, lối ra luôn có cho người tỉnh táo."
-   }
+   },
+   "verse_v1": "Ví như cá vàng thả sóng xanh\nNgấm ngầm lưới bủa bốn bề vây\nNghĩ mãi chẳng ra đường thoát thân\nNgặt nghèo đến lúc dạ buồn thay"
   },
   {
    "no": 65,
@@ -2386,7 +2450,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Vui mừng trước mắt chửa là hoan\nNguy chẳng ra nguy, an chẳng an\nCắt thịt thành thương vì cớ đó\nChi bằng giữ cũ được vẹn toàn",
+    "vi": "Mừng vui trước mắt chửa là vui\nNguy chẳng hẳn nguy yên chửa xuôi\nCắt thịt thành thương vì cớ chuyện\nChi bằng giữ cũ được an thôi",
     "en": "",
     "zh": ""
    },
@@ -2405,7 +2469,8 @@
    },
    "giai_prose": {
     "vi": "Vui trước mắt chưa hẳn là vui, nguy mà chẳng nguy, yên mà chẳng yên. Cắt thịt thành vết là vì cớ gì, chi bằng giữ nếp cũ được an toàn. Lời bàn: đổi cái chắc lấy cái may là việc người khôn ít làm. Niềm vui chóng vánh thường để lại vết thương. Giữ sự ổn định hôm nay là nền cho niềm vui bền ngày sau."
-   }
+   },
+   "verse_v1": "Vui mừng trước mắt chửa là hoan\nNguy chẳng ra nguy, an chẳng an\nCắt thịt thành thương vì cớ đó\nChi bằng giữ cũ được vẹn toàn"
   },
   {
    "no": 66,
@@ -2423,7 +2488,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Đường hiểm ngựa đi người cách xa\nDê lạc bầy đàn gặp hổ đương\nThuyền qua ghềnh dữ sóng gió nổi\nXuân muộn hoa tàn trời đổ sương",
+    "vi": "Đường hiểm ngựa đi khách bước xa\nDê rời bầy gặp hổ lân la\nGhềnh nguy thuyền vượt sóng gầm thét\nXuân muộn sương rơi rụng hết hoa",
     "en": "",
     "zh": ""
    },
@@ -2442,7 +2507,8 @@
    },
    "giai_prose": {
     "vi": "Đường hiểm ngựa đi, người ở xa; dê lạc bầy gặp hổ. Thuyền qua ghềnh nguy gió nổi sóng, cuối xuân hoa tàn trời rơi sương. Lời bàn: bốn hình ảnh nguy nối nhau để nhấn một điều: đây là lúc cần cẩn trọng gấp đôi. Dê lạc bầy thì nguy, dê đi theo đàn thì an. Hãy đi cùng người tin cậy, có sẵn đường lui."
-   }
+   },
+   "verse_v1": "Đường hiểm ngựa đi người cách xa\nDê lạc bầy đàn gặp hổ đương\nThuyền qua ghềnh dữ sóng gió nổi\nXuân muộn hoa tàn trời đổ sương"
   },
   {
    "no": 67,
@@ -2460,7 +2526,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Một cán cân vàng cân tấm tình\nKhông thêm không bớt nặng nhẹ bình\nBởi vì cả đời lòng ngay thẳng\nChữ nghĩa chẳng thông nghĩa vẫn minh",
+    "vi": "Một cán cân vàng nhắm dạ người\nChẳng thêm chẳng bớt chẳng sai rời\nBởi vì cả kiếp lòng ngay thẳng\nChữ nghĩa không thông nghĩa sáng ngời",
     "en": "",
     "zh": ""
    },
@@ -2479,7 +2545,8 @@
    },
    "giai_prose": {
     "vi": "Một cán cân vàng cân lòng bạn, không bớt không thêm, không nặng không nhẹ. Vì cả đời lòng ngay thẳng, dù không biết chữ nghĩa mà đạo lý đều sáng. Lời bàn: cán cân của trời không lệch. Người sống công bằng, chính trực thì được đáp đền xứng đáng. Chữ nghĩa không bằng tấm lòng; đức là gốc của phúc."
-   }
+   },
+   "verse_v1": "Một cán cân vàng cân tấm tình\nKhông thêm không bớt nặng nhẹ bình\nBởi vì cả đời lòng ngay thẳng\nChữ nghĩa chẳng thông nghĩa vẫn minh"
   },
   {
    "no": 68,
@@ -2497,7 +2564,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Cửa nhà yên ổn mộng trinh tường\nNhà tích điều lành đại cát xương\nKiện xong cưới thành tằm lại chín\nBệnh gặp thuốc hay được an khang",
+    "vi": "Nhà cửa yên lành mộng tốt tươi\nTích lành nơi cửa phúc đầy vơi\nKiện xong cưới thuận tằm đơm kén\nBệnh gặp thuốc hay khoẻ mạnh người",
     "en": "",
     "zh": ""
    },
@@ -2516,7 +2583,8 @@
    },
    "giai_prose": {
     "vi": "Cổng nhà trong lành, mộng điềm tốt; nhà tích thiện rất tốt lành. Kiện tụng xong, cưới hỏi thành, tằm lại chín; bệnh gặp thuốc hay được yên. Lời bàn: \"tích thiện chi gia tất hữu dư khánh\", nhà làm thiện ắt có phúc thừa. Quẻ báo mọi việc được giải quyết tốt, nhờ những điều lành đã gieo từ trước."
-   }
+   },
+   "verse_v1": "Cửa nhà yên ổn mộng trinh tường\nNhà tích điều lành đại cát xương\nKiện xong cưới thành tằm lại chín\nBệnh gặp thuốc hay được an khang"
   },
   {
    "no": 69,
@@ -2534,7 +2602,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Đông về đỉnh núi một cành mai\nLá rụng cành khô vững chẳng lay\nDò được tin xuân về đã gần\nLại cho ta đứng chiếm hoa khôi",
+    "vi": "Đông về đỉnh núi một nhành mai\nLá rụng cành khô vẫn chẳng phai\nDò được tin xuân gần sắp tới\nHoa khôi lại chiếm nhất trần ai",
     "en": "",
     "zh": ""
    },
@@ -2553,7 +2621,8 @@
    },
    "giai_prose": {
     "vi": "Mùa đông trên núi một cành mai, lá rụng cành khô mà không gãy. Dò được tin xuân đã gần, vẫn để ta làm chúa các loài hoa. Lời bàn: hoa mai nở giữa giá rét, là biểu tượng của khí tiết. Người giữ được mình qua mùa khó sẽ toả sáng khi xuân về. Gian nan không phải để quật ngã, mà để tôi luyện."
-   }
+   },
+   "verse_v1": "Đông về đỉnh núi một cành mai\nLá rụng cành khô vững chẳng lay\nDò được tin xuân về đã gần\nLại cho ta đứng chiếm hoa khôi"
   },
   {
    "no": 70,
@@ -2571,7 +2640,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Ngày ngày tất tả tựa con ong\nBay tới bay lui tây lại đông\nXuân muộn hoa tàn không chốn kiếm\nThân này chẳng nhớ tổ xưa cùng",
+    "vi": "Sớm sớm bôn ba tựa cánh ong\nBay đi bay lại khắp tây đông\nXuân tàn hoa rữa không nơi kiếm\nThân chẳng còn lưu khóm cũ trong",
     "en": "",
     "zh": ""
    },
@@ -2590,7 +2659,8 @@
    },
    "giai_prose": {
     "vi": "Ngày ngày tất bật như con ong, bay qua bay lại tây rồi đông. Cuối xuân hoa tàn không chốn tìm, thân này chẳng luyến tổ xưa. Lời bàn: bận rộn không phải là tiến bộ. Ong bay khắp nơi mà mùa hoa đã hết thì cũng tay trắng. Hãy dừng lại hỏi mình đang bay về đâu; chọn một bông hoa đúng thì mật mới đầy."
-   }
+   },
+   "verse_v1": "Ngày ngày tất tả tựa con ong\nBay tới bay lui tây lại đông\nXuân muộn hoa tàn không chốn kiếm\nThân này chẳng nhớ tổ xưa cùng"
   },
   {
    "no": 71,
@@ -2608,7 +2678,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Ai hay sủng ái gặp cường đồ\nCon gái năm ấy gả hai phu\nTự là một cung bắn hai tiễn\nCưỡi rồng lên ngựa được an cư",
+    "vi": "Nào ngờ được sủng gặp cường đồ\nThục nữ năm xưa lỡ bước đò\nTự có một cung hai mũi bắn\nCưỡi rồng phi ngựa đến kinh đô",
     "en": "",
     "zh": ""
    },
@@ -2627,7 +2697,8 @@
    },
    "giai_prose": {
     "vi": "Ai hay được yêu chiều lại gặp kẻ mạnh, người con gái năm ấy lấy hai chồng. Một cung bắn hai tên, rồi cưỡi rồng lên ngựa được yên. Lời bàn: tình cảm có lúc rối rắm, nhiều ngả. Điều làm nên bình yên là sự minh bạch và thành thật. Nói rõ lòng mình, chọn rõ đường mình, rồi sẽ yên ổn."
-   }
+   },
+   "verse_v1": "Ai hay sủng ái gặp cường đồ\nCon gái năm ấy gả hai phu\nTự là một cung bắn hai tiễn\nCưỡi rồng lên ngựa được an cư"
   },
   {
    "no": 72,
@@ -2645,7 +2716,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Đùa ong cốt để lấy mật thơm\nChỉ sợ đuôi ong chích phải kim\nDẫu rằng trước mắt có đường khác\nẨn sâu gai góc tối khó tìm",
+    "vi": "Chơi ong cốt lấy mật ngon lành\nChỉ sợ kim đuôi chích rất nhanh\nTrước mắt dẫu còn đường khác lạ\nTrong ngầm gai góc phủ rừng xanh",
     "en": "",
     "zh": ""
    },
@@ -2664,7 +2735,8 @@
    },
    "giai_prose": {
     "vi": "Đùa với ong muốn lấy mật, chỉ sợ bị kim ở đuôi. Dù trước mắt có đường khác, trong tối vẫn giấu rừng gai. Lời bàn: lợi và hại thường đi đôi như mật và kim. Người khôn không bỏ mật, nhưng biết cách lấy mà không bị đốt. Tìm hiểu kỹ trước khi làm là cách lấy mật an toàn."
-   }
+   },
+   "verse_v1": "Đùa ong cốt để lấy mật thơm\nChỉ sợ đuôi ong chích phải kim\nDẫu rằng trước mắt có đường khác\nẨn sâu gai góc tối khó tìm"
   },
   {
    "no": 73,
@@ -2682,7 +2754,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Sấm xuân đánh thức giấc côn trùng\nThoát khỏi phàm trần ra khỏi lồng\nBỗng gặp gió mây giao hội đó\nTự nhiên biến hoá hoá thành rồng",
+    "vi": "Sấm xuân chấn động đánh côn trùng\nThoát cõi trần phàm vượt vách bưng\nChợt gặp gió mây giao hội lúc\nTự nhiên biến hoá hoá thành long",
     "en": "",
     "zh": ""
    },
@@ -2701,7 +2773,8 @@
    },
    "giai_prose": {
     "vi": "Sấm xuân đánh thức côn trùng ngủ đông, thoát lớp bụi trần ra khỏi tường cũ. Bỗng gặp lúc gió mây giao hội, tự nhiên biến hoá thành rồng. Lời bàn: tiết Kinh Trập sấm dậy, muôn loài thức giấc. Đây là quẻ của sự bứt phá: thời đã đến, hãy rũ bỏ cái cũ, mạnh dạn chuyển mình. Rồng không sinh ra là rồng, mà hoá rồng khi gặp thời."
-   }
+   },
+   "verse_v1": "Sấm xuân đánh thức giấc côn trùng\nThoát khỏi phàm trần ra khỏi lồng\nBỗng gặp gió mây giao hội đó\nTự nhiên biến hoá hoá thành rồng"
   },
   {
    "no": 74,
@@ -2719,7 +2792,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Hạc hoang lười bay tự vào lồng\nMuốn vút trời xanh lại sập chông\nNam bắc đông tây đều trở ngại\nThân này tiều tuỵ hận vô cùng",
+    "vi": "Hạc lười bay mỏi tự vào lồng\nMuốn vút mây bằng lại sụp chông\nNam bắc đông tây đều chướng ngại\nTấm thân tiều tuỵ hận mênh mông",
     "en": "",
     "zh": ""
    },
@@ -2738,7 +2811,8 @@
    },
    "giai_prose": {
     "vi": "Hạc hoang lười bay tự chui vào lồng, muốn vút trời cao lại sa vào bẫy. Đông tây nam bắc đều trở ngại, thân này tiều tuỵ hận khôn cùng. Lời bàn: chiếc lồng nhiều khi do chính ta chọn vì lười suy xét. Quẻ không phán hoạ, mà nhắc tránh quyết định vội. Người chịu khó tìm hiểu thì không tự bước vào lồng."
-   }
+   },
+   "verse_v1": "Hạc hoang lười bay tự vào lồng\nMuốn vút trời xanh lại sập chông\nNam bắc đông tây đều trở ngại\nThân này tiều tuỵ hận vô cùng"
   },
   {
    "no": 75,
@@ -2756,7 +2830,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Tựa như ôm hổ vượt non ngàn\nRun rẩy nơm nớp mật lạnh tan\nMay được trước non gặp người giỏi\nMới giữ cho thân được vẹn an",
+    "vi": "Khác nào ôm hổ vượt non ngàn\nRun rẩy lo âu mật lạnh tan\nMay được trước non người giỏi giúp\nMới hay giữ được tấm thân an",
     "en": "",
     "zh": ""
    },
@@ -2775,7 +2849,8 @@
    },
    "giai_prose": {
     "vi": "Như ôm hổ đi qua trước núi, run rẩy sợ hãi lạnh gáy. May gặp người giỏi trước núi, mới giữ được thân mình an. Lời bàn: việc có rủi ro không đáng sợ bằng làm một mình mà không hiểu. Có thầy giỏi thì hổ cũng thuần. Hãy tìm người chuyên môn, đi cùng họ qua đoạn khó."
-   }
+   },
+   "verse_v1": "Tựa như ôm hổ vượt non ngàn\nRun rẩy nơm nớp mật lạnh tan\nMay được trước non gặp người giỏi\nMới giữ cho thân được vẹn an"
   },
   {
    "no": 76,
@@ -2793,7 +2868,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Cá rồng lẫn lộn ý hoà đồng\nNhẫn nại đầm lạnh chửa thành công\nChẳng ngờ một sớm sừng nhô dậy\nMột vượt Vũ Môn tới thiên cung",
+    "vi": "Cá rồng lẫn lộn ý tương đồng\nNhẫn nại đầm sâu đợi chửa thông\nChẳng biết một mai sừng mọc dựng\nVượt qua cửa Vũ tới thiên cung",
     "en": "",
     "zh": ""
    },
@@ -2812,7 +2887,8 @@
    },
    "giai_prose": {
     "vi": "Cá rồng lẫn lộn mà ý hoà đồng, nhẫn nại giữ đầm lạnh lúc chưa qua sông. Chẳng ngờ một sớm đầu mọc sừng, nhảy một cái qua Vũ Môn lên thiên cung. Lời bàn: rồng ẩn giữa đàn cá vẫn là rồng. Chưa nổi bật không có nghĩa là kém. Hãy nhẫn nại rèn mình trong lặng lẽ, đến lúc tự khắc vươn lên."
-   }
+   },
+   "verse_v1": "Cá rồng lẫn lộn ý hoà đồng\nNhẫn nại đầm lạnh chửa thành công\nChẳng ngờ một sớm sừng nhô dậy\nMột vượt Vũ Môn tới thiên cung"
   },
   {
    "no": 77,
@@ -2830,7 +2906,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Trong mộng kể mộng được nhiều tài\nDanh hão ngoài thân chớ đoán sai\nNước thẳm non xa khó tin chắc\nQuý nhân chỉ lối nụ cười khai",
+    "vi": "Trong mộng kể mơ được bạc vàng\nHư danh ngoài vắng chớ mơ màng\nNon xa nước thẳm tin khôn định\nNgười quý chỉ đường mặt rỡ ràng",
     "en": "",
     "zh": ""
    },
@@ -2849,7 +2925,8 @@
    },
    "giai_prose": {
     "vi": "Trong mộng kể mộng được nhiều tiền, danh hão ngoài thân chớ đoán già. Non xa nước thẳm khó định tin, quý nhân chỉ một lời mới nở nụ cười. Lời bàn: mộng chồng lên mộng thì càng xa thực. Đừng tính chuyện được mất khi chưa có gì trong tay. Một lời chỉ dẫn của người hiểu việc giá trị hơn trăm giấc mơ."
-   }
+   },
+   "verse_v1": "Trong mộng kể mộng được nhiều tài\nDanh hão ngoài thân chớ đoán sai\nNước thẳm non xa khó tin chắc\nQuý nhân chỉ lối nụ cười khai"
   },
   {
    "no": 78,
@@ -2867,7 +2944,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Nước lạnh tưới tràn tuyết trắng sương\nChẳng rét chẳng nóng tự ôn lương\nMuốn đi thiên hạ không gì khác\nMột nghề giỏi giắt mới phi thường",
+    "vi": "Nước giá dội vào tuyết trắng tan\nKhông hàn không nhiệt tự ôn an\nMuốn đi khắp chốn không gì khác\nChỉ cậy trong mình nghệ vẹn toàn",
     "en": "",
     "zh": ""
    },
@@ -2886,7 +2963,8 @@
    },
    "giai_prose": {
     "vi": "Nước lạnh tưới lên tuyết trắng, không lạnh không nóng mà tự ấm mát. Muốn đi khắp thiên hạ chẳng cần gì khác, chỉ cần trong mình có một nghề giỏi. Lời bàn: \"có nghề trong tay, đi đâu cũng sống\". Quẻ rất hợp với người học nghề, theo đuổi tay nghề. Đầu tư vào kỹ năng là đầu tư không bao giờ lỗ."
-   }
+   },
+   "verse_v1": "Nước lạnh tưới tràn tuyết trắng sương\nChẳng rét chẳng nóng tự ôn lương\nMuốn đi thiên hạ không gì khác\nMột nghề giỏi giắt mới phi thường"
   },
   {
    "no": 79,
@@ -2904,7 +2982,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Hư không kết nguyện kết nhân duyên\nGiữ được người yên nguyện chửa hoàn\nĐược thỏ quên bẫy thật tuyệt tích\nDám đem lời thề trước dối gian",
+    "vi": "Hư không khấn nguyện kết nhân duyên\nGiữ được người yên lễ chửa đền\nĐược thỏ quên rào tình dứt bặt\nDám đem lời thệ dối lừa thiên",
     "en": "",
     "zh": ""
    },
@@ -2923,7 +3001,8 @@
    },
    "giai_prose": {
     "vi": "Cầu nguyện giữa hư không, kết duyên cùng người; giữ được người yên mà lời nguyện chưa trả. Được thỏ quên bẫy thật là tuyệt tình, dám đâu coi nhẹ lời thề ban đầu. Lời bàn: chữ tín là gốc của người. Được việc rồi quên ơn thì phúc mỏng. Giữ lời hứa, nhớ người đã giúp mình, thì vận tốt mới bền."
-   }
+   },
+   "verse_v1": "Hư không kết nguyện kết nhân duyên\nGiữ được người yên nguyện chửa hoàn\nĐược thỏ quên bẫy thật tuyệt tích\nDám đem lời thề trước dối gian"
   },
   {
    "no": 80,
@@ -2941,7 +3020,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Thẳng lên non cao để học tiên\nNào ngờ một sớm được vua tuyên\nTrời xanh ngày trắng thường soi sáng\nChí ở thanh danh bốn biển truyền",
+    "vi": "Lên thẳng non cao để học tiên\nNào hay một sớm chiếu vua truyền\nTrời xanh ngày sáng thường soi rọi\nChí ở thanh danh bốn biển truyền",
     "en": "",
     "zh": ""
    },
@@ -2960,7 +3039,8 @@
    },
    "giai_prose": {
     "vi": "Lên thẳng núi cao đi học tiên, nào ngờ một sớm được vua vời. Trời xanh ngày trắng luôn soi sáng, chí ở danh tiếng truyền bốn biển. Lời bàn: người chuyên tâm tu dưỡng chẳng cầu danh mà danh tự đến. Cơ hội lớn thường tìm người đang mải mê hoàn thiện chính mình. Cứ tiếp tục con đường học hỏi."
-   }
+   },
+   "verse_v1": "Thẳng lên non cao để học tiên\nNào ngờ một sớm được vua tuyên\nTrời xanh ngày trắng thường soi sáng\nChí ở thanh danh bốn biển truyền"
   },
   {
    "no": 81,
@@ -2978,7 +3058,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Trước sân lá rụng lúc thu tàn\nKhách bước đường xa tựa cánh bay\nĐa tạ ông trời nhẹ tay đẩy\nThuận gió đưa thuyền báu về đây",
+    "vi": "Trước sân lá úa rụng heo may\nKhách bước bôn ba tựa cánh bay\nĐội đức trời xanh khoan nhẹ sức\nGió xuôi đưa đón chiếc thuyền đầy",
     "en": "",
     "zh": ""
    },
@@ -2997,7 +3077,8 @@
    },
    "giai_prose": {
     "vi": "Trước sân lá rụng lúc cuối thu, khách đi vội vã như bay. Cảm tạ trời cao nhẹ tay giúp, gió thuận đưa thuyền báu trở về. Lời bàn: cuối thu là mùa thu hoạch và trở về. Sau hành trình dài, thành quả đang chờ. Hãy biết ơn những trợ lực, và vui đón ngày đoàn tụ."
-   }
+   },
+   "verse_v1": "Trước sân lá rụng lúc thu tàn\nKhách bước đường xa tựa cánh bay\nĐa tạ ông trời nhẹ tay đẩy\nThuận gió đưa thuyền báu về đây"
   },
   {
    "no": 82,
@@ -3015,7 +3096,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Lửa cháy bừng bừng rực tận trời\nTrong lửa sen hồng một đoá tươi\nRốt cuộc gốc bền không hư hoại\nVẫn còn cành lá sắc xanh ngời",
+    "vi": "Ngùn ngụt lửa hồng cháy rực thiên\nGiữa lò sinh nở đoá thanh liên\nRốt cùng gốc rễ bền không hoại\nCành lá như xưa sắc vẹn nguyên",
     "en": "",
     "zh": ""
    },
@@ -3034,7 +3115,8 @@
    },
    "giai_prose": {
     "vi": "Lửa cháy rực trời, trong lửa vẫn mọc một đoá sen. Rốt cuộc gốc rễ bền chẳng hoại, cành lá vẫn tươi màu như mới. Lời bàn: sen trong lửa là hình ảnh nhà Phật dùng cho người giữ được tâm giữa phiền não. Áp lực không làm mất bản chất của người có gốc vững. Giữ gốc thiện, mọi thử thách sẽ qua."
-   }
+   },
+   "verse_v1": "Lửa cháy bừng bừng rực tận trời\nTrong lửa sen hồng một đoá tươi\nRốt cuộc gốc bền không hư hoại\nVẫn còn cành lá sắc xanh ngời"
   },
   {
    "no": 83,
@@ -3052,7 +3134,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Ví như trăng mới mồng ba năm\nNửa khuyết nửa tròn chửa vẹn trăm\nPhải đợi đêm rằm trời trong sáng\nKhắp nơi trăng tỏ khắp nơi rằm",
+    "vi": "Ví tựa trăng non mấy bữa đầu\nNửa không nửa có chửa tròn đâu\nĐợi cho mười lắm đêm rằm tới\nKhắp chốn trăng trong sáng một màu",
     "en": "",
     "zh": ""
    },
@@ -3071,7 +3153,8 @@
    },
    "giai_prose": {
     "vi": "Như trăng mồng ba, mồng bốn, mồng năm, nửa có nửa không chưa vẹn toàn. Phải đợi đến đêm rằm tốt đẹp, khắp nơi ánh sáng tròn đầy. Lời bàn: mọi sự viên mãn đều qua giai đoạn khuyết. Việc đang đi đúng hướng, chỉ là chưa đến ngày tròn. Kiên nhẫn như trăng, đêm rằm sẽ tới."
-   }
+   },
+   "verse_v1": "Ví như trăng mới mồng ba năm\nNửa khuyết nửa tròn chửa vẹn trăm\nPhải đợi đêm rằm trời trong sáng\nKhắp nơi trăng tỏ khắp nơi rằm"
   },
   {
    "no": 84,
@@ -3089,7 +3172,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Vì danh mất đức chẳng hoà đồng\nRất kỵ vội vàng hoá dữ hung\nSay rượu chẳng hay đi chốn nào\nNgủ vùi dưới bóng tùng mông lung",
+    "vi": "Vì danh hại đức khó an hoà\nVội vã e thành chuyện xấu xa\nSay khướt chẳng hay đâu lối bước\nThông xanh bóng mát ngủ mơ qua",
     "en": "",
     "zh": ""
    },
@@ -3108,7 +3191,8 @@
    },
    "giai_prose": {
     "vi": "Vì danh mà mất đức, chẳng hoà đồng; kỵ nhất lúc vội vàng lại hoá hung. Say rồi chẳng biết đi về đâu, ngủ mơ màng dưới bóng tùng xanh. Lời bàn: danh là thứ dễ làm người say. Vội vàng tranh danh thì mất hoà khí, mất đức. Tỉnh táo, chậm một nhịp, giữ hoà với người, thì tránh được lầm lỡ."
-   }
+   },
+   "verse_v1": "Vì danh mất đức chẳng hoà đồng\nRất kỵ vội vàng hoá dữ hung\nSay rượu chẳng hay đi chốn nào\nNgủ vùi dưới bóng tùng mông lung"
   },
   {
    "no": 85,
@@ -3126,7 +3210,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Mở lại non sau giấu chuyện xưa\nVườn trăm báu vật lại sum vầy\nSay ngâm thơ mới thêm hào hứng\nQuý nhân dẫn bước lối mây bay",
+    "vi": "Mở lại non xưa chuyện cũ yên\nVườn đầy châu báu lại đoàn viên\nSay ngâm thơ mới thêm hào hứng\nNgười quý dìu lên lối thượng tiên",
     "en": "",
     "zh": ""
    },
@@ -3145,7 +3229,8 @@
    },
    "giai_prose": {
     "vi": "Mở lại núi xưa, chuyện cũ giấu sau; trong vườn muôn báu có thể sum vầy. Say ngâm thơ mới thêm hứng thú, quý nhân dẫn lên đường mây. Lời bàn: việc cũ tưởng đã khép có thể mở ra với dáng vẻ mới tốt đẹp hơn. Đừng ngại quay lại điều dang dở, lần này có người nâng đỡ."
-   }
+   },
+   "verse_v1": "Mở lại non sau giấu chuyện xưa\nVườn trăm báu vật lại sum vầy\nSay ngâm thơ mới thêm hào hứng\nQuý nhân dẫn bước lối mây bay"
   },
   {
    "no": 86,
@@ -3163,7 +3248,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Xuân về hoa nở rực dương đài\nVạn dặm thuyền đi chở báu về\nVượt qua Vũ Môn ba tầng sóng\nTựa như đất bằng một sấm khai",
+    "vi": "Xuân về hoa nở rực trời mây\nMuôn dặm thuyền về chở báu đầy\nVượt sóng ba tầng qua cửa Vũ\nĐất bằng nổi sấm tiếng vang bay",
     "en": "",
     "zh": ""
    },
@@ -3182,7 +3267,8 @@
    },
    "giai_prose": {
     "vi": "Xuân về hoa nở rực đài cao, thuyền đi muôn dặm chở báu về. Vượt qua ba tầng sóng Vũ Môn, như tiếng sấm vang trên đất bằng. Lời bàn: đây là quẻ của thành công rực rỡ. Nhưng sấm vang được là nhờ mây tích tụ lâu ngày. Hãy đón nhận vinh quang với lòng khiêm cung và nhớ công sức đã qua."
-   }
+   },
+   "verse_v1": "Xuân về hoa nở rực dương đài\nVạn dặm thuyền đi chở báu về\nVượt qua Vũ Môn ba tầng sóng\nTựa như đất bằng một sấm khai"
   },
   {
    "no": 87,
@@ -3200,7 +3286,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Người đi lưng núi nắng ngậm non\nVách hiểm chênh vênh chửa leo tròn\nNgước mặt trông trời xin che chở\nThân này còn giữa cõi hư không",
+    "vi": "Người đến lưng đèo nhật gác non\nVách cao đá hiểm khó leo tròn\nNgửa trông trời cả ban che chở\nThân vẫn giữa trời bóng chẳng mòn",
     "en": "",
     "zh": ""
    },
@@ -3219,7 +3305,8 @@
    },
    "giai_prose": {
     "vi": "Người đi lưng chừng núi, mặt trời đã ngậm non; vách đá cheo leo chưa thể leo. Ngước trông trời cao xin che chở, thân này còn ở giữa hư không. Lời bàn: lưng chừng núi là lúc mệt nhất, nhưng cũng đã qua nửa đường. Trời tối thì nghỉ, sáng lại đi. Giữ niềm tin, đừng liều leo trong đêm."
-   }
+   },
+   "verse_v1": "Người đi lưng núi nắng ngậm non\nVách hiểm chênh vênh chửa leo tròn\nNgước mặt trông trời xin che chở\nThân này còn giữa cõi hư không"
   },
   {
    "no": 88,
@@ -3237,7 +3324,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Hổ gỗ chạm khắc giữa núi rừng\nNhìn xa oai vệ khiến người kinh\nDẫu rằng chẳng sao vẫn đáng sợ\nThân này như giữa dòng sông xanh",
+    "vi": "Hổ gỗ chạm hình giữa núi rừng\nNhìn xa oai dữ khiến người dừng\nDẫu rằng chẳng hại song còn sợ\nThân tựa sa vào chốn sóng lừng",
     "en": "",
     "zh": ""
    },
@@ -3256,7 +3343,8 @@
    },
    "giai_prose": {
     "vi": "Hổ gỗ chạm đứng giữa rừng, nhìn xa oai vệ khiến lòng chẳng yên. Dù nói không sao mà rốt cuộc vẫn sợ, thân như rơi giữa lòng sông lớn. Lời bàn: hổ gỗ không cắn được ai, nhiều nỗi sợ chỉ là bóng. Nhưng người khôn vẫn đến gần xem cho rõ rồi mới bước. Xét kỹ thì hết sợ, cẩn trọng thì hết nguy."
-   }
+   },
+   "verse_v1": "Hổ gỗ chạm khắc giữa núi rừng\nNhìn xa oai vệ khiến người kinh\nDẫu rằng chẳng sao vẫn đáng sợ\nThân này như giữa dòng sông xanh"
   },
   {
    "no": 89,
@@ -3274,7 +3362,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Ra vào mưu tính đại cát xương\nNgọc lành không vết ẩn đá thường\nNay đây may được cao nhân chỉ\nĐược báu như lòng vui khác thường",
+    "vi": "Mưu tính ra vào được cát xương\nNgọc lành trong đá ẩn chưa tường\nNay may được bậc cao nhân chỉ\nĐược báu như lòng mừng khác thường",
     "en": "",
     "zh": ""
    },
@@ -3293,7 +3381,8 @@
    },
    "giai_prose": {
     "vi": "Ra vào mưu tính rất tốt lành, ngọc không tì vết giấu trong đá. Nay may được người cao chỉ bảo, được báu như ý vui khôn xiết. Lời bàn: báu vật thường ở nơi ta ngờ nhất, cần con mắt tinh để thấy. Quẻ rất tốt; hãy khiêm tốn hỏi người giỏi, họ sẽ giúp ta nhận ra giá trị lớn."
-   }
+   },
+   "verse_v1": "Ra vào mưu tính đại cát xương\nNgọc lành không vết ẩn đá thường\nNay đây may được cao nhân chỉ\nĐược báu như lòng vui khác thường"
   },
   {
    "no": 90,
@@ -3311,7 +3400,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Bỗng sớm tin về tự sân rồng\nThuyền báu chất đầy chở về xong\nNếu hỏi tiền đồ nên việc chi\nTrước sau ắt được quý nhân nâng",
+    "vi": "Bỗng sớm tin về tự cửa trời\nThuyền đầy châu báu vượt trùng khơi\nNếu xem tiền vận mai sau ấy\nẮt được quý nhân giúp trọn đời",
     "en": "",
     "zh": ""
    },
@@ -3330,7 +3419,8 @@
    },
    "giai_prose": {
     "vi": "Bỗng một sớm tin từ thềm trời xuống, thuyền chở đầy báu vật trở về. Nếu hỏi tiền đồ thành việc gì, trước sau đều được quý nhân nâng đỡ. Lời bàn: tin vui đến bất ngờ nhưng không vô cớ, đó là quả của nhân đã gieo. Có người dìu dắt suốt đường, hãy biết ơn và đền đáp."
-   }
+   },
+   "verse_v1": "Bỗng sớm tin về tự sân rồng\nThuyền báu chất đầy chở về xong\nNếu hỏi tiền đồ nên việc chi\nTrước sau ắt được quý nhân nâng"
   },
   {
    "no": 91,
@@ -3348,7 +3438,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Hãy mau giãn rộng nét mày sầu\nTài lớn dùng to tiến cử sau\nMột con đường lớn phẳng tay ngửa\nPhàm việc làm ra thảy vừa lòng",
+    "vi": "Đôi mày sầu muộn hãy giương ra\nTài lớn dùng to được tiến đà\nMột dải đường dài bằng tựa chưởng\nViệc gì làm tới cũng vừa ta",
     "en": "",
     "zh": ""
    },
@@ -3367,7 +3457,8 @@
    },
    "giai_prose": {
     "vi": "Hãy giãn đôi mày sầu ra, tài lớn sẽ được tiến cử dùng việc lớn. Một con đường lớn phẳng như lòng bàn tay, phàm làm gì cũng vừa lòng. Lời bàn: lo âu không làm đường bằng hơn, chỉ làm lòng nặng hơn. Khi thời đến, hãy tươi tỉnh mà nhận việc lớn. Người vui vẻ thì việc cũng hanh thông."
-   }
+   },
+   "verse_v1": "Hãy mau giãn rộng nét mày sầu\nTài lớn dùng to tiến cử sau\nMột con đường lớn phẳng tay ngửa\nPhàm việc làm ra thảy vừa lòng"
   },
   {
    "no": 92,
@@ -3385,7 +3476,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Buôn bán được lời thoả dạ mong\nPhúc lộc vinh hoa của bội phần\nNếu hỏi tiến thân mưu tính việc\nTú tài một đỗ trạng nguyên vinh",
+    "vi": "Bán buôn được lợi thoả lòng mong\nPhúc lộc vinh hoa của bội chồng\nNếu hỏi tiến thân cùng sự nghiệp\nTú tài một đỗ trạng nguyên vòng",
     "en": "",
     "zh": ""
    },
@@ -3404,7 +3495,8 @@
    },
    "giai_prose": {
     "vi": "Buôn bán được lời vừa lòng, phúc lộc vinh hoa được của gấp bội. Nếu hỏi việc tiến thân mưu vọng, tú tài một lần đỗ trạng nguyên về. Lời bàn: quẻ rất tốt cho làm ăn và học hành. Nhưng người xưa dặn \"giàu mà không kiêu\", được lời thì nhớ giữ chữ tín, đỗ đạt thì nhớ khiêm nhường."
-   }
+   },
+   "verse_v1": "Buôn bán được lời thoả dạ mong\nPhúc lộc vinh hoa của bội phần\nNếu hỏi tiến thân mưu tính việc\nTú tài một đỗ trạng nguyên vinh"
   },
   {
    "no": 93,
@@ -3422,7 +3514,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Lông cánh loan phượng mưa đè rơi\nLúc này chim sẻ dễ khinh chơi\nBỗng nhiên một sớm trời quang tạnh\nVẫn lại tung bay áo lông ngời",
+    "vi": "Loan phượng mưa dầm cánh rũ thì\nSẻ con khi ấy dễ khinh khi\nMai kia một sớm mây tan hết\nLông vũ như xưa vỗ cánh đi",
     "en": "",
     "zh": ""
    },
@@ -3441,7 +3533,8 @@
    },
    "giai_prose": {
     "vi": "Lông cánh loan phượng bị mưa đè rũ xuống, lúc này bị chim sẻ coi thường. Bỗng một ngày trời quang mây tạnh, lại tung đôi cánh như xưa. Lời bàn: phượng gặp mưa vẫn là phượng. Bị xem thường lúc sa cơ là chuyện thường tình; giữ phẩm giá, đừng đôi co với chim sẻ. Trời tạnh thì cánh lại bay."
-   }
+   },
+   "verse_v1": "Lông cánh loan phượng mưa đè rơi\nLúc này chim sẻ dễ khinh chơi\nBỗng nhiên một sớm trời quang tạnh\nVẫn lại tung bay áo lông ngời"
   },
   {
    "no": 94,
@@ -3459,7 +3552,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Tiểu nhân quân tử khác hiền ngu\nViệc có sai lầm lẫn thị phi\nĐàn gặp tri âm nên gảy khúc\nChi bằng tĩnh lặng được tiện nghi",
+    "vi": "Tiểu nhân quân tử khác hiền ngu\nViệc có sai lầm phải trái phu\nĐàn gặp tri âm nên gảy khúc\nSao bằng tĩnh lặng được an du",
     "en": "",
     "zh": ""
    },
@@ -3478,7 +3571,8 @@
    },
    "giai_prose": {
     "vi": "Kẻ tiểu nhân, người quân tử, phải phân hiền ngu; việc có sai lầm thì thành thị phi. Đàn gặp tri âm thì nên gảy, chẳng bằng tĩnh lặng lại được lợi. Lời bàn: chuyện Bá Nha, Tử Kỳ dạy rằng tiếng đàn chỉ dành cho người hiểu. Không phải ai cũng đáng để ta mở lòng. Biết chọn người mà nói, biết lúc nào nên im."
-   }
+   },
+   "verse_v1": "Tiểu nhân quân tử khác hiền ngu\nViệc có sai lầm lẫn thị phi\nĐàn gặp tri âm nên gảy khúc\nChi bằng tĩnh lặng được tiện nghi"
   },
   {
    "no": 95,
@@ -3496,7 +3590,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Sự nghiệp công lao sớm lẫn chiều\nVinh hoa của cải chẳng kể nhiều\nBảo người nhớ lấy gà vàng chọi\nPhúc lộc thanh danh giá tự siêu",
+    "vi": "Công nghiệp sớm hôm dựng tháng ngày\nVinh hoa của cải kể sao tày\nKhuyên người nhớ lấy năm gà chọi\nPhúc lộc thanh danh giá vượt bay",
     "en": "",
     "zh": ""
    },
@@ -3515,7 +3609,8 @@
    },
    "giai_prose": {
     "vi": "Sự nghiệp công lao sớm tối dốc sức, vinh hoa vật chất đầy đủ khôn kể. Bạn hãy nhớ lấy năm Dậu gà chọi, phúc lộc danh tiếng giá tự cao. Lời bàn: chẳng có thành tựu nào không đến từ sớm tối chuyên cần. Đức cần như con gà gáy sáng mỗi ngày. Kiên trì thì danh tiếng tự lên."
-   }
+   },
+   "verse_v1": "Sự nghiệp công lao sớm lẫn chiều\nVinh hoa của cải chẳng kể nhiều\nBảo người nhớ lấy gà vàng chọi\nPhúc lộc thanh danh giá tự siêu"
   },
   {
    "no": 96,
@@ -3533,7 +3628,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Bảo tháp nguy nga chẳng tầm thường\nTám mặt lung linh toả ánh quang\nKhuyên người thành tâm chăm lễ bái\nThiên long che chở giáng ngàn tường",
+    "vi": "Nguy nga bảo tháp chẳng tầm thường\nTám mặt lung linh toả sáng hương\nKhuyên bạn thành tâm siêng lễ bái\nRồng trời che chở giáng nghìn tường",
     "en": "",
     "zh": ""
    },
@@ -3552,7 +3647,8 @@
    },
    "giai_prose": {
     "vi": "Bảo tháp nguy nga phi thường, tám mặt lung linh toả sáng. Khuyên bạn thành tâm siêng lễ bái, trời rồng che chở giáng nghìn điềm lành. Lời bàn: tháp cao được xây từ từng viên gạch, tâm sáng được dựng từ từng việc thiện. Quẻ rất tốt; hãy giữ lòng thành kính và hướng thiện, điềm lành tự đến."
-   }
+   },
+   "verse_v1": "Bảo tháp nguy nga chẳng tầm thường\nTám mặt lung linh toả ánh quang\nKhuyên người thành tâm chăm lễ bái\nThiên long che chở giáng ngàn tường"
   },
   {
    "no": 97,
@@ -3570,7 +3666,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Vườn khuya trăng sáng lay bóng thưa\nNgỡ như ngọc trải khắp đất bừa\nMấy phen trẻ nhỏ ra thu nhặt\nNào hay nhặt mãi vẫn chẳng vừa",
+    "vi": "Vườn đêm trăng chiếu bóng cây mờ\nTựa ngọc rải đầy đất ngẩn ngơ\nMấy độ trẻ con ra nhặt nhạnh\nNào hay nhặt mãi uổng công chờ",
     "en": "",
     "zh": ""
    },
@@ -3589,7 +3685,8 @@
    },
    "giai_prose": {
     "vi": "Vườn rừng ánh trăng lay bóng thưa, ngỡ như ngọc trải đầy mặt đất. Mấy lần trẻ con đến nhặt, nào ngờ nhặt mãi chẳng được gì. Lời bàn: ánh trăng trên đất đẹp như ngọc, nhưng không thể nhặt. Đời nhiều thứ đẹp mà hư. Hãy thưởng ngoạn mà không chấp giữ, và dồn sức cho những điều thật sự nắm được."
-   }
+   },
+   "verse_v1": "Vườn khuya trăng sáng lay bóng thưa\nNgỡ như ngọc trải khắp đất bừa\nMấy phen trẻ nhỏ ra thu nhặt\nNào hay nhặt mãi vẫn chẳng vừa"
   },
   {
    "no": 98,
@@ -3607,7 +3704,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Bán buôn ra vào việc chần chừ\nSợ chuốc lo suông với thị phi\nNhư chim bay lạc sa vào lưới\nNhìn nhau nào có mấy ai tri",
+    "vi": "Buôn bán ra vào dạ lưỡng nghi\nLo âu phiền muộn chuốc sân si\nNhư chim bay lạc vào trong lưới\nNgoảnh lại mấy ai thấu hiểu gì",
     "en": "",
     "zh": ""
    },
@@ -3626,7 +3723,8 @@
    },
    "giai_prose": {
     "vi": "Buôn bán ra vào còn do dự, sợ chuốc lo phiền và thị phi. Như chim bay sa vào lưới, nhìn nhau có mấy ai hay. Lời bàn: do dự đôi khi là tiếng nói của trực giác. Khi lòng còn ngờ, hãy kiểm tra kỹ đối tác, hợp đồng, đường đi nước bước. Cẩn trọng hôm nay để mai khỏi hối."
-   }
+   },
+   "verse_v1": "Bán buôn ra vào việc chần chừ\nSợ chuốc lo suông với thị phi\nNhư chim bay lạc sa vào lưới\nNhìn nhau nào có mấy ai tri"
   },
   {
    "no": 99,
@@ -3644,7 +3742,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Thong thả cưỡi ngựa vung roi đi\nNửa phần lo sợ nửa phần tài\nTựa như lửa cháy trên mái ngói\nTrời cho trận mưa sạch họa tai",
+    "vi": "Thong dong cưỡi ngựa giục roi về\nNửa có lo nguy nửa của kề\nNhư lửa đang thiêu trên mái nóc\nTrời ban mưa xuống sạch tai bề",
     "en": "",
     "zh": ""
    },
@@ -3663,7 +3761,8 @@
    },
    "giai_prose": {
     "vi": "Thong thả cưỡi ngựa vung roi tới, nửa có lo nguy nửa có tài lộc. Như lửa vừa cháy mái nhà, trời cho một trận mưa quét sạch tai ương. Lời bàn: lo và mừng đến cùng lúc là chuyện thường của đời. Quẻ báo dù có lúc nguy cấp, trời vẫn mở lối hoá giải. Giữ bình tĩnh, việc xấu sẽ qua, việc tốt ở lại."
-   }
+   },
+   "verse_v1": "Thong thả cưỡi ngựa vung roi đi\nNửa phần lo sợ nửa phần tài\nTựa như lửa cháy trên mái ngói\nTrời cho trận mưa sạch họa tai"
   },
   {
    "no": 100,
@@ -3681,7 +3780,7 @@
     "zh": ""
    },
    "verse": {
-    "vi": "Muốn sang bên đông muốn sang tây\nGặp người kể chuyện lại thêm say\nLên non chẳng thấy mặt tiên thánh\nChi bằng về nghỉ chớ nhắc đây",
+    "vi": "Muốn sang đông đó lại sang tây\nNghe kẻ bàn ra dạ rối đầy\nLên núi tìm tiên không gặp mặt\nChi bằng về nghỉ dứt từ đây",
     "en": "",
     "zh": ""
    },
@@ -3700,7 +3799,8 @@
    },
    "giai_prose": {
     "vi": "Muốn sang đông rồi lại muốn sang tây, gặp ai kể chuyện càng thêm mê. Lên núi chẳng thấy mặt thần tiên, chi bằng về nghỉ, đừng nhắc nữa. Lời bàn: quẻ cuối như lời thầy dặn trò: lòng chia nhiều ngả thì chẳng tới đâu. Tìm tiên ngoài núi không bằng tìm sự tĩnh trong lòng. Hãy về nghỉ, lắng tâm, khi lòng đã định thì câu trả lời tự hiện."
-   }
+   },
+   "verse_v1": "Muốn sang bên đông muốn sang tây\nGặp người kể chuyện lại thêm say\nLên non chẳng thấy mặt tiên thánh\nChi bằng về nghỉ chớ nhắc đây"
   }
  ]
 }
