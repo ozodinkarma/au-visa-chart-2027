@@ -977,6 +977,60 @@
      "gov": true
     }
    ]
+  },
+  {
+   "id": "phar-lap",
+   "year": "1932",
+   "place": {
+    "vi": "Melbourne và San Francisco",
+    "en": "Melbourne and San Francisco",
+    "zh": "墨尔本与旧金山"
+   },
+   "emoji": "🐎",
+   "title": {
+    "vi": "Cái chết của Phar Lap: chú ngựa huyền thoại và câu hỏi chưa khép lại",
+    "en": "The death of Phar Lap: a legendary racehorse and an open question",
+    "zh": "法拉普之死：传奇赛马与未解之谜"
+   },
+   "lede": {
+    "vi": "Phar Lap sinh ngày 4/10/1926 ở Timaru, New Zealand, thắng Melbourne Cup ngày 4/11/1930. Ngày 5/4/1932, chú chết đột ngột ở San Francisco, chỉ 16 ngày sau khi thắng giải Agua Caliente ở Mexico.",
+    "en": "Phar Lap was foaled on 4 October 1926 in Timaru, New Zealand, and won the Melbourne Cup on 4 November 1930. On 5 April 1932 he died suddenly in San Francisco, sixteen days after winning the Agua Caliente handicap in Mexico.",
+    "zh": "法拉普1926年10月4日生于新西兰蒂马鲁，1930年11月4日赢得墨尔本杯。1932年4月5日，它在墨西哥阿瓜卡连特让磅赛夺冠16天后，于旧金山猝死。"
+   },
+   "body": {
+    "vi": [
+     "Thời kỳ Đại suy thoái, Phar Lap là niềm vui của nhiều người Úc. Theo Bảo tàng Quốc gia Úc (NMA), chú thắng Melbourne Cup cách ba thân ngựa với nài Jim Pike. Tin chú chết ở Mỹ làm cả nước bàng hoàng.",
+     "Theo Museums Victoria, khám nghiệm năm 1932 ghi nhận dạ dày và ruột bị viêm nặng cùng dấu vết arsenic trong cơ thể. Bác sĩ thú y Mỹ cho rằng nguyên nhân có thể là đau bụng hoặc nhiễm khuẩn, nhưng thừa nhận bằng chứng 'còn xa mới kết luận được'. Người chăm ngựa Tommy Woodcock thì tin chú bị đầu độc.",
+     "Đến nay, NMA vẫn ghi nhận tranh luận giữa nhiễm khuẩn cấp và ngộ độc arsenic (khi đó arsenic có trong một số thuốc bổ cho ngựa). Bộ da của chú ở Melbourne Museum, bộ xương ở bảo tàng Te Papa tại Wellington, còn trái tim thuộc bộ sưu tập của NMA ở Canberra."
+    ],
+    "en": [
+     "During the Great Depression, Phar Lap gave many Australians something to cheer about. According to the National Museum of Australia (NMA), he won the Melbourne Cup by three lengths under jockey Jim Pike. News of his death in America stunned the country.",
+     "According to Museums Victoria, the 1932 post-mortem found severe inflammation of the stomach and intestines and traces of arsenic in his system. An American veterinary autopsy judged colic or a bacterial infection the probable cause, but called the evidence 'far from conclusive'. His strapper, Tommy Woodcock, believed he had been poisoned.",
+     "The NMA still describes a debate between an acute bacterial infection and arsenic poisoning (arsenic was then used in some horse tonics). His hide is at Melbourne Museum, his skeleton at Te Papa in Wellington, and his heart is in the NMA's collection in Canberra."
+    ],
+    "zh": [
+     "大萧条时期，法拉普给许多澳洲人带来欢乐。据澳洲国家博物馆（NMA），它在骑师吉姆·派克的驾驭下以三个马身的优势赢得墨尔本杯。它在美国去世的消息震惊全国。",
+     "据维多利亚博物馆，1932年的尸检发现其胃肠严重发炎，体内有砷的痕迹。美国兽医认为可能死于腹绞痛或细菌感染，但承认证据“远非定论”。马夫汤米·伍德科克则相信它是被毒死的。",
+     "至今NMA仍记录着急性细菌感染与砷中毒两种说法之争（当时一些马用补药含砷）。它的皮毛藏于墨尔本博物馆，骨架在惠灵顿的蒂帕帕博物馆，心脏则由堪培拉的NMA收藏。"
+    ]
+   },
+   "lesson": {
+    "vi": "Khi bằng chứng chưa đủ, một câu hỏi có thể còn để ngỏ gần một thế kỷ; khoa học và bảo tàng giúp tiếp tục tìm câu trả lời.",
+    "en": "When evidence is incomplete, a question can stay open for nearly a century; science and museums keep looking.",
+    "zh": "证据不足时，一个问题可能悬而未决近一个世纪；科学与博物馆仍在继续寻找答案。"
+   },
+   "src": [
+    {
+     "t": "National Museum of Australia: Phar Lap (Defining Moments)",
+     "u": "https://www.nma.gov.au/defining-moments/resources/phar-lap",
+     "gov": true
+    },
+    {
+     "t": "Museums Victoria Collections: Phar Lap",
+     "u": "https://collections.museumsvictoria.com.au/articles/1628",
+     "gov": true
+    }
+   ]
   }
  ]
 }

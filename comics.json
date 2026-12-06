@@ -1,149 +1,1325 @@
 {
  "_readme": "Truyện tranh: original 4-panel comic strips written for this app (vi/en/zh). Own recurring characters only: roo (Roo the kangaroo), kiki (Kiki the cockatoo), and the Vietnamese newcomer family ba (dad), me (mum), be (Bin, the kid), noi (grandma), em (baby). Never copy or imitate third-party characters. Each item: id, title{}, panels:[4 x {scene, chars[<=3], who (index of speaker in chars), props[], say{vi,en,zh}}], moral{}. Scenes: home, beach, bbq, park, shop, school, road, night. Props: bins, flags, magpie, tub, compost, heart, helmet (on ba), baby (in me's arms). Keep lines short (about 80 characters). Newest strips go at the end.",
  "items": [
-  {"id": "three-bins",
-   "title": {"vi": "Ba cái thùng rác", "en": "Three bins", "zh": "三个垃圾桶"},
+  {
+   "id": "three-bins",
+   "title": {
+    "vi": "Ba cái thùng rác",
+    "en": "Three bins",
+    "zh": "三个垃圾桶"
+   },
    "panels": [
-    {"scene": "home", "chars": ["be", "ba"], "who": 0, "props": ["bins"], "say": {"vi": "Ba ơi, vỏ chuối bỏ thùng nào? Có tới ba cái lận!", "en": "Dad, which bin for the banana peel? There are three!", "zh": "爸爸，香蕉皮扔哪个桶？有三个呢！"}},
-    {"scene": "home", "chars": ["roo", "be"], "who": 0, "props": ["bins"], "say": {"vi": "Nắp vàng là tái chế, nắp xanh là rác vườn, nắp đỏ là rác thường. Mỗi hội đồng hơi khác nhau nha!", "en": "Yellow lid is recycling, green is garden, red is general. Each council is a bit different!", "zh": "黄盖回收，绿盖园林，红盖普通垃圾。各市政府略有不同哦！"}},
-    {"scene": "home", "chars": ["ba", "kiki"], "who": 0, "props": ["bins"], "say": {"vi": "Vậy vỏ chuối là... rác vườn? Hay rác thường? Ba hoa mắt rồi.", "en": "So the peel is... garden? Or general? I'm seeing colours.", "zh": "那香蕉皮是……园林？还是普通？我眼都花了。"}},
-    {"scene": "park", "chars": ["noi", "roo"], "who": 0, "props": ["compost"], "say": {"vi": "Bà ủ phân hết từ sáng rồi. Khỏi thùng nào cả, rau bà tốt um!", "en": "I composted it all this morning. No bin needed, and my veggies love it!", "zh": "奶奶一早就全堆肥了。不用桶，菜长得可好了！"}}
+    {
+     "scene": "home",
+     "chars": [
+      "be",
+      "ba"
+     ],
+     "who": 0,
+     "props": [
+      "bins"
+     ],
+     "say": {
+      "vi": "Ba ơi, vỏ chuối bỏ thùng nào? Có tới ba cái lận!",
+      "en": "Dad, which bin for the banana peel? There are three!",
+      "zh": "爸爸，香蕉皮扔哪个桶？有三个呢！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "roo",
+      "be"
+     ],
+     "who": 0,
+     "props": [
+      "bins"
+     ],
+     "say": {
+      "vi": "Nắp vàng là tái chế, nắp xanh là rác vườn, nắp đỏ là rác thường. Mỗi hội đồng hơi khác nhau nha!",
+      "en": "Yellow lid is recycling, green is garden, red is general. Each council is a bit different!",
+      "zh": "黄盖回收，绿盖园林，红盖普通垃圾。各市政府略有不同哦！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "ba",
+      "kiki"
+     ],
+     "who": 0,
+     "props": [
+      "bins"
+     ],
+     "say": {
+      "vi": "Vậy vỏ chuối là... rác vườn? Hay rác thường? Ba hoa mắt rồi.",
+      "en": "So the peel is... garden? Or general? I'm seeing colours.",
+      "zh": "那香蕉皮是……园林？还是普通？我眼都花了。"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "noi",
+      "roo"
+     ],
+     "who": 0,
+     "props": [
+      "compost"
+     ],
+     "say": {
+      "vi": "Bà ủ phân hết từ sáng rồi. Khỏi thùng nào cả, rau bà tốt um!",
+      "en": "I composted it all this morning. No bin needed, and my veggies love it!",
+      "zh": "奶奶一早就全堆肥了。不用桶，菜长得可好了！"
+     }
+    }
    ],
-   "moral": {"vi": "Xem hướng dẫn phân loại rác trên trang hội đồng địa phương; ủ phân tại nhà còn giảm rác hơn nữa.", "en": "Check your local council's bin guide; home composting cuts waste even more.", "zh": "查看当地市政府的垃圾分类指南；家庭堆肥能进一步减少垃圾。"}},
-  {"id": "between-flags",
-   "title": {"vi": "Giữa hai lá cờ", "en": "Between the flags", "zh": "两面旗之间"},
+   "moral": {
+    "vi": "Xem hướng dẫn phân loại rác trên trang hội đồng địa phương; ủ phân tại nhà còn giảm rác hơn nữa.",
+    "en": "Check your local council's bin guide; home composting cuts waste even more.",
+    "zh": "查看当地市政府的垃圾分类指南；家庭堆肥能进一步减少垃圾。"
+   }
+  },
+  {
+   "id": "between-flags",
+   "title": {
+    "vi": "Giữa hai lá cờ",
+    "en": "Between the flags",
+    "zh": "两面旗之间"
+   },
    "panels": [
-    {"scene": "beach", "chars": ["be", "ba"], "who": 0, "say": {"vi": "Ba ơi, con bơi ra chỗ sóng to kia nha!", "en": "Dad, I'm swimming out to the big waves!", "zh": "爸爸，我要游到大浪那边去！"}},
-    {"scene": "beach", "chars": ["kiki", "be"], "who": 0, "props": ["flags"], "say": {"vi": "Khoan! Chỉ bơi giữa hai lá cờ đỏ vàng, chỗ có cứu hộ canh.", "en": "Wait! Only swim between the red and yellow flags, where lifesavers watch.", "zh": "等等！只能在有救生员看守的红黄旗之间游泳。"}},
-    {"scene": "beach", "chars": ["ba", "kiki"], "who": 0, "props": ["flags"], "say": {"vi": "Hiểu rồi. Có cờ là an toàn. Ba nhớ kỹ rồi!", "en": "Got it. Flags mean safe. I'll remember that!", "zh": "明白了。有旗就安全。爸爸记住了！"}},
-    {"scene": "home", "chars": ["ba", "me"], "who": 1, "props": ["tub"], "say": {"vi": "Anh cắm hai lá cờ quanh bồn tắm làm gì vậy?!", "en": "Why have you put two flags around the bathtub?!", "zh": "你在浴缸两边插两面旗干什么？！"}}
+    {
+     "scene": "beach",
+     "chars": [
+      "be",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ba ơi, con bơi ra chỗ sóng to kia nha!",
+      "en": "Dad, I'm swimming out to the big waves!",
+      "zh": "爸爸，我要游到大浪那边去！"
+     }
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "kiki",
+      "be"
+     ],
+     "who": 0,
+     "props": [
+      "flags"
+     ],
+     "say": {
+      "vi": "Khoan! Chỉ bơi giữa hai lá cờ đỏ vàng, chỗ có cứu hộ canh.",
+      "en": "Wait! Only swim between the red and yellow flags, where lifesavers watch.",
+      "zh": "等等！只能在有救生员看守的红黄旗之间游泳。"
+     }
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "ba",
+      "kiki"
+     ],
+     "who": 0,
+     "props": [
+      "flags"
+     ],
+     "say": {
+      "vi": "Hiểu rồi. Có cờ là an toàn. Ba nhớ kỹ rồi!",
+      "en": "Got it. Flags mean safe. I'll remember that!",
+      "zh": "明白了。有旗就安全。爸爸记住了！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "ba",
+      "me"
+     ],
+     "who": 1,
+     "props": [
+      "tub"
+     ],
+     "say": {
+      "vi": "Anh cắm hai lá cờ quanh bồn tắm làm gì vậy?!",
+      "en": "Why have you put two flags around the bathtub?!",
+      "zh": "你在浴缸两边插两面旗干什么？！"
+     }
+    }
    ],
-   "moral": {"vi": "Ở biển Úc, luôn bơi giữa hai lá cờ đỏ vàng. Ở nhà thì... cứ trông trẻ nhỏ khi tắm là đủ.", "en": "At Aussie beaches, always swim between the red and yellow flags. At home, just supervise little ones in the bath.", "zh": "在澳洲海滩，务必在红黄旗之间游泳。在家里嘛……看好洗澡的小朋友就够了。"}},
-  {"id": "helmet-eyes",
-   "title": {"vi": "Đôi mắt sau gáy", "en": "Eyes on the back of the head", "zh": "后脑勺的眼睛"},
+   "moral": {
+    "vi": "Ở biển Úc, luôn bơi giữa hai lá cờ đỏ vàng. Ở nhà thì... cứ trông trẻ nhỏ khi tắm là đủ.",
+    "en": "At Aussie beaches, always swim between the red and yellow flags. At home, just supervise little ones in the bath.",
+    "zh": "在澳洲海滩，务必在红黄旗之间游泳。在家里嘛……看好洗澡的小朋友就够了。"
+   }
+  },
+  {
+   "id": "helmet-eyes",
+   "title": {
+    "vi": "Đôi mắt sau gáy",
+    "en": "Eyes on the back of the head",
+    "zh": "后脑勺的眼睛"
+   },
    "panels": [
-    {"scene": "park", "chars": ["ba", "kiki"], "who": 1, "props": ["magpie"], "say": {"vi": "Tháng Chín rồi, mùa chim ác là bảo vệ tổ. Cẩn thận bị sà xuống đó!", "en": "It's September, magpie nesting season. Watch out for swooping!", "zh": "九月了，喜鹊护巢季。小心被俯冲！"}},
-    {"scene": "home", "chars": ["ba", "be"], "who": 1, "props": ["helmet"], "say": {"vi": "Con vẽ hai con mắt sau mũ cho ba. Chim tưởng ba đang nhìn nó!", "en": "I drew two eyes on the back of your helmet. The bird will think you're watching!", "zh": "我在你头盔后面画了两只眼睛。鸟会以为你在看它！"}},
-    {"scene": "road", "chars": ["ba"], "who": 0, "props": ["helmet", "magpie"], "say": {"vi": "Ha! Nó bay đi rồi. Khoa học Việt Nam!", "en": "Ha! It flew off. Vietnamese science!", "zh": "哈！它飞走了。越南科学！"}},
-    {"scene": "park", "chars": ["roo", "ba"], "who": 0, "props": ["helmet"], "say": {"vi": "Ối! Ai đang nhìn tôi chằm chằm từ sau lưng vậy?!", "en": "Yikes! Who's staring at me from behind?!", "zh": "哎呀！谁在背后盯着我看？！"}}
+    {
+     "scene": "park",
+     "chars": [
+      "ba",
+      "kiki"
+     ],
+     "who": 1,
+     "props": [
+      "magpie"
+     ],
+     "say": {
+      "vi": "Tháng Chín rồi, mùa chim ác là bảo vệ tổ. Cẩn thận bị sà xuống đó!",
+      "en": "It's September, magpie nesting season. Watch out for swooping!",
+      "zh": "九月了，喜鹊护巢季。小心被俯冲！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "ba",
+      "be"
+     ],
+     "who": 1,
+     "props": [
+      "helmet"
+     ],
+     "say": {
+      "vi": "Con vẽ hai con mắt sau mũ cho ba. Chim tưởng ba đang nhìn nó!",
+      "en": "I drew two eyes on the back of your helmet. The bird will think you're watching!",
+      "zh": "我在你头盔后面画了两只眼睛。鸟会以为你在看它！"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "ba"
+     ],
+     "who": 0,
+     "props": [
+      "helmet",
+      "magpie"
+     ],
+     "say": {
+      "vi": "Ha! Nó bay đi rồi. Khoa học Việt Nam!",
+      "en": "Ha! It flew off. Vietnamese science!",
+      "zh": "哈！它飞走了。越南科学！"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "roo",
+      "ba"
+     ],
+     "who": 0,
+     "props": [
+      "helmet"
+     ],
+     "say": {
+      "vi": "Ối! Ai đang nhìn tôi chằm chằm từ sau lưng vậy?!",
+      "en": "Yikes! Who's staring at me from behind?!",
+      "zh": "哎呀！谁在背后盯着我看？！"
+     }
+    }
    ],
-   "moral": {"vi": "Mùa chim ác là (khoảng tháng 8–11): đội mũ, đi đường khác, dắt xe qua khu có tổ. Đừng ném đá hay chọc tổ chim.", "en": "Magpie season (about Aug–Nov): wear a hat or helmet, take another route, walk your bike past nests. Never throw things at the birds.", "zh": "喜鹊季（约8–11月）：戴帽子或头盔、绕道、推车经过鸟巢附近。不要向鸟扔东西。"}},
-  {"id": "first-word",
-   "title": {"vi": "Tiếng đầu tiên", "en": "First word", "zh": "第一个词"},
+   "moral": {
+    "vi": "Mùa chim ác là (khoảng tháng 8–11): đội mũ, đi đường khác, dắt xe qua khu có tổ. Đừng ném đá hay chọc tổ chim.",
+    "en": "Magpie season (about Aug–Nov): wear a hat or helmet, take another route, walk your bike past nests. Never throw things at the birds.",
+    "zh": "喜鹊季（约8–11月）：戴帽子或头盔、绕道、推车经过鸟巢附近。不要向鸟扔东西。"
+   }
+  },
+  {
+   "id": "first-word",
+   "title": {
+    "vi": "Tiếng đầu tiên",
+    "en": "First word",
+    "zh": "第一个词"
+   },
    "panels": [
-    {"scene": "park", "chars": ["roo", "noi"], "who": 0, "say": {"vi": "Chào kiểu Úc là: G'day mate!", "en": "The Aussie hello is: G'day mate!", "zh": "澳洲式打招呼是：G'day mate！"}},
-    {"scene": "home", "chars": ["noi", "em"], "who": 0, "say": {"vi": "G'day mate! G'day mate! Bà tập cả ngày cho cháu nghe nè.", "en": "G'day mate! G'day mate! Grandma's practising all day for you.", "zh": "G'day mate！G'day mate！奶奶练了一整天给你听。"}},
-    {"scene": "home", "chars": ["ba", "me"], "who": 0, "props": ["baby"], "say": {"vi": "Con ơi, nói 'Ba' đi. Ba... Ba...", "en": "Sweetie, say 'Dad'. Da... Da...", "zh": "宝贝，叫“爸爸”。爸……爸……"}},
-    {"scene": "home", "chars": ["ba", "me", "kiki"], "who": 1, "props": ["baby", "heart"], "say": {"vi": "Em bé: \"Mate!\" ... Anh ơi, con mình thành người Úc trước cả anh rồi!", "en": "Baby: \"Mate!\" ... Darling, our baby went Aussie before you did!", "zh": "宝宝：“Mate！”……老公，咱宝宝比你先变成澳洲人了！"}}
+    {
+     "scene": "park",
+     "chars": [
+      "roo",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Chào kiểu Úc là: G'day mate!",
+      "en": "The Aussie hello is: G'day mate!",
+      "zh": "澳洲式打招呼是：G'day mate！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "em"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "G'day mate! G'day mate! Bà tập cả ngày cho cháu nghe nè.",
+      "en": "G'day mate! G'day mate! Grandma's practising all day for you.",
+      "zh": "G'day mate！G'day mate！奶奶练了一整天给你听。"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "ba",
+      "me"
+     ],
+     "who": 0,
+     "props": [
+      "baby"
+     ],
+     "say": {
+      "vi": "Con ơi, nói 'Ba' đi. Ba... Ba...",
+      "en": "Sweetie, say 'Dad'. Da... Da...",
+      "zh": "宝贝，叫“爸爸”。爸……爸……"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "ba",
+      "me",
+      "kiki"
+     ],
+     "who": 1,
+     "props": [
+      "baby",
+      "heart"
+     ],
+     "say": {
+      "vi": "Em bé: \"Mate!\" ... Anh ơi, con mình thành người Úc trước cả anh rồi!",
+      "en": "Baby: \"Mate!\" ... Darling, our baby went Aussie before you did!",
+      "zh": "宝宝：“Mate！”……老公，咱宝宝比你先变成澳洲人了！"
+     }
+    }
    ],
-   "moral": {"vi": "Trẻ học hai ngôn ngữ cùng lúc là chuyện tốt. Cứ nói tiếng Việt ở nhà, tiếng Anh con sẽ học ở ngoài.", "en": "Raising a bilingual child is a gift. Keep speaking Vietnamese at home; English will come from outside.", "zh": "让孩子同时学两种语言是好事。在家坚持说越南语，英语孩子会在外面学到。"}},
-  {"id": "no-hat",
-   "title": {"vi": "Không mũ, không chơi", "en": "No hat, no play", "zh": "不戴帽子不许玩"},
+   "moral": {
+    "vi": "Trẻ học hai ngôn ngữ cùng lúc là chuyện tốt. Cứ nói tiếng Việt ở nhà, tiếng Anh con sẽ học ở ngoài.",
+    "en": "Raising a bilingual child is a gift. Keep speaking Vietnamese at home; English will come from outside.",
+    "zh": "让孩子同时学两种语言是好事。在家坚持说越南语，英语孩子会在外面学到。"
+   }
+  },
+  {
+   "id": "no-hat",
+   "title": {
+    "vi": "Không mũ, không chơi",
+    "en": "No hat, no play",
+    "zh": "不戴帽子不许玩"
+   },
    "panels": [
-    {"scene": "school", "chars": ["roo", "be"], "who": 0, "say": {"vi": "Bin ơi, không mũ thì chưa ra sân chơi được nhé!", "en": "Sorry Bin, no hat, no play!", "zh": "小斌，不戴帽子不能去操场玩哦！"}},
-    {"scene": "home", "chars": ["me", "be"], "who": 1, "say": {"vi": "Mẹ ơi, cả lớp chơi cầu trượt, con ngồi một mình dưới hiên...", "en": "Mum, everyone was on the slide and I sat under the verandah...", "zh": "妈妈，全班都在玩滑梯，我一个人坐在屋檐下……"}},
-    {"scene": "night", "chars": ["be"], "who": 0, "say": {"vi": "Từ nay con đội mũ đi ngủ luôn. Sáng khỏi quên!", "en": "From now on I'm wearing my hat to bed. Can't forget it then!", "zh": "从今天起我戴着帽子睡觉，早上就不会忘了！"}},
-    {"scene": "school", "chars": ["be", "kiki"], "who": 1, "say": {"vi": "Kiki cũng đội mũ rồi nè! Mào của Kiki chính là cái mũ!", "en": "Kiki's got a hat too! My crest IS my hat!", "zh": "琪琪也戴帽子啦！我的冠羽就是帽子！"}, "props": ["heart"]}
+    {
+     "scene": "school",
+     "chars": [
+      "roo",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Bin ơi, không mũ thì chưa ra sân chơi được nhé!",
+      "en": "Sorry Bin, no hat, no play!",
+      "zh": "小斌，不戴帽子不能去操场玩哦！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "me",
+      "be"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Mẹ ơi, cả lớp chơi cầu trượt, con ngồi một mình dưới hiên...",
+      "en": "Mum, everyone was on the slide and I sat under the verandah...",
+      "zh": "妈妈，全班都在玩滑梯，我一个人坐在屋檐下……"
+     }
+    },
+    {
+     "scene": "night",
+     "chars": [
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Từ nay con đội mũ đi ngủ luôn. Sáng khỏi quên!",
+      "en": "From now on I'm wearing my hat to bed. Can't forget it then!",
+      "zh": "从今天起我戴着帽子睡觉，早上就不会忘了！"
+     }
+    },
+    {
+     "scene": "school",
+     "chars": [
+      "be",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Kiki cũng đội mũ rồi nè! Mào của Kiki chính là cái mũ!",
+      "en": "Kiki's got a hat too! My crest IS my hat!",
+      "zh": "琪琪也戴帽子啦！我的冠羽就是帽子！"
+     },
+     "props": [
+      "heart"
+     ]
+    }
    ],
-   "moral": {"vi": "Nắng Úc có chỉ số UV rất cao. Mũ rộng vành và kem chống nắng giúp con an toàn khi chơi ngoài trời.", "en": "Australian sun has very high UV. A broad-brimmed hat and sunscreen keep kids safe outdoors.", "zh": "澳洲阳光紫外线很强。宽檐帽和防晒霜能让孩子安全地在户外玩耍。"}},
-  {"id": "fire-ban",
-   "title": {"vi": "Ngày cấm lửa", "en": "Total fire ban", "zh": "全面禁火日"},
+   "moral": {
+    "vi": "Nắng Úc có chỉ số UV rất cao. Mũ rộng vành và kem chống nắng giúp con an toàn khi chơi ngoài trời.",
+    "en": "Australian sun has very high UV. A broad-brimmed hat and sunscreen keep kids safe outdoors.",
+    "zh": "澳洲阳光紫外线很强。宽檐帽和防晒霜能让孩子安全地在户外玩耍。"
+   }
+  },
+  {
+   "id": "fire-ban",
+   "title": {
+    "vi": "Ngày cấm lửa",
+    "en": "Total fire ban",
+    "zh": "全面禁火日"
+   },
    "panels": [
-    {"scene": "bbq", "chars": ["ba", "noi"], "who": 0, "say": {"vi": "Sinh nhật mẹ, con nướng sả ớt thơm cả xóm luôn!", "en": "It's Mum's birthday. Lemongrass chilli barbie for the whole street!", "zh": "妈妈生日，我烤香茅辣椒肉，香飘整条街！"}},
-    {"scene": "bbq", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Ơ khoan! Hôm nay cấm lửa toàn vùng đấy, mate!", "en": "Hang on! Total fire ban across the region today, mate!", "zh": "等一下！今天全区禁火哦，mate！"}},
-    {"scene": "home", "chars": ["ba", "me"], "who": 1, "say": {"vi": "Thôi, đem vô bếp chiên chảo. Bật quạt lên anh!", "en": "Never mind, we'll pan-fry it inside. Turn the fan on!", "zh": "算了，拿进厨房用平底锅煎。把风扇打开！"}},
-    {"scene": "home", "chars": ["noi", "kiki"], "who": 0, "say": {"vi": "Ba mươi năm bà chưa thấy cấm lửa vì trời nóng. Ở đây đến lửa cũng được nghỉ!", "en": "Thirty years and I never saw fire banned for heat. Here even fire gets a day off!", "zh": "活了这么多年没见过因为天热禁火的。这里连火都放假！"}, "props": ["heart"]}
+    {
+     "scene": "bbq",
+     "chars": [
+      "ba",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Sinh nhật mẹ, con nướng sả ớt thơm cả xóm luôn!",
+      "en": "It's Mum's birthday. Lemongrass chilli barbie for the whole street!",
+      "zh": "妈妈生日，我烤香茅辣椒肉，香飘整条街！"
+     }
+    },
+    {
+     "scene": "bbq",
+     "chars": [
+      "roo",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ơ khoan! Hôm nay cấm lửa toàn vùng đấy, mate!",
+      "en": "Hang on! Total fire ban across the region today, mate!",
+      "zh": "等一下！今天全区禁火哦，mate！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "ba",
+      "me"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Thôi, đem vô bếp chiên chảo. Bật quạt lên anh!",
+      "en": "Never mind, we'll pan-fry it inside. Turn the fan on!",
+      "zh": "算了，拿进厨房用平底锅煎。把风扇打开！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ba mươi năm bà chưa thấy cấm lửa vì trời nóng. Ở đây đến lửa cũng được nghỉ!",
+      "en": "Thirty years and I never saw fire banned for heat. Here even fire gets a day off!",
+      "zh": "活了这么多年没见过因为天热禁火的。这里连火都放假！"
+     },
+     "props": [
+      "heart"
+     ]
+    }
    ],
-   "moral": {"vi": "Vào ngày cấm lửa toàn diện, nhiều hình thức đốt lửa ngoài trời bị cấm. Hãy kiểm tra trang của cơ quan cứu hoả bang trước khi nướng.", "en": "On Total Fire Ban days many outdoor fires are banned. Check your state fire service before you fire up the barbie.", "zh": "全面禁火日禁止多种户外用火。烧烤前请查看所在州消防部门的信息。"}},
-  {"id": "queue",
-   "title": {"vi": "Xếp hàng", "en": "The queue", "zh": "排队"},
+   "moral": {
+    "vi": "Vào ngày cấm lửa toàn diện, nhiều hình thức đốt lửa ngoài trời bị cấm. Hãy kiểm tra trang của cơ quan cứu hoả bang trước khi nướng.",
+    "en": "On Total Fire Ban days many outdoor fires are banned. Check your state fire service before you fire up the barbie.",
+    "zh": "全面禁火日禁止多种户外用火。烧烤前请查看所在州消防部门的信息。"
+   }
+  },
+  {
+   "id": "queue",
+   "title": {
+    "vi": "Xếp hàng",
+    "en": "The queue",
+    "zh": "排队"
+   },
    "panels": [
-    {"scene": "road", "chars": ["noi"], "who": 0, "say": {"vi": "Xe tới rồi! Bà lên trước cho nhanh...", "en": "Bus is here! I'll just hop on first...", "zh": "车来了！奶奶先上，快一点……"}},
-    {"scene": "road", "chars": ["roo", "kiki"], "who": 0, "say": {"vi": "Không ai chen đâu bà ơi. Mời bà cứ từ từ.", "en": "Nobody's pushing, Nan. Take your time.", "zh": "没人挤的，奶奶，您慢慢来。"}},
-    {"scene": "road", "chars": ["noi", "be"], "who": 1, "say": {"vi": "Bà ơi, ở đây mình đứng cuối hàng, người xuống trước rồi mới lên.", "en": "Nan, here we go to the back, and let people off first.", "zh": "奶奶，这里要排到队尾，先下后上。"}},
-    {"scene": "road", "chars": ["noi", "kiki"], "who": 0, "say": {"vi": "Ê mấy cậu du khách kia! Xếp hàng nhé! Queue, please!", "en": "Oi, you tourists! Line up! Queue, please!", "zh": "喂，那几位游客！排队！Queue, please！"}, "props": ["heart"]}
+    {
+     "scene": "road",
+     "chars": [
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Xe tới rồi! Bà lên trước cho nhanh...",
+      "en": "Bus is here! I'll just hop on first...",
+      "zh": "车来了！奶奶先上，快一点……"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "roo",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Không ai chen đâu bà ơi. Mời bà cứ từ từ.",
+      "en": "Nobody's pushing, Nan. Take your time.",
+      "zh": "没人挤的，奶奶，您慢慢来。"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Bà ơi, ở đây mình đứng cuối hàng, người xuống trước rồi mới lên.",
+      "en": "Nan, here we go to the back, and let people off first.",
+      "zh": "奶奶，这里要排到队尾，先下后上。"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "noi",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ê mấy cậu du khách kia! Xếp hàng nhé! Queue, please!",
+      "en": "Oi, you tourists! Line up! Queue, please!",
+      "zh": "喂，那几位游客！排队！Queue, please！"
+     },
+     "props": [
+      "heart"
+     ]
+    }
    ],
-   "moral": {"vi": "Người Úc rất coi trọng việc xếp hàng. Ở trạm xe buýt, hãy để người xuống trước và lên xe theo thứ tự.", "en": "Australians take queueing seriously. At the bus stop, let people off first and board in order.", "zh": "澳洲人很重视排队。在公交站请先下后上，按顺序上车。"}},
-  {"id": "dad-swims",
-   "title": {"vi": "Ba học bơi", "en": "Dad learns to swim", "zh": "爸爸学游泳"},
+   "moral": {
+    "vi": "Người Úc rất coi trọng việc xếp hàng. Ở trạm xe buýt, hãy để người xuống trước và lên xe theo thứ tự.",
+    "en": "Australians take queueing seriously. At the bus stop, let people off first and board in order.",
+    "zh": "澳洲人很重视排队。在公交站请先下后上，按顺序上车。"
+   }
+  },
+  {
+   "id": "dad-swims",
+   "title": {
+    "vi": "Ba học bơi",
+    "en": "Dad learns to swim",
+    "zh": "爸爸学游泳"
+   },
    "panels": [
-    {"scene": "beach", "chars": ["be", "ba"], "who": 0, "say": {"vi": "Ba ơi, ra chỗ sâu bơi với con đi!", "en": "Dad, come swim in the deep bit with me!", "zh": "爸爸，来深水区和我一起游吧！"}, "props": ["flags"]},
-    {"scene": "beach", "chars": ["ba", "roo"], "who": 0, "say": {"vi": "Ba... ba chỉ bơi được chỗ nước tới ngực thôi.", "en": "I... I can only swim where it's chest-deep.", "zh": "我……我只敢在齐胸深的地方游。"}, "props": ["flags"]},
-    {"scene": "park", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Hồ bơi công cộng có lớp cho người lớn đó. Không bao giờ là muộn!", "en": "The public pool runs adult classes. Never too late!", "zh": "公共泳池有成人班。永远不嫌晚！"}},
-    {"scene": "beach", "chars": ["ba", "be", "kiki"], "who": 1, "say": {"vi": "Ba bơi được hai mươi lăm mét rồi! Con tặng ba giấy khen nè!", "en": "Dad swam twenty-five metres! Here's your certificate!", "zh": "爸爸能游二十五米啦！这是给你的奖状！"}, "props": ["flags", "heart"]}
+    {
+     "scene": "beach",
+     "chars": [
+      "be",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ba ơi, ra chỗ sâu bơi với con đi!",
+      "en": "Dad, come swim in the deep bit with me!",
+      "zh": "爸爸，来深水区和我一起游吧！"
+     },
+     "props": [
+      "flags"
+     ]
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "ba",
+      "roo"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ba... ba chỉ bơi được chỗ nước tới ngực thôi.",
+      "en": "I... I can only swim where it's chest-deep.",
+      "zh": "我……我只敢在齐胸深的地方游。"
+     },
+     "props": [
+      "flags"
+     ]
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "roo",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Hồ bơi công cộng có lớp cho người lớn đó. Không bao giờ là muộn!",
+      "en": "The public pool runs adult classes. Never too late!",
+      "zh": "公共泳池有成人班。永远不嫌晚！"
+     }
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "ba",
+      "be",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Ba bơi được hai mươi lăm mét rồi! Con tặng ba giấy khen nè!",
+      "en": "Dad swam twenty-five metres! Here's your certificate!",
+      "zh": "爸爸能游二十五米啦！这是给你的奖状！"
+     },
+     "props": [
+      "flags",
+      "heart"
+     ]
+    }
    ],
-   "moral": {"vi": "Học bơi giúp cả nhà an toàn ở biển Úc. Luôn bơi giữa hai lá cờ đỏ vàng.", "en": "Swimming skills keep the whole family safe at Aussie beaches. Always swim between the red and yellow flags.", "zh": "会游泳能让全家在澳洲海边更安全。始终在红黄旗之间游泳。"}},
-  {"id": "night-noise",
-   "title": {"vi": "Tiếng động trên trần nhà", "en": "The noise in the ceiling", "zh": "天花板上的声音"},
+   "moral": {
+    "vi": "Học bơi giúp cả nhà an toàn ở biển Úc. Luôn bơi giữa hai lá cờ đỏ vàng.",
+    "en": "Swimming skills keep the whole family safe at Aussie beaches. Always swim between the red and yellow flags.",
+    "zh": "会游泳能让全家在澳洲海边更安全。始终在红黄旗之间游泳。"
+   }
+  },
+  {
+   "id": "night-noise",
+   "title": {
+    "vi": "Tiếng động trên trần nhà",
+    "en": "The noise in the ceiling",
+    "zh": "天花板上的声音"
+   },
    "panels": [
-    {"scene": "night", "chars": ["noi", "be"], "who": 0, "say": {"vi": "Bin ơi, trên trần có ai chạy thình thịch kìa!", "en": "Bin, someone's thumping around in the ceiling!", "zh": "小斌，天花板上有人在咚咚跑！"}},
-    {"scene": "night", "chars": ["ba", "noi"], "who": 0, "say": {"vi": "Để ba lấy đèn pin lên xem... Mắt to tròn đang nhìn ba!", "en": "Let me get a torch... Big round eyes are staring at me!", "zh": "我拿手电上去看看……一双大圆眼睛在盯着我！"}},
-    {"scene": "home", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Đó là thú có túi possum. Nó được bảo vệ, hãy gọi người bắt có giấy phép.", "en": "That's a possum. They're protected, so call a licensed catcher.", "zh": "那是负鼠，受保护，请找持证人员来处理。"}},
-    {"scene": "park", "chars": ["noi", "be", "kiki"], "who": 2, "props": ["heart"], "say": {"vi": "Giờ possum sống trong hộp gỗ ngoài vườn, còn bà ngủ ngon!", "en": "Now the possum lives in a nest box in the garden, and Grandma sleeps well!", "zh": "现在负鼠住在花园的木箱里，奶奶也睡得香了！"}}
+    {
+     "scene": "night",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Bin ơi, trên trần có ai chạy thình thịch kìa!",
+      "en": "Bin, someone's thumping around in the ceiling!",
+      "zh": "小斌，天花板上有人在咚咚跑！"
+     }
+    },
+    {
+     "scene": "night",
+     "chars": [
+      "ba",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Để ba lấy đèn pin lên xem... Mắt to tròn đang nhìn ba!",
+      "en": "Let me get a torch... Big round eyes are staring at me!",
+      "zh": "我拿手电上去看看……一双大圆眼睛在盯着我！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "roo",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Đó là thú có túi possum. Nó được bảo vệ, hãy gọi người bắt có giấy phép.",
+      "en": "That's a possum. They're protected, so call a licensed catcher.",
+      "zh": "那是负鼠，受保护，请找持证人员来处理。"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "noi",
+      "be",
+      "kiki"
+     ],
+     "who": 2,
+     "props": [
+      "heart"
+     ],
+     "say": {
+      "vi": "Giờ possum sống trong hộp gỗ ngoài vườn, còn bà ngủ ngon!",
+      "en": "Now the possum lives in a nest box in the garden, and Grandma sleeps well!",
+      "zh": "现在负鼠住在花园的木箱里，奶奶也睡得香了！"
+     }
+    }
    ],
-   "moral": {"vi": "Possum là động vật bản địa được bảo vệ. Muốn di dời phải theo quy định của bang.", "en": "Possums are protected native animals. Relocating one must follow state rules.", "zh": "负鼠是受保护的本土动物，迁移须遵守州规定。"}},
-  {"id": "sunscreen",
-   "title": {"vi": "Kem chống nắng", "en": "Sunscreen", "zh": "防晒霜"},
+   "moral": {
+    "vi": "Possum là động vật bản địa được bảo vệ. Muốn di dời phải theo quy định của bang.",
+    "en": "Possums are protected native animals. Relocating one must follow state rules.",
+    "zh": "负鼠是受保护的本土动物，迁移须遵守州规定。"
+   }
+  },
+  {
+   "id": "sunscreen",
+   "title": {
+    "vi": "Kem chống nắng",
+    "en": "Sunscreen",
+    "zh": "防晒霜"
+   },
    "panels": [
-    {"scene": "beach", "chars": ["be", "me"], "who": 0, "props": ["flags"], "say": {"vi": "Mẹ ơi, trời mát mà, không cần bôi kem đâu!", "en": "Mum, it's cool today, no need for sunscreen!", "zh": "妈妈，今天很凉快，不用涂防晒了！"}},
-    {"scene": "beach", "chars": ["kiki", "be"], "who": 0, "props": ["flags"], "say": {"vi": "Mát nhưng chỉ số UV vẫn cao đấy! Bôi kem, đội mũ, mặc áo!", "en": "It's cool but the UV is still high! Sunscreen, hat, shirt!", "zh": "虽然凉快，紫外线还是很强！涂防晒、戴帽子、穿衣服！"}},
-    {"scene": "beach", "chars": ["ba", "roo"], "who": 0, "props": ["flags"], "say": {"vi": "Ba bôi rồi, nhưng quên bôi lại sau khi bơi...", "en": "I put some on, but forgot to reapply after swimming...", "zh": "我涂过了，可游完泳忘了补涂……"}},
-    {"scene": "home", "chars": ["ba", "be", "me"], "who": 1, "say": {"vi": "Ba ơi, ba giống con tôm hùm! Lần sau bôi lại mỗi hai tiếng nhé!", "en": "Dad, you look like a lobster! Reapply every two hours next time!", "zh": "爸爸，你像只龙虾！下次每两小时补涂一次！"}}
+    {
+     "scene": "beach",
+     "chars": [
+      "be",
+      "me"
+     ],
+     "who": 0,
+     "props": [
+      "flags"
+     ],
+     "say": {
+      "vi": "Mẹ ơi, trời mát mà, không cần bôi kem đâu!",
+      "en": "Mum, it's cool today, no need for sunscreen!",
+      "zh": "妈妈，今天很凉快，不用涂防晒了！"
+     }
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "kiki",
+      "be"
+     ],
+     "who": 0,
+     "props": [
+      "flags"
+     ],
+     "say": {
+      "vi": "Mát nhưng chỉ số UV vẫn cao đấy! Bôi kem, đội mũ, mặc áo!",
+      "en": "It's cool but the UV is still high! Sunscreen, hat, shirt!",
+      "zh": "虽然凉快，紫外线还是很强！涂防晒、戴帽子、穿衣服！"
+     }
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "ba",
+      "roo"
+     ],
+     "who": 0,
+     "props": [
+      "flags"
+     ],
+     "say": {
+      "vi": "Ba bôi rồi, nhưng quên bôi lại sau khi bơi...",
+      "en": "I put some on, but forgot to reapply after swimming...",
+      "zh": "我涂过了，可游完泳忘了补涂……"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "ba",
+      "be",
+      "me"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Ba ơi, ba giống con tôm hùm! Lần sau bôi lại mỗi hai tiếng nhé!",
+      "en": "Dad, you look like a lobster! Reapply every two hours next time!",
+      "zh": "爸爸，你像只龙虾！下次每两小时补涂一次！"
+     }
+    }
    ],
-   "moral": {"vi": "Ở Úc, kiểm tra chỉ số UV mỗi ngày. Từ mức 3 trở lên là cần chống nắng, kể cả khi trời mát.", "en": "In Australia, check the UV index daily. At 3 or above you need sun protection, even on cool days.", "zh": "在澳洲每天查看紫外线指数。达到3或以上就需要防晒，即使天气凉爽。"}},
-  {"id": "library-card",
-   "title": {"vi": "Thẻ thư viện", "en": "The library card", "zh": "图书馆借书证"},
+   "moral": {
+    "vi": "Ở Úc, kiểm tra chỉ số UV mỗi ngày. Từ mức 3 trở lên là cần chống nắng, kể cả khi trời mát.",
+    "en": "In Australia, check the UV index daily. At 3 or above you need sun protection, even on cool days.",
+    "zh": "在澳洲每天查看紫外线指数。达到3或以上就需要防晒，即使天气凉爽。"
+   }
+  },
+  {
+   "id": "library-card",
+   "title": {
+    "vi": "Thẻ thư viện",
+    "en": "The library card",
+    "zh": "图书馆借书证"
+   },
    "panels": [
-    {"scene": "school", "chars": ["be", "noi"], "who": 0, "say": {"vi": "Bà ơi, con có thẻ thư viện rồi! Mượn sách miễn phí!", "en": "Grandma, I got a library card! Free books!", "zh": "奶奶，我办了借书证！借书免费！"}},
-    {"scene": "shop", "chars": ["noi", "kiki"], "who": 0, "say": {"vi": "Miễn phí thật à? Có sách tiếng Việt không con?", "en": "Really free? Do they have Vietnamese books?", "zh": "真的免费？有越南文书吗？"}},
-    {"scene": "school", "chars": ["kiki", "noi"], "who": 0, "say": {"vi": "Có sách tiếng Việt, lớp tiếng Anh, cả Wi-Fi và giờ kể chuyện nữa!", "en": "Vietnamese books, English classes, Wi-Fi and story time too!", "zh": "有越南文书、英语班、Wi-Fi，还有故事会！"}},
-    {"scene": "home", "chars": ["noi", "be", "ba"], "who": 0, "props": ["heart"], "say": {"vi": "Bà mượn mười cuốn truyện kiếm hiệp. Tuần này đừng ai làm phiền bà!", "en": "I borrowed ten martial-arts novels. Nobody disturb me this week!", "zh": "我借了十本武侠小说。这周谁都别打扰我！"}}
+    {
+     "scene": "school",
+     "chars": [
+      "be",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Bà ơi, con có thẻ thư viện rồi! Mượn sách miễn phí!",
+      "en": "Grandma, I got a library card! Free books!",
+      "zh": "奶奶，我办了借书证！借书免费！"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "noi",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Miễn phí thật à? Có sách tiếng Việt không con?",
+      "en": "Really free? Do they have Vietnamese books?",
+      "zh": "真的免费？有越南文书吗？"
+     }
+    },
+    {
+     "scene": "school",
+     "chars": [
+      "kiki",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Có sách tiếng Việt, lớp tiếng Anh, cả Wi-Fi và giờ kể chuyện nữa!",
+      "en": "Vietnamese books, English classes, Wi-Fi and story time too!",
+      "zh": "有越南文书、英语班、Wi-Fi，还有故事会！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "be",
+      "ba"
+     ],
+     "who": 0,
+     "props": [
+      "heart"
+     ],
+     "say": {
+      "vi": "Bà mượn mười cuốn truyện kiếm hiệp. Tuần này đừng ai làm phiền bà!",
+      "en": "I borrowed ten martial-arts novels. Nobody disturb me this week!",
+      "zh": "我借了十本武侠小说。这周谁都别打扰我！"
+     }
+    }
    ],
-   "moral": {"vi": "Thư viện công cộng ở Úc miễn phí cho cư dân, nhiều nơi có sách tiếng Việt và tiếng Trung.", "en": "Australian public libraries are free for residents, and many have Vietnamese and Chinese books.", "zh": "澳洲公共图书馆对居民免费，很多馆藏有越南文和中文图书。"}},
-  {"id": "thanks-driver",
-   "title": {"vi": "Cảm ơn bác tài", "en": "Thanks, driver", "zh": "谢谢司机"},
+   "moral": {
+    "vi": "Thư viện công cộng ở Úc miễn phí cho cư dân, nhiều nơi có sách tiếng Việt và tiếng Trung.",
+    "en": "Australian public libraries are free for residents, and many have Vietnamese and Chinese books.",
+    "zh": "澳洲公共图书馆对居民免费，很多馆藏有越南文和中文图书。"
+   }
+  },
+  {
+   "id": "thanks-driver",
+   "title": {
+    "vi": "Cảm ơn bác tài",
+    "en": "Thanks, driver",
+    "zh": "谢谢司机"
+   },
    "panels": [
-    {"scene": "road", "chars": ["be", "ba"], "who": 0, "say": {"vi": "Ba ơi, sao ai xuống xe buýt cũng nói 'Thanks, driver'?", "en": "Dad, why does everyone say 'Thanks, driver' getting off the bus?", "zh": "爸爸，为什么大家下公交车都说“谢谢司机”？"}},
-    {"scene": "road", "chars": ["roo", "be"], "who": 0, "say": {"vi": "Ở Úc, cảm ơn tài xế là phép lịch sự quen thuộc đấy!", "en": "In Australia, thanking the driver is a friendly habit!", "zh": "在澳洲，向司机道谢是常见的礼貌！"}},
-    {"scene": "road", "chars": ["ba", "kiki"], "who": 0, "say": {"vi": "Vậy ba sẽ nói thật to: Cảm ơn bác tài nhiều lắm ạ!", "en": "Then I'll say it loudly: Thank you very much, driver!", "zh": "那我要大声说：非常感谢司机师傅！"}},
-    {"scene": "road", "chars": ["ba", "be", "noi"], "who": 1, "props": ["heart"], "say": {"vi": "Bác tài cười và vẫy tay. Mai ba lại muốn đi xe buýt!", "en": "The driver smiled and waved. Now Dad wants to catch the bus again tomorrow!", "zh": "司机笑着挥手。爸爸明天还想坐公交车！"}}
+    {
+     "scene": "road",
+     "chars": [
+      "be",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ba ơi, sao ai xuống xe buýt cũng nói 'Thanks, driver'?",
+      "en": "Dad, why does everyone say 'Thanks, driver' getting off the bus?",
+      "zh": "爸爸，为什么大家下公交车都说“谢谢司机”？"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "roo",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ở Úc, cảm ơn tài xế là phép lịch sự quen thuộc đấy!",
+      "en": "In Australia, thanking the driver is a friendly habit!",
+      "zh": "在澳洲，向司机道谢是常见的礼貌！"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "ba",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Vậy ba sẽ nói thật to: Cảm ơn bác tài nhiều lắm ạ!",
+      "en": "Then I'll say it loudly: Thank you very much, driver!",
+      "zh": "那我要大声说：非常感谢司机师傅！"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "ba",
+      "be",
+      "noi"
+     ],
+     "who": 1,
+     "props": [
+      "heart"
+     ],
+     "say": {
+      "vi": "Bác tài cười và vẫy tay. Mai ba lại muốn đi xe buýt!",
+      "en": "The driver smiled and waved. Now Dad wants to catch the bus again tomorrow!",
+      "zh": "司机笑着挥手。爸爸明天还想坐公交车！"
+     }
+    }
    ],
-   "moral": {"vi": "Một lời cảm ơn nhỏ giúp mình hoà nhập và làm ngày của người khác vui hơn.", "en": "A small thank-you helps you fit in and brightens someone's day.", "zh": "一句小小的谢谢能帮你融入，也让别人一天更开心。"}},
-  {"id": "bring-a-plate",
-   "title": {"vi": "Mang theo một cái đĩa", "en": "Bring a plate", "zh": "带个盘子来"},
+   "moral": {
+    "vi": "Một lời cảm ơn nhỏ giúp mình hoà nhập và làm ngày của người khác vui hơn.",
+    "en": "A small thank-you helps you fit in and brightens someone's day.",
+    "zh": "一句小小的谢谢能帮你融入，也让别人一天更开心。"
+   }
+  },
+  {
+   "id": "bring-a-plate",
+   "title": {
+    "vi": "Mang theo một cái đĩa",
+    "en": "Bring a plate",
+    "zh": "带个盘子来"
+   },
    "panels": [
-    {"scene": "home", "chars": ["me", "ba"], "who": 0, "say": {"vi": "Hàng xóm mời BBQ, dặn 'bring a plate'. Nhà họ thiếu đĩa à anh?", "en": "The neighbours said 'bring a plate' to the barbie. Are they short of plates?", "zh": "邻居请烧烤，说“带个盘子”。他们家盘子不够吗？"}},
-    {"scene": "bbq", "chars": ["ba", "kiki"], "who": 0, "say": {"vi": "Anh mang mười cái đĩa sứ đẹp nhất nhà, rửa sạch bóng!", "en": "I brought our ten best china plates, polished and shiny!", "zh": "我带了家里最好的十个瓷盘，洗得锃亮！"}},
-    {"scene": "bbq", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Haha, 'bring a plate' nghĩa là mang một đĩa đồ ăn để chia cho mọi người đó!", "en": "Haha, 'bring a plate' means bring a plate of food to share!", "zh": "哈哈，“带个盘子”是指带一盘食物和大家分享！"}},
-    {"scene": "bbq", "chars": ["me", "noi", "roo"], "who": 1, "props": ["heart"], "say": {"vi": "May quá, bà có mang chả giò. Đĩa thì để đựng luôn!", "en": "Lucky I brought spring rolls. Now we have plates for them too!", "zh": "幸好奶奶带了春卷，盘子正好拿来装！"}}
+    {
+     "scene": "home",
+     "chars": [
+      "me",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Hàng xóm mời BBQ, dặn 'bring a plate'. Nhà họ thiếu đĩa à anh?",
+      "en": "The neighbours said 'bring a plate' to the barbie. Are they short of plates?",
+      "zh": "邻居请烧烤，说“带个盘子”。他们家盘子不够吗？"
+     }
+    },
+    {
+     "scene": "bbq",
+     "chars": [
+      "ba",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Anh mang mười cái đĩa sứ đẹp nhất nhà, rửa sạch bóng!",
+      "en": "I brought our ten best china plates, polished and shiny!",
+      "zh": "我带了家里最好的十个瓷盘，洗得锃亮！"
+     }
+    },
+    {
+     "scene": "bbq",
+     "chars": [
+      "roo",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Haha, 'bring a plate' nghĩa là mang một đĩa đồ ăn để chia cho mọi người đó!",
+      "en": "Haha, 'bring a plate' means bring a plate of food to share!",
+      "zh": "哈哈，“带个盘子”是指带一盘食物和大家分享！"
+     }
+    },
+    {
+     "scene": "bbq",
+     "chars": [
+      "me",
+      "noi",
+      "roo"
+     ],
+     "who": 1,
+     "props": [
+      "heart"
+     ],
+     "say": {
+      "vi": "May quá, bà có mang chả giò. Đĩa thì để đựng luôn!",
+      "en": "Lucky I brought spring rolls. Now we have plates for them too!",
+      "zh": "幸好奶奶带了春卷，盘子正好拿来装！"
+     }
+    }
    ],
-   "moral": {"vi": "'Bring a plate' là mang một món ăn để chia sẻ. Món quê nhà thường được mọi người khen nhất!", "en": "'Bring a plate' means bring a dish to share. Food from home is often the biggest hit!", "zh": "“带个盘子”就是带一道菜分享。家乡菜往往最受欢迎！"}},
-  {"id": "ice-cream-van",
-   "title": {"vi": "Tiếng nhạc ngoài phố", "en": "Music in the street", "zh": "街上的音乐"},
+   "moral": {
+    "vi": "'Bring a plate' là mang một món ăn để chia sẻ. Món quê nhà thường được mọi người khen nhất!",
+    "en": "'Bring a plate' means bring a dish to share. Food from home is often the biggest hit!",
+    "zh": "“带个盘子”就是带一道菜分享。家乡菜往往最受欢迎！"
+   }
+  },
+  {
+   "id": "ice-cream-van",
+   "title": {
+    "vi": "Tiếng nhạc ngoài phố",
+    "en": "Music in the street",
+    "zh": "街上的音乐"
+   },
    "panels": [
-    {"scene": "home", "chars": ["noi", "be"], "who": 0, "props": ["bins"], "say": {"vi": "Có tiếng nhạc! Xe rác tới sớm, Bin phụ bà kéo thùng ra mau!", "en": "Music! The garbage truck's early. Bin, help me drag the bins out!", "zh": "有音乐！垃圾车来早了，阿宾快帮奶奶把桶拉出去！"}},
-    {"scene": "road", "chars": ["be", "kiki"], "who": 1, "say": {"vi": "Không phải xe rác đâu, đó là xe kem! Bọn trẻ đang chạy theo kìa!", "en": "That's not the garbage truck, it's the ice-cream van! Look at the kids running!", "zh": "那不是垃圾车，是冰淇淋车！你看孩子们都在追！"}},
-    {"scene": "road", "chars": ["roo", "be"], "who": 0, "say": {"vi": "Nhớ nhìn hai bên đường trước khi chạy ra nha Bin!", "en": "Look both ways before you run out, Bin!", "zh": "阿宾，跑出去前先看两边的车！"}},
-    {"scene": "home", "chars": ["noi", "be", "kiki"], "who": 0, "props": ["heart"], "say": {"vi": "Ngon thật. Từ nay xe rác cũng nên mở nhạc, bà sẽ chạy ra đón!", "en": "Delicious. The garbage truck should play music too. I'd run out to meet it!", "zh": "真好吃。以后垃圾车也该放音乐，奶奶会跑出去迎接！"}}
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 0,
+     "props": [
+      "bins"
+     ],
+     "say": {
+      "vi": "Có tiếng nhạc! Xe rác tới sớm, Bin phụ bà kéo thùng ra mau!",
+      "en": "Music! The garbage truck's early. Bin, help me drag the bins out!",
+      "zh": "有音乐！垃圾车来早了，阿宾快帮奶奶把桶拉出去！"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "be",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Không phải xe rác đâu, đó là xe kem! Bọn trẻ đang chạy theo kìa!",
+      "en": "That's not the garbage truck, it's the ice-cream van! Look at the kids running!",
+      "zh": "那不是垃圾车，是冰淇淋车！你看孩子们都在追！"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "roo",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Nhớ nhìn hai bên đường trước khi chạy ra nha Bin!",
+      "en": "Look both ways before you run out, Bin!",
+      "zh": "阿宾，跑出去前先看两边的车！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "be",
+      "kiki"
+     ],
+     "who": 0,
+     "props": [
+      "heart"
+     ],
+     "say": {
+      "vi": "Ngon thật. Từ nay xe rác cũng nên mở nhạc, bà sẽ chạy ra đón!",
+      "en": "Delicious. The garbage truck should play music too. I'd run out to meet it!",
+      "zh": "真好吃。以后垃圾车也该放音乐，奶奶会跑出去迎接！"
+     }
+    }
    ],
-   "moral": {"vi": "Xe kem vẫn chạy ở nhiều khu phố Úc vào mùa hè. Trẻ con nghe nhạc là chạy, người lớn nhớ để ý xe cộ.", "en": "Ice-cream vans still tour many Aussie streets in summer. Kids run at the music, so grown-ups should watch the traffic.", "zh": "夏天澳洲很多街区仍有冰淇淋车。孩子听到音乐就跑，大人要注意来往车辆。"}},
-  {"id": "op-shop",
-   "title": {"vi": "Kho báu ở op shop", "en": "Op shop treasure", "zh": "二手店寻宝"},
+   "moral": {
+    "vi": "Xe kem vẫn chạy ở nhiều khu phố Úc vào mùa hè. Trẻ con nghe nhạc là chạy, người lớn nhớ để ý xe cộ.",
+    "en": "Ice-cream vans still tour many Aussie streets in summer. Kids run at the music, so grown-ups should watch the traffic.",
+    "zh": "夏天澳洲很多街区仍有冰淇淋车。孩子听到音乐就跑，大人要注意来往车辆。"
+   }
+  },
+  {
+   "id": "op-shop",
+   "title": {
+    "vi": "Kho báu ở op shop",
+    "en": "Op shop treasure",
+    "zh": "二手店寻宝"
+   },
    "panels": [
-    {"scene": "shop", "chars": ["me", "noi"], "who": 0, "say": {"vi": "Áo khoác mùa đông chỉ 6 đô ở cửa hàng từ thiện này, mẹ ơi!", "en": "Winter coats for just $6 at this charity shop, Mum!", "zh": "妈，这家慈善店的冬衣只要6块！"}},
-    {"scene": "shop", "chars": ["noi", "kiki"], "who": 0, "say": {"vi": "Ủa, cái áo này giống hệt áo bà đem cho tháng trước…", "en": "Hang on, this jacket looks just like the one I donated last month…", "zh": "咦，这件外套跟我上个月捐的一模一样……"}},
-    {"scene": "shop", "chars": ["roo", "noi"], "who": 0, "say": {"vi": "Tiền bán đồ ở op shop dùng để giúp người khó khăn. Bà vừa làm từ thiện hai lần đó!", "en": "Op shop money goes to people in need. You've just done charity twice!", "zh": "二手店的收入用来帮助有需要的人。您这是做了两次善事！"}},
-    {"scene": "home", "chars": ["noi", "me", "be"], "who": 0, "props": ["heart"], "say": {"vi": "Vậy tháng sau bà đem cho, rồi lại mua về. Từ thiện ba lần!", "en": "Then next month I'll donate it and buy it back again. Charity three times!", "zh": "那下个月我再捐出去，再买回来。做三次善事！"}}
+    {
+     "scene": "shop",
+     "chars": [
+      "me",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Áo khoác mùa đông chỉ 6 đô ở cửa hàng từ thiện này, mẹ ơi!",
+      "en": "Winter coats for just $6 at this charity shop, Mum!",
+      "zh": "妈，这家慈善店的冬衣只要6块！"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "noi",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ủa, cái áo này giống hệt áo bà đem cho tháng trước…",
+      "en": "Hang on, this jacket looks just like the one I donated last month…",
+      "zh": "咦，这件外套跟我上个月捐的一模一样……"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "roo",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Tiền bán đồ ở op shop dùng để giúp người khó khăn. Bà vừa làm từ thiện hai lần đó!",
+      "en": "Op shop money goes to people in need. You've just done charity twice!",
+      "zh": "二手店的收入用来帮助有需要的人。您这是做了两次善事！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "me",
+      "be"
+     ],
+     "who": 0,
+     "props": [
+      "heart"
+     ],
+     "say": {
+      "vi": "Vậy tháng sau bà đem cho, rồi lại mua về. Từ thiện ba lần!",
+      "en": "Then next month I'll donate it and buy it back again. Charity three times!",
+      "zh": "那下个月我再捐出去，再买回来。做三次善事！"
+     }
+    }
    ],
-   "moral": {"vi": "Op shop bán đồ cũ giá rẻ và dùng lợi nhuận cho việc thiện. Rất hợp để sắm đồ mùa đông khi mới sang.", "en": "Op shops sell second-hand goods cheaply and use the profits for charity. Great for winter clothes when you first arrive.", "zh": "二手慈善店低价出售旧物，收益用于慈善。刚到澳洲时买冬衣很合适。"}},
-  {"id": "democracy-sausage",
-   "title": {"vi": "Xúc xích ngày bầu cử", "en": "The election-day sausage", "zh": "选举日的香肠"},
+   "moral": {
+    "vi": "Op shop bán đồ cũ giá rẻ và dùng lợi nhuận cho việc thiện. Rất hợp để sắm đồ mùa đông khi mới sang.",
+    "en": "Op shops sell second-hand goods cheaply and use the profits for charity. Great for winter clothes when you first arrive.",
+    "zh": "二手慈善店低价出售旧物，收益用于慈善。刚到澳洲时买冬衣很合适。"
+   }
+  },
+  {
+   "id": "democracy-sausage",
+   "title": {
+    "vi": "Xúc xích ngày bầu cử",
+    "en": "The election-day sausage",
+    "zh": "选举日的香肠"
+   },
    "panels": [
-    {"scene": "school", "chars": ["ba", "be"], "who": 0, "props": ["flags"], "say": {"vi": "Lần đầu ba đi bầu cử với tư cách công dân Úc. Hồi hộp quá!", "en": "My first time voting as an Australian citizen. So nervous!", "zh": "第一次以澳洲公民身份投票，好紧张！"}},
-    {"scene": "school", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Ở Úc đi bầu là bắt buộc. Đánh số các ô theo thứ tự anh chọn nhé.", "en": "Voting is compulsory in Australia. Number the boxes in the order you choose.", "zh": "在澳洲投票是强制的。按你选择的顺序给方框编号就行。"}},
-    {"scene": "bbq", "chars": ["be", "kiki"], "who": 1, "say": {"vi": "Ra khỏi phòng phiếu là có xúc xích nướng, tiền ủng hộ trường học!", "en": "Outside the polling place there's a sausage sizzle raising money for the school!", "zh": "投票站外有烤香肠，收入捐给学校！"}},
-    {"scene": "bbq", "chars": ["ba", "me", "be"], "who": 0, "props": ["heart"], "say": {"vi": "Bầu xong, ăn xúc xích, ủng hộ trường. Dân chủ ngon thật!", "en": "Voted, ate a sausage, helped the school. Democracy tastes good!", "zh": "投完票、吃香肠、帮学校。民主真香！"}}
+    {
+     "scene": "school",
+     "chars": [
+      "ba",
+      "be"
+     ],
+     "who": 0,
+     "props": [
+      "flags"
+     ],
+     "say": {
+      "vi": "Lần đầu ba đi bầu cử với tư cách công dân Úc. Hồi hộp quá!",
+      "en": "My first time voting as an Australian citizen. So nervous!",
+      "zh": "第一次以澳洲公民身份投票，好紧张！"
+     }
+    },
+    {
+     "scene": "school",
+     "chars": [
+      "roo",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ở Úc đi bầu là bắt buộc. Đánh số các ô theo thứ tự anh chọn nhé.",
+      "en": "Voting is compulsory in Australia. Number the boxes in the order you choose.",
+      "zh": "在澳洲投票是强制的。按你选择的顺序给方框编号就行。"
+     }
+    },
+    {
+     "scene": "bbq",
+     "chars": [
+      "be",
+      "kiki"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Ra khỏi phòng phiếu là có xúc xích nướng, tiền ủng hộ trường học!",
+      "en": "Outside the polling place there's a sausage sizzle raising money for the school!",
+      "zh": "投票站外有烤香肠，收入捐给学校！"
+     }
+    },
+    {
+     "scene": "bbq",
+     "chars": [
+      "ba",
+      "me",
+      "be"
+     ],
+     "who": 0,
+     "props": [
+      "heart"
+     ],
+     "say": {
+      "vi": "Bầu xong, ăn xúc xích, ủng hộ trường. Dân chủ ngon thật!",
+      "en": "Voted, ate a sausage, helped the school. Democracy tastes good!",
+      "zh": "投完票、吃香肠、帮学校。民主真香！"
+     }
+    }
    ],
-   "moral": {"vi": "Công dân Úc từ 18 tuổi bắt buộc đăng ký và đi bầu. 'Democracy sausage' là nét văn hoá vui của ngày bầu cử.", "en": "Australian citizens 18 and over must enrol and vote. The 'democracy sausage' is a fun election-day tradition.", "zh": "年满18岁的澳洲公民必须登记并投票。“民主香肠”是选举日的有趣传统。"}}
+   "moral": {
+    "vi": "Công dân Úc từ 18 tuổi bắt buộc đăng ký và đi bầu. 'Democracy sausage' là nét văn hoá vui của ngày bầu cử.",
+    "en": "Australian citizens 18 and over must enrol and vote. The 'democracy sausage' is a fun election-day tradition.",
+    "zh": "年满18岁的澳洲公民必须登记并投票。“民主香肠”是选举日的有趣传统。"
+   }
+  },
+  {
+   "id": "bulk-bill",
+   "title": {
+    "vi": "Bác sĩ không lấy tiền",
+    "en": "The doctor who didn't charge",
+    "zh": "不收钱的医生"
+   },
+   "panels": [
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Bà đau họng. Đi bác sĩ ở Úc chắc tốn cả tháng lương!",
+      "en": "My throat hurts. A doctor in Australia must cost a month's pay!",
+      "zh": "奶奶喉咙痛。在澳洲看医生肯定要花一个月工资！"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "roo",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Phòng khám này 'bulk bill': trả bằng thẻ Medicare thôi!",
+      "en": "This clinic bulk bills: just show your Medicare card!",
+      "zh": "这家诊所直接结算：出示Medicare卡就行！"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "noi",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Khám xong rồi... Thật không phải trả đồng nào hả?",
+      "en": "All done... I really don't pay a cent?",
+      "zh": "看完了……真的一分钱都不用付？"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "be",
+      "me"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Bà đỡ đau rồi, mà còn vui hơn vì giữ được tiền mua bánh!",
+      "en": "My throat's better, and I'm happier still: I kept my cake money!",
+      "zh": "嗓子好多了，更开心的是买蛋糕的钱还在！"
+     },
+     "props": [
+      "heart"
+     ]
+    }
+   ],
+   "moral": {
+    "vi": "Hỏi trước phòng khám có bulk bill không để yên tâm đi khám sớm.",
+    "en": "Ask whether a clinic bulk bills, so you can see a doctor early without worry.",
+    "zh": "先问诊所是否直接结算，就能放心及早看病。"
+   }
+  },
+  {
+   "id": "baby-seat",
+   "title": {
+    "vi": "Ghế ngồi cho em bé",
+    "en": "The baby car seat",
+    "zh": "婴儿安全座椅"
+   },
+   "panels": [
+    {
+     "scene": "home",
+     "chars": [
+      "me",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Bế em về nhà thôi! Mẹ ôm em ngồi ghế sau là được.",
+      "en": "Let's take the baby home! I'll just hold her in the back seat.",
+      "zh": "带宝宝回家吧！我抱着她坐后座就行。"
+     },
+     "props": [
+      "baby"
+     ]
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "roo",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ở Úc, em bé phải ngồi ghế an toàn quay mặt về phía sau!",
+      "en": "In Australia, babies must ride in a rear-facing car seat!",
+      "zh": "在澳洲，婴儿必须坐后向安全座椅！"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "ba",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ba mua ghế rồi, còn nhờ trạm kiểm tra lắp cho chắc nữa.",
+      "en": "I bought one and had a fitting station check it's installed right.",
+      "zh": "我买了座椅，还请安装检查点帮忙装牢。"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "ba",
+      "me",
+      "be"
+     ],
+     "who": 2,
+     "say": {
+      "vi": "Em ngủ ngon cả đường. Còn ba lái chậm như rùa!",
+      "en": "The baby slept the whole way. And Dad drove like a turtle!",
+      "zh": "宝宝一路睡得香。爸爸开得像乌龟一样慢！"
+     },
+     "props": [
+      "baby"
+     ]
+    }
+   ],
+   "moral": {
+    "vi": "Trẻ em ở Úc phải ngồi ghế an toàn phù hợp với độ tuổi; nhiều nơi có dịch vụ lắp đặt và kiểm tra.",
+    "en": "Children in Australia must use a car seat suited to their age; fitting and checking services are widely available.",
+    "zh": "在澳洲，儿童必须使用适龄安全座椅；许多地方提供安装和检查服务。"
+   }
+  }
  ]
 }

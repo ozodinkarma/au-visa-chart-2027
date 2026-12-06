@@ -381,9 +381,880 @@
   "jsa_osl25kf": {
    "title": "Jobs and Skills Australia: 2025 Occupation Shortage List – Key Findings Report",
    "url": "https://www.jobsandskills.gov.au/sites/default/files/2025-10/2025%20OSL%20Key%20Findings%20Report.pdf"
+  },
+  "ha_trends2425": {
+   "title": "Home Affairs: Australia's Migration Trends 2024-25",
+   "url": "https://www.homeaffairs.gov.au/research-and-stats/files/migration-trends-2024-25.pdf"
+  },
+  "abs_nom_mr25": {
+   "title": "ABS media release: Annual net overseas migration falls for the second year in a row (19 Dec 2025)",
+   "url": "https://www.abs.gov.au/media-centre/media-releases/annual-net-overseas-migration-falls-second-year-row"
+  },
+  "jsa_proj": {
+   "title": "Jobs and Skills Australia: Employment projections for the decade ahead",
+   "url": "https://jobsandskills.gov.au/publications/towards-national-jobs-and-skills-roadmap-summary/employment-projections-for-the-decade-ahead"
+  },
+  "jsa_csol24": {
+   "title": "Jobs and Skills Australia: 2024 Core Skills Occupations List key findings report",
+   "url": "https://www.jobsandskills.gov.au/download/19706/2024-core-skills-occupations-list-key-findings-report/2951/2024-core-skills-occupations-list-key-findings-report/pdf"
+  },
+  "ha_sol": {
+   "title": "Home Affairs: Skilled occupation list",
+   "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-prog2526",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "people",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Việt Nam đứng thứ 8 trong Chương trình Di cư 2025–26: 5.676 suất, hơn một nửa là diện gia đình",
+    "en": "Vietnam ranks 8th in the 2025–26 Migration Program: 5,676 places, more than half through family",
+    "zh": "越南在2025–26年度移民计划中排名第八：5,676个名额，过半来自家庭类别"
+   },
+   "lede": {
+    "vi": "Báo cáo Chương trình Di cư 2025–26 của Bộ Nội vụ cho thấy công dân Việt Nam nhận 5.676 suất thường trú, đứng thứ 8 trong mười quốc tịch hàng đầu. Cả chương trình có 185.000 suất.",
+    "en": "Home Affairs' 2025–26 Migration Program report shows Vietnamese citizens received 5,676 permanent places, eighth among the top ten citizenships. The whole program delivered 185,000 places.",
+    "zh": "内政部《2025–26年度移民计划报告》显示，越南公民获得5,676个永久名额，在前十大国籍中排名第八。整个计划共185,000个名额。"
+   },
+   "body": {
+    "vi": [
+     "Theo bảng phân tích theo quốc tịch, khoảng 2.541 suất của người Việt thuộc diện tay nghề và 3.133 suất thuộc diện gia đình (báo cáo có chênh lệch nhỏ giữa các bảng). Điều đó khác với Ấn Độ hay Trung Quốc, nơi diện tay nghề chiếm phần lớn. Với cộng đồng Việt, đoàn tụ vợ chồng và gia đình vẫn là con đường chính.",
+     "Ở quy mô toàn quốc, diện tay nghề chiếm 132.222 suất (71,5%), trong đó bảo lãnh của chủ lao động 44.022, đề cử của tiểu bang 33.000 và diện vùng 33.000. Báo cáo Xu hướng Di cư 2024–25 cũng ghi nhận Việt Nam đứng thứ 8 năm trước đó với 5.665 suất, nên vị trí này khá ổn định.",
+     "Ý nghĩa với giao thương: mỗi gia đình đoàn tụ thường kéo theo nhu cầu về nhà ở, dịch vụ, thực phẩm Việt và việc làm trong doanh nghiệp cộng đồng. Còn diện tay nghề nhỏ hơn cho thấy dư địa để người Việt học nghề, học đại học ở Úc phát triển trong những ngành đang cần người. Đây là thông tin chung, không phải tư vấn di trú; mỗi trường hợp nên hỏi đại lý di trú đã đăng ký với OMARA hoặc luật sư."
+    ],
+    "en": [
+     "By citizenship, about 2,541 Vietnamese places were in the Skilled stream and 3,133 in the Family stream (the report's tables differ slightly). That is unlike India or China, where skilled places dominate. For the Vietnamese community, partner and family reunion remains the main pathway.",
+     "Nationally, the Skilled stream delivered 132,222 places (71.5%), including 44,022 employer sponsored, 33,000 state and territory nominated and 33,000 regional. Home Affairs' Migration Trends 2024–25 also had Vietnam eighth the year before with 5,665 places, so the ranking is fairly stable.",
+     "Why it matters for trade: each reunited family adds demand for housing, services, Vietnamese food and jobs in community businesses. The smaller skilled share also shows room for Vietnamese students and trainees in Australia to grow into occupations in demand. This is general information, not migration advice; ask an OMARA-registered agent or a lawyer about any individual case."
+    ],
+    "zh": [
+     "按国籍分，越南约有2,541个名额属于技术类别，3,133个属于家庭类别（报告各表略有出入）。这与印度或中国以技术移民为主不同。对越南社区而言，配偶和家庭团聚仍是主要途径。",
+     "全国范围内，技术类别共132,222个名额（71.5%），其中雇主担保44,022个、州和领地提名33,000个、偏远地区33,000个。内政部《2024–25移民趋势》显示越南上一年度同样排名第八，获5,665个名额，排名相当稳定。",
+     "对贸易的意义：每个团聚的家庭都会带来对住房、服务、越南食品以及社区企业就业的需求。技术类别占比较小，也说明在澳洲学习和培训的越南人在紧缺行业中仍有发展空间。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理或律师。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Người Việt nhận thường trú chủ yếu qua diện gia đình; diện tay nghề còn nhiều dư địa.",
+    "en": "Vietnamese permanent migrants come mostly through family; the skilled share has room to grow.",
+    "zh": "越南永久移民以家庭类别为主，技术类别仍有增长空间。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Suất cho công dân Việt Nam",
+      "en": "Places for Vietnamese citizens",
+      "zh": "越南公民名额"
+     },
+     "value": {
+      "vi": "5.676",
+      "en": "5,676",
+      "zh": "5,676"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thứ hạng quốc tịch",
+      "en": "Citizenship rank",
+      "zh": "国籍排名"
+     },
+     "value": {
+      "vi": "Thứ 8",
+      "en": "8th",
+      "zh": "第八"
+     }
+    },
+    {
+     "label": {
+      "vi": "Diện gia đình",
+      "en": "Family stream",
+      "zh": "家庭类别"
+     },
+     "value": {
+      "vi": "3.133",
+      "en": "3,133",
+      "zh": "3,133"
+     }
+    },
+    {
+     "label": {
+      "vi": "Diện tay nghề",
+      "en": "Skilled stream",
+      "zh": "技术类别"
+     },
+     "value": {
+      "vi": "2.541",
+      "en": "2,541",
+      "zh": "2,541"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Học tập hoặc làm việc ở Úc",
+     "en": "Study or work in Australia",
+     "zh": "在澳学习或工作"
+    },
+    {
+     "vi": "Chọn diện phù hợp",
+     "en": "Choose the right stream",
+     "zh": "选择合适类别"
+    },
+    {
+     "vi": "Nộp đơn và chờ xét",
+     "en": "Apply and wait",
+     "zh": "递交申请并等待"
+    },
+    {
+     "vi": "Thường trú, đoàn tụ",
+     "en": "Permanent residence, reunion",
+     "zh": "获得永居、团聚"
+    }
+   ],
+   "src": [
+    "ha_prog",
+    "ha_trends2425",
+    "dfat_vn",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-chefs",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "heart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Đầu bếp đứng thứ 2 trong các nghề tay nghề năm 2025–26: 3.684 suất và câu chuyện bếp Việt ở Úc",
+    "en": "Chefs were the No. 2 skilled occupation in 2025–26: 3,684 places and the story of Vietnamese kitchens in Australia",
+    "zh": "厨师是2025–26年度第二大技术移民职业：3,684个名额与澳洲越南厨房的故事"
+   },
+   "lede": {
+    "vi": "Trong năm 2025–26, nghề đầu bếp (ANZSCO 3513) có 3.684 người nộp đơn chính được cấp suất thường trú diện tay nghề, chỉ sau điều dưỡng (5.487) và trên lập trình viên phần mềm (3.498).",
+    "en": "In 2025–26, chefs (ANZSCO 3513) accounted for 3,684 primary applicants granted Skilled stream places, behind only registered nurses (5,487) and ahead of software and applications programmers (3,498).",
+    "zh": "2025–26年度，厨师（ANZSCO 3513）共有3,684名主申请人获得技术类别永久名额，仅次于注册护士（5,487），高于软件和应用程序员（3,498）。"
+   },
+   "body": {
+    "vi": [
+     "Con số này đến từ Báo cáo Chương trình Di cư 2025–26 của Bộ Nội vụ. Nhà hàng Việt, tiệm phở và bếp ăn công nghiệp là một phần của hệ sinh thái ẩm thực đó, nơi nhiều người học nghề nấu ăn tại Úc rồi ở lại làm việc.",
+     "Theo báo cáo của Jobs and Skills Australia về Danh mục Nghề Kỹ năng cốt lõi (CSOL) năm 2024, cả Chef và Cook đều có trong danh mục 456 nghề. Riêng Chef được đưa vào để đáp ứng các cam kết thương mại quốc tế của Úc, không chỉ dựa trên phân tích thị trường lao động. Đây là ví dụ rõ về việc hiệp định thương mại ảnh hưởng đến chính sách di cư.",
+     "Bảo lãnh đầu bếp vẫn phải đáp ứng ngưỡng lương, kinh nghiệm và thẩm định tay nghề. Người đang học nấu ăn nên kiểm tra danh mục nghề hiện hành trên trang Bộ Nội vụ trước khi lên kế hoạch. Đây là thông tin chung, không phải tư vấn di trú; mỗi trường hợp nên hỏi đại lý di trú đã đăng ký với OMARA hoặc luật sư."
+    ],
+    "en": [
+     "The figure comes from Home Affairs' 2025–26 Migration Program report. Vietnamese restaurants, phở shops and commercial kitchens are part of that hospitality ecosystem, where many people train as cooks in Australia and stay on to work.",
+     "According to Jobs and Skills Australia's 2024 Core Skills Occupations List (CSOL) report, both Chef and Cook are on the 456-occupation list. Chef was included to meet Australia's international trade obligations, not on labour market analysis alone. It is a clear example of trade agreements shaping migration policy.",
+     "Sponsoring a chef still requires meeting salary thresholds, experience and skills assessment rules. Anyone studying cookery should check the current occupation lists on the Home Affairs website before making plans. This is general information, not migration advice; ask an OMARA-registered agent or a lawyer about any individual case."
+    ],
+    "zh": [
+     "该数字来自内政部《2025–26年度移民计划报告》。越南餐厅、河粉店和商业厨房都是这一餐饮生态的一部分，许多人在澳洲学习烹饪后留下工作。",
+     "根据澳洲就业与技能署2024年《核心技能职业清单》（CSOL）报告，厨师（Chef）和厨工（Cook）都在456个职业清单上。其中厨师是为履行澳洲的国际贸易义务而列入，并非仅凭劳动力市场分析。这清楚说明了贸易协定如何影响移民政策。",
+     "担保厨师仍需满足工资门槛、工作经验和职业评估要求。学习烹饪的人在规划前，应先在内政部网站查看现行职业清单。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理或律师。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Đầu bếp là nghề tay nghề lớn thứ 2; hiệp định thương mại góp phần giữ Chef trong danh mục.",
+    "en": "Chefs are the second-largest skilled occupation; trade commitments help keep Chef on the list.",
+    "zh": "厨师是第二大技术职业；贸易承诺有助于厨师留在清单上。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Đầu bếp (2025–26)",
+      "en": "Chefs (2025–26)",
+      "zh": "厨师（2025–26）"
+     },
+     "value": {
+      "vi": "3.684",
+      "en": "3,684",
+      "zh": "3,684"
+     }
+    },
+    {
+     "label": {
+      "vi": "Điều dưỡng, hạng 1",
+      "en": "Nurses, rank 1",
+      "zh": "护士，第一"
+     },
+     "value": {
+      "vi": "5.487",
+      "en": "5,487",
+      "zh": "5,487"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lập trình viên, hạng 3",
+      "en": "Programmers, rank 3",
+      "zh": "程序员，第三"
+     },
+     "value": {
+      "vi": "3.498",
+      "en": "3,498",
+      "zh": "3,498"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nghề trong CSOL 2024",
+      "en": "Occupations on 2024 CSOL",
+      "zh": "2024年CSOL职业数"
+     },
+     "value": {
+      "vi": "456",
+      "en": "456",
+      "zh": "456"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Học nghề nấu ăn",
+     "en": "Train in cookery",
+     "zh": "学习烹饪"
+    },
+    {
+     "vi": "Tích lũy kinh nghiệm",
+     "en": "Build experience",
+     "zh": "积累经验"
+    },
+    {
+     "vi": "Thẩm định tay nghề",
+     "en": "Skills assessment",
+     "zh": "职业评估"
+    },
+    {
+     "vi": "Bảo lãnh hoặc đề cử",
+     "en": "Sponsorship or nomination",
+     "zh": "担保或提名"
+    }
+   ],
+   "src": [
+    "ha_prog",
+    "jsa_csol24",
+    "ha_sol",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-nom2425",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "trend",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Di cư ròng giảm năm thứ hai liên tiếp: còn 306.000 người trong năm 2024–25",
+    "en": "Net overseas migration falls for a second year: 306,000 in 2024–25",
+    "zh": "净海外移民连续第二年下降：2024–25年度为306,000人"
+   },
+   "lede": {
+    "vi": "Theo Cục Thống kê Úc (ABS), di cư ròng ra nước ngoài (NOM) năm 2024–25 là 306.000 người, giảm 124.000 so với 429.000 người năm 2023–24. Số liệu là sơ bộ, công bố ngày 19/12/2025.",
+    "en": "According to the ABS, net overseas migration (NOM) was 306,000 in 2024–25, down 124,000 from 429,000 in 2023–24. The figures are preliminary and were released on 19 December 2025.",
+    "zh": "据澳洲统计局（ABS），2024–25年度净海外移民为306,000人，比2023–24年度的429,000人减少124,000人。该数据为初步数据，于2025年12月19日发布。"
+   },
+   "body": {
+    "vi": [
+     "Hai yếu tố cùng tác động: số người đến giảm từ 661.000 xuống 568.000, còn số người rời đi tăng từ 232.000 lên 263.000. Riêng sinh viên quốc tế đến Úc giảm còn khoảng 157.000 người, so với khoảng 204.000 năm trước.",
+     "NOM khác với Chương trình Di cư: NOM đếm người đến và đi ở lại Úc từ 12 tháng trở lên, gồm cả người có visa tạm trú, còn Chương trình Di cư chỉ là số suất thường trú (185.000 năm 2025–26). Nhiều người nhận thường trú đã sống ở Úc từ trước nên không làm tăng NOM.",
+     "Với doanh nghiệp Úc–Việt, NOM giảm có nghĩa nguồn lao động mới từ nước ngoài ít hơn, nhất là trong khách sạn, nhà hàng và giáo dục, trong khi nhu cầu theo dự báo việc làm vẫn tăng. Điều này làm tăng giá trị của việc đào tạo người đang ở Úc và tuyển dụng hợp pháp, minh bạch. Đây là thông tin chung, không phải tư vấn di trú; mỗi trường hợp nên hỏi đại lý di trú đã đăng ký với OMARA hoặc luật sư."
+    ],
+    "en": [
+     "Two forces were at work: arrivals fell from 661,000 to 568,000, while departures rose from 232,000 to 263,000. International student arrivals dropped to about 157,000, compared with about 204,000 the year before.",
+     "NOM is not the Migration Program. NOM counts people arriving and leaving who stay 12 months or more, including temporary visa holders; the Migration Program is the number of permanent places (185,000 in 2025–26). Many new permanent residents already live in Australia, so they don't add to NOM.",
+     "For Australia–Vietnam businesses, lower NOM means fewer new workers from overseas, especially in hospitality and education, while projected job demand keeps rising. That makes training people already here, and hiring lawfully and transparently, more valuable. This is general information, not migration advice; ask an OMARA-registered agent or a lawyer about any individual case."
+    ],
+    "zh": [
+     "两股力量同时作用：入境人数从661,000降至568,000，离境人数从232,000升至263,000。国际学生入境约157,000人，而上一年约为204,000人。",
+     "净海外移民不等于移民计划。前者统计在澳停留12个月以上的入境和离境人员，包括临时签证持有人；后者是永久名额数量（2025–26年度为185,000个）。许多新永居者早已在澳生活，因此不会增加净海外移民。",
+     "对澳越企业来说，净海外移民下降意味着来自海外的新劳动力减少，尤其是在酒店餐饮和教育领域，而预测的就业需求仍在增长。这使培训已在澳洲的人才、依法透明招聘变得更有价值。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理或律师。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Ít người đến hơn, nhiều người đi hơn: NOM 2024–25 còn 306.000.",
+    "en": "Fewer arrivals, more departures: NOM was 306,000 in 2024–25.",
+    "zh": "入境减少、离境增加：2024–25年度净海外移民为306,000人。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "NOM 2024–25",
+      "en": "NOM 2024–25",
+      "zh": "2024–25净移民"
+     },
+     "value": {
+      "vi": "306.000",
+      "en": "306,000",
+      "zh": "306,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "NOM 2023–24",
+      "en": "NOM 2023–24",
+      "zh": "2023–24净移民"
+     },
+     "value": {
+      "vi": "429.000",
+      "en": "429,000",
+      "zh": "429,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Người đến 2024–25",
+      "en": "Arrivals 2024–25",
+      "zh": "2024–25入境"
+     },
+     "value": {
+      "vi": "568.000",
+      "en": "568,000",
+      "zh": "568,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Người rời đi 2024–25",
+      "en": "Departures 2024–25",
+      "zh": "2024–25离境"
+     },
+     "value": {
+      "vi": "263.000",
+      "en": "263,000",
+      "zh": "263,000"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Người đến (≥12 tháng)",
+     "en": "Arrivals (12+ months)",
+     "zh": "入境（≥12个月）"
+    },
+    {
+     "vi": "Trừ người rời đi",
+     "en": "Minus departures",
+     "zh": "减去离境"
+    },
+    {
+     "vi": "Ra NOM",
+     "en": "Equals NOM",
+     "zh": "得出净移民"
+    },
+    {
+     "vi": "Ảnh hưởng nguồn lao động",
+     "en": "Shapes labour supply",
+     "zh": "影响劳动力供给"
+    }
+   ],
+   "src": [
+    "abs_nom_mr25",
+    "abs_om",
+    "ha_prog"
+   ]
+  },
+  {
+   "id": "vn-trade-stu2425",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "chart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa du học cho người Việt giảm 20,6% nhưng visa tốt nghiệp 485 tăng 12%: bức tranh 2024–25",
+    "en": "Student visas for Vietnamese down 20.6%, graduate 485 visas up 12%: the 2024–25 picture",
+    "zh": "越南学生签证下降20.6%，毕业生485签证增长12%：2024–25年度概况"
+   },
+   "lede": {
+    "vi": "Báo cáo Xu hướng Di cư 2024–25 của Bộ Nội vụ ghi nhận 12.251 visa du học cấp cho công dân Việt Nam, giảm 20,6%, trong khi visa Tốt nghiệp tạm trú (485) tăng lên 3.484.",
+    "en": "Home Affairs' Migration Trends 2024–25 records 12,251 student visas granted to Vietnamese citizens, down 20.6%, while Temporary Graduate (485) grants rose to 3,484.",
+    "zh": "内政部《2024–25移民趋势》显示，向越南公民签发的学生签证为12,251份，下降20.6%；而临时毕业生（485）签证增至3,484份。"
+   },
+   "body": {
+    "vi": [
+     "Việt Nam đứng thứ 7 về visa du học và thứ 8 về visa 485 trong mười quốc tịch hàng đầu. Trên toàn quốc, năm 2024–25 Úc cấp 371.564 visa du học và 126.348 visa 485. Số visa du học cho người Việt đã giảm liên tục từ 18.814 (2022–23) và 15.436 (2023–24).",
+     "Số cựu du học sinh Việt chuyển sang thường trú cũng giảm còn 697 suất, giảm 39,7%. Nói cách khác, con đường 'du học rồi định cư' ngày càng cạnh tranh, và người học cần chọn ngành gắn với nhu cầu thực của thị trường lao động.",
+     "Theo DFAT, hơn 36.000 sinh viên Việt Nam đang học tại Úc (2025) và Việt Nam là thị trường lớn thứ 4. Với doanh nghiệp Úc–Việt, sinh viên tốt nghiệp có visa 485 là nguồn nhân lực song ngữ cho logistics, kế toán, công nghệ và du lịch. Đây là thông tin chung, không phải tư vấn di trú; mỗi trường hợp nên hỏi đại lý di trú đã đăng ký với OMARA hoặc luật sư."
+    ],
+    "en": [
+     "Vietnam ranked seventh for student visas and eighth for 485 visas among the top ten citizenships. Nationally, Australia granted 371,564 student visas and 126,348 485 visas in 2024–25. Student visas for Vietnamese have fallen steadily from 18,814 (2022–23) and 15,436 (2023–24).",
+     "Former Vietnamese students moving to permanent residence also fell, to 697 places, down 39.7%. In other words, the 'study then settle' path is getting more competitive, and students need courses linked to real labour market demand.",
+     "According to DFAT, more than 36,000 Vietnamese students were studying in Australia in 2025, the fourth-largest market. For Australia–Vietnam businesses, graduates on 485 visas are a bilingual talent pool for logistics, accounting, technology and tourism. This is general information, not migration advice; ask an OMARA-registered agent or a lawyer about any individual case."
+    ],
+    "zh": [
+     "在前十大国籍中，越南学生签证排名第七，485签证排名第八。全国范围内，2024–25年度澳洲签发371,564份学生签证和126,348份485签证。越南学生签证从18,814份（2022–23）和15,436份（2023–24）持续下降。",
+     "越南前留学生转为永久居民的名额也降至697个，下降39.7%。换句话说，“留学再定居”之路竞争越来越激烈，学生需要选择与劳动力市场真实需求相关的专业。",
+     "据DFAT，2025年有超过36,000名越南学生在澳洲学习，越南是第四大生源市场。对澳越企业来说，持485签证的毕业生是物流、会计、科技和旅游领域的双语人才。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理或律师。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Ít visa du học hơn, nhiều visa 485 hơn: chọn ngành theo nhu cầu thị trường.",
+    "en": "Fewer student visas, more 485s: choose courses that match labour demand.",
+    "zh": "学生签证减少、485签证增加：按市场需求选专业。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Visa du học (VN, 2024–25)",
+      "en": "Student visas (VN, 2024–25)",
+      "zh": "学生签证（越南）"
+     },
+     "value": {
+      "vi": "12.251",
+      "en": "12,251",
+      "zh": "12,251"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thay đổi",
+      "en": "Change",
+      "zh": "变化"
+     },
+     "value": {
+      "vi": "−20,6%",
+      "en": "−20.6%",
+      "zh": "−20.6%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Visa 485 (VN)",
+      "en": "485 visas (VN)",
+      "zh": "485签证（越南）"
+     },
+     "value": {
+      "vi": "3.484",
+      "en": "3,484",
+      "zh": "3,484"
+     }
+    },
+    {
+     "label": {
+      "vi": "Du học sinh lên thường trú",
+      "en": "Students to PR",
+      "zh": "留学生转永居"
+     },
+     "value": {
+      "vi": "697",
+      "en": "697",
+      "zh": "697"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Visa du học",
+     "en": "Student visa",
+     "zh": "学生签证"
+    },
+    {
+     "vi": "Tốt nghiệp",
+     "en": "Graduate",
+     "zh": "毕业"
+    },
+    {
+     "vi": "Visa 485 làm việc",
+     "en": "485 work visa",
+     "zh": "485工作签证"
+    },
+    {
+     "vi": "Diện tay nghề nếu đủ điều kiện",
+     "en": "Skilled visa if eligible",
+     "zh": "符合条件可申请技术签证"
+    }
+   ],
+   "src": [
+    "ha_trends2425",
+    "dfat_vn",
+    "ha_485",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-jsaproj",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "spark",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Gần 2 triệu việc làm mới trong 10 năm: 92% cần bằng cấp sau phổ thông",
+    "en": "Almost 2 million new jobs in ten years: 92% need post-school qualifications",
+    "zh": "十年近200万个新工作：92%需要中学后学历"
+   },
+   "lede": {
+    "vi": "Dự báo của Jobs and Skills Australia cho thấy việc làm tăng khoảng 14,2%, từ 13,9 triệu (5/2023) lên 15,9 triệu (5/2033). Khoảng 92% việc làm mới cần trình độ sau phổ thông.",
+    "en": "Jobs and Skills Australia projects employment to grow about 14.2%, from 13.9 million (May 2023) to 15.9 million (May 2033). About 92% of new jobs will need post-school qualifications.",
+    "zh": "澳洲就业与技能署预测，就业将增长约14.2%，从1,390万（2023年5月）增至1,590万（2033年5月）。约92%的新工作需要中学后学历。"
+   },
+   "body": {
+    "vi": [
+     "Khoảng 48,4% việc làm mới cần bằng cử nhân trở lên, còn khoảng 44% có con đường chính là giáo dục nghề nghiệp (VET), từ chứng chỉ III đến cao đẳng. Chỉ khoảng 7,6% là công việc ở trình độ thấp nhất.",
+     "Ngành Y tế và Trợ giúp xã hội tăng mạnh nhất, tỷ trọng việc làm từ 15,2% lên 16,7%. Dịch vụ chuyên môn, khoa học, kỹ thuật và Giáo dục đào tạo cũng tăng nhiều; sản xuất được dự báo phục hồi, và năng lực năng lượng sạch là động lực ở mọi bang.",
+     "Với người Việt ở Úc và doanh nghiệp hai nước, thông điệp rõ ràng: đầu tư vào bằng cấp được công nhận, kể cả học nghề, là chìa khóa. Các ngành như chăm sóc, điều dưỡng, kỹ thuật điện, logistics đều gắn với cả nhu cầu nội địa lẫn chuỗi cung ứng Úc–Việt. Đây là thông tin chung, không phải tư vấn di trú; mỗi trường hợp nên hỏi đại lý di trú đã đăng ký với OMARA hoặc luật sư."
+    ],
+    "en": [
+     "About 48.4% of new jobs will need a bachelor's degree or higher, while about 44% will mainly be reached through vocational education (VET), from Certificate III to diploma. Only about 7.6% are at the lowest skill level.",
+     "Health Care and Social Assistance grows most, its share of jobs rising from 15.2% to 16.7%. Professional, scientific and technical services and education and training also grow strongly; manufacturing is projected to rebound, and clean energy capability is a driver in every state.",
+     "For Vietnamese Australians and businesses in both countries, the message is clear: recognised qualifications, including trades, are the key. Care, nursing, electrical trades and logistics all link both to domestic demand and to Australia–Vietnam supply chains. This is general information, not migration advice; ask an OMARA-registered agent or a lawyer about any individual case."
+    ],
+    "zh": [
+     "约48.4%的新工作需要学士或以上学历，约44%主要通过职业教育（VET）进入，从三级证书到文凭。只有约7.6%属于最低技能水平。",
+     "医疗保健和社会援助增长最快，就业占比从15.2%升至16.7%。专业、科学和技术服务以及教育培训也大幅增长；制造业预计回升，清洁能源能力是各州的增长动力。",
+     "对在澳越南人和两国企业来说，信息很明确：获得认可的学历（包括技工资格）是关键。护理、护士、电工和物流都同时连接国内需求和澳越供应链。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理或律师。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Việc làm tương lai cần bằng cấp: đại học hoặc học nghề đều có chỗ.",
+    "en": "Future jobs need qualifications: university and trades both count.",
+    "zh": "未来工作需要学历：大学和职业教育都有用武之地。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Việc làm mới đến 2033",
+      "en": "New jobs to 2033",
+      "zh": "至2033年新增工作"
+     },
+     "value": {
+      "vi": "~2 triệu",
+      "en": "~2 million",
+      "zh": "约200万"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tăng trưởng việc làm",
+      "en": "Employment growth",
+      "zh": "就业增长"
+     },
+     "value": {
+      "vi": "14,2%",
+      "en": "14.2%",
+      "zh": "14.2%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cần bằng sau phổ thông",
+      "en": "Need post-school quals",
+      "zh": "需中学后学历"
+     },
+     "value": {
+      "vi": "92%",
+      "en": "92%",
+      "zh": "92%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Con đường học nghề (VET)",
+      "en": "VET pathway",
+      "zh": "职业教育途径"
+     },
+     "value": {
+      "vi": "~44%",
+      "en": "~44%",
+      "zh": "~44%"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn ngành tăng trưởng",
+     "en": "Pick a growth field",
+     "zh": "选择增长领域"
+    },
+    {
+     "vi": "Học đại học hoặc học nghề",
+     "en": "University or VET",
+     "zh": "大学或职业教育"
+    },
+    {
+     "vi": "Bằng cấp được công nhận",
+     "en": "Recognised qualification",
+     "zh": "获得认可的学历"
+    },
+    {
+     "vi": "Việc làm bền vững",
+     "en": "Lasting work",
+     "zh": "稳定就业"
+    }
+   ],
+   "src": [
+    "jsa_proj",
+    "jsa_osl26",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-csol",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "doc",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "456 nghề trong Danh mục Kỹ năng cốt lõi (CSOL): doanh nghiệp Úc–Việt tra cứu thế nào?",
+    "en": "456 occupations on the Core Skills Occupation List: how Australia–Vietnam businesses use it",
+    "zh": "核心技能职业清单上的456个职业：澳越企业如何使用"
+   },
+   "lede": {
+    "vi": "Danh mục Nghề Kỹ năng cốt lõi (CSOL) năm 2024 có 456 nghề và quyết định nghề nào được bảo lãnh qua luồng Kỹ năng cốt lõi của visa Skills in Demand (482). Bộ trưởng quyết định danh mục dựa trên tư vấn của Jobs and Skills Australia.",
+    "en": "The 2024 Core Skills Occupation List (CSOL) has 456 occupations and decides which jobs can be sponsored through the Core Skills stream of the Skills in Demand (482) visa. The Minister decides the list on advice from Jobs and Skills Australia.",
+    "zh": "2024年核心技能职业清单（CSOL）包含456个职业，决定哪些职位可通过技能需求签证（482）的核心技能通道担保。部长根据澳洲就业与技能署的建议决定清单。"
+   },
+   "body": {
+    "vi": [
+     "Ví dụ trong danh mục: thợ điện tổng hợp, thợ cơ khí, thợ xây gạch, bác sĩ đa khoa, điều dưỡng, nữ hộ sinh, đầu bếp và thợ nấu. Một nghề trong danh mục không tự động có nghĩa được cấp visa; vị trí vẫn phải đáp ứng ngưỡng lương (CSIT A$79.423 từ 1/7/2026) và các điều kiện khác.",
+     "Đối với doanh nghiệp nhập khẩu hàng Việt, nhà hàng, công ty xây dựng hay năng lượng, việc đầu tiên là xác định đúng mã nghề ANZSCO cho vị trí, rồi tra danh mục nghề hiện hành trên trang Bộ Nội vụ. Mô tả công việc phải khớp thực tế, không được 'nâng' chức danh để vừa danh mục.",
+     "Danh mục được xem xét định kỳ, nên nghề có thể được thêm hoặc bớt. Người lao động Việt nên kiểm tra lại trước khi chọn khóa học hay ký hợp đồng. Đây là thông tin chung, không phải tư vấn di trú; mỗi trường hợp nên hỏi đại lý di trú đã đăng ký với OMARA hoặc luật sư."
+    ],
+    "en": [
+     "Examples on the list include general electrician, fitter, bricklayer, general practitioner, registered nurse, midwife, chef and cook. Being on the list doesn't guarantee a visa; the role must still meet the salary threshold (CSIT A$79,423 from 1 July 2026) and other requirements.",
+     "For businesses importing Vietnamese goods, restaurants, builders or energy firms, step one is to identify the correct ANZSCO code for the role, then check the current occupation lists on the Home Affairs website. The job description must match the real work; titles can't be inflated to fit the list.",
+     "The list is reviewed periodically, so occupations can be added or removed. Vietnamese workers should check again before choosing a course or signing a contract. This is general information, not migration advice; ask an OMARA-registered agent or a lawyer about any individual case."
+    ],
+    "zh": [
+     "清单示例包括普通电工、钳工、砌砖工、全科医生、注册护士、助产士、厨师和厨工。职业在清单上并不保证获得签证；职位仍须达到工资门槛（2026年7月1日起CSIT为79,423澳元）及其他要求。",
+     "对进口越南商品的企业、餐厅、建筑或能源公司来说，第一步是为职位确定正确的ANZSCO代码，再到内政部网站查看现行职业清单。职位描述必须符合实际工作，不能为符合清单而夸大职称。",
+     "清单会定期审查，职业可能增减。越南劳动者在选课或签约前应再次核实。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理或律师。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Đúng mã nghề, đúng mô tả, đủ ngưỡng lương: ba bước trước khi bảo lãnh.",
+    "en": "Right code, real duties, salary threshold met: three steps before sponsoring.",
+    "zh": "正确代码、真实职责、达到工资门槛：担保前三步。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Nghề trong CSOL 2024",
+      "en": "Occupations on 2024 CSOL",
+      "zh": "2024年CSOL职业"
+     },
+     "value": {
+      "vi": "456",
+      "en": "456",
+      "zh": "456"
+     }
+    },
+    {
+     "label": {
+      "vi": "CSIT từ 1/7/2026",
+      "en": "CSIT from 1 Jul 2026",
+      "zh": "2026年7月起CSIT"
+     },
+     "value": {
+      "vi": "A$79.423",
+      "en": "A$79,423",
+      "zh": "79,423澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Visa áp dụng",
+      "en": "Visa",
+      "zh": "适用签证"
+     },
+     "value": {
+      "vi": "482 (SID)",
+      "en": "482 (SID)",
+      "zh": "482 (SID)"
+     }
+    },
+    {
+     "label": {
+      "vi": "Luồng",
+      "en": "Stream",
+      "zh": "通道"
+     },
+     "value": {
+      "vi": "Kỹ năng cốt lõi",
+      "en": "Core Skills",
+      "zh": "核心技能"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Xác định mã ANZSCO",
+     "en": "Find the ANZSCO code",
+     "zh": "确定ANZSCO代码"
+    },
+    {
+     "vi": "Tra danh mục hiện hành",
+     "en": "Check the current list",
+     "zh": "查看现行清单"
+    },
+    {
+     "vi": "Kiểm tra ngưỡng lương",
+     "en": "Check the salary threshold",
+     "zh": "核对工资门槛"
+    },
+    {
+     "vi": "Đề cử vị trí",
+     "en": "Nominate the position",
+     "zh": "提名职位"
+    }
+   ],
+   "src": [
+    "jsa_csol24",
+    "ha_sol",
+    "ha_salary",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-onshore",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "map",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "65% suất tay nghề trao cho người đã ở Úc: bang nào nhận nhiều người nhập cư thường trú nhất 2025–26?",
+    "en": "65% of skilled places went to people already in Australia: which states received the most permanent migrants in 2025–26?",
+    "zh": "65%的技术名额给了已在澳洲的人：2025–26年度哪些州接收永久移民最多？"
+   },
+   "lede": {
+    "vi": "Báo cáo Chương trình Di cư 2025–26 cho biết 86.025 trong 132.222 suất diện tay nghề (khoảng 65%) được cấp cho người đang ở Úc khi nộp đơn. NSW và Victoria là nơi đến dự định của nhiều người nhất.",
+    "en": "The 2025–26 Migration Program report says 86,025 of 132,222 Skilled stream places (about 65%) went to people who were in Australia when they applied. NSW and Victoria were the most common intended destinations.",
+    "zh": "《2025–26年度移民计划报告》显示，132,222个技术类别名额中有86,025个（约65%）授予申请时身在澳洲的人。新州和维州是最常见的目的地。"
+   },
+   "body": {
+    "vi": [
+     "Theo nơi dự định cư trú (cả người nộp đơn chính và người đi kèm): NSW 50.864, Victoria 43.941, Tây Úc 25.447, Queensland 23.891, Nam Úc 15.675, ACT 7.048, Tasmania 6.476 và Lãnh thổ Bắc Úc 5.409.",
+     "Tỷ lệ cấp trong nước cao cho thấy con đường điển hình hiện nay là: đến Úc bằng visa tạm trú (du học, 485, 482, 462), làm việc và tích lũy kinh nghiệm, rồi mới chuyển sang thường trú. Tây Úc và Nam Úc nhận số lượng đáng kể so với dân số, gắn với khai khoáng, nông nghiệp và quốc phòng.",
+     "Với người Việt, các bang nhỏ hơn có thể có chính sách đề cử và cơ hội việc làm vùng riêng; doanh nghiệp Việt ở Perth hay Adelaide cũng đang tăng. Hãy đọc trang chính thức của từng bang về đề cử. Đây là thông tin chung, không phải tư vấn di trú; mỗi trường hợp nên hỏi đại lý di trú đã đăng ký với OMARA hoặc luật sư."
+    ],
+    "en": [
+     "By intended state of residence (primary and secondary applicants): NSW 50,864, Victoria 43,941, Western Australia 25,447, Queensland 23,891, South Australia 15,675, ACT 7,048, Tasmania 6,476 and the Northern Territory 5,409.",
+     "The high onshore share shows the typical pathway today: arrive on a temporary visa (student, 485, 482, 462), work and build experience, then move to permanent residence. WA and SA received sizeable numbers relative to population, linked to mining, agriculture and defence.",
+     "For Vietnamese migrants, smaller states may have their own nomination settings and regional job opportunities. Read each state's official nomination page. This is general information, not migration advice; ask an OMARA-registered agent or a lawyer about any individual case."
+    ],
+    "zh": [
+     "按计划居住州（主申请人及附属申请人）：新州50,864、维州43,941、西澳25,447、昆州23,891、南澳15,675、首都领地7,048、塔州6,476、北领地5,409。",
+     "境内获批比例高，说明当前的典型路径是：持临时签证（学生、485、482、462）来澳，工作积累经验，再转为永久居民。相对人口而言，西澳和南澳接收的人数可观，与采矿、农业和国防相关。",
+     "对越南移民来说，较小的州可能有各自的提名政策和偏远地区就业机会。请阅读各州官方提名页面。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理或律师。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Phần lớn người nhận thường trú tay nghề đã sống ở Úc từ trước; mỗi bang có cơ hội riêng.",
+    "en": "Most skilled permanent residents were already living in Australia; each state offers different openings.",
+    "zh": "大多数技术永久居民早已在澳生活；各州机会各不相同。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Suất tay nghề cấp trong nước",
+      "en": "Skilled places granted onshore",
+      "zh": "境内获批技术名额"
+     },
+     "value": {
+      "vi": "86.025 (65%)",
+      "en": "86,025 (65%)",
+      "zh": "86,025 (65%)"
+     }
+    },
+    {
+     "label": {
+      "vi": "NSW",
+      "en": "NSW",
+      "zh": "新州"
+     },
+     "value": {
+      "vi": "50.864",
+      "en": "50,864",
+      "zh": "50,864"
+     }
+    },
+    {
+     "label": {
+      "vi": "Victoria",
+      "en": "Victoria",
+      "zh": "维州"
+     },
+     "value": {
+      "vi": "43.941",
+      "en": "43,941",
+      "zh": "43,941"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tây Úc",
+      "en": "Western Australia",
+      "zh": "西澳"
+     },
+     "value": {
+      "vi": "25.447",
+      "en": "25,447",
+      "zh": "25,447"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Visa tạm trú",
+     "en": "Temporary visa",
+     "zh": "临时签证"
+    },
+    {
+     "vi": "Làm việc, tích lũy",
+     "en": "Work and build experience",
+     "zh": "工作积累经验"
+    },
+    {
+     "vi": "Đề cử bang hoặc bảo lãnh",
+     "en": "State nomination or sponsor",
+     "zh": "州提名或雇主担保"
+    },
+    {
+     "vi": "Thường trú",
+     "en": "Permanent residence",
+     "zh": "永久居留"
+    }
+   ],
+   "src": [
+    "ha_prog",
+    "ha_alloc",
+    "omara"
+   ]
+  },
   {
    "id": "vn-trade-ausawards",
    "date": "2026-12-06",
