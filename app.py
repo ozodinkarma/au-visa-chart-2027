@@ -763,6 +763,47 @@ def master_voice(text, lang):
         key = st.secrets.get("FPT_TTS_KEY", "")
     except Exception:
         pass
+    gkey = ""
+    try:
+        gkey = st.secrets.get("GEMINI_API_KEY", "")
+    except Exception:
+        pass
+    if lang == "vi" and gkey:
+        # Gemini TTS (same free key as the AI chat): deep male voice, Northern (Hà Nội) accent requested by style
+        try:
+            import urllib.request
+            body = {"model": "gemini-3.8-flash-lite-tts",
+                    "input": [{"type": "user_input", "content": [{"type": "text", "text": text[:4000],
+                               "annotations": [{"type": "speech_metadata", "style": "giọng nam trầm, giọng Hà Nội miền Bắc chuẩn, đọc chậm rãi, ấm áp và điềm tĩnh như một vị sư già đang giảng giải"}]}]}],
+                    "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": "Charon"}]}}
+            req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions", data=json.dumps(body).encode(), method="POST",
+                                         headers={"x-goog-api-key": gkey, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=45) as r:
+                resp = json.loads(r.read().decode())
+
+            def _find(o):
+                if isinstance(o, dict):
+                    for k, v in o.items():
+                        if k in ("data", "audio", "inline_data", "inlineData") and isinstance(v, str) and len(v) > 2000:
+                            return v
+                        f = _find(v)
+                        if f:
+                            return f
+                elif isinstance(o, list):
+                    for v in o:
+                        f = _find(v)
+                        if f:
+                            return f
+                return ""
+            b64 = _find(resp)
+            if b64:
+                raw = base64.b64decode(b64)
+                if raw[:4] != b"RIFF":  # raw 24 kHz 16-bit mono PCM: add a WAV header
+                    import struct
+                    raw = b"RIFF" + struct.pack("<I", 36 + len(raw)) + b"WAVEfmt " + struct.pack("<IHHIIHH", 16, 1, 1, 24000, 48000, 2, 16) + b"data" + struct.pack("<I", len(raw)) + raw
+                return base64.b64encode(raw).decode()
+        except Exception:
+            pass
     if lang == "vi" and key:
         # FPT.AI "leminh": Northern Vietnamese male voice (free tier 100k characters/month)
         try:
