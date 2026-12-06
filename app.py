@@ -1363,19 +1363,12 @@ elif page == "tuvi":
         if st.button(u("xs_btn"), type="primary", width="stretch"):
             st.session_state["xs_n"] = random.randint(1, 100); st.session_state["xs_k"] = None; st.session_state["xs_t"] = st.session_state.get("xs_t", 0) + 1
         n = st.session_state.get("xs_n")
-        anim = f"""<style>body{{margin:0;font-family:-apple-system,Segoe UI,sans-serif;display:grid;place-items:center;height:250px;background:transparent}}
-.w{{position:relative;width:120px;height:230px}}.tube{{position:absolute;bottom:0;left:15px;width:90px;height:140px;border-radius:12px 12px 20px 20px;background:linear-gradient(90deg,#7a1f1f,#c0392b 45%,#7a1f1f);box-shadow:inset 0 -10px 0 #5a1414;z-index:2}}
-.tube:after{{content:"籤";position:absolute;top:48px;left:0;right:0;text-align:center;color:#f5d061;font-size:30px;font-weight:700}}
-.s{{position:absolute;bottom:90px;width:10px;height:120px;border-radius:4px;background:linear-gradient(#e9c46a,#c99a2e);z-index:1}}
-.w.shake{{animation:sh .18s ease-in-out 7}}@keyframes sh{{0%,100%{{transform:rotate(0)}}25%{{transform:rotate(-9deg)}}75%{{transform:rotate(9deg)}}}}
-.pick{{position:absolute;left:55px;bottom:90px;width:12px;height:130px;border-radius:4px;background:linear-gradient(#ffd166,#e0a526);z-index:3;opacity:0;display:flex;align-items:flex-start;justify-content:center}}
-.pick.up{{animation:up .7s 1.3s forwards}}@keyframes up{{to{{opacity:1;transform:translateY(-70px) rotate(8deg)}}}}
-.num{{position:absolute;top:-6px;left:50%;transform:translateX(-50%);background:#b3261e;color:#fff;border-radius:10px;padding:2px 8px;font-weight:800;font-size:18px;white-space:nowrap;opacity:0}}
-.pick.up .num{{animation:fade .3s 2s forwards}}@keyframes fade{{to{{opacity:1}}}}</style>
-<div class="w {'shake' if n else ''}"><div class="s" style="left:30px"></div><div class="s" style="left:44px;height:130px"></div><div class="s" style="left:70px"></div><div class="s" style="left:84px;height:110px"></div>
-<div class="pick {'up' if n else ''}"><span class="num">{n or ''}</span></div><div class="tube"></div></div><!-- {st.session_state.get('xs_t', 0)} -->"""
+        _xt = st.session_state.get("xs_t", 0)
+        _run = 0 if not n else (1 if st.session_state.get("xs_seen") != _xt else 2)
+        st.session_state["xs_seen"] = _xt
+        anim = (HERE / "xam_scene.html").read_text(encoding="utf-8").replace("__N__", str(n or 0)).replace("__T__", str(_run)).replace("__L__", lang) + f"<!-- {_xt} -->"
         _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html
-        _frame(anim, height=260)
+        _frame(anim, height=370)
         if n:
             f = FORT.get(n, {})
             g = f.get("grade_hz", "")

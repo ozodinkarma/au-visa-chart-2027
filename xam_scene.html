@@ -1,0 +1,75 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block;width:100%;height:360px;border-radius:22px}
+.cap{position:absolute;left:0;right:0;bottom:12px;text-align:center;font:600 13px -apple-system,"Be Vietnam Pro",sans-serif;color:#f6dca0;letter-spacing:.04em;text-shadow:0 1px 3px #000;pointer-events:none}</style></head>
+<body><canvas id="c"></canvas><div class="cap" id="cap"></div>
+<script>
+const N=__N__, RUN=__T__, LANG="__L__";
+const CAP={vi:["Thành tâm khấn nguyện, rồi bấm Xin xăm","Đang lắc ống xăm…","Quẻ số "],en:["Make your wish, then tap Draw","Shaking the tube…","Stick no. "],zh:["诚心默祷，然后点击求签","正在摇签…","第"]}[LANG]||["","",""];
+const cv=document.getElementById("c"),x=cv.getContext("2d");let W,H,D;
+function size(){D=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=360;cv.width=W*D;cv.height=H*D;x.setTransform(D,0,0,D,0,0)}size();addEventListener("resize",size);
+const HZ="〇一二三四五六七八九";function han(n){if(n==100)return"一百";let t=Math.floor(n/10),u=n%10,s="";if(t>1)s+=HZ[t];if(t>=1)s+="十";if(u)s+=HZ[u];return s}
+// ---- particles: incense smoke + dust
+const smoke=[],dust=[];for(let i=0;i<40;i++)dust.push({x:Math.random(),y:Math.random(),r:Math.random()*1.4+.3,v:Math.random()*.0004+.0001});
+function puff(px,py){smoke.push({x:px,y:py,vx:(Math.random()-.5)*.25,vy:-.45-Math.random()*.25,r:2+Math.random()*2,a:.35,ph:Math.random()*6})}
+// ---- sticks in tube
+const ST=[];for(let i=0;i<26;i++)ST.push({o:(i/25-.5)*44,h:70+Math.random()*30,j:Math.random()*6,c:Math.random()<.5?"#e2b65c":"#d4a446"});
+// ---- audio rattle (WebAudio, may be blocked until a tap)
+let AC=null;function clack(){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime;for(let k=0;k<3;k++){const o=AC.createOscillator(),g=AC.createGain();o.type="triangle";o.frequency.value=900+Math.random()*900;g.gain.setValueAtTime(.0001,t+k*.02);g.gain.exponentialRampToValueAtTime(.12,t+k*.02+.005);g.gain.exponentialRampToValueAtTime(.0001,t+k*.02+.06);o.connect(g).connect(AC.destination);o.start(t+k*.02);o.stop(t+k*.02+.08)}}catch(e){}}
+const T0=performance.now();const SHAKE=2300,FALL=1100;let lastClack=0;
+function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+function frame(now){const t=(now-T0)/1000;x.clearRect(0,0,W,H);
+ // wall
+ let g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,"#2a0b07");g.addColorStop(.55,"#4a130b");g.addColorStop(1,"#1a0604");x.fillStyle=g;x.fillRect(0,0,W,H);
+ // back altar glow
+ g=x.createRadialGradient(W/2,H*.42,10,W/2,H*.42,W*.6);g.addColorStop(0,"rgba(255,170,60,.38)");g.addColorStop(1,"rgba(255,120,30,0)");x.fillStyle=g;x.fillRect(0,0,W,H);
+ // horizontal plaque
+ const pw=Math.min(220,W*.5);x.fillStyle="#1d0503";rr(W/2-pw/2-4,18,pw+8,40,6);x.fill();x.fillStyle="#7a1a10";rr(W/2-pw/2,22,pw,32,4);x.fill();x.strokeStyle="#c9963a";x.lineWidth=1.5;x.stroke();
+ x.fillStyle="#f1c75b";x.font="700 20px 'Noto Serif TC','Songti SC',serif";x.textAlign="center";x.textBaseline="middle";x.fillText("觀 音 靈 籤",W/2,39);
+ // columns with couplets
+ for(const s of[-1,1]){const cx=W/2+s*Math.min(W*.4,190);g=x.createLinearGradient(cx-16,0,cx+16,0);g.addColorStop(0,"#5a0f08");g.addColorStop(.45,"#b8281a");g.addColorStop(1,"#4a0c06");x.fillStyle=g;x.fillRect(cx-16,0,32,H);
+  x.fillStyle="#2a0a05";x.fillRect(cx-11,70,22,170);x.strokeStyle="#c9963a";x.lineWidth=1;x.strokeRect(cx-11,70,22,170);x.fillStyle="#f1c75b";x.font="600 15px 'Noto Serif TC',serif";
+  const cp=s<0?"心誠則靈":"有求必應";[...cp].forEach((ch,i)=>x.fillText(ch,cx,92+i*40))}
+ // lanterns
+ for(const s of[-1,1]){const lx=W/2+s*Math.min(W*.24,110),sw=Math.sin(t*1.3+s)*4;x.save();x.translate(lx,0);x.rotate(sw*Math.PI/180);x.strokeStyle="#c9963a";x.beginPath();x.moveTo(0,0);x.lineTo(0,70);x.stroke();
+  g=x.createRadialGradient(0,92,4,0,92,30);g.addColorStop(0,"#ffd08a");g.addColorStop(.5,"#e2381f");g.addColorStop(1,"#8c140a");x.fillStyle=g;x.beginPath();x.ellipse(0,92,20,24,0,0,7);x.fill();
+  x.fillStyle="#c9963a";x.fillRect(-9,66,18,5);x.fillRect(-9,113,18,5);x.strokeStyle="#c9963a";for(let k=-1;k<=1;k++){x.beginPath();x.moveTo(k*4,118);x.lineTo(k*4,132);x.stroke()}x.restore();
+  g=x.createRadialGradient(lx,92,0,lx,92,70);g.addColorStop(0,"rgba(255,120,50,.18)");g.addColorStop(1,"rgba(255,120,50,0)");x.fillStyle=g;x.fillRect(lx-70,22,140,140)}
+ // altar table
+ const ty=H*.66;x.fillStyle="#3a0d06";x.fillRect(0,ty,W,H-ty);g=x.createLinearGradient(0,ty-14,0,ty+6);g.addColorStop(0,"#8a2414");g.addColorStop(1,"#3a0d06");x.fillStyle=g;x.fillRect(W*.06,ty-14,W*.88,20);x.fillStyle="#c9963a";x.fillRect(W*.06,ty+5,W*.88,2);
+ // candles
+ for(const s of[-1,1]){const cx=W/2+s*Math.min(W*.3,140);x.fillStyle="#d8261a";rr(cx-6,ty-52,12,40,3);x.fill();x.fillStyle="#c9963a";x.fillRect(cx-10,ty-14,20,4);
+  const fl=1+Math.sin(t*17+s*3)*.12+Math.sin(t*7)*.08;g=x.createRadialGradient(cx,ty-62,0,cx,ty-62,40*fl);g.addColorStop(0,"rgba(255,210,120,.55)");g.addColorStop(1,"rgba(255,160,60,0)");x.fillStyle=g;x.fillRect(cx-45,ty-110,90,100);
+  x.fillStyle="#fff1b8";x.beginPath();x.ellipse(cx+Math.sin(t*9)*.8,ty-60,3.2,8*fl,0,0,7);x.fill();x.fillStyle="#ff9d2e";x.beginPath();x.ellipse(cx,ty-57,2,4,0,0,7);x.fill()}
+ // incense burner + sticks + smoke
+ const bx=W/2+Math.min(W*.16,70),by=ty-14;x.fillStyle="#6b4a1a";x.beginPath();x.ellipse(bx,by-8,18,9,0,0,7);x.fill();x.fillStyle="#9c7330";x.beginPath();x.ellipse(bx,by-14,18,5,0,0,7);x.fill();
+ for(let k=-1;k<=1;k++){x.strokeStyle="#a0522d";x.lineWidth=1.5;x.beginPath();x.moveTo(bx+k*5,by-14);x.lineTo(bx+k*7,by-52);x.stroke();x.fillStyle="#ff5a1e";x.beginPath();x.arc(bx+k*7,by-53,1.6+Math.random()*.4,0,7);x.fill();if(Math.random()<.18)puff(bx+k*7,by-55)}
+ for(let i=smoke.length-1;i>=0;i--){const p=smoke[i];p.ph+=.04;p.x+=p.vx+Math.sin(p.ph)*.35;p.y+=p.vy;p.r+=.07;p.a*=.988;if(p.a<.02||p.y<0){smoke.splice(i,1);continue}x.fillStyle=`rgba(230,220,210,${p.a*.5})`;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}
+ // dust motes in light
+ for(const d of dust){d.y-=d.v;if(d.y<0)d.y=1;x.fillStyle="rgba(255,220,150,.35)";x.beginPath();x.arc(d.x*W,d.y*H*.7,d.r,0,7);x.fill()}
+ // ---- tube
+ const ms=RUN&&N?(now-T0)+(RUN==2?1e6:0):-1;let ang=0,lift=0,shk=ms>=0&&ms<SHAKE;
+ if(shk){const p=ms/SHAKE,amp=Math.sin(Math.PI*Math.min(1,p*1.6))*0.32;ang=-0.18+Math.sin(ms/55)*amp;lift=Math.abs(Math.sin(ms/55))*6;if(RUN==1&&ms-lastClack>90){clack();lastClack=ms}}
+ else if(ms>=SHAKE)ang=-0.18*Math.max(0,1-(ms-SHAKE)/400);
+ else ang=Math.sin(t*1.2)*.02;
+ const tx=W/2-Math.min(W*.08,30),tyb=ty+70;x.save();x.translate(tx,tyb-lift);x.rotate(ang);
+ // sticks
+ ST.forEach((s,i)=>{const jit=shk?Math.sin(ms/30+s.j)*5:0;x.save();x.translate(s.o,-120);x.rotate(s.o/300+(shk?Math.sin(ms/40+s.j)*.05:0));x.fillStyle=s.c;rr(-2.5,-s.h-jit,5,s.h+20,2);x.fill();x.fillStyle="#b3261e";x.fillRect(-2.5,-s.h-jit,5,6);x.restore()});
+ // tube body
+ g=x.createLinearGradient(-34,0,34,0);g.addColorStop(0,"#5c1a0c");g.addColorStop(.25,"#a8432a");g.addColorStop(.5,"#c8613b");g.addColorStop(.8,"#7a2612");g.addColorStop(1,"#4a1206");x.fillStyle=g;rr(-34,-130,68,130,8);x.fill();
+ x.fillStyle="#3a0e05";x.beginPath();x.ellipse(0,-130,34,8,0,0,7);x.fill();x.fillStyle="#c9963a";x.fillRect(-34,-118,68,4);x.fillRect(-34,-18,68,4);
+ x.fillStyle="#f1c75b";x.font="700 26px 'Noto Serif TC',serif";x.fillText("籤",0,-70);x.restore();
+ // ---- falling stick
+ let capt=CAP[0];
+ if(ms>=0){capt=CAP[1];if(ms>=SHAKE-300){const p=Math.min(1,(ms-(SHAKE-300))/FALL),e=ease(p);
+   const sx=tx+60*e+Math.sin(ang)*-120,sy=tyb-180+(ty+40-(tyb-180))*e-Math.sin(p*Math.PI)*60,rot=-.3+e*(Math.PI/2-.05)+(p>=1?Math.sin((ms-SHAKE-FALL+300)/60)*Math.max(0,.08-(ms-SHAKE-FALL+300)/6000):0);
+   x.save();x.translate(sx,sy);x.rotate(rot);x.shadowColor="rgba(255,190,90,.8)";x.shadowBlur=p>=1?16:6;x.fillStyle="#f0c66a";rr(-4,-60,8,120,3);x.fill();x.shadowBlur=0;x.fillStyle="#b3261e";x.fillRect(-4,-60,8,10);
+   x.rotate(-rot+(p>=1?0:0));x.restore();
+   if(p>=1){const a=Math.min(1,(ms-SHAKE-FALL+300)/500);x.globalAlpha=a;const bw=150,bh=58,bxp=W/2-bw/2,byp=H*.36;x.fillStyle="rgba(26,6,3,.82)";rr(bxp,byp,bw,bh,14);x.fill();x.strokeStyle="#c9963a";x.lineWidth=1.5;x.stroke();
+    x.fillStyle="#f1c75b";x.font="700 22px 'Noto Serif TC',serif";x.fillText("第"+han(N)+"籤",W/2,byp+22);x.font="800 16px -apple-system,sans-serif";x.fillStyle="#fff";x.fillText(LANG=="zh"?"第"+N+"签":CAP[2]+N,W/2,byp+44);x.globalAlpha=1;capt=""}}}
+ document.getElementById("cap").textContent=capt;
+ // vignette
+ g=x.createRadialGradient(W/2,H/2,H*.3,W/2,H/2,W*.75);g.addColorStop(0,"rgba(0,0,0,0)");g.addColorStop(1,"rgba(0,0,0,.55)");x.fillStyle=g;x.fillRect(0,0,W,H);
+ requestAnimationFrame(frame)}
+function rr(a,b,w,h,r){x.beginPath();x.roundRect?x.roundRect(a,b,w,h,r):x.rect(a,b,w,h)}
+requestAnimationFrame(frame);
+</script></body></html>
