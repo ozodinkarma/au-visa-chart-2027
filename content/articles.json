@@ -337,9 +337,1027 @@
   "dewr_kap": {
    "title": "DEWR: Key Apprenticeship Program fact sheet",
    "url": "https://www.dewr.gov.au/download/17045/key-apprenticeship-program-factsheet/41879/key-apprenticeship-program-factsheet/pdf"
+  },
+  "dfat_aa_faq": {
+   "title": "DFAT: Australia Awards – frequently asked questions",
+   "url": "https://dfat.gov.au/people-to-people/australia-awards/frequently-asked-questions"
+  },
+  "emb_aa_vn": {
+   "title": "Australian Embassy in Vietnam: Australia Awards scholars and alumni (media release)",
+   "url": "https://vietnam.embassy.gov.au/hnoi/MR251128.html"
+  },
+  "dfat_map": {
+   "title": "DFAT: Mekong-Australia Partnership scholarships",
+   "url": "https://dfat.gov.au/people-to-people/australia-awards/mekong-australia-partnership"
+  },
+  "fm_ncp26": {
+   "title": "Minister for Foreign Affairs: Building young Australians' Asia capability through the New Colombo Plan (10 Dec 2025)",
+   "url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/building-young-australians-asia-capability-through-new-colombo-plan"
+  },
+  "naati_ccl": {
+   "title": "NAATI: Credentialed Community Language (CCL) test",
+   "url": "https://www.naati.com.au/ccl/"
+  },
+  "abs_cultdiv": {
+   "title": "ABS: Cultural diversity of Australia, 2021 Census",
+   "url": "https://abs.gov.au/statistics/people/people-and-communities/cultural-diversity-census/latest-release"
+  },
+  "dfat_a4i": {
+   "title": "DFAT: Vietnam Aus4Innovation fact sheet",
+   "url": "https://www.dfat.gov.au/publications/development/vietnam-aus4innovation-fact-sheet"
+  },
+  "aciar_vn30": {
+   "title": "ACIAR: 30 years of the ACIAR–Vietnam partnership (12 Jan 2024)",
+   "url": "https://www.aciar.gov.au/media-search/blogs/30-years-aciar-vietnam-partnership"
+  },
+  "sa_workcap": {
+   "title": "Study Australia: Unrestricted work rights for student visa holders to end (6 Jun 2023)",
+   "url": "https://studyaustralia.gov.au/news/unrestricted-work-rights-for-student-visa-holders-to-end"
+  },
+  "fwo_home": {
+   "title": "Fair Work Ombudsman: Visa holders and migrant workers",
+   "url": "https://www.fairwork.gov.au/find-help-for/visa-holders-migrants"
+  },
+  "jsa_osl25kf": {
+   "title": "Jobs and Skills Australia: 2025 Occupation Shortage List – Key Findings Report",
+   "url": "https://www.jobsandskills.gov.au/sites/default/files/2025-10/2025%20OSL%20Key%20Findings%20Report.pdf"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-ausawards",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "people",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "7.500 cựu sinh viên Australia Awards: học bổng để về xây dựng Việt Nam, không phải đường định cư",
+    "en": "7,500 Australia Awards alumni: a scholarship to build Vietnam, not a migration pathway",
+    "zh": "7,500名澳大利亚奖学金校友：为建设越南而学，而非移民途径"
+   },
+   "lede": {
+    "vi": "Theo Đại sứ quán Úc tại Việt Nam, học bổng Australia Awards đã tạo ra mạng lưới hơn 7.500 cựu sinh viên, và 514 suất học bổng đã được trao trong thập kỷ qua qua chương trình Aus4Skills. Điều kiện quan trọng nhất: người nhận học bổng phải rời Úc ít nhất hai năm sau khi học xong.",
+    "en": "According to the Australian Embassy in Vietnam, Australia Awards have built a network of more than 7,500 alumni, and 514 scholarships were awarded over the last decade through Aus4Skills. The key condition: awardees must leave Australia for at least two years after finishing.",
+    "zh": "据澳大利亚驻越南大使馆介绍，澳大利亚奖学金已培养出逾7,500名校友，过去十年通过Aus4Skills项目颁发了514个奖学金名额。最重要的条件是：获奖者完成学业后须离开澳洲至少两年。"
+   },
+   "body": {
+    "vi": [
+     "Australia Awards là học bổng thạc sĩ toàn phần do Chính phủ Úc tài trợ, nhắm vào những người sẽ làm việc trong cơ quan nhà nước, học thuật, xã hội dân sự và doanh nghiệp ở Việt Nam. Cựu sinh viên làm việc ở nhiều bộ ngành, trường đại học và công ty, và chính họ là cầu nối cho các dự án thương mại, giáo dục và đầu tư giữa hai nước.",
+     "Trang hỏi đáp của DFAT nêu rõ: người nhận học bổng phải rời Úc tối thiểu hai năm sau khi hoàn thành học bổng. Vì vậy, học bổng này không phải con đường định cư. Ai đang có ý định nộp visa thường trú hoặc đã là thường trú nhân Úc nên đọc kỹ điều kiện trước khi nộp hồ sơ.",
+     "Xu hướng đáng chú ý: Úc đang bổ sung học bổng của Quan hệ Đối tác Mekong–Úc (MAP) song song với Australia Awards. Với người trẻ Việt Nam, đây là cách học ở Úc rồi mang kỹ năng về các ngành Việt Nam đang cần. Đây là thông tin chung, không phải tư vấn di trú; trường hợp cụ thể nên hỏi đại lý di trú đã đăng ký với OMARA."
+    ],
+    "en": [
+     "Australia Awards are full master's scholarships funded by the Australian Government, aimed at people who will work in government, academia, civil society and business in Vietnam. Alumni now work across ministries, universities and companies, and they are the bridge for many trade, education and investment projects between the two countries.",
+     "DFAT's FAQ is clear: awardees are required to leave Australia for a minimum of two years after completing their scholarship. So this scholarship is not a migration pathway. Anyone planning a permanent visa, or who already holds Australian permanent residency, should read the conditions carefully before applying.",
+     "A trend worth noting: Australia is now offering Mekong-Australia Partnership (MAP) scholarships alongside Australia Awards. For young Vietnamese, it is a way to study in Australia and bring skills home to the sectors Vietnam needs. This is general information, not migration advice; for an individual case, ask an OMARA-registered migration agent."
+    ],
+    "zh": [
+     "澳大利亚奖学金是澳洲政府资助的全额硕士奖学金，面向将在越南政府、学术界、公民社会和企业工作的人士。校友遍布各部委、大学和公司，是两国许多贸易、教育和投资项目的桥梁。",
+     "DFAT常见问题页面写得很清楚：获奖者完成奖学金学业后须离开澳洲至少两年。因此这项奖学金并非移民途径。计划申请永久签证或已持有澳洲永居身份的人，申请前应仔细阅读条件。",
+     "值得关注的趋势：澳洲正在澳大利亚奖学金之外增设湄公河—澳大利亚伙伴关系（MAP）奖学金。对越南年轻人而言，这是在澳洲学习、再把技能带回越南急需领域的方式。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Học bổng để mang kỹ năng về nhà: phải rời Úc ít nhất 2 năm sau khi học.",
+    "en": "A scholarship to take skills home: you must leave Australia for at least 2 years afterwards.",
+    "zh": "把技能带回家的奖学金：毕业后须离开澳洲至少两年。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Cựu sinh viên",
+      "en": "Alumni",
+      "zh": "校友"
+     },
+     "value": {
+      "vi": "7.500+",
+      "en": "7,500+",
+      "zh": "7,500+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Suất học bổng 10 năm qua (Aus4Skills)",
+      "en": "Scholarships, last decade (Aus4Skills)",
+      "zh": "过去十年奖学金（Aus4Skills）"
+     },
+     "value": {
+      "vi": "514",
+      "en": "514",
+      "zh": "514"
+     }
+    },
+    {
+     "label": {
+      "vi": "Phải rời Úc sau khi học",
+      "en": "Must leave Australia after",
+      "zh": "毕业后须离澳"
+     },
+     "value": {
+      "vi": "≥ 2 năm",
+      "en": "≥ 2 years",
+      "zh": "≥ 2年"
+     }
+    },
+    {
+     "label": {
+      "vi": "Bậc học",
+      "en": "Level",
+      "zh": "层次"
+     },
+     "value": {
+      "vi": "Thạc sĩ",
+      "en": "Master's",
+      "zh": "硕士"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Nộp hồ sơ trực tuyến",
+     "en": "Apply online",
+     "zh": "在线申请"
+    },
+    {
+     "vi": "Phỏng vấn, xét chọn",
+     "en": "Interview and selection",
+     "zh": "面试与评选"
+    },
+    {
+     "vi": "Học thạc sĩ ở Úc",
+     "en": "Master's in Australia",
+     "zh": "赴澳读硕士"
+    },
+    {
+     "vi": "Về Việt Nam ≥ 2 năm",
+     "en": "Return to Vietnam ≥ 2 years",
+     "zh": "回越南≥2年"
+    }
+   ],
+   "src": [
+    "emb_aa_vn",
+    "dfat_aa_faq",
+    "dfat_aus4skills",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-map",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "globe",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Học bổng Mekong–Úc: 5 lĩnh vực từ an ninh nguồn nước đến hội nhập kinh tế",
+    "en": "Mekong-Australia scholarships: five themes, from water security to economic integration",
+    "zh": "湄公河—澳大利亚奖学金：从水安全到经济一体化的五大主题"
+   },
+   "lede": {
+    "vi": "Quan hệ Đối tác Mekong–Úc (MAP) được công bố tháng 3/2024 tại Hội nghị Thượng đỉnh Đặc biệt ASEAN–Úc, với cam kết năm năm. Từ năm 2026, MAP có học bổng thạc sĩ riêng cho công dân Thái Lan, Campuchia, Việt Nam, Lào và Myanmar.",
+    "en": "The Mekong-Australia Partnership (MAP) was announced in March 2024 at the ASEAN-Australia Special Summit, with a five-year commitment. From 2026, MAP offers its own master's scholarships for citizens of Thailand, Cambodia, Vietnam, Laos and Myanmar.",
+    "zh": "湄公河—澳大利亚伙伴关系（MAP）于2024年3月东盟—澳大利亚特别峰会上宣布，承诺为期五年。自2026年起，MAP为泰国、柬埔寨、越南、老挝和缅甸公民提供专门的硕士奖学金。"
+   },
+   "body": {
+    "vi": [
+     "Theo DFAT, học bổng MAP tập trung vào năm chủ đề: an ninh nguồn nước; hành động vì khí hậu; phòng chống tội phạm xuyên quốc gia; khả năng chống chịu kinh tế và hội nhập tiểu vùng; và bình đẳng giới, người khuyết tật và hòa nhập xã hội (GEDSI). Học viên có thể học thạc sĩ nghiên cứu hoặc theo môn học tại các cơ sở đại học ở Úc.",
+     "Quyền lợi giống Australia Awards, kèm quyền tham gia Mạng lưới Lãnh đạo Mekong. Hồ sơ nộp qua cùng cổng với Australia Awards, và ứng viên có thể nộp cả hai loại học bổng. Với Đồng bằng sông Cửu Long, nơi chịu áp lực về nước và khí hậu, các chủ đề này rất sát với nhu cầu thực tế.",
+     "Về xu hướng nghề nghiệp, các lĩnh vực như quản lý nước, khí hậu, logistics và chính sách thương mại đang là nền tảng cho giao thương Úc–Việt. Cũng như Australia Awards, học bổng MAP nhằm đào tạo người làm việc ở khu vực Mekong, nên không nên xem là con đường định cư. Đây là thông tin chung, không phải tư vấn di trú; trường hợp cụ thể nên hỏi đại lý di trú đã đăng ký với OMARA."
+    ],
+    "en": [
+     "According to DFAT, MAP scholarships focus on five themes: water security; climate action; combatting transnational crime; economic resilience and subregional integration; and gender equality, disability and social inclusion (GEDSI). Scholars can do a master's by research or by coursework at an Australian tertiary institution.",
+     "Benefits match Australia Awards, plus exclusive access to the Mekong-Leaders Network. Applications go through the same portal as Australia Awards, and applicants can apply for both. For the Mekong Delta, under pressure from water and climate change, these themes match real needs closely.",
+     "On career trends, fields like water management, climate, logistics and trade policy underpin Australia–Vietnam commerce. Like Australia Awards, MAP scholarships train people to work in the Mekong region, so they should not be seen as a migration pathway. This is general information, not migration advice; for an individual case, ask an OMARA-registered migration agent."
+    ],
+    "zh": [
+     "据DFAT介绍，MAP奖学金聚焦五大主题：水安全；气候行动；打击跨国犯罪；经济韧性与次区域一体化；性别平等、残障与社会包容（GEDSI）。学者可在澳洲高等院校攻读研究型或授课型硕士。",
+     "待遇与澳大利亚奖学金相同，另可加入湄公河领袖网络。申请与澳大利亚奖学金使用同一门户，申请人可同时申请两项。对于承受水资源和气候压力的湄公河三角洲，这些主题十分贴近实际需求。",
+     "从职业趋势看，水资源管理、气候、物流和贸易政策等领域是澳越贸易的基础。与澳大利亚奖学金一样，MAP奖学金旨在培养在湄公河地区工作的人才，不应被视为移民途径。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Năm chủ đề, một vùng Mekong: học ở Úc, làm việc cho khu vực.",
+    "en": "Five themes, one Mekong: study in Australia, work for the region.",
+    "zh": "五大主题，一个湄公河：在澳学习，为区域服务。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Quốc gia đủ điều kiện",
+      "en": "Eligible countries",
+      "zh": "适用国家"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chủ đề ưu tiên",
+      "en": "Priority themes",
+      "zh": "优先主题"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5"
+     }
+    },
+    {
+     "label": {
+      "vi": "Công bố MAP",
+      "en": "MAP announced",
+      "zh": "MAP宣布"
+     },
+     "value": {
+      "vi": "3/2024",
+      "en": "Mar 2024",
+      "zh": "2024年3月"
+     }
+    },
+    {
+     "label": {
+      "vi": "Học bổng bắt đầu",
+      "en": "Scholarships from",
+      "zh": "奖学金始于"
+     },
+     "value": {
+      "vi": "2026",
+      "en": "2026",
+      "zh": "2026"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn chủ đề MAP",
+     "en": "Pick a MAP theme",
+     "zh": "选择MAP主题"
+    },
+    {
+     "vi": "Nộp qua cổng Australia Awards",
+     "en": "Apply via Australia Awards portal",
+     "zh": "经澳大利亚奖学金门户申请"
+    },
+    {
+     "vi": "Học thạc sĩ ở Úc",
+     "en": "Master's in Australia",
+     "zh": "赴澳读硕士"
+    },
+    {
+     "vi": "Về làm việc ở Mekong",
+     "en": "Work back in the Mekong",
+     "zh": "回湄公河地区工作"
+    }
+   ],
+   "src": [
+    "dfat_map",
+    "emb_aa_vn",
+    "dfat_aa_faq",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-ncp",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "flag",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "New Colombo Plan 2026: kỷ lục 328 học bổng, sinh viên Úc sang Việt Nam học tiếng Việt",
+    "en": "New Colombo Plan 2026: a record 328 scholarships, and Australians learning Vietnamese",
+    "zh": "2026年新科伦坡计划：创纪录的328个奖学金，澳洲学生学越南语"
+   },
+   "lede": {
+    "vi": "Ngày 10/12/2025, Bộ trưởng Ngoại giao công bố 328 học bổng New Colombo Plan cho năm 2026, mức kỷ lục và cao hơn gần 50% so với 2025, cùng 1.247 suất Semester Program và 1.635 suất Mobility Program. Từ 2014, chương trình đã hỗ trợ hơn 56.000 sinh viên đại học Úc.",
+    "en": "On 10 December 2025 the Foreign Minister announced 328 New Colombo Plan scholarships for 2026, a record and nearly 50% more than 2025, plus 1,247 Semester Program and 1,635 Mobility Program grants. Since 2014 the program has supported over 56,000 Australian undergraduates.",
+    "zh": "2025年12月10日，外交部长宣布2026年新科伦坡计划奖学金328个，创历史新高，比2025年多近50%，另有1,247个学期项目和1,635个流动项目资助。自2014年以来，该计划已资助逾56,000名澳洲本科生。"
+   },
+   "body": {
+    "vi": [
+     "New Colombo Plan đưa sinh viên Úc sang học và thực tập ở khu vực Ấn Độ Dương–Thái Bình Dương. Thông cáo năm 2026 nêu tiếng Việt là một trong các ngôn ngữ châu Á được nhắc tới cho các chương trình học dài hạn, bên cạnh tiếng Indonesia, tiếng Trung và tiếng Nhật.",
+     "Đây là chiều ngược lại của dòng du học: thay vì chỉ có sinh viên Việt sang Úc, ngày càng nhiều người trẻ Úc hiểu tiếng Việt, văn hóa và thị trường Việt Nam. Về lâu dài, họ trở thành nhân viên ngoại giao, luật sư thương mại, kỹ sư hay doanh nhân làm ăn với Việt Nam.",
+     "Với cộng đồng người Việt ở Úc, đây là cơ hội: doanh nghiệp, trường học và tổ chức người Việt có thể đón sinh viên New Colombo Plan thực tập, và người song ngữ có lợi thế khi làm cầu nối. Xu hướng này cho thấy kỹ năng 'hiểu Việt Nam' đang có giá trị thực trên thị trường lao động Úc."
+    ],
+    "en": [
+     "The New Colombo Plan sends Australian students to study and intern across the Indo-Pacific. The 2026 announcement names Vietnamese among the Asian languages highlighted for long-term study programs, alongside Bahasa Indonesia, Mandarin and Japanese.",
+     "This is the other direction of student flow: not only Vietnamese students coming to Australia, but more young Australians who understand Vietnamese language, culture and markets. Over time they become diplomats, trade lawyers, engineers and entrepreneurs doing business with Vietnam.",
+     "For the Vietnamese community in Australia, it is an opportunity: Vietnamese businesses, schools and organisations can host New Colombo Plan interns, and bilingual people have an edge as bridges. The trend shows that 'Vietnam literacy' has real value in the Australian labour market."
+    ],
+    "zh": [
+     "新科伦坡计划资助澳洲学生赴印太地区学习和实习。2026年的公告将越南语列为长期学习项目重点提及的亚洲语言之一，与印尼语、汉语和日语并列。",
+     "这是留学流动的另一个方向：不仅有越南学生来澳，也有越来越多澳洲年轻人了解越南语言、文化和市场。长远来看，他们会成为与越南打交道的外交官、贸易律师、工程师和企业家。",
+     "对在澳越南社区来说，这是机会：越南企业、学校和组织可以接待新科伦坡计划实习生，双语人才在充当桥梁时更有优势。这一趋势表明，“懂越南”的能力在澳洲劳动力市场上有实际价值。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Người Úc hiểu Việt Nam ngày càng nhiều: người song ngữ là cầu nối có giá.",
+    "en": "More Australians are learning Vietnam: bilingual people are valuable bridges.",
+    "zh": "懂越南的澳洲人越来越多：双语人才是宝贵的桥梁。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Học bổng NCP 2026",
+      "en": "NCP scholarships 2026",
+      "zh": "2026年NCP奖学金"
+     },
+     "value": {
+      "vi": "328",
+      "en": "328",
+      "zh": "328"
+     }
+    },
+    {
+     "label": {
+      "vi": "Suất Semester Program",
+      "en": "Semester Program grants",
+      "zh": "学期项目资助"
+     },
+     "value": {
+      "vi": "1.247",
+      "en": "1,247",
+      "zh": "1,247"
+     }
+    },
+    {
+     "label": {
+      "vi": "Suất Mobility Program",
+      "en": "Mobility Program grants",
+      "zh": "流动项目资助"
+     },
+     "value": {
+      "vi": "1.635",
+      "en": "1,635",
+      "zh": "1,635"
+     }
+    },
+    {
+     "label": {
+      "vi": "Sinh viên được hỗ trợ từ 2014",
+      "en": "Students supported since 2014",
+      "zh": "2014年以来资助学生"
+     },
+     "value": {
+      "vi": "56.000+",
+      "en": "56,000+",
+      "zh": "56,000+"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Sinh viên Úc chọn Việt Nam",
+     "en": "Australian student picks Vietnam",
+     "zh": "澳洲学生选越南"
+    },
+    {
+     "vi": "Học tiếng Việt, thực tập",
+     "en": "Learn Vietnamese, intern",
+     "zh": "学越南语、实习"
+    },
+    {
+     "vi": "Về Úc với kỹ năng mới",
+     "en": "Return with new skills",
+     "zh": "带新技能回澳"
+    },
+    {
+     "vi": "Làm cầu nối thương mại",
+     "en": "Become a trade bridge",
+     "zh": "成为贸易桥梁"
+    }
+   ],
+   "src": [
+    "fm_ncp26",
+    "dfat_vn",
+    "dfat_eees"
+   ]
+  },
+  {
+   "id": "vn-trade-ccl",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "naati",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Tiếng Việt cũng là kỹ năng: bài thi CCL của NAATI và 5 điểm định cư",
+    "en": "Vietnamese is a skill too: NAATI's CCL test and 5 migration points",
+    "zh": "越南语也是技能：NAATI的CCL考试与5分移民加分"
+   },
+   "lede": {
+    "vi": "Theo Điều tra Dân số 2021 của ABS, tiếng Việt là ngôn ngữ được nói ở nhà phổ biến thứ ba ở Úc sau tiếng Anh, tiếng Quan Thoại và tiếng Ả Rập, chiếm 1,3% dân số. Bài thi CCL tiếng Việt của NAATI có thể mang lại 5 điểm trong bảng tính điểm visa tay nghề.",
+    "en": "According to the ABS 2021 Census, Vietnamese is the third most common language used at home after English, Mandarin and Arabic, at 1.3% of the population. NAATI's Vietnamese CCL test can earn 5 points on the skilled visa points table.",
+    "zh": "根据ABS 2021年人口普查，越南语是澳洲除英语外第三常用的家庭语言，仅次于汉语普通话和阿拉伯语，占人口1.3%。NAATI的越南语CCL考试可在技术移民打分表中获得5分。"
+   },
+   "body": {
+    "vi": [
+     "CCL (Credentialed Community Language) đánh giá khả năng giao tiếp ở mức cộng đồng giữa tiếng Anh và một ngôn ngữ khác. Bài thi gồm hai đoạn hội thoại ghi âm, mỗi đoạn khoảng 300 từ, chia thành các phân đoạn tối đa 35 từ; thí sinh phải dịch nói sau tiếng chuông. Điểm đạt là 63/90, tối thiểu 29 điểm mỗi đoạn. Lệ phí hiện tại là A$814, thi trực tuyến.",
+     "Bảng điểm visa 189 của Bộ Nội vụ có mục 5 điểm cho ngôn ngữ cộng đồng được công nhận. Chứng chỉ CCL cấp từ 9/8/2022 có giá trị năm năm. NAATI lưu ý CCL không phải chứng chỉ hành nghề, nên đậu CCL không có nghĩa là được làm thông dịch viên hay biên dịch viên chuyên nghiệp.",
+     "Xu hướng nghề nghiệp: cộng đồng nói tiếng Việt lớn khiến bệnh viện, chăm sóc người cao tuổi, tòa án và dịch vụ công luôn cần người song ngữ. Ai muốn làm nghề có thể tìm hiểu chứng chỉ NAATI chuyên nghiệp. Điều kiện điểm có thể thay đổi, nên kiểm tra với Bộ Nội vụ trước khi nộp hồ sơ. Đây là thông tin chung, không phải tư vấn di trú; trường hợp cụ thể nên hỏi đại lý di trú đã đăng ký với OMARA."
+    ],
+    "en": [
+     "CCL (Credentialed Community Language) assesses community-level communication between English and another language. The test has two recorded dialogues of about 300 words each, split into segments of up to 35 words; candidates interpret after a chime. The pass mark is 63 of 90, with at least 29 in each dialogue. The fee is currently A$814 and the test is online.",
+     "Home Affairs' subclass 189 points table includes 5 points for a credentialed community language. CCL credentials issued from 9 August 2022 are valid for five years. NAATI notes that CCL is not a professional certification, so passing it does not qualify you to work as an interpreter or translator.",
+     "Career trend: a large Vietnamese-speaking community means hospitals, aged care, courts and public services always need bilingual people. Those who want to work professionally can look at NAATI's certification. Points rules can change, so check with Home Affairs before applying. This is general information, not migration advice; for an individual case, ask an OMARA-registered migration agent."
+    ],
+    "zh": [
+     "CCL（社区语言认证）考核英语与另一种语言之间的社区级沟通能力。考试包括两段录音对话，每段约300词，分为不超过35词的片段，考生在提示音后口译。及格线为90分中的63分，每段至少29分。目前费用为814澳元，在线考试。",
+     "内政部189签证打分表中，社区语言认证可得5分。2022年8月9日起颁发的CCL证书有效期五年。NAATI提醒，CCL不是职业资格，通过CCL并不意味着可以从事专业口译或笔译工作。",
+     "职业趋势：庞大的越南语社区意味着医院、养老、法院和公共服务始终需要双语人才。想以此为职业的人可了解NAATI的专业认证。加分规则可能变化，申请前请向内政部确认。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Tiếng mẹ đẻ có thể là 5 điểm, nhưng hãy kiểm tra quy định trước khi nộp.",
+    "en": "Your mother tongue can be worth 5 points, but check the rules before you apply.",
+    "zh": "母语可能值5分，但申请前请核实规定。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Tiếng Việt nói ở nhà (2021)",
+      "en": "Vietnamese at home (2021)",
+      "zh": "家中讲越南语（2021）"
+     },
+     "value": {
+      "vi": "1,3% dân số",
+      "en": "1.3% of people",
+      "zh": "占人口1.3%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Điểm CCL (bảng 189)",
+      "en": "CCL points (189 table)",
+      "zh": "CCL加分（189表）"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5"
+     }
+    },
+    {
+     "label": {
+      "vi": "Điểm đạt",
+      "en": "Pass mark",
+      "zh": "及格线"
+     },
+     "value": {
+      "vi": "63/90",
+      "en": "63/90",
+      "zh": "63/90"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lệ phí",
+      "en": "Fee",
+      "zh": "费用"
+     },
+     "value": {
+      "vi": "A$814",
+      "en": "A$814",
+      "zh": "814澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Luyện hội thoại song ngữ",
+     "en": "Practise bilingual dialogues",
+     "zh": "练习双语对话"
+    },
+    {
+     "vi": "Đăng ký thi trực tuyến",
+     "en": "Book the online test",
+     "zh": "预约在线考试"
+    },
+    {
+     "vi": "Đạt ≥ 63/90",
+     "en": "Score ≥ 63/90",
+     "zh": "得分≥63/90"
+    },
+    {
+     "vi": "Kiểm tra điểm visa",
+     "en": "Check visa points",
+     "zh": "核对签证加分"
+    }
+   ],
+   "src": [
+    "naati_ccl",
+    "abs_cultdiv",
+    "ha_points",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-a4i",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffd60a",
+   "icon": "spark",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Aus4Innovation: CSIRO giúp Việt Nam xây kinh tế số, và vì sao kỹ năng công nghệ song ngữ có giá",
+    "en": "Aus4Innovation: CSIRO helps build Vietnam's digital economy, and why bilingual tech skills pay",
+    "zh": "Aus4Innovation：CSIRO助力越南数字经济，双语科技人才为何吃香"
+   },
+   "lede": {
+    "vi": "Aus4Innovation là chương trình của Chính phủ Úc do CSIRO thực hiện, gồm bốn hợp phần: Kinh tế số tương lai của Việt Nam, Thương mại hóa khoa học, Tài trợ cạnh tranh và Trao đổi chính sách. DFAT cho biết chương trình đã hỗ trợ Chiến lược Trí tuệ nhân tạo quốc gia của Việt Nam.",
+    "en": "Aus4Innovation is an Australian Government program delivered by CSIRO, with four components: Vietnam's Future Digital Economy, Science Commercialisation, Competitive Grants and Policy Exchange. DFAT says it supported Vietnam's National Artificial Intelligence Strategy.",
+    "zh": "Aus4Innovation是澳洲政府项目，由CSIRO实施，包括四个部分：越南未来数字经济、科学商业化、竞争性资助和政策交流。DFAT表示，该项目支持了越南国家人工智能战略。"
+   },
+   "body": {
+    "vi": [
+     "Theo bản tóm tắt của DFAT, chương trình góp phần giúp Việt Nam tăng 14 bậc trong Chỉ số Sẵn sàng AI của Chính phủ năm 2021, và cùng NATEC (Bộ Khoa học và Công nghệ) xây dựng cẩm nang thương mại hóa khoa học quốc gia đầu tiên cho nhà nghiên cứu và doanh nhân.",
+     "Các dự án cụ thể: Đại học Griffith chuyển giao công nghệ cảm biến giám sát nước cho Khu Công nghệ cao Sài Gòn, sau đó UBND TP.HCM cam kết khoảng A$400.000 để lắp thêm trạm giám sát ngập; dự án kho lạnh Cool Bot ở Sơn La được báo cáo giảm 75% thất thoát sau thu hoạch và tăng 20–30% doanh thu.",
+     "Ý nghĩa với người lao động: hợp tác số và nông nghệ cần người vừa giỏi kỹ thuật vừa hiểu hai nền văn hóa, như kỹ sư dữ liệu, chuyên gia IoT, quản lý dự án và chuyên viên chính sách. Lưu ý các bài trước cho thấy nhiều nghề IT không còn trong danh sách thiếu hụt ở Úc, nên kỹ năng ngách và kinh nghiệm dự án quốc tế mới là lợi thế."
+    ],
+    "en": [
+     "According to DFAT's summary, the program helped Vietnam rise 14 places in the 2021 Government AI Readiness Index, and worked with NATEC (Ministry of Science and Technology) on the first national science commercialisation guidebook for researchers and entrepreneurs.",
+     "Concrete projects: Griffith University transferred water-monitoring sensor technology to Saigon Hi-Tech Park, after which the Ho Chi Minh City People's Committee committed about A$400,000 for more flood monitoring stations; the Cool Bot cold-storage project in Son La reportedly cut post-harvest losses by 75% and raised gross revenue by 20–30%.",
+     "What it means for workers: digital and agri-tech cooperation needs people who are technically strong and understand both cultures, such as data engineers, IoT specialists, project managers and policy officers. Note that earlier articles showed many IT occupations are no longer in shortage in Australia, so niche skills and international project experience are the real edge."
+    ],
+    "zh": [
+     "根据DFAT的概述，该项目帮助越南在2021年政府人工智能准备指数中上升14位，并与越南科技部下属NATEC合作编写了首部面向研究人员和创业者的国家科技成果转化指南。",
+     "具体项目：格里菲斯大学向西贡高科技园转让水质监测传感器技术，随后胡志明市人民委员会承诺投入约40万澳元增设防洪监测站；山罗省的Cool Bot冷库项目据报告使采后损失减少75%，总收入提高20%至30%。",
+     "对劳动者的意义：数字与农业科技合作需要既懂技术又了解两种文化的人才，如数据工程师、物联网专家、项目经理和政策专员。之前的文章提到，许多IT职业已不在澳洲短缺名单上，因此细分技能和国际项目经验才是真正的优势。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Công nghệ + hiểu hai nền văn hóa = lợi thế trong hợp tác số Úc–Việt.",
+    "en": "Tech skills plus two-culture fluency = an edge in Australia–Vietnam digital cooperation.",
+    "zh": "技术加跨文化能力＝澳越数字合作中的优势。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Hợp phần chương trình",
+      "en": "Program components",
+      "zh": "项目组成部分"
+     },
+     "value": {
+      "vi": "4",
+      "en": "4",
+      "zh": "4"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tăng hạng chỉ số AI 2021",
+      "en": "AI readiness index rise, 2021",
+      "zh": "2021年AI准备指数上升"
+     },
+     "value": {
+      "vi": "14 bậc",
+      "en": "14 places",
+      "zh": "14位"
+     }
+    },
+    {
+     "label": {
+      "vi": "Giảm thất thoát sau thu hoạch (Cool Bot)",
+      "en": "Post-harvest loss cut (Cool Bot)",
+      "zh": "采后损失减少（Cool Bot）"
+     },
+     "value": {
+      "vi": "75%",
+      "en": "75%",
+      "zh": "75%"
+     }
+    },
+    {
+     "label": {
+      "vi": "TP.HCM cam kết cho trạm giám sát",
+      "en": "HCMC pledge for monitoring",
+      "zh": "胡志明市监测站投入"
+     },
+     "value": {
+      "vi": "≈ A$400.000",
+      "en": "≈ A$400,000",
+      "zh": "约40万澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Nghiên cứu ở Úc",
+     "en": "Australian research",
+     "zh": "澳洲科研"
+    },
+    {
+     "vi": "Chuyển giao công nghệ",
+     "en": "Technology transfer",
+     "zh": "技术转让"
+    },
+    {
+     "vi": "Doanh nghiệp Việt ứng dụng",
+     "en": "Vietnamese firms adopt",
+     "zh": "越南企业应用"
+    },
+    {
+     "vi": "Cần nhân lực song ngữ",
+     "en": "Bilingual talent needed",
+     "zh": "需要双语人才"
+    }
+   ],
+   "src": [
+    "dfat_a4i",
+    "dfat_vn",
+    "jsa_osl26"
+   ]
+  },
+  {
+   "id": "vn-trade-aciar",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "heart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "30 năm ACIAR ở Việt Nam: 243 dự án nông nghiệp, từ hàu, cá tra đến keo lai",
+    "en": "30 years of ACIAR in Vietnam: 243 farm research projects, from oysters and pangasius to acacia",
+    "zh": "ACIAR在越南30年：243个农业科研项目，从牡蛎、巴沙鱼到相思树"
+   },
+   "lede": {
+    "vi": "Theo Trung tâm Nghiên cứu Nông nghiệp Quốc tế Úc (ACIAR), từ năm 1993 cơ quan này đã đầu tư A$157 triệu vào 243 dự án nghiên cứu nông nghiệp ở Việt Nam, và trao 120 suất học bổng sau đại học tại Úc cho nhà khoa học và quản lý nông nghiệp Việt Nam.",
+    "en": "According to the Australian Centre for International Agricultural Research (ACIAR), since 1993 it has invested A$157 million in 243 agricultural research projects in Vietnam and awarded 120 postgraduate scholarships in Australia to Vietnamese researchers and agricultural managers.",
+    "zh": "据澳大利亚国际农业研究中心（ACIAR）介绍，自1993年以来，该中心已在越南投入1.57亿澳元，开展243个农业科研项目，并为越南科研人员和农业管理人员提供120个赴澳攻读研究生的奖学金。"
+   },
+   "body": {
+    "vi": [
+     "Các dự án trải rộng: thủy sản (hàu, cá mú, cá tra, hải sâm, tôm), lâm nghiệp (keo, nông lâm kết hợp), rau quả và cây ăn quả ôn đới, chăn nuôi (bò, heo, vịt) và cây trồng (lúa, sắn). Học bổng được trao qua các chương trình John Allwright, John Dillon và Meryl Williams.",
+     "Đây là phần 'ít ai thấy' của giao thương nông sản Úc–Việt: Úc xuất khẩu lúa mì, bò sống và bông sang Việt Nam, còn Việt Nam xuất trái cây và thủy sản sang Úc. Nghiên cứu chung giúp hai bên hiểu tiêu chuẩn kiểm dịch, giống cây và quy trình nuôi trồng của nhau.",
+     "Xu hướng nghề nghiệp: nông nghiệp công nghệ cao, an toàn sinh học, thủy sản và quản lý chuỗi cung ứng lạnh là các mảng gắn với giao thương hai chiều. Với người Việt học nông nghiệp, khoa học thực phẩm hoặc thủy sản ở Úc, kinh nghiệm dự án quốc tế là điểm cộng. Danh sách nghề cho từng visa thì cần kiểm tra riêng; đây là thông tin chung, không phải tư vấn di trú; trường hợp cụ thể nên hỏi đại lý di trú đã đăng ký với OMARA."
+    ],
+    "en": [
+     "Projects span aquaculture (oysters, grouper, pangasius, sea cucumber, shrimp), forestry (acacia, agroforestry), vegetables and temperate fruit, livestock (beef, pork, ducks) and crops (rice, cassava). Scholarships have been awarded through the John Allwright, John Dillon and Meryl Williams fellowships.",
+     "This is the less visible side of Australia–Vietnam farm trade: Australia exports wheat, live cattle and cotton to Vietnam, while Vietnam sends fruit and seafood to Australia. Joint research helps both sides understand each other's biosecurity standards, plant varieties and farming methods.",
+     "Career trend: high-tech agriculture, biosecurity, aquaculture and cold-chain management all link to two-way trade. For Vietnamese studying agriculture, food science or aquaculture in Australia, international project experience is a plus. Occupation lists differ by visa, so check them separately; this is general information, not migration advice; for an individual case, ask an OMARA-registered migration agent."
+    ],
+    "zh": [
+     "项目涵盖水产养殖（牡蛎、石斑鱼、巴沙鱼、海参、虾）、林业（相思树、农林复合）、蔬菜和温带水果、畜牧（牛、猪、鸭）以及作物（水稻、木薯）。奖学金通过John Allwright、John Dillon和Meryl Williams项目颁发。",
+     "这是澳越农产品贸易中“不太显眼”的一面：澳洲向越南出口小麦、活牛和棉花，越南向澳洲出口水果和水产。联合研究帮助双方了解彼此的检疫标准、品种和养殖方法。",
+     "职业趋势：高科技农业、生物安全、水产养殖和冷链管理都与双向贸易相关。对在澳学习农业、食品科学或水产的越南人来说，国际项目经验是加分项。各签证的职业清单不同，需要单独核实；本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Sau mỗi thùng trái cây là nhiều năm nghiên cứu chung, và nhiều việc làm mới.",
+    "en": "Behind every box of fruit are years of joint research, and new jobs.",
+    "zh": "每一箱水果背后，都有多年的联合研究和新的就业机会。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Bắt đầu ở Việt Nam",
+      "en": "Started in Vietnam",
+      "zh": "在越南起步"
+     },
+     "value": {
+      "vi": "1993",
+      "en": "1993",
+      "zh": "1993"
+     }
+    },
+    {
+     "label": {
+      "vi": "Dự án nghiên cứu",
+      "en": "Research projects",
+      "zh": "科研项目"
+     },
+     "value": {
+      "vi": "243",
+      "en": "243",
+      "zh": "243"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tổng đầu tư",
+      "en": "Total investment",
+      "zh": "总投入"
+     },
+     "value": {
+      "vi": "A$157 triệu",
+      "en": "A$157 million",
+      "zh": "1.57亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Học bổng sau đại học",
+      "en": "Postgraduate scholarships",
+      "zh": "研究生奖学金"
+     },
+     "value": {
+      "vi": "120",
+      "en": "120",
+      "zh": "120"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Vấn đề ở nông trại",
+     "en": "A farm problem",
+     "zh": "农场难题"
+    },
+    {
+     "vi": "Nghiên cứu chung Úc–Việt",
+     "en": "Joint Aus–VN research",
+     "zh": "澳越联合研究"
+    },
+    {
+     "vi": "Đào tạo nhà khoa học",
+     "en": "Train scientists",
+     "zh": "培养科学家"
+    },
+    {
+     "vi": "Nông sản đạt chuẩn xuất khẩu",
+     "en": "Export-ready produce",
+     "zh": "达标出口农产品"
+    }
+   ],
+   "src": [
+    "aciar_vn30",
+    "dfat_vn",
+    "daff_dragon",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-studentwork",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "people",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "48 giờ mỗi hai tuần: du học sinh Việt trong lực lượng lao động Úc",
+    "en": "48 hours a fortnight: Vietnamese students in the Australian workforce",
+    "zh": "每两周48小时：澳洲劳动力中的越南留学生"
+   },
+   "lede": {
+    "vi": "Từ ngày 1/7/2023, người giữ visa du học được làm tối đa 48 giờ mỗi hai tuần trong kỳ học. Với hơn 36.000 sinh viên Việt Nam (2025), Việt Nam là thị trường du học lớn thứ tư của Úc, và nhiều bạn đi làm thêm trong nhà hàng, bán lẻ, giao hàng và chăm sóc.",
+    "en": "Since 1 July 2023, student visa holders can work up to 48 hours a fortnight during study periods. With more than 36,000 Vietnamese students (2025), Vietnam is Australia's fourth-largest student market, and many work part-time in hospitality, retail, delivery and care.",
+    "zh": "自2023年7月1日起，学生签证持有人在学期内每两周最多可工作48小时。越南在澳留学生逾36,000人（2025年），是澳洲第四大留学生来源国，许多人在餐饮、零售、外卖和护理行业兼职。"
+   },
+   "body": {
+    "vi": [
+     "Study Australia thông báo giới hạn giờ làm được áp dụng lại từ 1/7/2023, sau thời gian nới lỏng trong đại dịch, ở mức 48 giờ mỗi hai tuần khi khóa học đang diễn ra. Trường hợp riêng cho ngành chăm sóc người cao tuổi chỉ kéo dài tới 31/12/2023. Điều kiện cụ thể của mỗi visa nên kiểm tra trên ImmiAccount hoặc VEVO.",
+     "Fair Work Ombudsman nhấn mạnh người giữ visa có quyền lợi lao động như mọi người lao động khác: lương tối thiểu, phiếu lương, an toàn lao động. Làm việc không đúng điều kiện visa có thể ảnh hưởng tới visa, nhưng điều đó không làm mất quyền được trả lương đúng.",
+     "Về xu hướng, du học sinh là nguồn nhân lực quan trọng cho dịch vụ, đồng thời là 'ống dẫn' cho các nghề thiếu hụt sau khi tốt nghiệp như điều dưỡng, giáo dục mầm non và kỹ thuật. Hãy coi việc làm thêm là cơ hội lấy kinh nghiệm liên quan đến ngành học. Đây là thông tin chung, không phải tư vấn di trú; trường hợp cụ thể nên hỏi đại lý di trú đã đăng ký với OMARA."
+    ],
+    "en": [
+     "Study Australia announced the work cap would return from 1 July 2023, after pandemic-era relaxations, at 48 hours a fortnight while a course is in session. A special arrangement for aged care only ran until 31 December 2023. Check your own visa conditions in ImmiAccount or VEVO.",
+     "The Fair Work Ombudsman stresses that visa holders have the same workplace rights as everyone else: minimum wages, payslips and workplace safety. Breaching visa work conditions can affect your visa, but it doesn't remove your right to be paid correctly.",
+     "As a trend, students are a vital workforce for services and also a pipeline into post-graduation shortage jobs such as nursing, early childhood education and engineering. Treat part-time work as a chance to build experience related to your field. This is general information, not migration advice; for an individual case, ask an OMARA-registered migration agent."
+    ],
+    "zh": [
+     "Study Australia宣布，疫情期间放宽的工时限制于2023年7月1日恢复，课程进行期间每两周最多48小时。养老行业的特别安排仅持续到2023年12月31日。具体签证条件请在ImmiAccount或VEVO查询。",
+     "公平工作监察署强调，签证持有人与其他劳动者享有同样的职场权利：最低工资、工资单和职业安全。违反签证工作条件可能影响签证，但并不会失去获得足额工资的权利。",
+     "从趋势看，留学生既是服务业的重要劳动力，也是毕业后进入护理、幼教和工程等短缺职业的人才储备。把兼职当作积累与专业相关经验的机会。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Làm thêm đúng giờ, đúng lương, và chọn việc giúp ích cho nghề tương lai.",
+    "en": "Work within the hours, get paid properly, and pick jobs that help your future career.",
+    "zh": "在工时内工作、拿足工资，选择有助于未来职业的工作。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Giới hạn trong kỳ học",
+      "en": "Cap during study periods",
+      "zh": "学期内上限"
+     },
+     "value": {
+      "vi": "48 giờ/2 tuần",
+      "en": "48 hrs/fortnight",
+      "zh": "每两周48小时"
+     }
+    },
+    {
+     "label": {
+      "vi": "Áp dụng lại từ",
+      "en": "Reintroduced from",
+      "zh": "恢复日期"
+     },
+     "value": {
+      "vi": "1/7/2023",
+      "en": "1 Jul 2023",
+      "zh": "2023年7月1日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Sinh viên Việt Nam (2025)",
+      "en": "Vietnamese students (2025)",
+      "zh": "越南学生（2025）"
+     },
+     "value": {
+      "vi": "36.000+",
+      "en": "36,000+",
+      "zh": "36,000+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thị trường du học của Úc",
+      "en": "Australia's student market rank",
+      "zh": "澳洲留学市场排名"
+     },
+     "value": {
+      "vi": "Thứ 4",
+      "en": "4th",
+      "zh": "第4"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Kiểm tra điều kiện visa",
+     "en": "Check visa conditions",
+     "zh": "核对签证条件"
+    },
+    {
+     "vi": "Tìm việc hợp ngành",
+     "en": "Find field-related work",
+     "zh": "找专业相关工作"
+    },
+    {
+     "vi": "Giữ phiếu lương",
+     "en": "Keep your payslips",
+     "zh": "保留工资单"
+    },
+    {
+     "vi": "Hỏi Fair Work khi cần",
+     "en": "Ask Fair Work if needed",
+     "zh": "必要时咨询Fair Work"
+    }
+   ],
+   "src": [
+    "sa_workcap",
+    "fwo_home",
+    "dfat_vn",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-drivers",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#8e8e93",
+   "icon": "trend",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Tài xế và vận hành máy: nhóm nghề duy nhất tăng thiếu hụt năm 2025",
+    "en": "Drivers and machine operators: the one group where shortages grew in 2025",
+    "zh": "司机与机械操作员：2025年唯一短缺加剧的职业组"
+   },
+   "lede": {
+    "vi": "Báo cáo Danh sách Nghề Thiếu hụt 2025 của Jobs and Skills Australia cho thấy 29% nghề (293/1.022) thiếu hụt toàn quốc, giảm từ 33% năm 2024. Riêng nhóm Vận hành máy và Tài xế tăng 3 điểm phần trăm, lên 28%.",
+    "en": "Jobs and Skills Australia's 2025 Occupation Shortage List found 29% of occupations (293 of 1,022) in national shortage, down from 33% in 2024. But Machinery Operators and Drivers rose 3 percentage points, to 28%.",
+    "zh": "澳洲就业与技能局2025年职业短缺清单显示，29%的职业（1,022个中的293个）全国短缺，低于2024年的33%。但机械操作员和司机组上升3个百分点，达到28%。"
+   },
+   "body": {
+    "vi": [
+     "Trong khi phần lớn các nhóm nghề hạ nhiệt, nhóm Vận hành máy và Tài xế đi ngược xu hướng. Báo cáo cũng cho biết gần một nửa nghề kỹ thuật và thợ vẫn thiếu, và 43% nghề trình độ 3 (thường cần chứng chỉ Certificate III/IV) đang thiếu hụt.",
+     "Liên hệ với giao thương: theo DFAT, năm 2023–24 Úc xuất sang Việt Nam than A$3,9 tỷ, quặng sắt A$1,3 tỷ, lúa mì A$0,7 tỷ; Úc nhập điện thoại, thiết bị viễn thông A$2,0 tỷ và giày dép A$0,8 tỷ. Mỗi lô hàng cần người lái xe tải, vận hành máy mỏ, xe nâng và cần cẩu ở cảng.",
+     "Lưu ý: số liệu 2026 cho thấy tình trạng thiếu hụt chung tiếp tục giảm, và một nghề có trong danh sách thiếu hụt không có nghĩa là có visa tương ứng. Lái xe ở Úc cần bằng lái phù hợp với từng hạng xe theo quy định của bang. Đây là thông tin chung, không phải tư vấn di trú; trường hợp cụ thể nên hỏi đại lý di trú đã đăng ký với OMARA."
+    ],
+    "en": [
+     "While most groups cooled, Machinery Operators and Drivers went the other way. The report also says almost half of Technicians and Trades occupations remain in shortage, and 43% of Skill Level 3 occupations (usually requiring a Certificate III/IV) are in shortage.",
+     "The trade link: according to DFAT, in 2023–24 Australia exported A$3.9 billion of coal, A$1.3 billion of iron ore and A$0.7 billion of wheat to Vietnam, and imported A$2.0 billion of telecom equipment and A$0.8 billion of footwear. Every shipment needs truck drivers, mining plant operators, forklift drivers and port crane operators.",
+     "Note: the 2026 figures show overall shortages easing further, and an occupation being in shortage doesn't mean there is a matching visa. Driving in Australia requires the right licence class under each state's rules. This is general information, not migration advice; for an individual case, ask an OMARA-registered migration agent."
+    ],
+    "zh": [
+     "在大多数职业组降温之际，机械操作员和司机组却逆势上升。报告还指出，近一半技术和技工职业仍然短缺，技能等级3（通常需要三级或四级证书）的职业中有43%短缺。",
+     "与贸易的联系：据DFAT数据，2023–24年澳洲向越南出口煤炭39亿澳元、铁矿石13亿澳元、小麦7亿澳元，并进口电信设备20亿澳元、鞋类8亿澳元。每一批货物都需要卡车司机、矿山设备操作员、叉车司机和港口起重机操作员。",
+     "注意：2026年数据显示整体短缺继续缓解，职业处于短缺状态并不等于有对应签证。在澳洲驾驶需按各州规定持有相应等级的驾照。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Hàng hóa Úc–Việt chạy trên bánh xe: nghề lái và vận hành máy đang cần người.",
+    "en": "Australia–Vietnam trade runs on wheels: drivers and operators are in demand.",
+    "zh": "澳越贸易靠车轮运转：司机和操作员需求旺盛。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Nghề thiếu hụt 2025",
+      "en": "Occupations in shortage, 2025",
+      "zh": "2025年短缺职业"
+     },
+     "value": {
+      "vi": "29% (293)",
+      "en": "29% (293)",
+      "zh": "29%（293个）"
+     }
+    },
+    {
+     "label": {
+      "vi": "Vận hành máy & tài xế",
+      "en": "Machinery operators & drivers",
+      "zh": "机械操作员和司机"
+     },
+     "value": {
+      "vi": "28% (+3 điểm)",
+      "en": "28% (+3 pts)",
+      "zh": "28%（+3个百分点）"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nghề trình độ 3 thiếu hụt",
+      "en": "Skill Level 3 in shortage",
+      "zh": "技能等级3短缺"
+     },
+     "value": {
+      "vi": "43%",
+      "en": "43%",
+      "zh": "43%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Than xuất sang VN (2023–24)",
+      "en": "Coal to Vietnam (2023–24)",
+      "zh": "对越出口煤炭（2023–24）"
+     },
+     "value": {
+      "vi": "A$3,9 tỷ",
+      "en": "A$3.9b",
+      "zh": "39亿澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Hàng về cảng",
+     "en": "Cargo arrives at port",
+     "zh": "货物到港"
+    },
+    {
+     "vi": "Cần cẩu, xe nâng",
+     "en": "Cranes and forklifts",
+     "zh": "起重机与叉车"
+    },
+    {
+     "vi": "Xe tải đường dài",
+     "en": "Long-haul trucks",
+     "zh": "长途卡车"
+    },
+    {
+     "vi": "Tới kho và kệ hàng",
+     "en": "Warehouse to shelf",
+     "zh": "入仓上架"
+    }
+   ],
+   "src": [
+    "jsa_osl25kf",
+    "jsa_osl26",
+    "dfat_vn",
+    "omara"
+   ]
+  },
   {
    "id": "vn-trade-csit26",
    "date": "2026-12-06",
