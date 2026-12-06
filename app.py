@@ -4,6 +4,7 @@ GENERAL INFORMATION ONLY - not migration advice.
 """
 import html
 import json
+import os
 import re
 from pathlib import Path
 
@@ -549,7 +550,7 @@ if st.session_state.get("consent_save"):
     st.session_state["consent_save"] = False
 if "streamlit.testing.v1.app_test" in __import__("sys").modules and not st.session_state.get("_consent_test_off"):
     st.session_state["consent"] = True  # automated tests skip the one-time consent screen
-if not st.session_state.get("consent") and page != "terms":
+if not st.session_state.get("consent") and page not in ("terms", "privacy"):
     if _CONSENT:
         _cr = _CONSENT(key="consent_r", data={"save": False}, on_ok_change=lambda: None)
         if getattr(_cr, "ok", None):
@@ -1736,6 +1737,21 @@ elif page == "terms":
         st.session_state["consent"] = True; st.session_state["consent_save"] = True
         st.session_state["page"] = "home"; st.session_state["_qp_page"] = "home"; st.query_params.clear(); st.rerun()
 
+elif page == "privacy":
+    _lg = json.loads((HERE / "content" / "legal.json").read_text(encoding="utf-8"))
+    def _sec(name, default=""):
+        try:
+            return st.secrets.get(name, default) or os.environ.get(name, default)
+        except Exception:
+            return os.environ.get(name, default)
+    _fill = lambda t: t.replace("{op}", _sec("OPERATOR_NAME", "Southern Compass")).replace("{abn}", _sec("OPERATOR_ABN", "—")).replace("{email}", _sec("CONTACT_EMAIL", "—"))
+    st.markdown(f'<div class="ltitle">{ {"vi": "Chính sách quyền riêng tư", "en": "Privacy policy", "zh": "隐私政策"}[lang] }</div>', unsafe_allow_html=True)
+    st.caption({"vi": "Cập nhật: ", "en": "Updated: ", "zh": "更新："}[lang] + _lg["updated"])
+    for h, b in _lg["privacy"][lang]:
+        st.markdown(f"**{h}**  \n{_fill(b)}")
+    st.markdown("**" + {"vi": "Điều khoản sử dụng", "en": "Terms of use", "zh": "使用条款"}[lang] + "**")
+    st.markdown("\n".join("- " + t for t in _lg["terms"][lang]))
+
 elif page == "cases":
     title("t_cases")
     st.caption(u("c_note"))
@@ -1826,5 +1842,5 @@ elif page == "news":
         for s in SRC.values():
             st.markdown(f"- [{s['title']}]({s['url']})")
 
-st.markdown(f'<div class="fine">{esc(u("as_at"))} {esc(meta["as_at"])} · <a href="?page=terms&lang={lang}" target="_self">{esc(u("cs_full"))}</a></div>'
+st.markdown(f'<div class="fine">{esc(u("as_at"))} {esc(meta["as_at"])} · <a href="?page=terms&lang={lang}" target="_self">{esc(u("cs_full"))}</a> · <a href="?page=privacy&lang={lang}" target="_self">{ {"vi": "Quyền riêng tư", "en": "Privacy", "zh": "隐私"}[lang] }</a></div>'
             f'<div class="wmark">{esc(re.sub(r"[*🎓]", "", u("credit")).strip())}</div>', unsafe_allow_html=True)

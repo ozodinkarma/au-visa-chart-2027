@@ -1,0 +1,17 @@
+{
+ "name": "Southern Compass",
+ "short_name": "Compass",
+ "description": "General information about life and migration in Australia (vi/en/zh). Not affiliated with the Australian Government.",
+ "start_url": "/?source=pwa",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#f6f1e7",
+ "theme_color": "#f6f1e7",
+ "lang": "vi",
+ "categories": ["education", "reference", "lifestyle"],
+ "icons": [
+  {"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "/icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
