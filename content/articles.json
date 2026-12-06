@@ -293,9 +293,1031 @@
   "abs_cultdiv21": {
    "title": "ABS: Cultural diversity: Census 2021",
    "url": "https://www.abs.gov.au/statistics/people/people-and-communities/cultural-diversity-census/2021"
+  },
+  "ha_salary": {
+   "title": "Home Affairs: Salary requirements to nominate a worker",
+   "url": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
+  },
+  "legis_tsmit25": {
+   "title": "Legislation: Annual TSMIT Increase Instrument 2025 (F2025L00731), Explanatory Statement",
+   "url": "https://www.legislation.gov.au/F2025L00731/asmade/2025-06-23/es/original/pdf"
+  },
+  "edu_npl26": {
+   "title": "Minister for Education: Managing a sustainable international education sector (National Planning Level 2026)",
+   "url": "https://ministers.education.gov.au/clare/managing-sustainable-international-education-sector"
+  },
+  "ha_agedcare": {
+   "title": "Home Affairs: Aged Care Industry Labour Agreement",
+   "url": "https://immi.homeaffairs.gov.au/aged-care-labour-agreement"
+  },
+  "ha_ila": {
+   "title": "Home Affairs: Industry labour agreements",
+   "url": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/labour-agreements/industry-labour-agreements"
+  },
+  "legis_462work": {
+   "title": "Legislation: Specified work and areas for subclass 462 visas (LIN 22/013)",
+   "url": "https://www.legislation.gov.au/F2022L00272/2025-04-05/2025-04-05/text/original/pdf"
+  },
+  "ha_462sw": {
+   "title": "Home Affairs: Specified work for subclass 462",
+   "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions/specified-work-462"
+  },
+  "dfat_fta": {
+   "title": "DFAT: Australia's free trade agreement network",
+   "url": "https://dfat.gov.au/trade-and-investment/australias-free-trade-agreement-network"
+  },
+  "abf_aanzfta": {
+   "title": "Australian Border Force: ASEAN–Australia–New Zealand FTA",
+   "url": "https://www.abf.gov.au/fta/Pages/fta-countries/asean.aspx"
+  },
+  "ha_biip": {
+   "title": "Home Affairs: BIIP closure and refunds",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/biip-closure-and-refunds"
+  },
+  "dewr_kap": {
+   "title": "DEWR: Key Apprenticeship Program fact sheet",
+   "url": "https://www.dewr.gov.au/download/17045/key-apprenticeship-program-factsheet/41879/key-apprenticeship-program-factsheet/pdf"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-csit26",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "coin",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Mức lương sàn A$79.423: doanh nghiệp Úc–Việt tuyển lao động có tay nghề thế nào từ 1/7/2026",
+    "en": "A$79,423 salary floor: how Australia–Vietnam businesses sponsor skilled workers from 1 July 2026",
+    "zh": "79,423澳元工资门槛：2026年7月1日起澳越企业如何担保技术工人"
+   },
+   "lede": {
+    "vi": "Từ 1/7/2026, Ngưỡng thu nhập Kỹ năng cốt lõi (CSIT) tăng từ A$76.515 lên A$79.423, và Ngưỡng Kỹ năng chuyên gia (SSIT) lên A$146.576. Các ngưỡng này được điều chỉnh hằng năm theo thu nhập trung bình (AWOTE).",
+    "en": "From 1 July 2026 the Core Skills Income Threshold (CSIT) rose from A$76,515 to A$79,423, and the Specialist Skills Income Threshold (SSIT) to A$146,576. The thresholds are indexed every year to average earnings (AWOTE).",
+    "zh": "自2026年7月1日起，核心技能收入门槛（CSIT）由76,515澳元升至79,423澳元，专家技能收入门槛（SSIT）升至146,576澳元。门槛每年按平均周薪（AWOTE）调整。"
+   },
+   "body": {
+    "vi": [
+     "Doanh nghiệp nhập hàng từ Việt Nam, nhà hàng Việt, công ty logistics hay công ty năng lượng muốn bảo lãnh lao động qua visa Skills in Demand (482) hoặc 186 phải trả ít nhất mức CSIT và không thấp hơn mức lương thị trường cho người Úc làm cùng việc. Visa vùng 494 dùng ngưỡng TSMIT, cũng là A$79.423 từ 1/7/2026.",
+     "Theo Giải trình của văn bản pháp lý năm 2025, mục đích của việc điều chỉnh hằng năm là giữ giá trị thực của ngưỡng trong cơ cấu lương Úc và giảm nguy cơ lao động nhập cư bị bóc lột. Năm 2025, ngưỡng tăng 4,6% theo số liệu AWOTE tháng 11/2024.",
+     "Với người Việt đang làm việc hoặc học tập ở Úc, mức sàn này là con số cần biết khi bàn hợp đồng: nếu một vị trí được trả dưới ngưỡng, doanh nghiệp thường không thể dùng con đường bảo lãnh thông thường. Đây là thông tin chung, không phải tư vấn di trú; mỗi trường hợp nên hỏi đại lý di trú đã đăng ký với OMARA hoặc luật sư."
+    ],
+    "en": [
+     "Businesses importing from Vietnam, Vietnamese restaurants, logistics firms or energy companies that want to sponsor workers on the Skills in Demand (482) or 186 visa must pay at least the CSIT and no less than the market salary an Australian would get for the same job. The regional 494 visa uses the TSMIT, which is also A$79,423 from 1 July 2026.",
+     "According to the 2025 instrument's Explanatory Statement, annual indexation keeps the threshold's real value within the Australian wage structure and reduces the risk of migrant worker exploitation. In 2025 the threshold rose 4.6%, following the November 2024 AWOTE figure.",
+     "For Vietnamese people working or studying in Australia, this floor is worth knowing when discussing a contract: if a role pays below the threshold, an employer usually cannot use the standard sponsorship path. This is general information, not migration advice; ask an OMARA-registered agent or a lawyer about any individual case."
+    ],
+    "zh": [
+     "从越南进口商品的企业、越南餐厅、物流公司或能源公司，若想通过技能需求签证（482）或186签证担保员工，工资不得低于CSIT，也不得低于澳洲人从事同一工作的市场薪资。偏远地区494签证适用TSMIT，自2026年7月1日起同样为79,423澳元。",
+     "根据2025年法规的解释性说明，每年调整是为了保持门槛在澳洲工资结构中的实际价值，并降低移民工人遭受剥削的风险。2025年，门槛依据2024年11月AWOTE数据上调4.6%。",
+     "对在澳洲工作或学习的越南人来说，谈合同时应了解这个门槛：若职位薪资低于门槛，雇主通常无法走常规担保途径。本文为一般信息，并非移民建议；个案请咨询在OMARA注册的移民代理或律师。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Lương dưới ngưỡng thì khó bảo lãnh. Kiểm tra con số mới mỗi ngày 1/7.",
+    "en": "Below the threshold, sponsorship is hard. Check the new figure every 1 July.",
+    "zh": "低于门槛就难以担保。每年7月1日请查看新数字。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "CSIT từ 1/7/2026",
+      "en": "CSIT from 1 Jul 2026",
+      "zh": "2026年7月起CSIT"
+     },
+     "value": {
+      "vi": "A$79.423",
+      "en": "A$79,423",
+      "zh": "79,423澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "CSIT trước đó",
+      "en": "Previous CSIT",
+      "zh": "此前CSIT"
+     },
+     "value": {
+      "vi": "A$76.515",
+      "en": "A$76,515",
+      "zh": "76,515澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "SSIT từ 1/7/2026",
+      "en": "SSIT from 1 Jul 2026",
+      "zh": "2026年7月起SSIT"
+     },
+     "value": {
+      "vi": "A$146.576",
+      "en": "A$146,576",
+      "zh": "146,576澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mức tăng 2025 (AWOTE)",
+      "en": "2025 rise (AWOTE)",
+      "zh": "2025年涨幅"
+     },
+     "value": {
+      "vi": "4,6%",
+      "en": "4.6%",
+      "zh": "4.6%"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Doanh nghiệp cần người",
+     "en": "Business needs a worker",
+     "zh": "企业缺人"
+    },
+    {
+     "vi": "Kiểm tra lương thị trường",
+     "en": "Check market salary",
+     "zh": "核对市场薪资"
+    },
+    {
+     "vi": "Không thấp hơn CSIT",
+     "en": "At least the CSIT",
+     "zh": "不低于CSIT"
+    },
+    {
+     "vi": "Đề cử visa 482/186",
+     "en": "Nominate 482/186",
+     "zh": "提名482/186"
+    }
+   ],
+   "src": [
+    "ha_salary",
+    "legis_tsmit25",
+    "sa_sid",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-npl26",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "people",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "295.000 chỗ cho du học sinh năm 2026: trường nào gắn với Đông Nam Á sẽ có thêm chỗ",
+    "en": "295,000 international student places in 2026: universities that engage Southeast Asia can get more",
+    "zh": "2026年留学生名额29.5万：与东南亚合作的大学可获更多名额"
+   },
+   "lede": {
+    "vi": "Chính phủ đặt Mức Kế hoạch Quốc gia (National Planning Level) 295.000 chỗ cho du học sinh mới năm 2026, nhiều hơn năm 2025 là 25.000 chỗ nhưng vẫn thấp hơn 8% so với đỉnh sau COVID.",
+    "en": "The government set a National Planning Level of 295,000 places for new international students in 2026, 25,000 more than in 2025 but still 8% below the post-COVID peak.",
+    "zh": "政府将2026年新留学生的国家规划水平定为29.5万个名额，比2025年多2.5万，但仍比疫情后的高峰低8%。"
+   },
+   "body": {
+    "vi": [
+     "Việt Nam là thị trường du học lớn thứ tư của Úc, với hơn 36.000 sinh viên năm 2025 theo DFAT. Vì vậy, cách phân bổ chỗ học có ảnh hưởng trực tiếp đến gia đình Việt đang tính chuyện cho con sang Úc.",
+     "Theo thông báo của Bộ trưởng Giáo dục, các trường đại học công lập có thể xin tăng hạn mức nếu chứng minh tăng cường hợp tác với Đông Nam Á và cung cấp chỗ ở cho sinh viên. Từ 2026, học sinh chuyển từ trung học Úc, các đơn vị dự bị liên kết hoặc TAFE lên đại học công lập được miễn tính vào hạn mức.",
+     "Điều này mở ra hai xu hướng: các trường Úc có động lực mở chương trình ở Việt Nam hoặc liên kết với trường Việt, và con đường học trung học hoặc TAFE ở Úc trước khi lên đại học trở nên đáng cân nhắc. Visa du học vẫn có điều kiện riêng; hãy kiểm tra trên trang Home Affairs và Study Australia."
+    ],
+    "en": [
+     "Vietnam is Australia's fourth-largest student market, with more than 36,000 students in 2025 according to DFAT. So how places are allocated directly affects Vietnamese families planning to send their children to Australia.",
+     "According to the Education Minister's announcement, public universities can apply for a higher allocation by showing more engagement with Southeast Asia and providing student accommodation. From 2026, students moving from Australian secondary schools, affiliated pathway providers or TAFE to public universities are exempt from the planning level.",
+     "Two trends follow: Australian universities have a reason to run programs in Vietnam or partner with Vietnamese institutions, and studying at an Australian high school or TAFE before university becomes worth considering. Student visas still have their own requirements; check Home Affairs and Study Australia."
+    ],
+    "zh": [
+     "据DFAT，越南是澳洲第四大留学生市场，2025年在澳越南学生超过3.6万人。因此，名额分配方式直接影响计划送孩子赴澳的越南家庭。",
+     "根据教育部长的公告，公立大学若能证明加强与东南亚的合作并提供学生住宿，可申请提高名额。从2026年起，从澳洲中学、合作预科机构或TAFE升入公立大学的学生不计入规划名额。",
+     "由此出现两个趋势：澳洲大学有动力在越南开设课程或与越南院校合作；先在澳洲读中学或TAFE再升大学的路径更值得考虑。学生签证仍有其自身要求，请查阅内政部和Study Australia网站。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Hạn mức không phải là cửa đóng: liên kết Đông Nam Á và lộ trình chuyển tiếp là chìa khoá.",
+    "en": "The cap isn't a closed door: Southeast Asia partnerships and pathways are the key.",
+    "zh": "名额上限不是关门：东南亚合作与升学衔接是关键。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Mức kế hoạch 2026",
+      "en": "2026 planning level",
+      "zh": "2026年规划水平"
+     },
+     "value": {
+      "vi": "295.000",
+      "en": "295,000",
+      "zh": "29.5万"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tăng so với 2025",
+      "en": "Increase on 2025",
+      "zh": "比2025年增加"
+     },
+     "value": {
+      "vi": "+25.000",
+      "en": "+25,000",
+      "zh": "+2.5万"
+     }
+    },
+    {
+     "label": {
+      "vi": "So với đỉnh sau COVID",
+      "en": "Vs post-COVID peak",
+      "zh": "较疫情后高峰"
+     },
+     "value": {
+      "vi": "-8%",
+      "en": "-8%",
+      "zh": "-8%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Sinh viên Việt 2025",
+      "en": "Vietnamese students 2025",
+      "zh": "2025年越南学生"
+     },
+     "value": {
+      "vi": "36.000+",
+      "en": "36,000+",
+      "zh": "3.6万+"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Hạn mức quốc gia",
+     "en": "National cap",
+     "zh": "全国名额"
+    },
+    {
+     "vi": "Trường hợp tác Đông Nam Á",
+     "en": "Unis engage SE Asia",
+     "zh": "大学合作东南亚"
+    },
+    {
+     "vi": "Thêm chỗ học",
+     "en": "More places",
+     "zh": "更多名额"
+    },
+    {
+     "vi": "Sinh viên Việt hưởng lợi",
+     "en": "Vietnamese students benefit",
+     "zh": "越南学生受益"
+    }
+   ],
+   "src": [
+    "edu_npl26",
+    "dfat_vn",
+    "ha_485"
+   ]
+  },
+  {
+   "id": "vn-trade-agedcare",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "heart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Chăm sóc người cao tuổi nói tiếng Việt: thoả thuận lao động ngành và nhu cầu thật",
+    "en": "Vietnamese-speaking aged care: the industry labour agreement and a real need",
+    "zh": "说越南语的养老护理：行业劳工协议与真实需求"
+   },
+   "lede": {
+    "vi": "Thoả thuận Lao động Ngành Chăm sóc Người cao tuổi giúp các cơ sở tuyển nhân viên chăm sóc trực tiếp từ nước ngoài khi không tìm được người Úc phù hợp, với điều kiện ký Biên bản ghi nhớ (MoU) với công đoàn ngành.",
+    "en": "The Aged Care Industry Labour Agreement lets providers recruit qualified direct care workers from overseas when suitable Australians aren't available, provided they sign a Memorandum of Understanding (MoU) with the relevant union.",
+    "zh": "养老护理行业劳工协议允许机构在找不到合适澳洲人时从海外招聘合格的直接护理人员，前提是与相关工会签署谅解备忘录（MoU）。"
+   },
+   "body": {
+    "vi": [
+     "Theo Home Affairs, thoả thuận này \"đơn giản hoá việc tuyển nhân viên chăm sóc trực tiếp có trình độ từ nước ngoài\". Đây là một dạng thoả thuận lao động ngành (industry labour agreement), có điều kiện chuẩn cho cả ngành thay vì đàm phán riêng từng doanh nghiệp.",
+     "Nhu cầu chăm sóc nói tiếng Việt là có thật: Điều tra Dân số 2021 của ABS cho thấy tuổi trung vị của người sinh tại Việt Nam là 48, so với 38 của toàn dân số. Thế hệ di cư những năm 1970–1980 đang bước vào tuổi cần chăm sóc, và nhiều cụ thoải mái hơn khi được chăm sóc bằng tiếng mẹ đẻ.",
+     "Đối với lao động Việt Nam, đây là ngành mà kỹ năng ngôn ngữ và văn hoá trở thành lợi thế. Tuy nhiên, điều kiện về bằng cấp, tiếng Anh và loại visa thay đổi theo từng thoả thuận; hãy đọc trang chính thức của Home Affairs và hỏi đại lý đăng ký OMARA trước khi quyết định."
+    ],
+    "en": [
+     "According to Home Affairs, the agreement \"streamlines the recruitment of qualified direct care workers from overseas\". It is an industry labour agreement, with standard terms for the whole sector rather than a separate negotiation for each business.",
+     "The need for Vietnamese-speaking care is real: the ABS 2021 Census shows the median age of Vietnam-born people is 48, against 38 for the whole population. The generation that arrived in the 1970s and 1980s is reaching the age of needing care, and many elders feel more comfortable cared for in their own language.",
+     "For Vietnamese workers, this is a sector where language and cultural skills become an advantage. However, qualification, English and visa conditions depend on each agreement; read the official Home Affairs page and ask an OMARA-registered agent before deciding."
+    ],
+    "zh": [
+     "据内政部介绍，该协议“简化了从海外招聘合格直接护理人员的流程”。这是一种行业劳工协议，为整个行业设定标准条款，而不是每家企业单独谈判。",
+     "对越南语护理的需求是真实的：ABS 2021年人口普查显示，越南出生者的年龄中位数为48岁，而全国为38岁。上世纪七八十年代来澳的一代人正进入需要照护的年龄，许多老人更习惯用母语交流的照护。",
+     "对越南劳动者来说，这是语言和文化技能成为优势的行业。不过，学历、英语和签证条件因协议而异；做决定前请阅读内政部官方页面，并咨询OMARA注册代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Cộng đồng già đi tạo ra việc làm cho người nói tiếng Việt, nhưng con đường visa cần kiểm tra kỹ.",
+    "en": "An ageing community creates jobs for Vietnamese speakers, but check the visa pathway carefully.",
+    "zh": "社区老龄化为说越南语的人创造工作，但签证路径需仔细核实。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Tuổi trung vị người sinh tại VN",
+      "en": "Median age, Vietnam-born",
+      "zh": "越南出生者年龄中位数"
+     },
+     "value": {
+      "vi": "48",
+      "en": "48",
+      "zh": "48岁"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tuổi trung vị toàn Úc",
+      "en": "Median age, all Australia",
+      "zh": "全澳年龄中位数"
+     },
+     "value": {
+      "vi": "38",
+      "en": "38",
+      "zh": "38岁"
+     }
+    },
+    {
+     "label": {
+      "vi": "Điều kiện tiên quyết",
+      "en": "Prerequisite",
+      "zh": "前提条件"
+     },
+     "value": {
+      "vi": "MoU với công đoàn",
+      "en": "Union MoU",
+      "zh": "工会备忘录"
+     }
+    },
+    {
+     "label": {
+      "vi": "Người sinh tại VN (2022)",
+      "en": "Vietnam-born (2022)",
+      "zh": "越南出生者（2022）"
+     },
+     "value": {
+      "vi": "281.000",
+      "en": "281,000",
+      "zh": "28.1万"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Cộng đồng già đi",
+     "en": "Community ages",
+     "zh": "社区老龄化"
+    },
+    {
+     "vi": "Thiếu người chăm sóc",
+     "en": "Carer shortage",
+     "zh": "护理人员短缺"
+    },
+    {
+     "vi": "Thoả thuận lao động ngành",
+     "en": "Industry labour agreement",
+     "zh": "行业劳工协议"
+    },
+    {
+     "vi": "Tuyển nhân viên song ngữ",
+     "en": "Bilingual carers hired",
+     "zh": "招聘双语护理员"
+    }
+   ],
+   "src": [
+    "ha_agedcare",
+    "ha_ila",
+    "abs_vnborn21",
+    "dfat_vn",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-462work",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "map",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa 462 năm thứ hai: làm du lịch, nhà hàng ở miền Bắc nước Úc cũng được tính",
+    "en": "Second-year 462 visa: tourism and hospitality work in northern Australia counts too",
+    "zh": "462签证第二年：在澳洲北部从事旅游和餐饮工作也算"
+   },
+   "lede": {
+    "vi": "Với visa Work and Holiday (462), Việt Nam có 1.500 chỗ mỗi năm. Muốn xin năm thứ hai hoặc thứ ba, người giữ visa phải làm \"công việc được chỉ định\", và từ 22/6/2021 công việc du lịch, khách sạn ở miền Bắc và vùng xa xôi đã được tính.",
+    "en": "Vietnam has 1,500 Work and Holiday (462) places a year. To get a second or third visa, holders must do \"specified work\", and since 22 June 2021 tourism and hospitality work in northern and remote Australia has counted.",
+    "zh": "越南每年有1,500个打工度假（462）签证名额。持签者若想申请第二或第三年签证，须完成“指定工作”；自2021年6月22日起，在澳洲北部和偏远地区从事旅游和酒店工作也计入。"
+   },
+   "body": {
+    "vi": [
+     "Theo văn bản pháp lý LIN 22/013, công việc được chỉ định cho visa 462 gồm: đánh bắt cá và ngọc trai, trồng và khai thác cây lâm nghiệp ở miền Bắc nước Úc; trồng trọt, chăn nuôi và xây dựng ở miền Bắc và vùng nông thôn; du lịch và khách sạn ở miền Bắc, vùng xa xôi và rất xa xôi; cùng một số công việc phục hồi sau cháy rừng và thiên tai.",
+     "\"Miền Bắc nước Úc\" trong văn bản này bao gồm toàn bộ Lãnh thổ Bắc Úc, toàn bộ Nam Úc, toàn bộ Tasmania và một số mã bưu điện ở NSW, Victoria, Queensland, Tây Úc. Công việc du lịch được tính gồm khách sạn, nhà nghỉ, khu cắm trại, quán cà phê, nhà hàng, quán bar, hướng dẫn viên và nhân viên bảo tàng.",
+     "Đây là cầu nối thú vị giữa du lịch và di cư: người trẻ Việt Nam vừa trải nghiệm nước Úc vừa lấp chỗ trống ở những vùng thiếu người. Danh sách mã bưu điện có thể thay đổi; luôn kiểm tra văn bản mới nhất trên legislation.gov.au và trang Home Affairs trước khi nhận việc."
+    ],
+    "en": [
+     "Under the LIN 22/013 instrument, specified work for the 462 visa includes fishing and pearling and tree farming in northern Australia; plant and animal cultivation and construction in northern and regional Australia; tourism and hospitality in northern, remote and very remote Australia; and some bushfire and disaster recovery work.",
+     "\"Northern Australia\" in the instrument covers all of the Northern Territory, all of South Australia, all of Tasmania and listed postcodes in NSW, Victoria, Queensland and Western Australia. Eligible tourism work includes hotels, motels, caravan parks, cafes, restaurants, bars, tour guides and museum staff.",
+     "It is an interesting bridge between tourism and migration: young Vietnamese experience Australia while filling gaps in places short of workers. Postcode lists can change; always check the latest instrument on legislation.gov.au and the Home Affairs page before taking a job."
+    ],
+    "zh": [
+     "根据LIN 22/013法规，462签证的指定工作包括：澳洲北部的捕鱼采珠、植树伐木；北部和偏远地区的种植养殖与建筑；北部、偏远及极偏远地区的旅游和酒店业；以及部分山火和灾后重建工作。",
+     "该法规中的“澳洲北部”包括整个北领地、整个南澳、整个塔斯马尼亚，以及新州、维州、昆州和西澳的指定邮编。符合条件的旅游工作包括酒店、汽车旅馆、房车营地、咖啡馆、餐厅、酒吧、导游和博物馆员工。",
+     "这是旅游与移民之间有趣的桥梁：越南年轻人体验澳洲，同时填补缺人地区的空缺。邮编清单可能变动；接受工作前务必在legislation.gov.au和内政部网站查看最新规定。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Chọn đúng mã bưu điện thì một mùa làm quán cà phê ở Darwin hay Hobart cũng mở đường cho năm thứ hai.",
+    "en": "Pick the right postcode and a season at a cafe in Darwin or Hobart can open the way to a second year.",
+    "zh": "选对邮编，在达尔文或霍巴特的咖啡馆工作一季也能换来第二年签证。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Chỗ/năm cho Việt Nam",
+      "en": "Places/year for Vietnam",
+      "zh": "越南每年名额"
+     },
+     "value": {
+      "vi": "1.500",
+      "en": "1,500",
+      "zh": "1,500"
+     }
+    },
+    {
+     "label": {
+      "vi": "Du lịch được tính từ",
+      "en": "Tourism counts since",
+      "zh": "旅游工作计入起始"
+     },
+     "value": {
+      "vi": "22/6/2021",
+      "en": "22 Jun 2021",
+      "zh": "2021年6月22日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Bang/lãnh thổ tính toàn bộ",
+      "en": "Whole states/territory",
+      "zh": "全境计入的州/领地"
+     },
+     "value": {
+      "vi": "NT, SA, Tas",
+      "en": "NT, SA, Tas",
+      "zh": "北领地、南澳、塔州"
+     }
+    },
+    {
+     "label": {
+      "vi": "Số năm tối đa",
+      "en": "Maximum visas",
+      "zh": "最多签证次数"
+     },
+     "value": {
+      "vi": "3",
+      "en": "3",
+      "zh": "3"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Visa 462 năm 1",
+     "en": "First 462 visa",
+     "zh": "第一年462签证"
+    },
+    {
+     "vi": "Làm việc được chỉ định",
+     "en": "Specified work",
+     "zh": "指定工作"
+    },
+    {
+     "vi": "Đúng vùng, đủ thời gian",
+     "en": "Right area, enough time",
+     "zh": "地区正确、时间足够"
+    },
+    {
+     "vi": "Xin năm 2 hoặc 3",
+     "en": "Apply for year 2 or 3",
+     "zh": "申请第二或第三年"
+    }
+   ],
+   "src": [
+    "legis_462work",
+    "ha_462sw",
+    "ha_462",
+    "ha_whm_caps"
+   ]
+  },
+  {
+   "id": "vn-trade-fta3",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "globe",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Ba hiệp định, một cặp đối tác: AANZFTA, CPTPP, RCEP và những nghề đứng sau tờ khai hải quan",
+    "en": "Three agreements, one partnership: AANZFTA, CPTPP, RCEP and the jobs behind every customs form",
+    "zh": "三项协定，一对伙伴：AANZFTA、CPTPP、RCEP与报关单背后的职业"
+   },
+   "lede": {
+    "vi": "Theo DFAT, Úc và Việt Nam cùng tham gia ba hiệp định thương mại tự do: AANZFTA, CPTPP và RCEP. Nghị định thư thứ hai sửa đổi AANZFTA có hiệu lực với Việt Nam từ 22/8/2025.",
+    "en": "According to DFAT, Australia and Vietnam are both parties to three free trade agreements: AANZFTA, CPTPP and RCEP. The Second Protocol amending AANZFTA entered into force for Vietnam on 22 August 2025.",
+    "zh": "据DFAT，澳洲和越南同为三项自由贸易协定成员：AANZFTA、CPTPP和RCEP。修订AANZFTA的第二议定书于2025年8月22日对越南生效。"
+   },
+   "body": {
+    "vi": [
+     "Ba hiệp định chồng lên nhau tạo ra nhiều lựa chọn ưu đãi thuế quan cho cùng một lô hàng. Doanh nghiệp phải chọn hiệp định có lợi nhất, chứng minh xuất xứ hàng hoá và lưu hồ sơ. Đây là lý do thương mại hai chiều trị giá A$28,5 tỷ (2024-25) cần cả một đội ngũ chuyên môn.",
+     "Những nghề đứng sau: đại lý hải quan được cấp phép, nhân viên giao nhận vận tải, chuyên viên tuân thủ xuất xứ, kế toán thuế, phiên dịch và chuyên viên an toàn sinh học. Người nói được cả tiếng Việt và tiếng Anh, hiểu quy tắc xuất xứ, là tài sản quý với các công ty xuất nhập khẩu.",
+     "Thông tin về quy tắc xuất xứ và cách khai báo ưu đãi có trên trang của Lực lượng Biên phòng Úc (ABF) và DFAT. Với người muốn định cư qua nghề nghiệp, hãy kiểm tra từng nghề trong danh sách chính thức và hỏi đại lý đăng ký OMARA."
+    ],
+    "en": [
+     "Three overlapping agreements give several possible tariff preferences for the same shipment. Businesses must choose the best one, prove the goods' origin and keep records. That is why two-way trade worth A$28.5 billion (2024-25) needs a whole team of specialists.",
+     "The jobs behind it: licensed customs brokers, freight forwarders, rules-of-origin compliance officers, tax accountants, interpreters and biosecurity specialists. People who speak both Vietnamese and English and understand rules of origin are valuable to import-export firms.",
+     "Information on rules of origin and claiming preferences is on the Australian Border Force (ABF) and DFAT websites. For anyone hoping to migrate through an occupation, check each occupation on the official lists and ask an OMARA-registered agent."
+    ],
+    "zh": [
+     "三项协定相互重叠，同一批货物可能有多种关税优惠可选。企业须选择最有利的协定，证明货物原产地并保存记录。这就是为什么价值285亿澳元（2024-25）的双边贸易需要一整支专业团队。",
+     "背后的职业包括：持牌报关行、货运代理、原产地合规专员、税务会计、口译员和生物安全专员。会说越南语和英语、懂原产地规则的人，对进出口公司来说十分宝贵。",
+     "原产地规则和优惠申报信息可在澳洲边境执法局（ABF）和DFAT网站查阅。希望通过职业移民的人，请在官方清单中核实相应职业，并咨询OMARA注册代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Mỗi container qua biên giới cần người hiểu luật: đó là việc làm của thương mại.",
+    "en": "Every container crossing a border needs someone who knows the rules: that is trade's job creation.",
+    "zh": "每个过境集装箱都需要懂规则的人：这就是贸易创造的就业。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Hiệp định chung",
+      "en": "Shared FTAs",
+      "zh": "共同自贸协定"
+     },
+     "value": {
+      "vi": "3",
+      "en": "3",
+      "zh": "3"
+     }
+    },
+    {
+     "label": {
+      "vi": "AANZFTA sửa đổi (VN)",
+      "en": "Upgraded AANZFTA (VN)",
+      "zh": "AANZFTA升级（越南）"
+     },
+     "value": {
+      "vi": "22/8/2025",
+      "en": "22 Aug 2025",
+      "zh": "2025年8月22日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thương mại 2024-25",
+      "en": "Trade 2024-25",
+      "zh": "2024-25贸易额"
+     },
+     "value": {
+      "vi": "A$28,5 tỷ",
+      "en": "A$28.5b",
+      "zh": "285亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đầu tư hai chiều 2024",
+      "en": "Two-way investment 2024",
+      "zh": "2024双向投资"
+     },
+     "value": {
+      "vi": "A$1,8 tỷ",
+      "en": "A$1.8b",
+      "zh": "18亿澳元"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn hiệp định",
+     "en": "Choose the FTA",
+     "zh": "选择协定"
+    },
+    {
+     "vi": "Chứng minh xuất xứ",
+     "en": "Prove origin",
+     "zh": "证明原产地"
+    },
+    {
+     "vi": "Khai báo hải quan",
+     "en": "Customs declaration",
+     "zh": "报关"
+    },
+    {
+     "vi": "Hàng thông quan",
+     "en": "Goods cleared",
+     "zh": "货物通关"
+    }
+   ],
+   "src": [
+    "dfat_vn",
+    "dfat_fta",
+    "abf_aanzfta",
+    "dfat_eees",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-biip",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#8e8e93",
+   "icon": "doc",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa doanh nhân 188 đã đóng: nhà đầu tư Việt Nam còn những con đường nào?",
+    "en": "The 188 business visa has closed: what paths remain for Vietnamese investors?",
+    "zh": "188商业签证已关闭：越南投资者还有哪些途径？"
+   },
+   "lede": {
+    "vi": "Theo Home Affairs, Chương trình Đổi mới Kinh doanh và Đầu tư (BIIP) đóng vĩnh viễn với hồ sơ mới từ 31/7/2024. Hồ sơ nộp trước ngày đó vẫn được xử lý.",
+    "en": "According to Home Affairs, the Business Innovation and Investment Program (BIIP) closed permanently to new applications on 31 July 2024. Applications lodged before then are still being processed.",
+    "zh": "据内政部，商业创新与投资计划（BIIP）已于2024年7月31日永久停止接受新申请。此前递交的申请仍在处理中。"
+   },
+   "body": {
+    "vi": [
+     "Trong nhiều năm, visa 188 là con đường quen thuộc của doanh nhân và nhà đầu tư, kể cả từ Việt Nam. Người đã nộp hồ sơ 188 thuộc các diện Business Innovation, Investor, Significant Investor hoặc Entrepreneur có thể rút hồ sơ và xin hoàn lệ phí nếu rút từ 31/7/2024; diện gia hạn thì không được hoàn.",
+     "Đối với người có thành tích nổi bật trong kinh doanh, nghiên cứu, thể thao hay nghệ thuật, visa Đổi mới Quốc gia (858) là lựa chọn được thiết kế cho nhóm này, nhưng tiêu chí rất cao. Nhiều doanh nghiệp Việt cũng chọn mở chi nhánh hoặc đầu tư vào Úc rồi đưa nhân sự sang bằng visa bảo lãnh lao động.",
+     "Đầu tư hai chiều giữa hai nước mới đạt A$1,8 tỷ (2024), còn khiêm tốn so với thương mại A$28,5 tỷ. Chiến lược tăng cường kinh tế (EEES) đặt mục tiêu tăng gấp đôi đầu tư. Đây là thông tin chung; lựa chọn visa cụ thể cần hỏi đại lý đăng ký OMARA hoặc luật sư."
+    ],
+    "en": [
+     "For years the 188 visa was a familiar path for business people and investors, including from Vietnam. Applicants in the Business Innovation, Investor, Significant Investor or Entrepreneur streams who withdraw on or after 31 July 2024 can request a refund of the visa charge; extension streams are not refundable.",
+     "For people with outstanding records in business, research, sport or the arts, the National Innovation visa (858) is designed for them, but the bar is very high. Many Vietnamese firms instead set up a branch or invest in Australia and bring staff over on employer-sponsored visas.",
+     "Two-way investment reached only A$1.8 billion (2024), modest next to A$28.5 billion in trade. The Enhanced Economic Engagement Strategy (EEES) aims to double investment. This is general information; ask an OMARA-registered agent or a lawyer about a specific visa choice."
+    ],
+    "zh": [
+     "多年来，188签证是商人和投资者（包括来自越南的）熟悉的途径。商业创新、投资者、重大投资者或企业家类别的申请人，若于2024年7月31日或之后撤回申请，可申请退还签证费；延期类别不予退款。",
+     "对在商业、科研、体育或艺术领域有杰出成就的人，国家创新签证（858）是为他们设计的，但门槛很高。许多越南企业则选择在澳设立分公司或投资，再通过雇主担保签证派员工赴澳。",
+     "两国双向投资仅18亿澳元（2024），与285亿澳元的贸易额相比仍显不足。强化经济合作战略（EEES）的目标是让投资翻倍。本文为一般信息；具体签证选择请咨询OMARA注册代理或律师。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Cửa 188 đã đóng, nhưng đầu tư thật và nhân sự có kỹ năng vẫn có đường đi.",
+    "en": "The 188 door has closed, but real investment and skilled staff still have pathways.",
+    "zh": "188的大门已关，但真实投资和技术人员仍有出路。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "BIIP đóng hồ sơ mới",
+      "en": "BIIP closed to new",
+      "zh": "BIIP停止新申请"
+     },
+     "value": {
+      "vi": "31/7/2024",
+      "en": "31 Jul 2024",
+      "zh": "2024年7月31日"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đầu tư hai chiều 2024",
+      "en": "Two-way investment 2024",
+      "zh": "2024双向投资"
+     },
+     "value": {
+      "vi": "A$1,8 tỷ",
+      "en": "A$1.8b",
+      "zh": "18亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thương mại 2024-25",
+      "en": "Trade 2024-25",
+      "zh": "2024-25贸易额"
+     },
+     "value": {
+      "vi": "A$28,5 tỷ",
+      "en": "A$28.5b",
+      "zh": "285亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Visa thay thế cho tài năng",
+      "en": "Talent visa",
+      "zh": "人才签证"
+     },
+     "value": {
+      "vi": "858",
+      "en": "858",
+      "zh": "858"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "BIIP đóng",
+     "en": "BIIP closes",
+     "zh": "BIIP关闭"
+    },
+    {
+     "vi": "Rút hồ sơ, hoàn phí",
+     "en": "Withdraw, refund",
+     "zh": "撤回并退费"
+    },
+    {
+     "vi": "Xem xét 858 hoặc bảo lãnh",
+     "en": "Consider 858 or sponsorship",
+     "zh": "考虑858或担保"
+    },
+    {
+     "vi": "Đầu tư thật vào Úc",
+     "en": "Real investment in Australia",
+     "zh": "真实投资澳洲"
+    }
+   ],
+   "src": [
+    "ha_biip",
+    "legis_niv",
+    "dfat_vn",
+    "dfat_eees",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-persist",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffcd00",
+   "icon": "trend",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "127 nghề thiếu người liên tục 6 năm: thợ, kỹ sư và giáo viên mầm non",
+    "en": "127 occupations short of workers for six straight years: trades, engineers and early childhood",
+    "zh": "连续六年短缺的127个职业：技工、工程师和幼教"
+   },
+   "lede": {
+    "vi": "Theo Jobs and Skills Australia, 127 nghề thiếu người liên tục từ 2021 đến 2026, và 90% trong số đó là nhóm kỹ thuật viên, thợ và chuyên gia. Tỷ lệ nghề thiếu người chung giảm từ 36% (2023) xuống 27% (2026).",
+    "en": "According to Jobs and Skills Australia, 127 occupations were in shortage every year from 2021 to 2026, and 90% of them are technicians, trades workers or professionals. The overall share of occupations in shortage fell from 36% (2023) to 27% (2026).",
+    "zh": "据澳洲就业与技能署，127个职业从2021年到2026年每年都处于短缺状态，其中90%为技术员、技工或专业人员。短缺职业的总体占比从36%（2023）降至27%（2026）。"
+   },
+   "body": {
+    "vi": [
+     "Các nghề thiếu kéo dài tập trung ở xây dựng, kỹ thuật, điện và viễn thông, cùng với y tế, giáo dục mầm non, kỹ sư và khoa học. JSA nêu ba nguyên nhân chính: đường ống đào tạo hạn chế, thiếu ứng viên phù hợp và khó giữ chân người lao động.",
+     "Ví dụ: với điều dưỡng viên, nguyên nhân chính là ứng viên chưa phù hợp, kèm theo vấn đề đào tạo; với thợ máy ô tô, nguyên nhân chính là đào tạo. Nhóm nghề cấp độ 3 (thường cần chứng chỉ III hoặc IV) thiếu người giảm từ 49% năm 2023 xuống 42% năm 2026, nhưng vẫn cao.",
+     "Điều này gắn với Việt Nam qua dự án Aus4Skills và các liên kết đào tạo nghề: tiêu chuẩn kỹ năng gần nhau giúp người lao động Việt dễ được công nhận hơn. Tuy nhiên, danh sách thiếu người không tự động có nghĩa là có visa; hãy kiểm tra danh sách nghề của từng visa và đánh giá tay nghề."
+    ],
+    "en": [
+     "Long-running shortages are concentrated in construction, engineering, electrotechnology and telecommunications trades, plus health, early childhood education, engineering and science. JSA names three main drivers: supply pipeline constraints, a lack of suitable applicants and retention challenges.",
+     "For example, for registered nurses the main driver is applicant suitability, with training also significant; for motor mechanics it is training. Shortages among Skill Level 3 occupations (usually Certificate III or IV) fell from 49% in 2023 to 42% in 2026, but remain high.",
+     "This links to Vietnam through the Aus4Skills program and vocational training partnerships: closer skills standards make it easier for Vietnamese workers to be recognised. But a shortage listing does not automatically mean a visa; check each visa's occupation list and skills assessment."
+    ],
+    "zh": [
+     "长期短缺集中在建筑、工程、电气和电信技工，以及卫生、幼儿教育、工程和科学领域。JSA指出三大原因：培训供给受限、缺乏合适的申请人以及留人困难。",
+     "例如，注册护士短缺的主因是申请人不符合要求，培训也是重要因素；汽车修理工的主因是培训。技能等级3职业（通常需三级或四级证书）的短缺比例从2023年的49%降至2026年的42%，但仍然偏高。",
+     "这与越南的联系在于Aus4Skills项目和职业培训合作：技能标准越接近，越南劳动者越容易获得认可。但列入短缺清单不等于自动获得签证；请核对各签证的职业清单和职业评估要求。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Thiếu người kéo dài là tín hiệu nghề nghiệp, không phải lời hứa về visa.",
+    "en": "Persistent shortage is a career signal, not a visa promise.",
+    "zh": "长期短缺是职业信号，不是签证承诺。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Thiếu liên tục 2021–2026",
+      "en": "Short every year 2021–26",
+      "zh": "2021–26持续短缺"
+     },
+     "value": {
+      "vi": "127 nghề",
+      "en": "127 jobs",
+      "zh": "127个职业"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thợ và chuyên gia",
+      "en": "Trades & professionals",
+      "zh": "技工与专业人员"
+     },
+     "value": {
+      "vi": "90%",
+      "en": "90%",
+      "zh": "90%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tỷ lệ thiếu 2023 → 2026",
+      "en": "Shortage share 2023 → 2026",
+      "zh": "短缺占比2023→2026"
+     },
+     "value": {
+      "vi": "36% → 27%",
+      "en": "36% → 27%",
+      "zh": "36% → 27%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cấp độ 3 năm 2026",
+      "en": "Skill Level 3 in 2026",
+      "zh": "2026年技能等级3"
+     },
+     "value": {
+      "vi": "42%",
+      "en": "42%",
+      "zh": "42%"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Đào tạo không đủ",
+     "en": "Pipeline too small",
+     "zh": "培训不足"
+    },
+    {
+     "vi": "Thiếu kéo dài",
+     "en": "Shortage persists",
+     "zh": "持续短缺"
+    },
+    {
+     "vi": "Đánh giá tay nghề",
+     "en": "Skills assessment",
+     "zh": "职业评估"
+    },
+    {
+     "vi": "Visa theo danh sách",
+     "en": "List-based visa",
+     "zh": "按清单签证"
+    }
+   ],
+   "src": [
+    "jsa_osl26",
+    "dewr_osl26",
+    "dfat_aus4skills",
+    "tra_home"
+   ]
+  },
+  {
+   "id": "vn-trade-kap",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "spark",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Học nghề xây nhà và năng lượng sạch: đến A$10.000 cho người học nghề",
+    "en": "Apprenticeships in housing and clean energy: up to A$10,000 for apprentices",
+    "zh": "住房建筑和清洁能源学徒：学徒最高可获1万澳元"
+   },
+   "lede": {
+    "vi": "Chương trình Học nghề Trọng điểm (Key Apprenticeship Program) trả cho người học nghề toàn thời gian đến A$10.000 và chủ sử dụng đến A$5.000, trong hai lĩnh vực xây nhà ở và năng lượng sạch.",
+    "en": "The Key Apprenticeship Program pays full-time apprentices up to A$10,000 and employers up to A$5,000, in two sectors: housing construction and clean energy.",
+    "zh": "重点学徒计划向全日制学徒支付最高1万澳元、向雇主支付最高5,000澳元，适用于住房建筑和清洁能源两个领域。"
+   },
+   "body": {
+    "vi": [
+     "Theo tờ thông tin của Bộ Việc làm (DEWR), người học nghề toàn thời gian nhận A$2.000 ở các mốc 6, 12, 24, 36 tháng và khi hoàn thành; người học bán thời gian nhận một nửa. Người học nghề phải bắt đầu hoặc bắt đầu lại từ 1/7/2025; chủ sử dụng được hỗ trợ cho người học bắt đầu từ 1/1/2026.",
+     "Hai lĩnh vực này gắn với thương mại Úc–Việt: Úc xuất khẩu than, quặng và nhôm sang Việt Nam, đồng thời cả hai nước đều đang chuyển đổi năng lượng. Thợ điện lắp pin mặt trời, thợ xây nhà, thợ ống nước là những nghề đã thiếu người nhiều năm.",
+     "Với gia đình Việt ở Úc, đây là thông tin đáng chia sẻ cho con em sắp ra trường: học nghề vừa có lương, vừa có hỗ trợ. Điều kiện hưởng (bao gồm tình trạng cư trú và ngành nghề cụ thể) do DEWR quy định; hãy kiểm tra với trung tâm Apprentice Connect hoặc trang chính thức."
+    ],
+    "en": [
+     "According to the Department of Employment (DEWR) fact sheet, full-time apprentices get A$2,000 at 6, 12, 24 and 36 months and on completion; part-time apprentices get half. Apprentices must have started or restarted on or after 1 July 2025; employers are supported for apprentices starting on or after 1 January 2026.",
+     "These two sectors link to Australia–Vietnam trade: Australia exports coal, ores and aluminium to Vietnam, and both countries are going through an energy transition. Electricians installing solar, house builders and plumbers have been in short supply for years.",
+     "For Vietnamese families in Australia, this is worth sharing with school leavers: an apprenticeship pays a wage and comes with support. Eligibility (including residency and specific occupations) is set by DEWR; check with an Apprentice Connect provider or the official page."
+    ],
+    "zh": [
+     "据就业部（DEWR）资料，全日制学徒在第6、12、24、36个月及结业时各获2,000澳元；非全日制学徒减半。学徒须在2025年7月1日或之后开始或重新开始；雇主对2026年1月1日或之后开始的学徒可获资助。",
+     "这两个领域与澳越贸易相关：澳洲向越南出口煤炭、矿石和铝，两国也都在推进能源转型。安装太阳能的电工、建房工人和水管工多年来一直短缺。",
+     "对在澳越南家庭来说，这值得分享给即将毕业的孩子：学徒有工资又有补助。资格条件（包括居住身份和具体职业）由DEWR规定，请向Apprentice Connect服务机构或官方网站核实。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Học nghề trong xây dựng và năng lượng sạch vừa có lương, vừa có thưởng.",
+    "en": "Apprenticeships in construction and clean energy pay a wage and a bonus.",
+    "zh": "建筑和清洁能源学徒，既有工资又有奖励。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Người học toàn thời gian",
+      "en": "Full-time apprentice",
+      "zh": "全日制学徒"
+     },
+     "value": {
+      "vi": "đến A$10.000",
+      "en": "up to A$10,000",
+      "zh": "最高1万澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chủ sử dụng",
+      "en": "Employer",
+      "zh": "雇主"
+     },
+     "value": {
+      "vi": "đến A$5.000",
+      "en": "up to A$5,000",
+      "zh": "最高5,000澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mỗi mốc",
+      "en": "Per milestone",
+      "zh": "每阶段"
+     },
+     "value": {
+      "vi": "A$2.000",
+      "en": "A$2,000",
+      "zh": "2,000澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Bắt đầu từ",
+      "en": "Start from",
+      "zh": "开始日期"
+     },
+     "value": {
+      "vi": "1/7/2025",
+      "en": "1 Jul 2025",
+      "zh": "2025年7月1日"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn nghề trọng điểm",
+     "en": "Choose a key trade",
+     "zh": "选择重点职业"
+    },
+    {
+     "vi": "Ký hợp đồng học nghề",
+     "en": "Sign apprenticeship",
+     "zh": "签学徒合同"
+    },
+    {
+     "vi": "Nhận tiền theo mốc",
+     "en": "Milestone payments",
+     "zh": "分阶段领取"
+    },
+    {
+     "vi": "Thành thợ có tay nghề",
+     "en": "Qualified tradie",
+     "zh": "成为合格技工"
+    }
+   ],
+   "src": [
+    "dewr_kap",
+    "jsa_osl26",
+    "dfat_vn_cef",
+    "dfat_vn"
+   ]
+  },
   {
    "id": "vn-trade-industries",
    "date": "2026-12-06",
