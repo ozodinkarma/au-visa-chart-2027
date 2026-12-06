@@ -758,6 +758,31 @@ def master_voice(text, lang):
     import base64
     import asyncio
     import io
+    key = ""
+    try:
+        key = st.secrets.get("FPT_TTS_KEY", "")
+    except Exception:
+        pass
+    if lang == "vi" and key:
+        # FPT.AI "leminh": Northern Vietnamese male voice (free tier 100k characters/month)
+        try:
+            import time
+            import urllib.request
+            req = urllib.request.Request("https://api.fpt.ai/hmi/tts/v5", data=text[:4900].encode("utf-8"), method="POST",
+                                         headers={"api_key": key, "voice": "leminh", "speed": "-1", "format": "mp3"})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                link = json.loads(r.read().decode()).get("async", "")
+            for _ in range(24):
+                time.sleep(1)
+                try:
+                    with urllib.request.urlopen(link, timeout=10) as r2:
+                        data = r2.read()
+                    if len(data) > 2000:
+                        return base64.b64encode(data).decode()
+                except Exception:
+                    continue
+        except Exception:
+            pass
     try:
         import edge_tts
         buf = io.BytesIO()
