@@ -1585,6 +1585,37 @@ elif page == "news":
             st.write(loc(c["text"]))
             if c.get("src"):
                 st.caption(src_links(c["src"]))
+    _la_p = HERE / "content" / "law_analysis.json"
+    _la = sorted(json.loads(_la_p.read_text(encoding="utf-8")).get("items", []) if _la_p.exists() else [], key=lambda x: x.get("date", ""), reverse=True)
+    if _la:
+        _L = {"h": {"vi": "Phân tích chuyên sâu", "en": "Expert analysis", "zh": "专家分析"},
+              "n": {"vi": "Tóm tắt bài của giảng viên luật, viện nghiên cứu và hiệp hội. ⚠ Không phải nguồn chính phủ, hãy đọc bản gốc.", "en": "Summaries of work by law academics, institutes and peak bodies. ⚠ Not government sources; read the original.", "zh": "法学学者、研究机构与行业协会文章摘要。⚠ 非政府来源，请阅读原文。"},
+              "all": {"vi": "Tất cả", "en": "All", "zh": "全部"},
+              "why": {"vi": "Vì sao đáng chú ý", "en": "Why it matters", "zh": "为何值得关注"},
+              "src": {"vi": "Đọc bài gốc", "en": "Read the original", "zh": "阅读原文"},
+              "more": {"vi": "Xem thêm", "en": "Show more", "zh": "显示更多"}}
+        _TG = {"skilled": {"vi": "Tay nghề", "en": "Skilled", "zh": "技术"}, "student": {"vi": "Du học", "en": "Students", "zh": "留学"},
+               "family": {"vi": "Gia đình", "en": "Family", "zh": "家庭"}, "humanitarian": {"vi": "Nhân đạo", "en": "Humanitarian", "zh": "人道"},
+               "compliance": {"vi": "Tuân thủ, huỷ visa", "en": "Compliance", "zh": "合规"}, "review": {"vi": "Xem xét lại, toà", "en": "Review", "zh": "复审"},
+               "agents": {"vi": "Đại diện di trú", "en": "Agents", "zh": "移民代理"}, "regional": {"vi": "Vùng regional", "en": "Regional", "zh": "地区"},
+               "policy": {"vi": "Chính sách", "en": "Policy", "zh": "政策"}}
+        st.markdown("**" + _L["h"][lang] + f"** · {len(_la)}")
+        st.caption(_L["n"][lang])
+        _tags = [t for t in _TG if any(x.get("tag") == t for x in _la)]
+        _sel = st.pills(" ", [_L["all"][lang]] + [loc(_TG[t]) for t in _tags], default=_L["all"][lang], key="la_tag", label_visibility="collapsed") if hasattr(st, "pills") else _L["all"][lang]
+        _rows = [x for x in _la if _sel in (None, _L["all"][lang]) or loc(_TG.get(x.get("tag"), {"vi": "", "en": "", "zh": ""})) == _sel]
+        _lim = st.session_state.get("la_lim", 8)
+        for x in _rows[:_lim]:
+            with st.expander(f"{x['date'][8:10]}/{x['date'][5:7]}/{x['date'][:4]} · {loc(x['title'])}"):
+                st.caption(f"✍ {x.get('author', '')} · {x.get('org', '')}")
+                for p in loc(x["summary"]):
+                    st.write(p)
+                if x.get("why"):
+                    st.markdown(f"**{_L['why'][lang]}:** {loc(x['why'])}")
+                st.markdown(f"⚠ [{_L['src'][lang]} ↗]({x['url']})")
+        if len(_rows) > _lim and st.button(_L["more"][lang], key="la_more"):
+            st.session_state["la_lim"] = _lim + 8
+            st.rerun()
     with st.expander(u("srcs")):
         for s in SRC.values():
             st.markdown(f"- [{s['title']}]({s['url']})")

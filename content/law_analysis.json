@@ -1,0 +1,85 @@
+{
+ "_readme": "Expert analysis of migration law changes. Summaries in our own words (never copy text), 3 languages, real URL checked. kind: academic | peak_body | think_tank. All are non-government sources, shown with a warning mark. Newest first is done by the app (sort by date). Daily task adds 5 per day.",
+ "items": [
+  {
+   "id": "kaldor-humanitarian-2026-27",
+   "date": "2026-04-14",
+   "kind": "academic",
+   "tag": "humanitarian",
+   "org": "Kaldor Centre for International Refugee Law, UNSW Sydney",
+   "author": "Kaldor Centre (submission)",
+   "url": "https://www.unsw.edu.au/news/2026/04/kaldor-centre-calls-for-stronger--fairer-humanitarian-program-in",
+   "title": {"vi": "Kaldor Centre: chương trình nhân đạo 2026–27 cần mạnh và công bằng hơn", "en": "Kaldor Centre: a stronger, fairer Humanitarian Program for 2026–27", "zh": "Kaldor中心：2026–27年人道主义项目应更强、更公平"},
+   "summary": {
+    "vi": ["Trong bài nộp cho Bộ Nội vụ về chương trình nhân đạo 2026–27, Kaldor Centre đề xuất ưu tiên người tị nạn gặp nguy cấp nhất, qua giới thiệu của UNHCR và cộng đồng.", "Trung tâm đề nghị tách phần trong nước và ngoài nước của chương trình để tăng chỗ tái định cư mà không nâng tổng hạn mức, đồng thời bỏ lệnh cấm tái định cư người tị nạn từ Indonesia.", "Các đề xuất khác: nới quyền bảo lãnh gia đình, biến lối đi tay nghề cho người tị nạn thành chính thức, và tạo một loại visa khẩn cấp khi có khủng hoảng nhân đạo."],
+    "en": ["In its submission to Home Affairs on the 2026–27 Humanitarian Program, the Kaldor Centre urges priority for refugees at most acute risk, via UNHCR and community referrals.", "It proposes 'unlinking' the onshore and offshore components to add resettlement places without raising the overall cap, and lifting the ban on resettling refugees from Indonesia.", "Other proposals: ease family sponsorship limits, make the skilled refugee pathway permanent, and create an emergency visa for humanitarian crises."],
+    "zh": ["Kaldor中心在提交给内政部的2026–27年人道主义项目意见中，建议通过联合国难民署和社区推荐优先安置处境最危急的难民。", "它建议将境内与境外部分“脱钩”，在不提高总上限的情况下增加安置名额，并取消对来自印尼难民的安置禁令。", "其他建议：放宽家庭担保限制、将技术难民通道常态化，以及设立应对人道危机的紧急签证。"]
+   },
+   "why": {"vi": "Nếu được chấp nhận, người có thân nhân là người tị nạn có thể dễ bảo lãnh đoàn tụ hơn.", "en": "If adopted, refugees in Australia could find it easier to sponsor separated family.", "zh": "若被采纳，在澳难民担保离散家人可能会更容易。"}
+  },
+  {
+   "id": "kaldor-skilled-refugee-brief-2026",
+   "date": "2026-05-19",
+   "kind": "academic",
+   "tag": "skilled",
+   "org": "Kaldor Centre, UNSW Sydney; Regional Australia Institute; Talent Beyond Boundaries",
+   "author": "Dr Louise Olliff, Dr Claire Higgins",
+   "url": "https://www.unsw.edu.au/news/2026/05/new-policy-brief--how-skilled-refugee-pathways-can-support-regio",
+   "title": {"vi": "Lối đi tay nghề cho người tị nạn có thể giúp vùng regional", "en": "How skilled refugee pathways can support regional Australia", "zh": "技术难民通道如何助力澳洲地区"},
+   "summary": {
+    "vi": ["Từ năm 2021, chương trình thí điểm Skilled Refugee Labour Agreement đã đưa 182 người tị nạn có tay nghề (tổng cộng 393 người tính cả gia đình) sang Úc định cư bằng visa chủ bảo lãnh. Thí điểm kéo dài đến 30/6/2026.", "Nơi nào tuyển thành công, chủ lao động cho biết nhân viên ở lại lâu và đội ngũ vùng regional ổn định hơn.", "Rào cản chính là chi phí trả trước, thủ tục phức tạp với doanh nghiệp vừa và nhỏ, và hỗ trợ định cư chưa đồng đều. Nhóm tác giả đề nghị gỡ các rào cản này."],
+    "en": ["Since 2021 the Skilled Refugee Labour Agreement Pilot has brought 182 skilled refugees (393 people with family) to Australia permanently on employer-sponsored visas. The pilot runs to 30 June 2026.", "Where placements work, employers report high retention and more stable regional workforces.", "Main barriers are upfront costs, complex processes for small and medium employers, and uneven settlement support. The authors recommend removing these barriers."],
+    "zh": ["自2021年以来，技术难民劳工协议试点已通过雇主担保签证让182名技术难民（连同家属共393人）永久移居澳洲。试点持续到2026年6月30日。", "安置成功的地方，雇主反映员工留任率高，地区劳动力更稳定。", "主要障碍是前期费用、中小企业手续复杂以及安置支持不均。作者建议消除这些障碍。"]
+   },
+   "why": {"vi": "Cho thấy hướng visa chủ bảo lãnh ở vùng regional đang được giới học thuật ủng hộ.", "en": "Shows academic support for employer-sponsored pathways in regional areas.", "zh": "显示学界支持地区雇主担保通道。"}
+  },
+  {
+   "id": "kaldor-offshore-inquiry-2026",
+   "date": "2026-03-13",
+   "kind": "academic",
+   "tag": "humanitarian",
+   "org": "Kaldor Centre, UNSW Sydney",
+   "author": "Dr Madeline Gleeson",
+   "url": "https://www.unsw.edu.au/news/2026/03/offshore-inquiry--read-the-full-analysis-",
+   "title": {"vi": "Phân tích chính sách xử lý hồ sơ ngoài khơi trước Thượng viện", "en": "Offshore processing: analysis for the Senate inquiry", "zh": "离岸处理政策：提交参议院调查的分析"},
+   "summary": {
+    "vi": ["Tiến sĩ Madeline Gleeson phân tích chính sách xử lý hồ sơ và tái định cư ngoài khơi cho cuộc điều tra của Thượng viện.", "Theo bài phân tích, chính sách gây tổn hại nghiêm trọng, nhất là với trẻ em, tốn kém rất lớn và không ngăn được tàu thuyền đến.", "Tác giả cho rằng chính sách vi phạm nghĩa vụ của Úc theo Công ước Tị nạn, và đề nghị hợp tác khu vực, mở thêm lối đi an toàn và hợp pháp."],
+    "en": ["Dr Madeline Gleeson analyses offshore processing and resettlement for a Senate inquiry.", "The analysis finds the policies cause severe harm, especially to children, cost a great deal and have not deterred boat arrivals.", "She argues they breach Australia's Refugee Convention obligations and recommends regional cooperation and more safe, legal pathways."],
+    "zh": ["Madeline Gleeson博士为参议院调查分析了离岸处理和安置政策。", "分析认为这些政策造成严重伤害，尤其是对儿童，成本极高，且未能阻止船只抵达。", "她认为这违反了澳洲在《难民公约》下的义务，建议加强区域合作并扩大安全合法的通道。"]
+   },
+   "why": {"vi": "Giúp hiểu bối cảnh pháp lý của luật bảo hộ, một phần của môn Visa System và Review.", "en": "Background on protection law, relevant to visa system and review studies.", "zh": "有助了解保护签证法律背景。"}
+  },
+  {
+   "id": "lca-value-skilled-migration-2026",
+   "date": "2026-01-09",
+   "kind": "peak_body",
+   "tag": "skilled",
+   "org": "Law Council of Australia",
+   "author": "Law Council of Australia (submission to the Joint Standing Committee on Migration)",
+   "url": "https://lawcouncil.au/resources/submissions/inquiry-into-the-value-of-skilled-migration-to-australia",
+   "title": {"vi": "Law Council: sáu nguyên tắc cho chương trình di trú tay nghề", "en": "Law Council: six principles for skilled migration", "zh": "澳洲律师协会：技术移民六项原则"},
+   "summary": {
+    "vi": ["Trong bài nộp cho Uỷ ban Thường trực Liên viện về Di trú, Law Council ủng hộ mục tiêu thu hút người có tay nghề cao để bù thiếu hụt lao động.", "Hội nhắc lại sáu nguyên tắc: lối đi rõ ràng lên thường trú cho diện độc lập và chủ bảo lãnh, bớt phụ thuộc danh sách 'thiếu hụt tay nghề' cứng nhắc, quy trình xét duyệt linh hoạt hơn.", "Ba nguyên tắc còn lại: chống bóc lột lao động di cư một cách đồng bộ, cho đoàn tụ gia đình thực chất, và giảm tồn đọng hồ sơ kéo dài."],
+    "en": ["In its submission to the Joint Standing Committee on Migration, the Law Council supports bringing in highly skilled people to fill shortages.", "It restates six principles: clear PR pathways for independent and employer-sponsored streams, less reliance on rigid 'skill shortage' lists, and more flexible processing rules.", "The rest: a joined-up response to migrant worker exploitation, meaningful family reunion, and faster action on chronic processing backlogs."],
+    "zh": ["澳洲律师协会在提交给移民联合常设委员会的意见中，支持引进高技能人才以填补短缺。", "它重申六项原则：独立和雇主担保类别有清晰的永居通道、减少对僵化“技能短缺”清单的依赖、更灵活的审理规则。", "其余三项：协同应对移民工人剥削、切实的家庭团聚，以及加快解决长期积压。"]
+   },
+   "why": {"vi": "Quan điểm của giới luật sư thường ảnh hưởng đến cách Quốc hội sửa luật.", "en": "The legal profession's view often shapes how Parliament amends the law.", "zh": "法律界意见常影响议会修法。"}
+  },
+  {
+   "id": "anu-permanent-program-2025",
+   "date": "2025-09-09",
+   "kind": "academic",
+   "tag": "skilled",
+   "org": "ANU Migration Hub; ANU School of Demography",
+   "author": "Prof Alan Gamlen, Emeritus Prof Peter McDonald",
+   "url": "https://policybrief.anu.edu.au/problems-with-australias-skilled-migration",
+   "title": {"vi": "Vấn đề của chương trình di trú thường trú và cách sửa", "en": "The problems with Australia's Permanent Migration Program", "zh": "澳洲永久移民计划的问题及对策"},
+   "summary": {
+    "vi": ["Hai giáo sư ANU tính rằng chỉ khoảng 12% chỗ trong chương trình thường trú dành cho người có tay nghề nộp từ nước ngoài. Tính cả người phụ thuộc, diện gia đình chiếm hơn 60%.", "Họ cho rằng người visa tạm trú (du học sinh, visa tốt nghiệp, working holiday) là nguồn lao động có tay nghề lớn nhưng hay bị hiểu sai. Người visa tốt nghiệp gặp vòng luẩn quẩn: cần việc tay nghề để lên PR, mà chủ lại ngại tuyển khi chưa có PR.", "Đề xuất: chỉ tính người nộp chính diện tay nghề vào chương trình thường trú, để mở lối rõ hơn từ tạm trú lên thường trú."],
+    "en": ["Two ANU professors estimate only about 12% of permanent places go to offshore skilled entrants; counting dependants, family migrants make up over 60%.", "They argue temporary migrants (students, graduates, working holiday makers) are a major, misunderstood source of skilled labour. Graduate visa holders face a Catch-22: they need skilled jobs for PR, but employers hesitate without PR.", "Proposal: count only Skilled stream primary applicants in the permanent program, opening clearer temporary-to-permanent pathways."],
+    "zh": ["两位澳国立大学教授估算，永久名额中只有约12%给海外技术移民；计入随行家属，家庭类移民占60%以上。", "他们认为临时移民（留学生、毕业生签证、打工度假者）是重要却常被误解的技术劳动力来源。毕业生签证持有人陷入两难：需要技术工作才能拿永居，雇主却不愿雇用无永居者。", "建议：永久移民计划只计技术类主申请人，为临时转永久开辟更清晰的通道。"]
+   },
+   "why": {"vi": "Liên quan trực tiếp đến du học sinh và người visa 485 đang tìm đường lên PR.", "en": "Directly relevant to students and 485 holders seeking PR.", "zh": "与寻求永居的留学生和485签证持有人直接相关。"}
+  }
+ ]
+}
