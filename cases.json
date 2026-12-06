@@ -1321,6 +1321,158 @@
      "gov": true
     }
    ]
+  },
+  {
+   "id": "eugowra-escort",
+   "year": "1862",
+   "place": {
+    "vi": "Eugowra Rocks, New South Wales",
+    "en": "Eugowra Rocks, New South Wales",
+    "zh": "新南威尔士州尤戈拉岩"
+   },
+   "emoji": "🪙",
+   "title": {
+    "vi": "Vụ cướp đoàn hộ tống vàng ở Eugowra, và tên cướp bị đày khỏi nước Úc",
+    "en": "The Eugowra gold escort robbery, and the bushranger exiled from Australia",
+    "zh": "尤戈拉黄金押运劫案，以及被流放出澳洲的丛林大盗"
+   },
+   "lede": {
+    "vi": "Ngày 15/6/1862, băng của Frank Gardiner, có cả Ben Hall và Johnny Gilbert, chặn đoàn xe hộ tống vàng gần Eugowra và lấy đi khoảng £14.000 vàng và tiền. Mười hai năm sau, Gardiner được tha với điều kiện phải rời khỏi các thuộc địa Úc mãi mãi.",
+    "en": "On 15 June 1862 Frank Gardiner's gang, including Ben Hall and Johnny Gilbert, held up the gold escort near Eugowra and took about £14,000 in gold and notes. Twelve years later Gardiner was freed on condition that he leave the Australian colonies for good.",
+    "zh": "1862年6月15日，弗兰克·加德纳的团伙（包括本·霍尔和约翰尼·吉尔伯特）在尤戈拉附近拦截黄金押运车队，抢走约14,000英镑的黄金和钞票。十二年后，加德纳获释，条件是永远离开澳洲各殖民地。"
+   },
+   "body": {
+    "vi": [
+     "Thời đó, vàng từ các mỏ quanh Forbes được chở về Sydney bằng xe ngựa có cảnh sát hộ tống. Băng cướp phục kích ở một khúc đường hẹp cạnh những tảng đá lớn. ⚠ Theo các tài liệu thứ cấp, phần lớn số vàng bị cảnh sát thu hồi khi đuổi kịp băng cướp gần Forbes, nhưng một phần chưa bao giờ được tìm thấy, và câu chuyện \"vàng chôn ở Eugowra\" vẫn được kể tới ngày nay.",
+     "Gardiner trốn lên Queensland, mở một cửa hàng ở Apis Creek. Đầu năm 1864, cảnh sát New South Wales tìm ra và bắt ông. Theo Phòng tranh Chân dung Quốc gia, bồi thẩm đoàn tha tội cố ý giết người nhưng kết tội hai tội khác, và ông bị tuyên tổng cộng 32 năm lao động khổ sai.",
+     "Năm 1872, luật sư bào chữa W.B. Dalley vận động kiến nghị xin khoan hồng. Năm 1874, Thống đốc Robinson cho rằng bản án quá nặng và thả Gardiner với điều kiện lưu đày. Quyết định gây tranh cãi dữ dội trong Hạ viện thuộc địa, góp phần làm chính phủ của Thủ hiến Henry Parkes sụp đổ. Gardiner sang San Francisco mở quán rượu; cuộc đời sau đó của ông phần lớn chỉ còn là lời đồn."
+    ],
+    "en": [
+     "At the time, gold from the fields around Forbes was carried to Sydney by coach under police escort. The gang ambushed it on a narrow stretch beside large boulders. ⚠ According to secondary accounts, police recovered much of the gold after catching up with the gang near Forbes, but some was never found, and tales of \"buried Eugowra gold\" are still told today.",
+     "Gardiner fled to Queensland and ran a store at Apis Creek. In early 1864 New South Wales police tracked him down and arrested him. According to the National Portrait Gallery, the jury acquitted him of wounding with intent to kill but convicted him of two other offences, and he received a cumulative 32 years' hard labour.",
+     "In 1872 his defence barrister W.B. Dalley organised petitions for mercy. In 1874 Governor Robinson judged the sentence harsh and released Gardiner on condition of exile. The decision sparked fierce debate in the colonial Legislative Assembly and contributed to the fall of Premier Henry Parkes's government. Gardiner went to San Francisco and ran a saloon; most of his later life is rumour."
+    ],
+    "zh": [
+     "当时，福布斯一带金矿的黄金由警察护送的马车运往悉尼。团伙在巨石旁的一段窄路上设伏。⚠ 据二手资料，警方在福布斯附近追上团伙后追回了大部分黄金，但有一部分始终没有找到，“尤戈拉埋金”的传说至今仍在流传。",
+     "加德纳逃到昆士兰，在阿皮斯溪开了一家店。1864年初，新南威尔士警方找到并逮捕了他。据国家肖像馆，陪审团裁定他蓄意杀人伤害罪不成立，但认定另外两项罪名成立，他被判累计32年苦役。",
+     "1872年，他的辩护律师W.B.达利发起请愿，请求宽恕。1874年，罗宾逊总督认为判决过重，以流放为条件释放了加德纳。这一决定在殖民地立法议会引发激烈争论，并促成了亨利·帕克斯总理政府的倒台。加德纳去了旧金山开酒馆；他后来的人生大多只是传闻。"
+    ]
+   },
+   "lesson": {
+    "vi": "Một bản án, một lời khoan hồng và một cuộc khủng hoảng chính trị: câu chuyện cho thấy quyền ân xá luôn gắn với dư luận và trách nhiệm chính trị.",
+    "en": "A sentence, an act of mercy and a political crisis: the case shows how the power to pardon is always tied to public opinion and political accountability.",
+    "zh": "一项判决、一次宽恕和一场政治危机：此案说明赦免权始终与舆论和政治问责相连。"
+   },
+   "src": [
+    {
+     "t": "National Portrait Gallery: Frank Gardiner",
+     "u": "https://portrait.gov.au/people/frank-gardiner-1830",
+     "gov": true
+    },
+    {
+     "t": "⚠ Australian Dictionary of Biography (ANU): Francis Gardiner",
+     "u": "https://adb.anu.edu.au/biography/gardiner-francis-frank-3589",
+     "gov": false
+    }
+   ]
+  },
+  {
+   "id": "great-bookie-robbery",
+   "year": "1976",
+   "place": {
+    "vi": "Victoria Club, Melbourne",
+    "en": "Victoria Club, Melbourne",
+    "zh": "墨尔本维多利亚俱乐部"
+   },
+   "emoji": "💼",
+   "title": {
+    "vi": "Vụ cướp nhà cái lớn nhất: băng cướp thuê sẵn văn phòng ngay trong toà nhà",
+    "en": "The Great Bookie Robbery: the gang that rented an office in the same building",
+    "zh": "大庄家劫案：在同一栋楼里租好办公室的劫匪"
+   },
+   "lede": {
+    "vi": "Ngày 21/4/1976, một băng có vũ trang ập vào Victoria Club ở Melbourne, nơi các nhà cái cá cược tập trung thanh toán sau kỳ nghỉ lễ Phục sinh. Theo Lưu trữ Phim và Âm thanh Quốc gia (NFSA), số tiền ước tính khoảng 16 triệu đô và chưa bao giờ được thu hồi.",
+    "en": "On 21 April 1976 an armed gang burst into the Victoria Club in Melbourne, where bookmakers gathered to settle up after the Easter racing. According to the National Film and Sound Archive (NFSA), the take was estimated at about $16 million and was never recovered.",
+    "zh": "1976年4月21日，一个武装团伙闯入墨尔本维多利亚俱乐部，当时庄家们在复活节赛马后聚集在那里结算。据国家影音档案馆（NFSA），被劫金额估计约1,600万澳元，且从未追回。"
+   },
+   "body": {
+    "vi": [
+     "Theo NFSA, băng cướp thuê sẵn một văn phòng trong cùng toà nhà. Vì vậy chúng không cần xe tẩu thoát: chỉ cần mang tiền lên vài tầng lầu, cất vào két sắt, rồi chờ mọi chuyện lắng xuống. Lực lượng cảnh sát lục soát đường phố bên ngoài, trong khi tiền nằm ngay trên đầu họ.",
+     "⚠ Con số thiệt hại là điều gây tranh cãi lâu nhất: các báo cáo thời đó nêu số thấp hơn nhiều, vì tiền mặt của nhà cái không phải lúc nào cũng được khai báo đầy đủ. Đó là lý do các ước tính dao động rất lớn.",
+     "NFSA cho biết một người bị buộc tội nhưng sau đó được tuyên trắng án; tiền không bao giờ được tìm thấy. Vụ án trở thành đề tài của sách, phim truyền hình và phim tài liệu, và vẫn thường được gọi là vụ cướp táo bạo nhất lịch sử Melbourne."
+    ],
+    "en": [
+     "According to the NFSA, the gang had rented an office in the same building. So they needed no getaway car: they simply carried the money up a few floors, locked it in a safe and waited for things to calm down. Police searched the streets outside while the money sat right above their heads.",
+     "⚠ The size of the haul is the longest-running argument: reports at the time gave far lower figures, because bookmakers' cash wasn't always fully declared. That is why estimates vary so widely.",
+     "The NFSA says one man was charged but later acquitted; the money was never found. The case has inspired books, television and documentaries, and is still often called the most audacious robbery in Melbourne's history."
+    ],
+    "zh": [
+     "据NFSA，劫匪事先在同一栋楼里租了一间办公室。因此他们不需要逃跑的车：只需把钱搬上几层楼，锁进保险柜，然后等风头过去。警察在外面的街道搜查，而钱就在他们头顶上。",
+     "⚠ 被劫金额是争论最久的问题：当时的报道数字要低得多，因为庄家的现金并不总是如实申报。这就是估计差距很大的原因。",
+     "NFSA称，有一人被起诉但后来被判无罪；钱始终没有找到。此案启发了书籍、电视剧和纪录片，至今常被称为墨尔本历史上最大胆的抢劫案。"
+    ]
+   },
+   "lesson": {
+    "vi": "Tiền mặt không khai báo vừa khó bảo vệ vừa khó đòi lại: minh bạch tài chính cũng là một lớp an ninh.",
+    "en": "Undeclared cash is hard to protect and harder to recover: financial transparency is a layer of security too.",
+    "zh": "未申报的现金难以保护，更难追回：财务透明本身也是一道安全防线。"
+   },
+   "src": [
+    {
+     "t": "National Film and Sound Archive: Great Bookie Robbery",
+     "u": "https://www.nfsa.gov.au/collection/curated/asset/102149-great-bookie-robbery",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "last-thylacine",
+   "year": "1936",
+   "place": {
+    "vi": "Vườn thú Beaumaris, Hobart, Tasmania",
+    "en": "Beaumaris Zoo, Hobart, Tasmania",
+    "zh": "塔斯马尼亚州霍巴特博马里斯动物园"
+   },
+   "emoji": "🐅",
+   "title": {
+    "vi": "Con hổ Tasmania cuối cùng: được bảo vệ 59 ngày trước khi chết",
+    "en": "The last Tasmanian tiger: protected 59 days before it died",
+    "zh": "最后一只塔斯马尼亚虎：死前59天才受到保护"
+   },
+   "lede": {
+    "vi": "Theo Bảo tàng Quốc gia Úc, con thylacine (hổ Tasmania) cuối cùng được biết tới chết ngày 7/9/1936 ở vườn thú Beaumaris, Hobart, chỉ 59 ngày sau khi loài này được pháp luật bảo vệ. Loài này chính thức bị coi là tuyệt chủng từ năm 1986.",
+    "en": "According to the National Museum of Australia, the last known thylacine (Tasmanian tiger) died on 7 September 1936 at Beaumaris Zoo in Hobart, just 59 days after the species was granted legal protection. It has been officially extinct since 1986.",
+    "zh": "据澳大利亚国家博物馆，已知最后一只袋狼（塔斯马尼亚虎）于1936年9月7日死于霍巴特博马里斯动物园，距离该物种获得法律保护仅59天。该物种自1986年起被正式宣布灭绝。"
+   },
+   "body": {
+    "vi": [
+     "Từ năm 1888 tới 1909, chính quyền Tasmania trả tiền thưởng £1 cho mỗi con trưởng thành bị giết và 10 shilling cho mỗi con non, vì cho rằng chúng hại cừu. Bảo tàng Quốc gia ghi nhận hơn 2.180 khoản thưởng đã được trả. Mất môi trường sống và bệnh tật cũng góp phần làm loài này suy giảm.",
+     "Con vật cuối cùng có lẽ chết vì bị phơi lạnh và thiếu chăm sóc. Bảo tàng Quốc gia cũng lưu ý một nghiên cứu năm 2022 xác nhận chuyện con cuối cùng là con đực tên \"Benjamin\" chỉ là huyền thoại.",
+     "Nhiều đoàn thám hiểm đã đi tìm, và người dân vẫn báo cáo nhìn thấy hổ Tasmania, nhưng chưa có bằng chứng thuyết phục nào cho thấy loài này còn sống. Câu chuyện vẫn được kể như một bài học về việc bảo vệ đến quá muộn."
+    ],
+    "en": [
+     "From 1888 to 1909 the Tasmanian Government paid a bounty of £1 per adult and 10 shillings per juvenile, believing thylacines killed sheep. The National Museum records more than 2,180 bounties paid. Habitat loss and disease also drove the decline.",
+     "The last animal probably died from exposure and neglect. The National Museum also notes a 2022 study confirmed that the story of the last thylacine being a male called \"Benjamin\" is a myth.",
+     "Many expeditions have searched, and people still report sightings, but there is no conclusive evidence the species survives. The story is still told as a lesson about protection that came too late."
+    ],
+    "zh": [
+     "1888年至1909年，塔斯马尼亚政府认为袋狼会咬死羊，对每只成年袋狼悬赏1英镑、幼崽10先令。国家博物馆记录共发放了2,180多笔赏金。栖息地丧失和疾病也加速了它们的衰退。",
+     "最后那只袋狼可能死于受冻和照料不周。国家博物馆还指出，2022年的一项研究证实，“最后一只是名叫本杰明的雄性”只是个传说。",
+     "许多探险队曾去寻找，至今仍有人报告目击，但没有确凿证据表明该物种仍然存活。这个故事一直被当作“保护来得太晚”的教训。"
+    ]
+   },
+   "lesson": {
+    "vi": "Luật bảo vệ chỉ có ý nghĩa khi đến kịp lúc: chính sách công cần dựa trên bằng chứng trước khi quá muộn.",
+    "en": "Protection laws only matter if they come in time: public policy needs to act on evidence before it's too late.",
+    "zh": "保护法只有及时才有意义：公共政策要在为时已晚之前依据证据行动。"
+   },
+   "src": [
+    {
+     "t": "National Museum of Australia: Extinction of the thylacine",
+     "u": "https://www.nma.gov.au/defining-moments/resources/extinction-of-thylacine",
+     "gov": true
+    }
+   ]
   }
  ]
 }
