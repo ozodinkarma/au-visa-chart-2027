@@ -72,6 +72,42 @@
     {"scene": "park", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Hồ bơi công cộng có lớp cho người lớn đó. Không bao giờ là muộn!", "en": "The public pool runs adult classes. Never too late!", "zh": "公共泳池有成人班。永远不嫌晚！"}},
     {"scene": "beach", "chars": ["ba", "be", "kiki"], "who": 1, "say": {"vi": "Ba bơi được hai mươi lăm mét rồi! Con tặng ba giấy khen nè!", "en": "Dad swam twenty-five metres! Here's your certificate!", "zh": "爸爸能游二十五米啦！这是给你的奖状！"}, "props": ["flags", "heart"]}
    ],
-   "moral": {"vi": "Học bơi giúp cả nhà an toàn ở biển Úc. Luôn bơi giữa hai lá cờ đỏ vàng.", "en": "Swimming skills keep the whole family safe at Aussie beaches. Always swim between the red and yellow flags.", "zh": "会游泳能让全家在澳洲海边更安全。始终在红黄旗之间游泳。"}}
+   "moral": {"vi": "Học bơi giúp cả nhà an toàn ở biển Úc. Luôn bơi giữa hai lá cờ đỏ vàng.", "en": "Swimming skills keep the whole family safe at Aussie beaches. Always swim between the red and yellow flags.", "zh": "会游泳能让全家在澳洲海边更安全。始终在红黄旗之间游泳。"}},
+  {"id": "night-noise",
+   "title": {"vi": "Tiếng động trên trần nhà", "en": "The noise in the ceiling", "zh": "天花板上的声音"},
+   "panels": [
+    {"scene": "night", "chars": ["noi", "be"], "who": 0, "say": {"vi": "Bin ơi, trên trần có ai chạy thình thịch kìa!", "en": "Bin, someone's thumping around in the ceiling!", "zh": "小斌，天花板上有人在咚咚跑！"}},
+    {"scene": "night", "chars": ["ba", "noi"], "who": 0, "say": {"vi": "Để ba lấy đèn pin lên xem... Mắt to tròn đang nhìn ba!", "en": "Let me get a torch... Big round eyes are staring at me!", "zh": "我拿手电上去看看……一双大圆眼睛在盯着我！"}},
+    {"scene": "home", "chars": ["roo", "ba"], "who": 0, "say": {"vi": "Đó là thú có túi possum. Nó được bảo vệ, hãy gọi người bắt có giấy phép.", "en": "That's a possum. They're protected, so call a licensed catcher.", "zh": "那是负鼠，受保护，请找持证人员来处理。"}},
+    {"scene": "park", "chars": ["noi", "be", "kiki"], "who": 2, "props": ["heart"], "say": {"vi": "Giờ possum sống trong hộp gỗ ngoài vườn, còn bà ngủ ngon!", "en": "Now the possum lives in a nest box in the garden, and Grandma sleeps well!", "zh": "现在负鼠住在花园的木箱里，奶奶也睡得香了！"}}
+   ],
+   "moral": {"vi": "Possum là động vật bản địa được bảo vệ. Muốn di dời phải theo quy định của bang.", "en": "Possums are protected native animals. Relocating one must follow state rules.", "zh": "负鼠是受保护的本土动物，迁移须遵守州规定。"}},
+  {"id": "sunscreen",
+   "title": {"vi": "Kem chống nắng", "en": "Sunscreen", "zh": "防晒霜"},
+   "panels": [
+    {"scene": "beach", "chars": ["be", "me"], "who": 0, "props": ["flags"], "say": {"vi": "Mẹ ơi, trời mát mà, không cần bôi kem đâu!", "en": "Mum, it's cool today, no need for sunscreen!", "zh": "妈妈，今天很凉快，不用涂防晒了！"}},
+    {"scene": "beach", "chars": ["kiki", "be"], "who": 0, "props": ["flags"], "say": {"vi": "Mát nhưng chỉ số UV vẫn cao đấy! Bôi kem, đội mũ, mặc áo!", "en": "It's cool but the UV is still high! Sunscreen, hat, shirt!", "zh": "虽然凉快，紫外线还是很强！涂防晒、戴帽子、穿衣服！"}},
+    {"scene": "beach", "chars": ["ba", "roo"], "who": 0, "props": ["flags"], "say": {"vi": "Ba bôi rồi, nhưng quên bôi lại sau khi bơi...", "en": "I put some on, but forgot to reapply after swimming...", "zh": "我涂过了，可游完泳忘了补涂……"}},
+    {"scene": "home", "chars": ["ba", "be", "me"], "who": 1, "say": {"vi": "Ba ơi, ba giống con tôm hùm! Lần sau bôi lại mỗi hai tiếng nhé!", "en": "Dad, you look like a lobster! Reapply every two hours next time!", "zh": "爸爸，你像只龙虾！下次每两小时补涂一次！"}}
+   ],
+   "moral": {"vi": "Ở Úc, kiểm tra chỉ số UV mỗi ngày. Từ mức 3 trở lên là cần chống nắng, kể cả khi trời mát.", "en": "In Australia, check the UV index daily. At 3 or above you need sun protection, even on cool days.", "zh": "在澳洲每天查看紫外线指数。达到3或以上就需要防晒，即使天气凉爽。"}},
+  {"id": "library-card",
+   "title": {"vi": "Thẻ thư viện", "en": "The library card", "zh": "图书馆借书证"},
+   "panels": [
+    {"scene": "school", "chars": ["be", "noi"], "who": 0, "say": {"vi": "Bà ơi, con có thẻ thư viện rồi! Mượn sách miễn phí!", "en": "Grandma, I got a library card! Free books!", "zh": "奶奶，我办了借书证！借书免费！"}},
+    {"scene": "shop", "chars": ["noi", "kiki"], "who": 0, "say": {"vi": "Miễn phí thật à? Có sách tiếng Việt không con?", "en": "Really free? Do they have Vietnamese books?", "zh": "真的免费？有越南文书吗？"}},
+    {"scene": "school", "chars": ["kiki", "noi"], "who": 0, "say": {"vi": "Có sách tiếng Việt, lớp tiếng Anh, cả Wi-Fi và giờ kể chuyện nữa!", "en": "Vietnamese books, English classes, Wi-Fi and story time too!", "zh": "有越南文书、英语班、Wi-Fi，还有故事会！"}},
+    {"scene": "home", "chars": ["noi", "be", "ba"], "who": 0, "props": ["heart"], "say": {"vi": "Bà mượn mười cuốn truyện kiếm hiệp. Tuần này đừng ai làm phiền bà!", "en": "I borrowed ten martial-arts novels. Nobody disturb me this week!", "zh": "我借了十本武侠小说。这周谁都别打扰我！"}}
+   ],
+   "moral": {"vi": "Thư viện công cộng ở Úc miễn phí cho cư dân, nhiều nơi có sách tiếng Việt và tiếng Trung.", "en": "Australian public libraries are free for residents, and many have Vietnamese and Chinese books.", "zh": "澳洲公共图书馆对居民免费，很多馆藏有越南文和中文图书。"}},
+  {"id": "thanks-driver",
+   "title": {"vi": "Cảm ơn bác tài", "en": "Thanks, driver", "zh": "谢谢司机"},
+   "panels": [
+    {"scene": "road", "chars": ["be", "ba"], "who": 0, "say": {"vi": "Ba ơi, sao ai xuống xe buýt cũng nói 'Thanks, driver'?", "en": "Dad, why does everyone say 'Thanks, driver' getting off the bus?", "zh": "爸爸，为什么大家下公交车都说“谢谢司机”？"}},
+    {"scene": "road", "chars": ["roo", "be"], "who": 0, "say": {"vi": "Ở Úc, cảm ơn tài xế là phép lịch sự quen thuộc đấy!", "en": "In Australia, thanking the driver is a friendly habit!", "zh": "在澳洲，向司机道谢是常见的礼貌！"}},
+    {"scene": "road", "chars": ["ba", "kiki"], "who": 0, "say": {"vi": "Vậy ba sẽ nói thật to: Cảm ơn bác tài nhiều lắm ạ!", "en": "Then I'll say it loudly: Thank you very much, driver!", "zh": "那我要大声说：非常感谢司机师傅！"}},
+    {"scene": "road", "chars": ["ba", "be", "noi"], "who": 1, "props": ["heart"], "say": {"vi": "Bác tài cười và vẫy tay. Mai ba lại muốn đi xe buýt!", "en": "The driver smiled and waved. Now Dad wants to catch the bus again tomorrow!", "zh": "司机笑着挥手。爸爸明天还想坐公交车！"}}
+   ],
+   "moral": {"vi": "Một lời cảm ơn nhỏ giúp mình hoà nhập và làm ngày của người khác vui hơn.", "en": "A small thank-you helps you fit in and brightens someone's day.", "zh": "一句小小的谢谢能帮你融入，也让别人一天更开心。"}}
  ]
 }
