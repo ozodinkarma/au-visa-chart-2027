@@ -1368,15 +1368,15 @@ elif page == "tuvi":
         st.session_state["xs_seen"] = _xt
         _fx = FORT.get(n, {}) if n else {}
         _lines = []
-        for _v in loc(_fx.get("verse", {})).split("\n"):
+        for _v in (_fx.get("verse") or {}).get(lang, "").split("\n"):
             if _v.strip():
                 _lines.append({"t": _v.strip(), "k": "v"})
-        _gi = loc(_fx.get("giai", {})) or loc(_fx.get("meaning", {}))
+        _gi = (_fx.get("giai") or {}).get(lang, "") or (_fx.get("meaning") or {}).get(lang, "")
         for _v in (_gi.split("\n") if "\n" in _gi else re.split(r"(?<=[.!?。；;])\s*", _gi)):
             _v = _v.strip()
             if _v:
                 _lines.append({"t": _v[1:].strip(), "k": "q"} if _v.startswith("»") else {"t": _v, "k": "l"})
-        _sd = json.dumps({"rank": loc(_fx.get("rank", {})), "lines": _lines}, ensure_ascii=False).replace("</", "<\\/")
+        _sd = json.dumps({"rank": (_fx.get("rank") or {}).get(lang, ""), "lines": _lines}, ensure_ascii=False).replace("</", "<\\/")
         anim = (HERE / "xam_scene.html").read_text(encoding="utf-8").replace("__N__", str(n or 0)).replace("__T__", str(_run)).replace("__L__", lang).replace("__D__", _sd) + f"<!-- {_xt} -->"
         _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html
         _frame(anim, height=430)
