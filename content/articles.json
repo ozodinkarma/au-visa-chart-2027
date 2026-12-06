@@ -445,9 +445,995 @@
   "austrade_agritech": {
    "title": "Austrade: Opportunities for Australian agritech to address climate risks in Vietnam",
    "url": "https://www.austrade.gov.au/en/news-and-analysis/news/opportunities-for-australian-agritech-to-address-climate-risks-in-Vietnam"
+  },
+  "ha_870": {
+   "title": "Home Affairs: Sponsored Parent (Temporary) visa 870",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/sponsored-parent-temporary-870"
+  },
+  "daff_prawns": {
+   "title": "DAFF: Prawn imports and biosecurity",
+   "url": "https://www.agriculture.gov.au/biosecurity-trade/policy/risk-analysis/animal/prawns/prawn-imports-and-biosecurity"
+  },
+  "daff_bicon": {
+   "title": "DAFF: BICON, Australian biosecurity import conditions",
+   "url": "https://bicon.agriculture.gov.au/"
+  },
+  "firb": {
+   "title": "Australian Government: Foreign investment in Australia (FIRB)",
+   "url": "https://foreigninvestment.gov.au/"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-parent",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "heart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Bảo lãnh cha mẹ từ Việt Nam: 8.500 chỗ năm 2025–26, nhưng 161.240 hồ sơ đang chờ",
+    "en": "Sponsoring parents from Vietnam: 8,500 places in 2025–26, but 161,240 applications waiting",
+    "zh": "从越南担保父母：2025–26年8,500个名额，但有161,240份申请在排队"
+   },
+   "lede": {
+    "vi": "Báo cáo Chương trình Di cư 2025–26 của Bộ Nội vụ cho thấy diện Cha mẹ có 8.500 chỗ (6.800 diện đóng phí cao, 1.700 diện thường), trong khi số hồ sơ cha mẹ đang chờ xử lý tới 30/6/2026 là 161.240.",
+    "en": "Home Affairs' 2025–26 Migration Program report shows 8,500 Parent places (6,800 Contributory, 1,700 Non-Contributory), while 161,240 parent applications were on hand at 30 June 2026.",
+    "zh": "内政部2025–26年移民计划报告显示，父母类别名额为8,500个（缴费类6,800个、非缴费类1,700个），而截至2026年6月30日待处理的父母申请达161,240份。"
+   },
+   "body": {
+    "vi": [
+     "Với nhiều gia đình Việt ở Úc, ông bà là \"hạ tầng mềm\" của kinh tế gia đình: trông cháu để bố mẹ đi làm ca, mở tiệm, chạy xe hay làm ở nhà máy. Năm 2025–26, công dân Việt Nam nhận 3.133 chỗ diện Gia đình, nhiều hơn diện Tay nghề (2.541). Việt Nam xếp hạng 8 trong mười quốc gia có nhiều chỗ thường trú nhất.",
+     "Nhưng con số cả nước cho thấy hàng chờ rất dài: năm 2025–26 có 15.295 hồ sơ cha mẹ mới (giảm từ 18.434 năm trước), trong khi chỉ có 8.500 chỗ. Tỷ lệ cấp của diện này là 95,2%, nghĩa là hồ sơ hợp lệ thường được cấp, chỉ là phải chờ tới lượt. Diện đóng phí cao (contributory) thường được xử lý nhanh hơn diện thường, nhưng chi phí cao hơn nhiều.",
+     "Trong lúc chờ, nhiều gia đình dùng visa du lịch hoặc visa tạm trú cho cha mẹ (Sponsored Parent, subclass 870). Mỗi lựa chọn có điều kiện riêng về bảo lãnh, bảo hiểm y tế và tài chính. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "For many Vietnamese families in Australia, grandparents are the household's soft infrastructure: minding grandchildren so parents can work shifts, run a shop, drive or work in a factory. In 2025–26 Vietnamese citizens received 3,133 Family stream places, more than the Skill stream (2,541). Vietnam ranked 8th among the top ten countries for permanent places.",
+     "The national numbers show a long queue: 15,295 new parent applications were lodged in 2025–26 (down from 18,434), against just 8,500 places. The grant rate was 95.2%, so valid applications are usually granted; the wait is for a place. Contributory visas are generally processed faster than non-contributory ones, but cost far more.",
+     "While waiting, many families use visitor visas or the temporary Sponsored Parent visa (subclass 870). Each option has its own rules on sponsorship, health insurance and finances. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "对许多在澳越南家庭来说，祖父母是家庭经济的“软基础设施”：帮忙带孙辈，让父母能倒班、开店、开车或在工厂上班。2025–26年越南公民获得家庭类永居名额3,133个，多于技术类（2,541个）。越南在永居名额最多的前十个国家中排名第8。",
+     "全国数据显示队伍很长：2025–26年新递交父母申请15,295份（前一年为18,434份），而名额只有8,500个。获批率为95.2%，即合格申请通常会获批，只是需要排队等名额。缴费类签证一般比非缴费类处理更快，但费用高得多。",
+     "等待期间，许多家庭为父母申请旅游签证或临时担保父母签证（870类）。每种选择在担保、医疗保险和财务方面都有各自要求。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Diện cha mẹ có tỷ lệ cấp cao nhưng hàng chờ dài gấp nhiều lần số chỗ mỗi năm; hãy lên kế hoạch sớm.",
+    "en": "Parent visas have a high grant rate but a queue many times the yearly places; plan early.",
+    "zh": "父母签证获批率高，但排队人数是每年名额的许多倍；请尽早规划。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Chỗ diện Cha mẹ 2025–26",
+      "en": "Parent places 2025–26",
+      "zh": "2025–26父母名额"
+     },
+     "value": {
+      "vi": "8.500",
+      "en": "8,500",
+      "zh": "8,500"
+     }
+    },
+    {
+     "label": {
+      "vi": "Hồ sơ đang chờ (30/6/2026)",
+      "en": "Applications on hand (30 Jun 2026)",
+      "zh": "待处理申请（2026/6/30）"
+     },
+     "value": {
+      "vi": "161.240",
+      "en": "161,240",
+      "zh": "161,240"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tỷ lệ cấp",
+      "en": "Grant rate",
+      "zh": "获批率"
+     },
+     "value": {
+      "vi": "95,2%",
+      "en": "95.2%",
+      "zh": "95.2%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chỗ diện Gia đình cho người Việt",
+      "en": "Family places to Vietnamese",
+      "zh": "越南人家庭类名额"
+     },
+     "value": {
+      "vi": "3.133",
+      "en": "3,133",
+      "zh": "3,133"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Con là công dân hoặc thường trú nhân đủ điều kiện",
+     "en": "Child is an eligible citizen or PR",
+     "zh": "子女为合格公民或永居"
+    },
+    {
+     "vi": "Chọn diện: thường, đóng phí cao, hay tạm trú 870",
+     "en": "Choose: non-contributory, contributory or 870",
+     "zh": "选择：非缴费、缴费或870临时"
+    },
+    {
+     "vi": "Chuẩn bị bảo lãnh, sức khoẻ, tài chính",
+     "en": "Prepare sponsorship, health and finances",
+     "zh": "准备担保、体检和财务"
+    },
+    {
+     "vi": "Nộp hồ sơ và chờ tới lượt",
+     "en": "Lodge and wait for a place",
+     "zh": "递交并排队等名额"
+    }
+   ],
+   "src": [
+    "ha_prog",
+    "ha_870",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-regional",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "map",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa vùng miền cho người Việt: 424 chỗ năm 2024–25, và con đường 491 → 191",
+    "en": "Regional visas for Vietnamese: 424 places in 2024–25, and the 491 → 191 path",
+    "zh": "越南人的偏远地区签证：2024–25年424个名额，以及491→191路径"
+   },
+   "lede": {
+    "vi": "Theo hồ sơ quốc gia Việt Nam của Bộ Nội vụ, người Việt nhận 424 chỗ thường trú diện Vùng miền năm 2024–25, giảm từ 529 (2022–23) và 489 (2023–24). Cả nước có 33.000 chỗ Vùng miền trong năm 2025–26.",
+    "en": "Home Affairs' Vietnam country profile shows Vietnamese received 424 Regional places in 2024–25, down from 529 (2022–23) and 489 (2023–24). Nationally there were 33,000 Regional places in 2025–26.",
+    "zh": "据内政部越南国家概况，2024–25年越南人获得偏远地区类名额424个，低于2022–23年的529个和2023–24年的489个。2025–26年全国偏远地区名额为33,000个。"
+   },
+   "body": {
+    "vi": [
+     "Trong 33.000 chỗ Vùng miền năm 2025–26, phần lớn (28.007) là visa Skilled Work Regional, tức chủ yếu visa 491 do bang hoặc người thân ở vùng miền bảo lãnh. Visa 491 là visa tạm trú 5 năm: người giữ visa phải sống, làm việc và học tập ở khu vực được chỉ định là vùng miền.",
+     "Sau ít nhất 3 năm sống và làm việc ở vùng miền và đáp ứng điều kiện thu nhập, người giữ 491 có thể xin thường trú 191. Với doanh nghiệp giao thương Úc–Việt ở các thành phố như Cairns, Townsville, Darwin, Toowoomba hay Wagga Wagga, đây là cách giữ người có tay nghề lâu dài: nông nghiệp, chế biến thực phẩm, du lịch, xây dựng và chăm sóc người cao tuổi.",
+     "Vùng miền không chỉ là nông thôn: theo định nghĩa của Bộ Nội vụ, nhiều thành phố như Perth, Adelaide, Gold Coast hay Hobart cũng thuộc diện vùng miền. Danh sách mã bưu điện và điều kiện thay đổi theo thời gian, nên luôn kiểm tra trang Bộ Nội vụ. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "Of the 33,000 Regional places in 2025–26, most (28,007) were Skilled Work Regional visas, mainly the 491 nominated by a state or sponsored by a relative in a regional area. The 491 is a five-year provisional visa: holders must live, work and study in a designated regional area.",
+     "After at least three years living and working regionally and meeting the income requirement, 491 holders may apply for the permanent 191. For Australia–Vietnam businesses in places like Cairns, Townsville, Darwin, Toowoomba or Wagga Wagga, this is a way to keep skilled staff long term: agriculture, food processing, tourism, construction and aged care.",
+     "Regional doesn't only mean rural: under Home Affairs' definitions, cities such as Perth, Adelaide, the Gold Coast and Hobart are also regional. Postcode lists and requirements change, so always check the Home Affairs website. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "2025–26年的33,000个偏远地区名额中，大部分（28,007个）是Skilled Work Regional签证，主要是州担保或偏远地区亲属担保的491签证。491是五年期临时签证：持有人必须在指定偏远地区生活、工作和学习。",
+     "在偏远地区生活和工作至少三年并满足收入要求后，491持有人可申请191永居。对于凯恩斯、汤斯维尔、达尔文、图文巴或沃加沃加等地的澳越贸易企业来说，这是长期留住技术人员的途径：农业、食品加工、旅游、建筑和养老护理。",
+     "偏远地区不只是乡村：按内政部定义，珀斯、阿德莱德、黄金海岸和霍巴特等城市也属于偏远地区。邮编名单和要求会变，请随时查看内政部网站。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Số chỗ Vùng miền cho người Việt đang giảm nhẹ; con đường 491 → 191 đòi hỏi cam kết sống ở vùng miền ít nhất 3 năm.",
+    "en": "Regional places for Vietnamese are edging down; the 491 → 191 path needs at least three years' regional commitment.",
+    "zh": "越南人的偏远地区名额略有下降；491→191路径需要在偏远地区至少生活三年。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Chỗ Vùng miền cho người Việt 2024–25",
+      "en": "Regional places to Vietnamese 2024–25",
+      "zh": "2024–25越南人偏远名额"
+     },
+     "value": {
+      "vi": "424",
+      "en": "424",
+      "zh": "424"
+     }
+    },
+    {
+     "label": {
+      "vi": "Năm 2022–23",
+      "en": "In 2022–23",
+      "zh": "2022–23年"
+     },
+     "value": {
+      "vi": "529",
+      "en": "529",
+      "zh": "529"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chỗ Vùng miền cả nước 2025–26",
+      "en": "National Regional places 2025–26",
+      "zh": "2025–26全国偏远名额"
+     },
+     "value": {
+      "vi": "33.000",
+      "en": "33,000",
+      "zh": "33,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Trong đó Skilled Work Regional",
+      "en": "Of which Skilled Work Regional",
+      "zh": "其中Skilled Work Regional"
+     },
+     "value": {
+      "vi": "28.007",
+      "en": "28,007",
+      "zh": "28,007"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn nghề và vùng phù hợp",
+     "en": "Pick an occupation and region",
+     "zh": "选择职业和地区"
+    },
+    {
+     "vi": "Được bang hoặc người thân bảo lãnh 491",
+     "en": "Get a 491 nomination or family sponsor",
+     "zh": "获得491州担保或亲属担保"
+    },
+    {
+     "vi": "Sống, làm việc ở vùng miền 3 năm",
+     "en": "Live and work regionally for 3 years",
+     "zh": "在偏远地区生活工作3年"
+    },
+    {
+     "vi": "Xin thường trú 191",
+     "en": "Apply for the permanent 191",
+     "zh": "申请191永居"
+    }
+   ],
+   "src": [
+    "ha_vnprofile",
+    "ha_prog",
+    "ha_491",
+    "ha_191",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-visitors",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "globe",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa du lịch cho người Việt giảm gần một nửa trong hai năm: 59.816 visa năm 2024–25",
+    "en": "Visitor visas for Vietnamese nearly halved in two years: 59,816 grants in 2024–25",
+    "zh": "两年内越南人旅游签证几乎减半：2024–25年获签59,816份"
+   },
+   "lede": {
+    "vi": "Hồ sơ quốc gia Việt Nam của Bộ Nội vụ ghi nhận số visa du khách cấp cho công dân Việt Nam giảm từ 113.592 (2022–23) xuống 105.810 (2023–24) và 59.816 (2024–25). Thứ hạng Việt Nam về visa du khách tụt từ 12 xuống 17.",
+    "en": "Home Affairs' Vietnam country profile shows visitor visa grants to Vietnamese citizens fell from 113,592 (2022–23) to 105,810 (2023–24) and 59,816 (2024–25). Vietnam's rank for visitor visas slid from 12th to 17th.",
+    "zh": "内政部越南国家概况显示，向越南公民发放的访客签证从2022–23年的113,592份降至2023–24年的105,810份，再降至2024–25年的59,816份。越南的访客签证排名从第12位降至第17位。"
+   },
+   "body": {
+    "vi": [
+     "Năm 2022–23 là năm \"bù\" sau đại dịch, khi nhiều gia đình dồn chuyến thăm thân. Theo hồ sơ thị trường Việt Nam năm 2025 của Tourism Research Australia (Austrade), khoảng một nửa du khách Việt tới Úc là để thăm bạn bè và người thân. Vì vậy, số visa du khách gắn chặt với cộng đồng người Việt ở Úc, không chỉ với du lịch nghỉ dưỡng.",
+     "Hồ sơ không giải thích nguyên nhân giảm. Điều có thể nói chắc là mỗi chuyến thăm thân hay đi công tác đều tạo việc làm: hướng dẫn viên nói tiếng Việt, đại lý du lịch, nhà hàng, khách sạn, dịch vụ đưa đón sân bay. Nhiều doanh nghiệp nhỏ của người Việt ở Sydney, Melbourne và Brisbane sống nhờ dòng khách này.",
+     "Nếu mời người thân sang chơi, hãy chuẩn bị thư mời, chứng minh tài chính và lý do quay về Việt Nam rõ ràng; mỗi hồ sơ được xét theo hoàn cảnh riêng. Visa du lịch không cho phép làm việc. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "2022–23 was a post-pandemic catch-up year, when many families bunched up their visits. Tourism Research Australia's 2025 Vietnam market profile (Austrade) shows about half of Vietnamese visitors come to see friends and relatives. So visitor numbers are tied closely to the Vietnamese community in Australia, not just to holiday travel.",
+     "The profile doesn't explain the fall. What is clear is that every family visit or business trip creates work: Vietnamese-speaking guides, travel agents, restaurants, hotels and airport transfers. Many small Vietnamese businesses in Sydney, Melbourne and Brisbane rely on these visitors.",
+     "If you invite relatives, prepare an invitation letter, evidence of funds and clear reasons to return to Vietnam; each application is assessed on its own facts. Visitor visas don't allow work. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "2022–23年是疫情后的“补偿”年，许多家庭集中探亲。据澳大利亚旅游研究局（Austrade）2025年越南市场概况，约一半越南访客来澳是为了探亲访友。因此访客签证数量与在澳越南社区紧密相关，而不只是度假旅游。",
+     "概况没有解释下降的原因。可以肯定的是，每一次探亲或商务出行都会创造工作：讲越南语的导游、旅行社、餐馆、酒店和机场接送。悉尼、墨尔本和布里斯班的许多越南小企业依靠这些访客。",
+     "如邀请亲属来访，请准备邀请信、资金证明和回越南的明确理由；每份申请按个案评估。旅游签证不允许工作。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Visa du khách cho người Việt giảm mạnh sau đỉnh 2022–23; khách thăm thân vẫn là nhóm chính.",
+    "en": "Visitor visas for Vietnamese dropped sharply after the 2022–23 peak; family visits remain the core.",
+    "zh": "越南人访客签证在2022–23年高峰后大幅下降；探亲仍是主体。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Visa du khách 2024–25",
+      "en": "Visitor grants 2024–25",
+      "zh": "2024–25访客签证"
+     },
+     "value": {
+      "vi": "59.816",
+      "en": "59,816",
+      "zh": "59,816"
+     }
+    },
+    {
+     "label": {
+      "vi": "Năm 2022–23",
+      "en": "In 2022–23",
+      "zh": "2022–23年"
+     },
+     "value": {
+      "vi": "113.592",
+      "en": "113,592",
+      "zh": "113,592"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thứ hạng Việt Nam",
+      "en": "Vietnam's rank",
+      "zh": "越南排名"
+     },
+     "value": {
+      "vi": "12 → 17",
+      "en": "12 → 17",
+      "zh": "12 → 17"
+     }
+    },
+    {
+     "label": {
+      "vi": "Khách thăm thân",
+      "en": "Visiting friends & relatives",
+      "zh": "探亲访友"
+     },
+     "value": {
+      "vi": "~1/2",
+      "en": "~1/2",
+      "zh": "约一半"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Người thân gửi thư mời",
+     "en": "Relative sends an invitation",
+     "zh": "亲属发出邀请"
+    },
+    {
+     "vi": "Chuẩn bị tài chính và lý do quay về",
+     "en": "Prepare funds and reasons to return",
+     "zh": "准备资金和回国理由"
+    },
+    {
+     "vi": "Nộp visa du khách trực tuyến",
+     "en": "Apply online for a visitor visa",
+     "zh": "网上申请访客签证"
+    },
+    {
+     "vi": "Đi thăm, không làm việc",
+     "en": "Visit, but don't work",
+     "zh": "探访，但不工作"
+    }
+   ],
+   "src": [
+    "ha_vnprofile",
+    "tra_vn",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-cotton",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "spark",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Bông Úc đi Việt Nam, giày Việt về Úc: một chuỗi cung ứng khép kín",
+    "en": "Aussie cotton to Vietnam, Vietnamese shoes to Australia: a supply chain that comes full circle",
+    "zh": "澳洲棉花去越南，越南鞋子回澳洲：一条闭环供应链"
+   },
+   "lede": {
+    "vi": "Theo DFAT, bông là mặt hàng xuất khẩu lớn thứ hai của Úc sang Việt Nam năm 2023–24 (A$1,4 tỷ), còn giày dép là mặt hàng nhập khẩu lớn thứ ba từ Việt Nam (A$0,8 tỷ).",
+    "en": "According to DFAT, cotton was Australia's second-largest export to Vietnam in 2023–24 (A$1.4 billion), and footwear was the third-largest import from Vietnam (A$0.8 billion).",
+    "zh": "据DFAT，2023–24年棉花是澳洲对越南的第二大出口商品（14亿澳元），而鞋类是从越南进口的第三大商品（8亿澳元）。"
+   },
+   "body": {
+    "vi": [
+     "Hãy theo một kiện bông: trồng ở vùng tưới tiêu của New South Wales hoặc Queensland, cán tách hạt ở nhà máy địa phương, đóng container ra cảng, rồi tới các nhà máy sợi và dệt ở Việt Nam. Một phần trở lại Úc dưới dạng quần áo, giày dép trên kệ siêu thị.",
+     "Chuỗi này tạo việc làm ở cả hai đầu. Ở Úc: nông dân, kỹ sư thuỷ lợi, thợ máy nông nghiệp, công nhân nhà máy cán bông, tài xế xe tải, nhân viên cảng và logistics. Ở Việt Nam: nhà máy sợi, dệt, may và giày. Người hiểu cả hai đầu, nói được hai thứ tiếng, rất có giá trị trong khâu mua bán, kiểm định chất lượng và vận chuyển.",
+     "⚠ Nhiều thương hiệu toàn cầu đặt hàng sản xuất ở Việt Nam, nên giày \"Made in Vietnam\" không nhất thiết làm từ bông Úc. Các con số trên là kim ngạch cả năm của DFAT, không phải sản lượng của một chuỗi cụ thể. Thợ máy nông nghiệp và tài xế xe nặng là những nghề thường được nhắc tới trong các báo cáo thiếu hụt lao động của Jobs and Skills Australia; hãy kiểm tra danh sách mới nhất trước khi chọn hướng đi."
+    ],
+    "en": [
+     "Follow a bale: grown on irrigated farms in New South Wales or Queensland, ginned at a local gin, packed into containers at the port, then on to spinning and weaving mills in Vietnam. Some of it returns to Australia as clothes and shoes on supermarket shelves.",
+     "This chain creates jobs at both ends. In Australia: farmers, irrigation engineers, agricultural mechanics, gin workers, truck drivers, port and logistics staff. In Vietnam: spinning, weaving, garment and footwear factories. People who understand both ends and speak both languages are valuable in buying, quality control and shipping.",
+     "⚠ Many global brands manufacture in Vietnam, so shoes \"Made in Vietnam\" aren't necessarily made from Australian cotton. The figures above are DFAT's annual trade values, not the output of any single chain. Agricultural mechanics and heavy vehicle drivers often appear in Jobs and Skills Australia shortage reports; check the latest list before choosing a path."
+    ],
+    "zh": [
+     "跟着一包棉花走：在新南威尔士或昆士兰的灌溉农场种植，在当地轧花厂加工，在港口装箱，再运到越南的纺纱织布厂。其中一部分以衣服和鞋子的形式回到澳洲超市的货架上。",
+     "这条链在两端都创造工作。在澳洲：农民、灌溉工程师、农机修理工、轧花厂工人、卡车司机、港口和物流人员。在越南：纺纱、织布、服装和制鞋厂。了解两端、会两种语言的人，在采购、质检和运输环节很有价值。",
+     "⚠ 许多国际品牌在越南生产，所以“越南制造”的鞋不一定用的是澳洲棉花。以上数字是DFAT的全年贸易额，而不是某条供应链的产量。农机修理工和重型车辆司机常出现在澳大利亚就业与技能局的短缺报告中；选择方向前请查看最新名单。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Bông và giày dép cho thấy thương mại Úc–Việt là một vòng tròn, tạo việc ở nông trại, nhà máy, cảng và xe tải.",
+    "en": "Cotton and footwear show Australia–Vietnam trade as a loop, creating jobs on farms, in factories, at ports and on trucks.",
+    "zh": "棉花和鞋类显示澳越贸易是一个循环，在农场、工厂、港口和卡车上创造就业。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Xuất khẩu bông sang VN 2023–24",
+      "en": "Cotton exports to VN 2023–24",
+      "zh": "2023–24对越棉花出口"
+     },
+     "value": {
+      "vi": "A$1,4 tỷ",
+      "en": "A$1.4b",
+      "zh": "14亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Nhập khẩu giày dép từ VN",
+      "en": "Footwear imports from VN",
+      "zh": "自越进口鞋类"
+     },
+     "value": {
+      "vi": "A$0,8 tỷ",
+      "en": "A$0.8b",
+      "zh": "8亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thương mại hai chiều 2024–25",
+      "en": "Two-way trade 2024–25",
+      "zh": "2024–25双边贸易"
+     },
+     "value": {
+      "vi": "A$28,5 tỷ",
+      "en": "A$28.5b",
+      "zh": "285亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Xếp hạng bông trong hàng xuất",
+      "en": "Cotton's export rank",
+      "zh": "棉花出口排名"
+     },
+     "value": {
+      "vi": "Thứ 2",
+      "en": "2nd",
+      "zh": "第2"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Trồng và cán bông ở Úc",
+     "en": "Grow and gin cotton in Australia",
+     "zh": "在澳洲种植和轧棉"
+    },
+    {
+     "vi": "Vận chuyển ra cảng, đi Việt Nam",
+     "en": "Truck to port, ship to Vietnam",
+     "zh": "运到港口，海运越南"
+    },
+    {
+     "vi": "Kéo sợi, dệt, may, làm giày",
+     "en": "Spin, weave, sew, make shoes",
+     "zh": "纺纱、织布、缝制、制鞋"
+    },
+    {
+     "vi": "Hàng về kệ siêu thị Úc",
+     "en": "Goods land on Aussie shelves",
+     "zh": "商品上澳洲货架"
+    }
+   ],
+   "src": [
+    "dfat_vn",
+    "jsa_osl26"
+   ]
+  },
+  {
+   "id": "vn-trade-prawns",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "check",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Tôm nhập khẩu và an toàn sinh học: vì sao tôm sống chưa nấu phải qua kiểm tra nghiêm ngặt",
+    "en": "Imported prawns and biosecurity: why uncooked prawns face strict checks",
+    "zh": "进口虾与生物安全：为什么生虾要接受严格检查"
+   },
+   "lede": {
+    "vi": "Bộ Nông nghiệp Úc (DAFF) rà soát lại điều kiện nhập khẩu tôm sau đợt bùng phát bệnh đốm trắng ở Queensland năm 2016–17. Nấu chín, chế biến thành sản phẩm như há cảo, hoặc bỏ đầu, vỏ, ruột kèm xét nghiệm từng lô là các điều kiện được nêu.",
+    "en": "Australia's Department of Agriculture (DAFF) reviewed prawn import conditions after the 2016–17 white spot disease outbreak in Queensland. Cooking, processing into products such as dumplings, or removing heads, shells and guts with batch testing are among the conditions it lists.",
+    "zh": "澳大利亚农业部（DAFF）在2016–17年昆士兰白斑病暴发后审查了虾的进口条件。所列条件包括煮熟、加工成饺子等产品，或去头去壳去肠并进行批次检测。"
+   },
+   "body": {
+    "vi": [
+     "⚠ Việt Nam là một trong những nước xuất khẩu thuỷ sản lớn của thế giới (nguồn ngoài chính phủ Úc). Với tôm, rủi ro lớn nhất với Úc là dịch bệnh lây sang tôm nuôi và tôm tự nhiên. Vì vậy DAFF đặt điều kiện: tôm nấu chín, tôm đã chế biến thành sản phẩm như há cảo, chả giò nhân tôm, hoặc tôm đã bỏ đầu, vỏ, ruột và xét nghiệm từng lô ở nước xuất khẩu và tại Úc.",
+     "DAFF cũng lưu ý tôm không được Cơ quan Tiêu chuẩn Thực phẩm Úc và New Zealand (FSANZ) cho phép chiếu xạ, nên chiếu xạ không phải là cách xử lý. Mỗi lô hàng sai quy định có thể bị giữ, xử lý lại hoặc tái xuất, gây thiệt hại lớn cho nhà nhập khẩu.",
+     "Việc làm phía sau: nhân viên an toàn sinh học, kỹ thuật viên phòng thí nghiệm, chuyên viên thủ tục hải quan, kỹ sư chế biến thực phẩm và người nuôi trồng thuỷ sản ở Queensland. Nếu bạn định kinh doanh nhập khẩu thực phẩm từ Việt Nam, hãy kiểm tra hệ thống BICON của DAFF cho từng mặt hàng trước khi đặt hàng."
+    ],
+    "en": [
+     "⚠ Vietnam is one of the world's big seafood exporters (non-Australian-government source). For prawns, Australia's main risk is disease spreading to farmed and wild prawns. So DAFF sets conditions: cooked prawns, prawns processed into products such as dumplings or spring rolls, or prawns with heads, shells and guts removed and batch-tested in the exporting country and in Australia.",
+     "DAFF also notes prawns are not approved for irradiation by Food Standards Australia New Zealand (FSANZ), so irradiation is not an option. A non-compliant consignment can be held, treated, or re-exported, which is costly for importers.",
+     "The jobs behind it: biosecurity officers, laboratory technicians, customs brokers, food processing engineers and aquaculture farmers in Queensland. If you plan to import food from Vietnam, check DAFF's BICON system for each product before you order."
+    ],
+    "zh": [
+     "⚠ 越南是世界主要水产品出口国之一（非澳洲政府来源）。就虾而言，澳洲最大的风险是疾病传给养殖虾和野生虾。因此DAFF设定条件：煮熟的虾、加工成饺子或春卷等产品的虾，或者去头去壳去肠并在出口国和澳洲进行批次检测的虾。",
+     "DAFF还指出，澳新食品标准局（FSANZ）不批准对虾进行辐照，因此辐照不是可选方式。不合规的货物可能被扣留、处理或退运，给进口商造成很大损失。",
+     "背后的工作：生物安全官员、实验室技术员、报关员、食品加工工程师以及昆士兰的水产养殖户。如果你打算从越南进口食品，下单前请在DAFF的BICON系统中查看每种产品的要求。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Muốn nhập thực phẩm từ Việt Nam, hãy bắt đầu từ điều kiện an toàn sinh học của DAFF, không phải từ giá.",
+    "en": "If you want to import food from Vietnam, start with DAFF's biosecurity conditions, not the price.",
+    "zh": "想从越南进口食品，先看DAFF的生物安全条件，而不是价格。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Đợt bùng phát bệnh đốm trắng",
+      "en": "White spot outbreak",
+      "zh": "白斑病暴发"
+     },
+     "value": {
+      "vi": "2016–17",
+      "en": "2016–17",
+      "zh": "2016–17"
+     }
+    },
+    {
+     "label": {
+      "vi": "Bang bị ảnh hưởng",
+      "en": "State affected",
+      "zh": "受影响的州"
+     },
+     "value": {
+      "vi": "Queensland",
+      "en": "Queensland",
+      "zh": "昆士兰"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chiếu xạ tôm",
+      "en": "Prawn irradiation",
+      "zh": "虾辐照"
+     },
+     "value": {
+      "vi": "Không được phép",
+      "en": "Not approved",
+      "zh": "未获批准"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cổng tra điều kiện",
+      "en": "Conditions portal",
+      "zh": "条件查询系统"
+     },
+     "value": {
+      "vi": "BICON",
+      "en": "BICON",
+      "zh": "BICON"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Tra điều kiện trên BICON",
+     "en": "Check conditions in BICON",
+     "zh": "在BICON查询条件"
+    },
+    {
+     "vi": "Xin giấy phép nếu cần",
+     "en": "Get an import permit if needed",
+     "zh": "如需则申请进口许可"
+    },
+    {
+     "vi": "Kiểm tra, xét nghiệm tại cảng",
+     "en": "Inspection and testing at the border",
+     "zh": "在口岸检查检测"
+    },
+    {
+     "vi": "Thông quan và phân phối",
+     "en": "Clear and distribute",
+     "zh": "清关并分销"
+    }
+   ],
+   "src": [
+    "daff_prawns",
+    "daff_bicon"
+   ]
+  },
+  {
+   "id": "vn-trade-csp",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ffd60a",
+   "icon": "flag",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Đối tác Chiến lược Toàn diện từ 7/3/2024: điều gì thay đổi với người lao động và sinh viên?",
+    "en": "Comprehensive Strategic Partnership since 7 March 2024: what changed for workers and students?",
+    "zh": "2024年3月7日起的全面战略伙伴关系：对劳动者和学生有何改变？"
+   },
+   "lede": {
+    "vi": "Úc và Việt Nam nâng quan hệ lên Đối tác Chiến lược Toàn diện ngày 7/3/2024 (DFAT). Tuyên bố chung ngày 11/8/2026 tiếp tục làm sâu sắc quan hệ này, trong đó có giáo dục, kỹ năng và giao lưu nhân dân.",
+    "en": "Australia and Vietnam upgraded relations to a Comprehensive Strategic Partnership on 7 March 2024 (DFAT). A joint statement on 11 August 2026 deepened it further, including education, skills and people-to-people links.",
+    "zh": "澳越两国于2024年3月7日将关系提升为全面战略伙伴关系（DFAT）。2026年8月11日的联合声明进一步深化了这一关系，包括教育、技能和人文交流。"
+   },
+   "body": {
+    "vi": [
+     "Đối tác Chiến lược Toàn diện là mức quan hệ cao nhất trong hệ thống ngoại giao của Việt Nam. Về kinh tế, nó đi cùng Chiến lược Tăng cường Gắn kết Kinh tế (EEES) với hai mục tiêu: cùng lọt vào nhóm mười đối tác thương mại hàng đầu của nhau và tăng gấp đôi đầu tư hai chiều.",
+     "Con số hiện tại theo DFAT: thương mại hai chiều A$28,5 tỷ (2024–25), đầu tư hai chiều A$1,8 tỷ (2024), hơn 36.000 sinh viên Việt Nam (2025), là thị trường sinh viên quốc tế lớn thứ tư của Úc. Khoảng cách giữa thương mại và đầu tư cho thấy đầu tư còn nhiều dư địa.",
+     "Với người lao động và sinh viên, quan hệ chặt hơn không có nghĩa visa dễ hơn: điều kiện visa vẫn do luật di trú quy định. Nhưng nó mở thêm học bổng, chương trình kỹ năng như Aus4Skills, dự án hợp tác và nhu cầu tuyển người song ngữ trong doanh nghiệp hai nước. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "A Comprehensive Strategic Partnership is the highest tier in Vietnam's diplomatic framework. On the economic side it sits alongside the Enhanced Economic Engagement Strategy (EEES), with two goals: becoming top-ten trading partners and doubling two-way investment.",
+     "Current DFAT figures: two-way trade A$28.5 billion (2024–25), two-way investment A$1.8 billion (2024), and more than 36,000 Vietnamese students (2025), Australia's fourth-largest international student market. The gap between trade and investment shows how much room investment has to grow.",
+     "For workers and students, closer ties don't mean easier visas: visa criteria are still set by migration law. But they bring more scholarships, skills programs such as Aus4Skills, joint projects and demand for bilingual staff in businesses in both countries. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "全面战略伙伴关系是越南外交框架中的最高层级。在经济方面，它与《加强经济合作战略》（EEES）并行，有两个目标：成为彼此前十大贸易伙伴，以及双向投资翻番。",
+     "DFAT当前数据：双边贸易285亿澳元（2024–25），双向投资18亿澳元（2024），越南学生超过36,000人（2025），是澳洲第四大国际学生市场。贸易与投资之间的差距说明投资还有很大增长空间。",
+     "对劳动者和学生来说，关系更紧密不等于签证更容易：签证条件仍由移民法规定。但它带来更多奖学金、Aus4Skills等技能项目、合作项目，以及两国企业对双语人才的需求。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Quan hệ ở mức cao nhất mở thêm cơ hội học bổng, kỹ năng và việc làm song ngữ, nhưng không thay đổi điều kiện visa.",
+    "en": "Top-tier ties open more scholarships, skills programs and bilingual jobs, but don't change visa criteria.",
+    "zh": "最高层级的关系带来更多奖学金、技能项目和双语工作，但不改变签证条件。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Nâng cấp quan hệ",
+      "en": "Relationship upgrade",
+      "zh": "关系升级"
+     },
+     "value": {
+      "vi": "7/3/2024",
+      "en": "7 Mar 2024",
+      "zh": "2024/3/7"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thương mại hai chiều 2024–25",
+      "en": "Two-way trade 2024–25",
+      "zh": "2024–25双边贸易"
+     },
+     "value": {
+      "vi": "A$28,5 tỷ",
+      "en": "A$28.5b",
+      "zh": "285亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đầu tư hai chiều 2024",
+      "en": "Two-way investment 2024",
+      "zh": "2024双向投资"
+     },
+     "value": {
+      "vi": "A$1,8 tỷ",
+      "en": "A$1.8b",
+      "zh": "18亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Sinh viên Việt Nam 2025",
+      "en": "Vietnamese students 2025",
+      "zh": "2025越南学生"
+     },
+     "value": {
+      "vi": "36.000+",
+      "en": "36,000+",
+      "zh": "36,000+"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Nâng cấp quan hệ 2024",
+     "en": "2024 upgrade",
+     "zh": "2024年升级"
+    },
+    {
+     "vi": "Chiến lược kinh tế EEES",
+     "en": "EEES economic strategy",
+     "zh": "EEES经济战略"
+    },
+    {
+     "vi": "Tuyên bố chung 11/8/2026",
+     "en": "Joint statement 11 Aug 2026",
+     "zh": "2026/8/11联合声明"
+    },
+    {
+     "vi": "Học bổng, kỹ năng, việc làm",
+     "en": "Scholarships, skills, jobs",
+     "zh": "奖学金、技能、就业"
+    }
+   ],
+   "src": [
+    "dfat_vn",
+    "dfat_eees",
+    "pm_vn26",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-ranks",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "chart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Bốn thứ hạng kể một câu chuyện: Việt Nam hạng 4 diện Gia đình, hạng 12 diện Tay nghề",
+    "en": "Four rankings tell a story: Vietnam is 4th for Family, 12th for Skill",
+    "zh": "四个排名讲述一个故事：越南家庭类第4，技术类第12"
+   },
+   "lede": {
+    "vi": "Bảng xếp hạng trong hồ sơ quốc gia Việt Nam của Bộ Nội vụ năm 2024–25: hạng 6 về dân số ở Úc, hạng 4 diện Gia đình và Con cái, hạng 7 về sinh viên quốc tế, hạng 12 diện Tay nghề.",
+    "en": "Rankings in Home Affairs' Vietnam country profile for 2024–25: 6th for population in Australia, 4th for Family and Child, 7th for international students, 12th for the Skill stream.",
+    "zh": "内政部越南国家概况中2024–25年的排名：在澳人口第6，家庭和子女类第4，国际学生第7，技术类第12。"
+   },
+   "body": {
+    "vi": [
+     "Diện Tay nghề của Việt Nam từng đứng hạng 7 năm 2021–22, rồi xuống 11, 9 và 12. Diện Chủ lao động bảo lãnh thường trú tụt từ hạng 6 xuống 15. Ngược lại, visa tay nghề tạm thời lại lên từ hạng 18 (2023–24) lên hạng 10 (2024–25). Diện Gia đình giữ vững hạng 4 suốt ba năm.",
+     "Đọc cùng nhau, các con số gợi ý: người Việt vào Úc chủ yếu qua quan hệ gia đình và qua visa tạm thời, còn cửa thường trú tay nghề hẹp hơn so với nhiều nước khác. Một lý do có thể là cạnh tranh: các diện tay nghề xét theo điểm, nghề và lời mời, nơi ứng viên từ nước khác có thể có lợi thế về tiếng Anh hoặc kinh nghiệm được công nhận. Đây là suy luận, hồ sơ không nêu nguyên nhân.",
+     "Với doanh nghiệp giao thương, điều đó có nghĩa: nguồn nhân lực người Việt sẵn có ở Úc (con cái của các gia đình di cư, sinh viên tốt nghiệp) là lợi thế lớn hơn việc tuyển mới từ Việt Nam. Với người muốn định cư, đầu tư vào tiếng Anh, thẩm định tay nghề và kinh nghiệm tại Úc là những yếu tố có thể kiểm soát. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "Vietnam's Skill stream rank was 7th in 2021–22, then 11th, 9th and 12th. Permanent Employer Sponsored slid from 6th to 15th. In contrast, temporary skilled visas rose from 18th (2023–24) to 10th (2024–25). Family stayed 4th for three years running.",
+     "Read together, the numbers suggest Vietnamese mostly come through family ties and temporary visas, while the skilled permanent door is narrower than for many other countries. One possible reason is competition: skilled visas run on points, occupations and invitations, where applicants from other countries may have an edge in English or recognised experience. That is an inference; the profile gives no reasons.",
+     "For trading businesses, this means the Vietnamese talent already in Australia (children of migrant families, graduates) is a bigger asset than recruiting new from Vietnam. For people hoping to settle, English, skills assessments and Australian work experience are the factors you can control. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "越南技术类排名在2021–22年为第7，之后依次为第11、第9和第12。雇主担保永居从第6降至第15。相反，临时技术签证从第18（2023–24）升至第10（2024–25）。家庭类连续三年保持第4。",
+     "综合来看，这些数字表明越南人主要通过家庭关系和临时签证来澳，而技术永居之门比许多其他国家更窄。可能原因之一是竞争：技术签证按分数、职业和邀请来决定，其他国家的申请人可能在英语或被认可的经验上占优势。这只是推断，概况未说明原因。",
+     "对贸易企业而言，这意味着已在澳洲的越南人才（移民家庭子女、毕业生）比从越南新招聘更有优势。对希望定居的人来说，英语、技能评估和澳洲工作经验是可以自己掌控的因素。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Người Việt vào Úc chủ yếu qua gia đình và visa tạm thời; cửa thường trú tay nghề đang hẹp lại.",
+    "en": "Vietnamese mostly arrive through family and temporary visas; the skilled permanent door is narrowing.",
+    "zh": "越南人主要通过家庭和临时签证来澳；技术永居之门正在收窄。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Dân số ở Úc",
+      "en": "Population in Australia",
+      "zh": "在澳人口"
+     },
+     "value": {
+      "vi": "Hạng 6",
+      "en": "6th",
+      "zh": "第6"
+     }
+    },
+    {
+     "label": {
+      "vi": "Diện Gia đình và Con cái",
+      "en": "Family and Child",
+      "zh": "家庭和子女类"
+     },
+     "value": {
+      "vi": "Hạng 4",
+      "en": "4th",
+      "zh": "第4"
+     }
+    },
+    {
+     "label": {
+      "vi": "Diện Tay nghề (2021–22 → 2024–25)",
+      "en": "Skill stream (2021–22 → 2024–25)",
+      "zh": "技术类（2021–22→2024–25）"
+     },
+     "value": {
+      "vi": "7 → 12",
+      "en": "7 → 12",
+      "zh": "7 → 12"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chủ lao động bảo lãnh thường trú",
+      "en": "Permanent Employer Sponsored",
+      "zh": "雇主担保永居"
+     },
+     "value": {
+      "vi": "6 → 15",
+      "en": "6 → 15",
+      "zh": "6 → 15"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Gia đình bảo lãnh",
+     "en": "Family sponsorship",
+     "zh": "家庭担保"
+    },
+    {
+     "vi": "Visa tạm thời (học, làm việc)",
+     "en": "Temporary visas (study, work)",
+     "zh": "临时签证（学习、工作）"
+    },
+    {
+     "vi": "Tích luỹ kinh nghiệm tại Úc",
+     "en": "Build Australian experience",
+     "zh": "积累澳洲经验"
+    },
+    {
+     "vi": "Xét thường trú khi đủ điều kiện",
+     "en": "Consider PR when eligible",
+     "zh": "符合条件时考虑永居"
+    }
+   ],
+   "src": [
+    "ha_vnprofile",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-invest",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "coin",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Đầu tư hai chiều A$1,8 tỷ: doanh nghiệp Việt ở Úc và những công việc cần người song ngữ",
+    "en": "A$1.8 billion two-way investment: Vietnamese businesses in Australia and the bilingual jobs they need",
+    "zh": "18亿澳元双向投资：在澳越南企业及其所需的双语岗位"
+   },
+   "lede": {
+    "vi": "DFAT ghi nhận đầu tư hai chiều Úc–Việt đạt A$1,8 tỷ năm 2024, nhỏ so với thương mại hai chiều A$28,5 tỷ. Chiến lược EEES đặt mục tiêu tăng gấp đôi đầu tư hai chiều.",
+    "en": "DFAT records two-way Australia–Vietnam investment of A$1.8 billion in 2024, small next to two-way trade of A$28.5 billion. The EEES aims to double two-way investment.",
+    "zh": "DFAT记录2024年澳越双向投资为18亿澳元，与285亿澳元的双边贸易相比规模较小。EEES的目标是使双向投资翻番。"
+   },
+   "body": {
+    "vi": [
+     "Đầu tư khác thương mại: thương mại là bán hàng qua lại, còn đầu tư là mở văn phòng, nhà máy, mua cổ phần hay bất động sản kinh doanh ở nước kia. Doanh nghiệp Việt Nam vào Úc cần đăng ký công ty với ASIC, có ABN, và với một số khoản đầu tư nhất định phải xin phê duyệt đầu tư nước ngoài (FIRB).",
+     "Visa cho nhà đầu tư cũng đã thay đổi: chương trình Business Innovation and Investment (188) đã đóng nhận hồ sơ mới; năm 2025–26 chỉ còn 1.000 chỗ để xử lý hồ sơ tồn. Diện Tài năng và Đổi mới (gồm National Innovation visa 858) có 4.300 chỗ, dành cho người có thành tích xuất sắc chứ không dựa trên số vốn.",
+     "Phần lớn việc làm từ đầu tư được tuyển tại Úc: kế toán, luật sư thương mại, chuyên viên tuân thủ, quản lý bất động sản, nhân viên bán hàng và chăm sóc khách hàng nói tiếng Việt. Người Việt đã sống ở Úc, hiểu luật và văn hoá kinh doanh cả hai nước, là cầu nối mà nhà đầu tư cần. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "Investment differs from trade: trade is selling goods back and forth; investment is opening offices or factories, buying shares or commercial property in the other country. Vietnamese companies coming to Australia need to register with ASIC, get an ABN, and for certain investments seek foreign investment approval (FIRB).",
+     "Investor visas have changed too: the Business Innovation and Investment Program (188) is closed to new applications; in 2025–26 there were just 1,000 places to finalise the pipeline. Talent and Innovation (including the National Innovation visa 858) had 4,300 places, aimed at exceptional achievement rather than capital.",
+     "Most investment jobs are filled locally: accountants, commercial lawyers, compliance officers, property managers, Vietnamese-speaking sales and customer service staff. Vietnamese already living in Australia who understand both countries' law and business culture are the bridge investors need. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "投资与贸易不同：贸易是互相买卖商品，投资则是在对方国家开设办公室或工厂、购买股份或商业地产。越南企业来澳需在ASIC注册公司、申请ABN，部分投资还需获得外国投资审批（FIRB）。",
+     "投资者签证也已改变：商业创新与投资计划（188）已停止接受新申请；2025–26年仅有1,000个名额用于处理积压申请。人才与创新类（包括858国家创新签证）有4,300个名额，面向杰出成就者而非看资本。",
+     "大多数投资带来的岗位在本地招聘：会计、商业律师、合规专员、物业经理、讲越南语的销售和客服人员。已在澳洲生活、了解两国法律和商业文化的越南人，正是投资者需要的桥梁。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Đầu tư Úc–Việt còn nhỏ nhưng có mục tiêu tăng gấp đôi; việc làm chủ yếu tuyển tại Úc và cần người song ngữ.",
+    "en": "Australia–Vietnam investment is small but set to double; most jobs are hired locally and need bilingual people.",
+    "zh": "澳越投资规模尚小但目标翻番；大多数岗位在本地招聘，需要双语人才。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Đầu tư hai chiều 2024",
+      "en": "Two-way investment 2024",
+      "zh": "2024双向投资"
+     },
+     "value": {
+      "vi": "A$1,8 tỷ",
+      "en": "A$1.8b",
+      "zh": "18亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thương mại hai chiều 2024–25",
+      "en": "Two-way trade 2024–25",
+      "zh": "2024–25双边贸易"
+     },
+     "value": {
+      "vi": "A$28,5 tỷ",
+      "en": "A$28.5b",
+      "zh": "285亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chỗ BIIP 2025–26",
+      "en": "BIIP places 2025–26",
+      "zh": "2025–26 BIIP名额"
+     },
+     "value": {
+      "vi": "1.000",
+      "en": "1,000",
+      "zh": "1,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Chỗ Tài năng và Đổi mới",
+      "en": "Talent and Innovation places",
+      "zh": "人才与创新名额"
+     },
+     "value": {
+      "vi": "4.300",
+      "en": "4,300",
+      "zh": "4,300"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Nghiên cứu thị trường",
+     "en": "Research the market",
+     "zh": "市场调研"
+    },
+    {
+     "vi": "Đăng ký công ty, ABN, FIRB nếu cần",
+     "en": "Register company, ABN, FIRB if needed",
+     "zh": "注册公司、ABN，必要时FIRB"
+    },
+    {
+     "vi": "Tuyển người tại Úc",
+     "en": "Hire locally",
+     "zh": "本地招聘"
+    },
+    {
+     "vi": "Mở rộng xuất nhập khẩu",
+     "en": "Grow import-export",
+     "zh": "扩大进出口"
+    }
+   ],
+   "src": [
+    "dfat_vn",
+    "dfat_eees",
+    "ha_prog",
+    "firb",
+    "omara"
+   ]
+  },
   {
    "id": "vn-trade-tss2425",
    "date": "2026-12-06",
