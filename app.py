@@ -752,6 +752,28 @@ def _tts_poem(text, slow):
     return buf.getvalue()
 
 
+@st.cache_data(show_spinner=False, max_entries=300)
+def master_voice(text, lang):
+    """Deep, slow male voice for the old master in the xăm scene (edge-tts). Returns base64 mp3 or ''."""
+    import base64
+    import asyncio
+    import io
+    try:
+        import edge_tts
+        buf = io.BytesIO()
+        voice = {"vi": POEM_VOICE, "en": "en-AU-WilliamNeural", "zh": "zh-CN-YunyangNeural"}.get(lang, POEM_VOICE)
+
+        async def run():
+            c = edge_tts.Communicate(text[:4500], voice, rate="-22%", pitch="-16Hz")
+            async for ch in c.stream():
+                if ch.get("type") == "audio":
+                    buf.write(ch["data"])
+        asyncio.run(run())
+        return base64.b64encode(buf.getvalue()).decode() if buf.getvalue() else ""
+    except Exception:
+        return ""
+
+
 def speak(text, key, poem=False):
     """Read aloud: MP3 made on the server (works on every phone); falls back to the browser voice if that fails."""
     lab = {"vi": ("🔊 Đọc to", "🐢 Đọc chậm", "Đang tạo giọng đọc…", "Chưa tạo được giọng đọc trên máy chủ, thử giọng của điện thoại:"),
@@ -1454,7 +1476,8 @@ elif page == "tuvi":
             _v = _v.strip()
             if _v:
                 _lines.append({"t": _v[1:].strip(), "k": "q"} if _v.startswith("»") else {"t": _v, "k": "l"})
-        _sd = json.dumps({"rank": (_fx.get("rank") or {}).get(lang, ""), "lines": _lines}, ensure_ascii=False).replace("</", "<\\/")
+        _aud = master_voice("\n".join(l["t"] for l in _lines), lang) if (n and _lines) else ""
+        _sd = json.dumps({"rank": (_fx.get("rank") or {}).get(lang, ""), "lines": _lines, "audio": _aud}, ensure_ascii=False).replace("</", "<\\/")
         anim = (HERE / "xam_scene.html").read_text(encoding="utf-8").replace("__N__", str(n or 0)).replace("__T__", str(_run)).replace("__L__", lang).replace("__D__", _sd) + f"<!-- {_xt} -->"
         _frame = getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["html"]).html
         _frame(anim, height=430)

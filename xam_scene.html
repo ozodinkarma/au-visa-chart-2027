@@ -143,15 +143,22 @@ function showLine(i){li=i%Math.max(1,LINES.length);liT=performance.now();}
 const SS=window.speechSynthesis||null,VL={vi:"vi-VN",en:"en-AU",zh:"zh-CN"}[LANG]||"vi-VN";let speaking=false,spoken=false;
 function pickVoice(){if(!SS)return null;const vs=SS.getVoices().filter(v=>v.lang&&v.lang.replace("_","-").toLowerCase().startsWith(VL.slice(0,2)));return vs.find(v=>/male|nam|minh|daniel|james|yunxi|yunyang/i.test(v.name)&&!/female/i.test(v.name))||vs[0]||null}
 function duck(on){if(MG&&AC)MG.gain.setTargetAtTime(on?.35:.9,AC.currentTime,.4)}
-function speakFrom(i){if(!SS||!LINES.length)return;SS.cancel();speaking=true;spoken=true;duck(true);const v=pickVoice();
+let aSrc=null,aStart=0,aBuf=null,aMarks=[];
+if(DATA.audio){const tot=LINES.reduce((a,l)=>a+l.t.length+8,0);let c=0;aMarks=LINES.map(l=>{const m=c/tot;c+=l.t.length+8;return m})}
+function playAudio(){if(!ac()||!DATA.audio)return false;AC.resume();const run=b=>{try{if(aSrc)aSrc.stop()}catch(e){}aSrc=AC.createBufferSource();aSrc.buffer=b;const g=AC.createGain();g.gain.value=1.6;aSrc.connect(g).connect(AC.destination);aStart=AC.currentTime;speaking=true;spoken=true;duck(true);
+  aSrc.onended=()=>{speaking=false;duck(false);aSrc=null};aSrc.start()};
+ if(aBuf)run(aBuf);else{const bin=atob(DATA.audio),u8=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u8[i]=bin.charCodeAt(i);AC.decodeAudioData(u8.buffer,b=>{aBuf=b;run(b)},()=>speakFrom2(0))}return true}
+function audioLine(){if(!aSrc||!aBuf)return;const f=(AC.currentTime-aStart)/aBuf.duration;let k=0;for(let i=0;i<aMarks.length;i++)if(f>=aMarks[i])k=i;if(k!==li)showLine(k)}
+function speakFrom(i){if(DATA.audio){playAudio();return}speakFrom2(i)}
+function speakFrom2(i){if(!SS||!LINES.length)return;SS.cancel();speaking=true;spoken=true;duck(true);const v=pickVoice();
  const go=k=>{if(k>=LINES.length){speaking=false;duck(false);return}const u=new SpeechSynthesisUtterance(LINES[k].t);u.lang=VL;if(v)u.voice=v;u.rate=LANG=="vi"?.82:.85;u.pitch=.6;
   u.onstart=()=>showLine(k);u.onend=()=>{if(speaking)go(k+1)};u.onerror=()=>{speaking=false;duck(false)};SS.speak(u)};go(i)}
 if(SS&&SS.onvoiceschanged!==undefined)SS.onvoiceschanged=()=>{};
-function renderSub(){if(!LINES.length){sub.style.opacity=0;return}const L=LINES[li],el=(performance.now()-liT)/38,txt=L.t.slice(0,Math.floor(el));
+function renderSub(){if(!LINES.length){sub.style.opacity=0;return}audioLine();const L=LINES[li],el=(performance.now()-liT)/38,txt=L.t.slice(0,Math.floor(el));
  sub.innerHTML=`<div class="who">${TX.who}</div><div class="${L.k}">${L.k==="q"?"“":""}${esc(txt)}${L.k==="q"&&txt.length>=L.t.length?"”":""}</div><div class="dots">${li+1}/${LINES.length} · ${TX.tap}</div>`;
  if(!speaking&&performance.now()-liT>1600+L.t.length*70)showLine(li+1)}
 function esc(s){return s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
-cv.addEventListener("pointerdown",()=>{if(AC&&AC.state==="suspended")AC.resume();if(phase==="master"&&LINES.length){if(!spoken)speakFrom(Math.max(0,li));else if(speaking)speakFrom((li+1)%LINES.length);else showLine(li+1)}});
+cv.addEventListener("pointerdown",()=>{if(AC&&AC.state==="suspended")AC.resume();if(phase==="master"&&LINES.length){if(!spoken||(!speaking&&DATA.audio))speakFrom(0);else if(speaking&&!DATA.audio)speakFrom((li+1)%LINES.length);else if(!speaking)showLine(li+1)}});
 if(RUN==1&&N){ac();startMusic()}
 updBtn();
 function badge(cx,cy,sc,a,rays,t){if(a<=0)return;x.save();x.globalAlpha=a;x.translate(cx,cy);
