@@ -648,6 +648,168 @@
      "gov": true
     }
    ]
+  },
+  {
+   "id": "eureka",
+   "year": "1854–1855",
+   "place": {
+    "vi": "Ballarat và Melbourne, Victoria",
+    "en": "Ballarat and Melbourne, Victoria",
+    "zh": "维州巴拉瑞特与墨尔本"
+   },
+   "emoji": "⛏️",
+   "title": {
+    "vi": "Eureka: 13 thợ đào vàng bị đưa ra toà, và bồi thẩm đoàn thả tất cả",
+    "en": "Eureka: 13 gold miners on trial, and juries set every one of them free",
+    "zh": "尤里卡：13名淘金者受审，陪审团全部释放"
+   },
+   "lede": {
+    "vi": "Rạng sáng Chủ nhật 3/12/1854, binh lính và cảnh sát tấn công hàng rào Eureka ở Ballarat trong khoảng 15 phút. Ít nhất 22 thợ đào vàng và 5 binh sĩ thiệt mạng. Sau đó 13 người bị đưa về Melbourne xét xử.",
+    "en": "Early on Sunday 3 December 1854, soldiers and police stormed the Eureka Stockade at Ballarat in about 15 minutes. At least 22 miners and five soldiers died. Thirteen men were then taken to Melbourne for trial.",
+    "zh": "1854年12月3日星期日清晨，士兵和警察用约15分钟攻破巴拉瑞特的尤里卡栅栏。至少22名矿工和5名士兵丧生。随后13人被押往墨尔本受审。"
+   },
+   "body": {
+    "vi": [
+     "Nguồn gốc là giấy phép đào vàng giá 30 shilling mỗi tháng, phải trả dù có tìm được vàng hay không. Khi vàng bề mặt cạn dần từ năm 1852, khoản phí này trở thành nỗi bất bình lớn, cùng với việc kiểm tra giấy phép gắt gao và thợ mỏ không có quyền bầu cử.",
+     "Theo Bảo tàng Quốc gia Úc, cảnh sát bắt giữ 113 người; 13 người bị đưa về Melbourne xét xử trước bồi thẩm đoàn vào đầu năm 1855, và tất cả đều được tha. Bồi thẩm đoàn, những người dân thường, đã không chịu kết tội những người bị coi là đấu tranh cho sự công bằng.",
+     "Ủy ban Điều tra Mỏ vàng thành lập ngày 7/12/1854 đã đề nghị bỏ giấy phép tháng, thay bằng \"quyền thợ mỏ\" 1 bảng mỗi năm, kèm quyền bầu cử. Peter Lalor, một thủ lĩnh ở Eureka, sau đó được bầu vào Hội đồng Lập pháp Victoria. Lá cờ Thập tự Phương Nam của Eureka ngày nay được trưng bày ở Ballarat."
+    ],
+    "en": [
+     "The root cause was the gold licence: 30 shillings a month, payable whether or not you found gold. As surface gold ran out from 1852, the fee became a major grievance, along with harsh licence hunts and miners having no vote.",
+     "According to the National Museum of Australia, police detained 113 people; 13 were taken to Melbourne and tried by jury in early 1855, and every one was released. Ordinary citizens on the juries refused to convict men widely seen as fighting for fairness.",
+     "The Goldfields Commission of Enquiry, set up on 7 December 1854, recommended replacing the monthly licence with a £1-a-year miner's right that also carried the vote. Peter Lalor, a Eureka leader, was later elected to the Victorian Legislative Council. The Eureka flag, the Southern Cross, is displayed in Ballarat today."
+    ],
+    "zh": [
+     "根源是淘金执照：每月30先令，无论是否淘到金子都要缴纳。自1852年地表金矿逐渐枯竭，这笔费用连同严厉的执照搜查和矿工没有投票权，成了巨大的不满来源。",
+     "据澳洲国家博物馆，警察拘留了113人；其中13人于1855年初被押往墨尔本接受陪审团审判，全部获释。由普通市民组成的陪审团拒绝给这些被视为争取公平的人定罪。",
+     "1854年12月7日成立的金矿调查委员会建议废除月度执照，改为每年1英镑并附带投票权的“矿工权”。尤里卡领袖之一彼得·拉勒后来当选维州立法会议员。尤里卡的南十字旗如今在巴拉瑞特展出。"
+    ]
+   },
+   "lesson": {
+    "vi": "Một khoản phí bất công có thể thay đổi cả hệ thống chính trị; và bồi thẩm đoàn là tiếng nói của người dân trong toà án.",
+    "en": "An unfair fee can change a whole political system, and the jury is the community's voice inside the courtroom.",
+    "zh": "一项不公平的收费可以改变整个政治制度；陪审团是民众在法庭中的声音。"
+   },
+   "src": [
+    {
+     "t": "National Museum of Australia: Eureka Stockade (Defining Moments)",
+     "u": "https://www.nma.gov.au/defining-moments/resources/eureka-stockade",
+     "gov": true
+    },
+    {
+     "t": "Public Record Office Victoria: Eureka education resources",
+     "u": "https://prov.vic.gov.au/eureka-education-resources",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "degroot",
+   "year": "1932",
+   "place": {
+    "vi": "Cầu Cảng Sydney, NSW",
+    "en": "Sydney Harbour Bridge, NSW",
+    "zh": "新州悉尼海港大桥"
+   },
+   "emoji": "🐎",
+   "title": {
+    "vi": "Người cưỡi ngựa cắt băng khánh thành Cầu Cảng Sydney trước Thủ hiến",
+    "en": "The horseman who cut the Harbour Bridge ribbon before the Premier",
+    "zh": "抢在州长之前剪彩的骑马人"
+   },
+   "lede": {
+    "vi": "Ngày 19/3/1932, Thủ hiến NSW Jack Lang chuẩn bị cắt băng khánh thành Cầu Cảng Sydney. Một người đàn ông mặc quân phục cưỡi ngựa lao ra từ đám đông và chém đứt dải băng bằng thanh gươm kỵ binh.",
+    "en": "On 19 March 1932, NSW Premier Jack Lang was about to cut the ribbon to open the Sydney Harbour Bridge. A man in uniform rode out of the crowd on a horse and slashed the ribbon with a cavalry sword.",
+    "zh": "1932年3月19日，新州州长杰克·朗正准备为悉尼海港大桥剪彩。一名身穿军装的男子骑马冲出人群，用骑兵军刀砍断了彩带。"
+   },
+   "body": {
+    "vi": [
+     "Người đó là Francis De Groot, thành viên nhóm New Guard, một tổ chức cực hữu phản đối chính quyền Lang. Theo Bảo tàng Quốc gia Úc, ông cưỡi một con ngựa mượn và hành động trước khi Thủ hiến kịp cầm kéo.",
+     "De Groot bị bắt và bị phạt 5 bảng. Dải băng được buộc lại, Thủ hiến Lang cắt băng mới và tuyên bố khánh thành cầu, sau đó người dân đi bộ qua cầu trong không khí lễ hội. Câu chuyện trở thành một trong những sự cố nổi tiếng nhất lịch sử nghi lễ Úc.",
+     "Bản thân cây cầu là kỳ tích: hơn 1.600 người làm việc trong chín năm, 16 người đã mất trong quá trình xây dựng, và khoảng 52.800 tấn thép được sử dụng. Khoản nợ xây cầu được trả xong năm 1988. Thanh gươm của De Groot ngày nay là hiện vật được lưu giữ trong bộ sưu tập văn hoá."
+    ],
+    "en": [
+     "The rider was Francis De Groot, a member of the New Guard, an ultra-right-wing group opposed to Lang's government. According to the National Museum of Australia, he rode a borrowed horse and struck before the Premier could pick up the scissors.",
+     "De Groot was arrested and fined £5. The ribbon was retied, Premier Lang cut a new one and declared the bridge open, and the public then walked across in a festive mood. It became one of the best-known mishaps in Australian ceremonial history.",
+     "The bridge itself was a feat: more than 1,600 people worked on it over nine years, 16 men died during construction, and about 52,800 tonnes of steel were used. The construction debt was paid off in 1988. De Groot's sword is now held in a cultural collection."
+    ],
+    "zh": [
+     "骑马者是弗朗西斯·德格鲁特，极右翼组织“新卫队”成员，该组织反对朗的政府。据澳洲国家博物馆，他骑着一匹借来的马，在州长拿起剪刀之前出手。",
+     "德格鲁特被捕并被罚款5英镑。彩带重新系好，朗州长剪断新彩带宣布大桥开通，随后民众在节日气氛中步行过桥。这成为澳洲典礼史上最著名的插曲之一。",
+     "大桥本身就是奇迹：1,600多人历时九年建造，16人在施工中丧生，使用了约52,800吨钢材。建桥债务于1988年还清。德格鲁特的军刀如今被收藏于文化机构。"
+    ]
+   },
+   "lesson": {
+    "vi": "Một giây gây rối không làm thay đổi kết quả: luật pháp xử lý người vi phạm, và nghi lễ dân chủ vẫn tiếp tục.",
+    "en": "A moment of disruption didn't change the outcome: the law dealt with the offender, and the democratic ceremony went on.",
+    "zh": "片刻的扰乱改变不了结果：法律处置了违法者，民主仪式照常进行。"
+   },
+   "src": [
+    {
+     "t": "National Museum of Australia: Sydney Harbour Bridge opens (Defining Moments)",
+     "u": "https://www.nma.gov.au/defining-moments/resources/sydney-harbour-bridge-opens",
+     "gov": true
+    },
+    {
+     "t": "National Film and Sound Archive: Francis de Groot's sword",
+     "u": "https://www.nfsa.gov.au/collection/curated/francis-de-groots-sword",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "petrov",
+   "year": "1954–1955",
+   "place": {
+    "vi": "Canberra, Sydney và Darwin",
+    "en": "Canberra, Sydney and Darwin",
+    "zh": "堪培拉、悉尼与达尔文"
+   },
+   "emoji": "🕵️",
+   "title": {
+    "vi": "Vụ Petrov: nhà ngoại giao Liên Xô đào tẩu và Ủy ban Hoàng gia về Gián điệp",
+    "en": "The Petrov Affair: a Soviet diplomat defects and a Royal Commission on Espionage",
+    "zh": "彼得罗夫事件：苏联外交官叛逃与皇家间谍调查委员会"
+   },
+   "lede": {
+    "vi": "Ngày 3/4/1954, Vladimir Petrov, một nhân viên Đại sứ quán Liên Xô ở Canberra, xin tị nạn tại Úc. Mười ngày sau, Thủ tướng Menzies thông báo trước Quốc hội và lập Ủy ban Hoàng gia về Gián điệp.",
+    "en": "On 3 April 1954, Vladimir Petrov, an official at the Soviet Embassy in Canberra, defected to Australia. Ten days later Prime Minister Menzies told parliament and set up a Royal Commission on Espionage.",
+    "zh": "1954年4月3日，苏联驻堪培拉大使馆官员弗拉基米尔·彼得罗夫向澳洲投诚。十天后，孟席斯总理向议会通报并成立皇家间谍调查委员会。"
+   },
+   "body": {
+    "vi": [
+     "Ngày 20/4/1954, vợ ông, bà Evdokia Petrov, đang bị nhân viên Liên Xô đưa về nước bằng máy bay. Khi máy bay dừng ở sân bay Darwin, cảnh sát Úc đã giải thoát bà khỏi những người hộ tống, và bà cũng ở lại Úc.",
+     "Theo Lưu trữ Quốc gia Úc (NAA), Ủy ban làm việc từ tháng 4/1954 đến tháng 9/1955, kết luận hồ sơ Petrov là thật, vợ chồng Petrov là nhân chứng trung thực, và Đại sứ quán Liên Xô đã được dùng cho hoạt động gián điệp từ 1943 đến 1954. Tuy vậy, Ủy ban khuyến nghị không truy tố ai.",
+     "Hệ quả ngoại giao rất lớn: Liên Xô rút đại sứ quán khỏi Canberra và trục xuất các nhà ngoại giao Úc khỏi Moscow. Vụ việc cũng làm chia rẽ sâu sắc chính trường Úc thời Chiến tranh Lạnh. Hồ sơ của Ủy ban ngày nay có thể tra cứu tại NAA."
+    ],
+    "en": [
+     "On 20 April 1954 his wife, Evdokia Petrov, was being flown home by Soviet couriers. When the plane stopped at Darwin airport, Australian police freed her from her escorts, and she too stayed in Australia.",
+     "According to the National Archives of Australia (NAA), the commission ran from April 1954 to September 1955. It found the Petrov papers authentic, the Petrovs truthful witnesses, and that the Soviet Embassy had been used for espionage from 1943 to 1954. Even so, it recommended that no one be prosecuted.",
+     "The diplomatic fallout was huge: the USSR withdrew its embassy from Canberra and expelled Australian diplomats from Moscow. The affair also deeply divided Australian politics during the Cold War. The commission's records can be searched at the NAA today."
+    ],
+    "zh": [
+     "1954年4月20日，他的妻子叶夫多基娅·彼得罗娃正被苏联信使押送回国。飞机在达尔文机场经停时，澳洲警察将她从押送人员手中解救出来，她也留在了澳洲。",
+     "据澳洲国家档案馆（NAA），委员会从1954年4月工作到1955年9月，认定彼得罗夫文件属实、彼得罗夫夫妇是诚实的证人，且苏联大使馆在1943年至1954年间被用于间谍活动。尽管如此，委员会建议不起诉任何人。",
+     "外交后果巨大：苏联撤回驻堪培拉大使馆，并驱逐在莫斯科的澳洲外交官。该事件也在冷战时期深深撕裂了澳洲政坛。委员会档案如今可在NAA查阅。"
+    ]
+   },
+   "lesson": {
+    "vi": "Một cuộc điều tra công khai có thể xác minh sự thật mà không cần ai phải vào tù; và hồ sơ lưu trữ giúp các thế hệ sau tự đánh giá.",
+    "en": "A public inquiry can establish facts without anyone going to prison, and archives let later generations judge for themselves.",
+    "zh": "公开调查可以在不让任何人入狱的情况下查明事实；档案让后人得以自行判断。"
+   },
+   "src": [
+    {
+     "t": "National Archives of Australia: The Royal Commission on Espionage, 1954–55",
+     "u": "https://www.naa.gov.au/explore-collection/intelligence-and-security/history-australian-intelligence-and-security/royal-commission-espionage-1954-55",
+     "gov": true
+    },
+    {
+     "t": "National Museum of Australia: Petrov affair (Defining Moments)",
+     "u": "https://nma.gov.au/defining-moments/resources/petrov-affair",
+     "gov": true
+    }
+   ]
   }
  ]
 }
