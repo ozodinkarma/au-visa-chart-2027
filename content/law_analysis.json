@@ -80,6 +80,54 @@
     "zh": ["两位澳国立大学教授估算，永久名额中只有约12%给海外技术移民；计入随行家属，家庭类移民占60%以上。", "他们认为临时移民（留学生、毕业生签证、打工度假者）是重要却常被误解的技术劳动力来源。毕业生签证持有人陷入两难：需要技术工作才能拿永居，雇主却不愿雇用无永居者。", "建议：永久移民计划只计技术类主申请人，为临时转永久开辟更清晰的通道。"]
    },
    "why": {"vi": "Liên quan trực tiếp đến du học sinh và người visa 485 đang tìm đường lên PR.", "en": "Directly relevant to students and 485 holders seeking PR.", "zh": "与寻求永居的留学生和485签证持有人直接相关。"}
+  },
+  {
+   "id": "lca-arc-migration-inquiry-2026",
+   "date": "2026-02-27",
+   "kind": "peak_body",
+   "tag": "review",
+   "org": "Law Council of Australia",
+   "author": "Law Council of Australia",
+   "url": "https://www.lawcouncil.au/resources/submissions/migration-inquiry",
+   "title": {"vi": "Góp ý của Law Council cho cuộc điều tra về xét lại di trú của ARC", "en": "Law Council submission to the ARC migration inquiry", "zh": "澳洲律师理事会就行政审查委员会移民调查提交的意见"},
+   "summary": {
+    "vi": ["Law Council gửi ý kiến cho Hội đồng Xét lại Hành chính (ARC), trả lời Issues Paper tháng 11/2025 về cách Tòa ART xử lý hồ sơ di trú. Ý kiến dựa trên kinh nghiệm thực tế của luật sư và đại diện di trú trong hơn một năm đầu ART hoạt động.", "Điểm chính: các Thủ tục Đặc biệt (SPPs) riêng cho mảng di trú là khiếm khuyết nghiêm trọng, gây khó cho người nộp đơn và người đại diện. Law Council đề nghị cho thủ tục xét lại di trú giống với các mảng khác của ART."],
+    "en": ["The Law Council responded to the Administrative Review Council's November 2025 Issues Paper on how the ART handles migration reviews, drawing on practitioners' experience in the Tribunal's first year or so.", "Its core point: the Special Procedural Provisions that apply only to migration matters are a serious flaw that burdens applicants and representatives. It urges aligning migration review procedures with the ART's other jurisdictions."],
+    "zh": ["澳洲律师理事会回应行政审查委员会2025年11月的问题文件，依据执业者在行政审查仲裁庭（ART）运作约一年间的经验，评论移民案件的审查方式。", "核心观点：仅适用于移民案件的特别程序条款存在严重缺陷，给申请人和代理人带来负担。理事会建议移民审查程序应与ART其他管辖领域保持一致。"]
+   },
+   "why": {"vi": "Người học luật di trú cần nắm thủ tục ART (Part 5/7 cũ) vì đây là nơi xử lý phần lớn kháng cáo visa; cải cách SPPs có thể đổi cách chuẩn bị hồ sơ xét lại.", "en": "Migration agents must know ART procedure, where most visa appeals land; reform of the SPPs could change how review cases are prepared.", "zh": "移民代理必须熟悉ART程序，大多数签证上诉都在此审理；特别程序条款的改革可能改变审查案件的准备方式。"}
+  },
+  {
+   "id": "uq-billings-crimmigration-2026",
+   "date": "2026-02-04",
+   "kind": "academic",
+   "tag": "detention",
+   "org": "TC Beirne School of Law, University of Queensland (Oxford Border Criminologies blog)",
+   "author": "Peter Billings",
+   "url": "https://blogs.law.ox.ac.uk/border-criminologies-blog/blog-post/2026/02/crimmigration-control-australias-overregulation",
+   "title": {"vi": "Kiểm soát 'hình sự hóa di trú': Úc quản lý quá mức người không có quốc tịch", "en": "Crimmigration control: Australia's (over)regulation of unwanted non-citizens", "zh": "刑事移民管控：澳洲对不受欢迎非公民的（过度）规管"},
+   "summary": {
+    "vi": ["Billings lần theo chuỗi án Tòa Tối cao: NZYQ (2023) cấm giam vô thời hạn khi không thể trục xuất, YBFZ (2024) coi giới nghiêm và vòng đeo điện tử là trừng phạt, ASF17 (2024) cho phép giam người từ chối hợp tác. Sau mỗi phán quyết, chính phủ vội ra luật mới: điều kiện visa kèm tội hình sự có án tù bắt buộc, lệnh an toàn cộng đồng, và thỏa thuận nước thứ ba như Nauru.", "Ông cho rằng đây là kiểu 'crimmigration' mở rộng nhất, trộn luật hình sự với luật di trú. Làm luật nhanh để lách phán quyết sẽ kéo theo vòng kiện tụng mới và đặt ra câu hỏi lớn về tính tương xứng."],
+    "en": ["Billings traces the High Court line from NZYQ (2023, no indefinite detention where removal is not practicable) through YBFZ (2024, curfew and ankle monitoring held punitive) to ASF17 (2024, detention allowed where a person refuses to cooperate). Each ruling drew rushed legislation: visa conditions backed by mandatory-minimum offences, community safety orders and third-country arrangements such as Nauru.", "He calls this crimmigration control at its most expansive. Legislating quickly to get around unwelcome rulings, he warns, fuels fresh litigation and raises serious proportionality concerns."],
+    "zh": ["Billings梳理了高等法院系列判例：NZYQ（2023，无法遣返时不得无限期拘留）、YBFZ（2024，宵禁和电子脚环被认定为惩罚性）、ASF17（2024，拒不配合遣返者可被拘留）。每次判决后政府都仓促立法：以强制最低刑罚支撑的签证条件、社区安全令以及与瑙鲁等第三国的安排。", "他认为这是最广泛形式的“刑事移民”管控。为规避不利判决而快速立法，会引发新一轮诉讼并带来严重的比例原则问题。"]
+   },
+   "why": {"vi": "Án NZYQ, YBFZ, ASF17 là kiến thức nền cho môn giam giữ và hủy visa (s501); bài này tóm gọn cả chuỗi phản ứng lập pháp.", "en": "NZYQ, YBFZ and ASF17 are core reading for detention and s501 cancellation; this piece maps the whole legislative response in one place.", "zh": "NZYQ、YBFZ和ASF17是拘留及第501条取消签证课程的核心内容；本文一次性梳理了整个立法回应。"}
+  },
+  {
+   "id": "flinders-foley-labour-migration-2026",
+   "date": "2026-08-11",
+   "kind": "academic",
+   "tag": "skilled",
+   "org": "Jeff Bleich Centre, Flinders University",
+   "author": "Dr Emily Foley",
+   "url": "https://news.flinders.edu.au/blog/2026/08/11/migration-reforms-at-a-crossroads/",
+   "title": {"vi": "Cải cách di trú ở ngã ba đường", "en": "Migration reforms at a crossroads", "zh": "处于十字路口的移民改革"},
+   "summary": {
+    "vi": ["Dr Emily Foley xem lại tài liệu của Đảng Lao động, phát biểu bộ trưởng và thông báo của Bộ về lao động tạm trú giai đoạn 2022–2025 (đăng trên Australian Journal of Political Science). Lúc đầu các cải cách đi theo hướng bảo vệ người lao động: chống bóc lột, mở thêm đường lên PR, nâng lương sàn cho lao động tay nghề, đưa công đoàn vào giám sát labour agreement.", "Nhưng khi di trú thành vấn đề nhạy cảm về bầu cử, trọng tâm chuyển sang nhà ở, an ninh biên giới và 'bền vững', và chính phủ lùi lại dưới áp lực One Nation và dư luận. Foley gọi đây là thế khó chung của các đảng dân chủ xã hội: giữ cam kết với người nhập cư hay siết lại."],
+    "en": ["Dr Emily Foley analysed Labor documents, ministerial statements and departmental notices on temporary labour migration from 2022 to 2025 (published in the Australian Journal of Political Science). Early reforms leaned social democratic: tackling exploitation, widening PR pathways, lifting skilled migrant wage floors and giving unions a role via labour agreements.", "As migration became electorally sensitive, the focus shifted to housing, border security and sustainability, and the government retreated under pressure from One Nation and public opinion. Foley frames this as a classic social democratic dilemma: keep migrant protections or turn restrictive."],
+    "zh": ["Emily Foley博士分析了2022至2025年工党关于临时劳务移民的文件、部长声明和部门通知（发表于《澳大利亚政治科学杂志》）。早期改革偏向社会民主路线：打击剥削、扩大永居途径、提高技术移民工资门槛，并通过劳工协议让工会参与监督。", "随着移民成为选举敏感议题，重点转向住房、边境安全和“可持续性”，政府在一国党和舆论压力下大幅后退。Foley认为这是社会民主政党的典型困境：坚持保护移民，还是转向收紧。"]
+   },
+   "why": {"vi": "Giúp hiểu bối cảnh chính sách đằng sau các thay đổi visa 482/SID, lương sàn CSIT và labour agreement mà đại lý di trú gặp hằng ngày.", "en": "Explains the policy backdrop to the 482/SID, CSIT and labour agreement changes agents deal with daily.", "zh": "有助理解482/SID签证、CSIT工资门槛和劳工协议变化背后的政策背景。"}
   }
  ]
 }
