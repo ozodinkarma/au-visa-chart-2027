@@ -13,9 +13,9 @@ canvas{display:block;width:100%;height:420px}
 <body><div id="wrap"><canvas id="c"></canvas><div class="cap" id="cap"></div><div id="sub"></div><button id="snd"></button></div>
 <script>
 const N=__N__, RUN=__T__, LANG="__L__", DATA=__D__;
-const TX={vi:{cap:["Thành tâm khấn nguyện, rồi bấm Xin xăm","Đang lắc ống xăm…"],no:"Quẻ số ",who:"Lão sư giảng quẻ",on:"🔊 Nhạc thư giãn",off:"🔇 Bật âm thanh",tap:"chạm để nghe tiếp"},
- en:{cap:["Make your wish, then tap Draw","Shaking the tube…"],no:"Stick no. ",who:"The old master explains",on:"🔊 Music",off:"🔇 Sound on",tap:"tap for next"},
- zh:{cap:["诚心默祷，然后点击求签","正在摇签…"],no:"第",who:"老师父解签",on:"🔊 轻音乐",off:"🔇 开启声音",tap:"点击继续"}}[LANG]||{cap:["",""],no:"",who:"",on:"🔊",off:"🔇",tap:""};
+const TX={vi:{cap:["Thành tâm khấn nguyện, rồi bấm Xin xăm","Đang lắc ống xăm…"],no:"Quẻ số ",who:"Lão sư giảng quẻ",on:"🔊 Nhạc thư giãn",off:"🔇 Bật âm thanh",tap:"chạm để nghe / qua câu"},
+ en:{cap:["Make your wish, then tap Draw","Shaking the tube…"],no:"Stick no. ",who:"The old master explains",on:"🔊 Music",off:"🔇 Sound on",tap:"tap to listen / skip"},
+ zh:{cap:["诚心默祷，然后点击求签","正在摇签…"],no:"第",who:"老师父解签",on:"🔊 轻音乐",off:"🔇 开启声音",tap:"点击收听 / 下一句"}}[LANG]||{cap:["",""],no:"",who:"",on:"🔊",off:"🔇",tap:""};
 const cv=document.getElementById("c"),x=cv.getContext("2d");let W,H=420,D;
 function size(){D=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;cv.width=W*D;cv.height=H*D;x.setTransform(D,0,0,D,0,0)}size();addEventListener("resize",size);
 const HZ="〇一二三四五六七八九";function han(n){if(n==100)return"一百";let t=Math.floor(n/10),u=n%10,s="";if(t>1)s+=HZ[t];if(t>=1)s+="十";if(u)s+=HZ[u];return s}
@@ -139,11 +139,19 @@ const SHAKE=2400,FALL=1000,LAND=SHAKE-300+FALL,ZOOM=LAND+650,ZD=900,MAST=ZOOM+ZD
 const T0=performance.now()-(RUN==2?MAST+1500:0);let phase="idle",lastSw=0,fired={};
 const sub=document.getElementById("sub"),LINES=(DATA.lines||[]);let li=-1,liT=0;
 function showLine(i){li=i%Math.max(1,LINES.length);liT=performance.now();}
+// read the explanation aloud with the browser's voice, subtitles follow the voice
+const SS=window.speechSynthesis||null,VL={vi:"vi-VN",en:"en-AU",zh:"zh-CN"}[LANG]||"vi-VN";let speaking=false,spoken=false;
+function pickVoice(){if(!SS)return null;const vs=SS.getVoices().filter(v=>v.lang&&v.lang.replace("_","-").toLowerCase().startsWith(VL.slice(0,2)));return vs.find(v=>/male|nam|minh|daniel|james|yunxi|yunyang/i.test(v.name)&&!/female/i.test(v.name))||vs[0]||null}
+function duck(on){if(MG&&AC)MG.gain.setTargetAtTime(on?.35:.9,AC.currentTime,.4)}
+function speakFrom(i){if(!SS||!LINES.length)return;SS.cancel();speaking=true;spoken=true;duck(true);const v=pickVoice();
+ const go=k=>{if(k>=LINES.length){speaking=false;duck(false);return}const u=new SpeechSynthesisUtterance(LINES[k].t);u.lang=VL;if(v)u.voice=v;u.rate=LANG=="vi"?.82:.85;u.pitch=.6;
+  u.onstart=()=>showLine(k);u.onend=()=>{if(speaking)go(k+1)};u.onerror=()=>{speaking=false;duck(false)};SS.speak(u)};go(i)}
+if(SS&&SS.onvoiceschanged!==undefined)SS.onvoiceschanged=()=>{};
 function renderSub(){if(!LINES.length){sub.style.opacity=0;return}const L=LINES[li],el=(performance.now()-liT)/38,txt=L.t.slice(0,Math.floor(el));
  sub.innerHTML=`<div class="who">${TX.who}</div><div class="${L.k}">${L.k==="q"?"“":""}${esc(txt)}${L.k==="q"&&txt.length>=L.t.length?"”":""}</div><div class="dots">${li+1}/${LINES.length} · ${TX.tap}</div>`;
- if(performance.now()-liT>1600+L.t.length*70)showLine(li+1)}
+ if(!speaking&&performance.now()-liT>1600+L.t.length*70)showLine(li+1)}
 function esc(s){return s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
-cv.addEventListener("pointerdown",()=>{if(AC&&AC.state==="suspended")AC.resume();if(phase==="master"&&LINES.length)showLine(li+1)});
+cv.addEventListener("pointerdown",()=>{if(AC&&AC.state==="suspended")AC.resume();if(phase==="master"&&LINES.length){if(!spoken)speakFrom(Math.max(0,li));else if(speaking)speakFrom((li+1)%LINES.length);else showLine(li+1)}});
 if(RUN==1&&N){ac();startMusic()}
 updBtn();
 function badge(cx,cy,sc,a,rays,t){if(a<=0)return;x.save();x.globalAlpha=a;x.translate(cx,cy);
@@ -178,7 +186,7 @@ function frame(now){const t=now/1000,ms=N&&RUN?now-T0:-1;x.clearRect(0,0,W,H);
   if(mA>0){const m=ease(cl((ms-MAST)/900));cx=cx+(62*Math.min(1,W/360)-cx)*m;cy=cy+(44-cy)*m;sc=sc+(.42-sc)*m}
   badge(cx,cy,sc,cl(z*3),rays,t)}
  master(t,mA,phase==="master"&&LINES.length&&(performance.now()-liT)<LINES[Math.max(0,li)].t.length*38+200);
- if(phase==="master"&&mA>.6&&LINES.length){if(li<0)showLine(0);sub.style.opacity=1;renderSub()}else sub.style.opacity=0;
+ if(phase==="master"&&mA>.6&&LINES.length){if(li<0){showLine(0);if(RUN==1)speakFrom(0)}sub.style.opacity=1;renderSub()}else sub.style.opacity=0;
  document.getElementById("cap").textContent=phase==="idle"?TX.cap[0]:phase==="shake"||phase==="fall"?TX.cap[1]:"";
  let g=x.createRadialGradient(W/2,H/2,H*.3,W/2,H/2,W*.75);g.addColorStop(0,"rgba(0,0,0,0)");g.addColorStop(1,"rgba(0,0,0,.55)");x.fillStyle=g;x.fillRect(0,0,W,H);
  requestAnimationFrame(frame)}
