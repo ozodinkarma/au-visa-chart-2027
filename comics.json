@@ -1320,6 +1320,158 @@
     "en": "Children in Australia must use a car seat suited to their age; fitting and checking services are widely available.",
     "zh": "在澳洲，儿童必须使用适龄安全座椅；许多地方提供安装和检查服务。"
    }
+  },
+  {
+   "id": "swooping-season",
+   "title": {
+    "vi": "Mùa chim sà",
+    "en": "Swooping season",
+    "zh": "喜鹊俯冲季"
+   },
+   "panels": [
+    {
+     "scene": "park",
+     "chars": [
+      "ba",
+      "be"
+     ],
+     "who": 0,
+     "props": [
+      "magpie"
+     ],
+     "say": {
+      "vi": "Sao cả công viên đội mũ bảo hiểm có cắm que vậy con?",
+      "en": "Why is everyone in the park wearing helmets with sticks on them?",
+      "zh": "为什么公园里大家都戴插着棍子的头盔？"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "roo",
+      "ba"
+     ],
+     "who": 0,
+     "props": [
+      "magpie"
+     ],
+     "say": {
+      "vi": "Mùa xuân chim ác là bảo vệ tổ, hay sà xuống đầu người đi ngang.",
+      "en": "In spring magpies guard their nests and swoop on passers-by.",
+      "zh": "春天喜鹊护巢，会俯冲路过的人。"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "ba",
+      "kiki"
+     ],
+     "who": 0,
+     "props": [
+      "helmet"
+     ],
+     "say": {
+      "vi": "Ba đội mũ rồi! Giờ ba đi đường vòng cho chim yên tâm.",
+      "en": "Helmet on! And I'll take the long way so the bird can relax.",
+      "zh": "头盔戴好了！我绕路走，让鸟儿放心。"
+     }
+    },
+    {
+     "scene": "park",
+     "chars": [
+      "be",
+      "ba",
+      "kiki"
+     ],
+     "who": 0,
+     "props": [
+      "helmet",
+      "magpie"
+     ],
+     "say": {
+      "vi": "Con chim nhìn ba rồi quay về tổ. Hai bên hòa nhé!",
+      "en": "The magpie looked at Dad and went back to its nest. A draw!",
+      "zh": "喜鹊看了爸爸一眼就回巢了。平手！"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Tôn trọng thiên nhiên: tránh xa tổ chim vài tuần là ai cũng an toàn.",
+    "en": "Respect nature: give nests a wide berth for a few weeks and everyone stays safe.",
+    "zh": "尊重自然：几周内远离鸟巢，大家都安全。"
+   }
+  },
+  {
+   "id": "thongs",
+   "title": {
+    "vi": "Đôi thongs",
+    "en": "The thongs",
+    "zh": "人字拖"
+   },
+   "panels": [
+    {
+     "scene": "beach",
+     "chars": [
+      "be",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ba ơi, bạn con bảo ra biển nhớ mang thongs.",
+      "en": "Dad, my friend said to bring thongs to the beach.",
+      "zh": "爸爸，同学说去海边记得带thongs。"
+     }
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "ba",
+      "me"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Thongs là gì? Nghe lạ quá, ba không dám mua đâu!",
+      "en": "What are thongs? That sounds strange. I'm not buying any!",
+      "zh": "thongs是什么？听着好奇怪，我可不敢买！"
+     }
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "kiki",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Ở Úc, thongs là dép tông! Cát nóng lắm, cần đấy!",
+      "en": "In Australia, thongs are flip-flops! The sand is hot, you need them!",
+      "zh": "在澳洲，thongs就是人字拖！沙子很烫，得穿！"
+     }
+    },
+    {
+     "scene": "beach",
+     "chars": [
+      "ba",
+      "be",
+      "roo"
+     ],
+     "who": 0,
+     "props": [
+      "flags"
+     ],
+     "say": {
+      "vi": "Ba mua ba đôi luôn. Giờ cả nhà là dân biển chính hiệu!",
+      "en": "Dad bought three pairs. Now the whole family are real beach locals!",
+      "zh": "爸爸一口气买了三双。现在全家都是地道的海滩人！"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Không chắc một từ nghĩa là gì? Cứ hỏi, đó là cách học nhanh nhất.",
+    "en": "Not sure what a word means? Just ask. It's the fastest way to learn.",
+    "zh": "不确定某个词的意思？问就对了，这是最快的学习方法。"
+   }
   }
  ]
 }

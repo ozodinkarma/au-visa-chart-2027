@@ -1031,6 +1031,114 @@
      "gov": true
     }
    ]
+  },
+  {
+   "id": "rum-rebellion",
+   "year": "1808",
+   "place": {
+    "vi": "Sydney, New South Wales",
+    "en": "Sydney, New South Wales",
+    "zh": "新南威尔士州悉尼"
+   },
+   "emoji": "🎩",
+   "title": {
+    "vi": "Cuộc nổi loạn Rượu Rum: ngày quân đội bắt giữ Thống đốc Bligh",
+    "en": "The Rum Rebellion: the day the army arrested Governor Bligh",
+    "zh": "朗姆酒叛乱：军队逮捕布莱总督的那一天"
+   },
+   "lede": {
+    "vi": "Tối 26/1/1808, đúng 20 năm sau khi thuộc địa được thành lập, Thiếu tá George Johnston dẫn gần như toàn bộ Quân đoàn New South Wales tới Phủ Thống đốc và bắt giữ Thống đốc William Bligh. Đây là cuộc đảo chính quân sự duy nhất trong lịch sử Úc.",
+    "en": "On the evening of 26 January 1808, twenty years after the colony was founded, Major George Johnston marched almost the entire New South Wales Corps to Government House and arrested Governor William Bligh. It remains the only military coup in Australian history.",
+    "zh": "1808年1月26日晚，殖民地建立整整二十年后，乔治·约翰斯顿少校率领几乎全部新南威尔士军团来到总督府，逮捕了威廉·布莱总督。这是澳洲历史上唯一一次军事政变。"
+   },
+   "body": {
+    "vi": [
+     "Ngòi nổ là phiên tòa xử John Macarthur ngày 25/1/1808 vì ông không chịu nộp phạt. Macarthur từ chối để Thẩm phán Richard Atkins xét xử vì Atkins đang nợ tiền ông. Bligh đòi truy tố sáu sĩ quan của Quân đoàn tội phản quốc, và Johnston, có lẽ dưới ảnh hưởng của Macarthur, quyết định hành động.",
+     "Theo Bảo tàng Quốc gia Úc, Bligh bị giam lỏng ở Phủ Thống đốc hơn một năm. Tháng 3/1809, ông đồng ý về Anh nhưng khi lên tàu HMS Porpoise lại đổi ý, đi Van Diemen's Land (Tasmania), rồi quay về Sydney tháng 1/1810, khi Lachlan Macquarie đã tới thay thế. Trung đoàn 73 của Macquarie thay cho Quân đoàn New South Wales.",
+     "Johnston bị đưa ra tòa án binh ở Anh năm 1811, bị kết tội và bị tước quân hàm, rồi trở về Sydney làm nông dân năm 1813. Macarthur, là thường dân, ở lại Anh để tránh bị xử tội phản quốc ở Sydney; năm 1817 ông được phép về với điều kiện không tham gia việc công nữa. Tên gọi \"Rượu Rum\" xuất hiện sau này, vì Quân đoàn nổi tiếng buôn bán rượu."
+    ],
+    "en": [
+     "The trigger was John Macarthur's trial on 25 January 1808 for refusing to pay a fine. Macarthur refused to be tried by Judge Advocate Richard Atkins, who owed him money. Bligh demanded that six Corps officers face treason charges, and Johnston, probably influenced by Macarthur, decided to act.",
+     "According to the National Museum of Australia, Bligh was held at Government House for more than a year. In March 1809 he agreed to return to England but changed his mind once aboard HMS Porpoise, sailed to Van Diemen's Land, and came back to Sydney in January 1810, by which time Lachlan Macquarie had arrived. Macquarie's 73rd Regiment replaced the Corps.",
+     "Johnston was court-martialled in England in 1811, found guilty and cashiered, and returned to Sydney as a settler in 1813. Macarthur, a civilian, stayed in England to avoid a treason trial in Sydney; in 1817 he was allowed back on condition he take no further part in public affairs. The name \"Rum Rebellion\" came later, from the Corps' reputation for trading in spirits."
+    ],
+    "zh": [
+     "导火索是1808年1月25日约翰·麦克阿瑟因拒交罚款而受审。麦克阿瑟拒绝由欠他钱的军法官理查德·阿特金斯审理。布莱要求以叛国罪起诉六名军团军官，约翰斯顿很可能在麦克阿瑟的影响下决定采取行动。",
+     "据澳大利亚国家博物馆，布莱在总督府被软禁一年多。1809年3月，他同意返回英国，但登上“海豚号”后改变主意，驶往范迪门之地（塔斯马尼亚），1810年1月回到悉尼时，拉克伦·麦夸里已经到任。麦夸里的第73团取代了新南威尔士军团。",
+     "约翰斯顿于1811年在英国受军事法庭审判，被判有罪并革职，1813年以移民身份回到悉尼。麦克阿瑟作为平民留在英国，以免在悉尼受叛国罪审判；1817年获准回国，条件是不再参与公共事务。“朗姆酒叛乱”这一名称是后来才有的，源于军团以贩酒闻名。"
+    ]
+   },
+   "lesson": {
+    "vi": "Khi người cầm súng tự cho mình quyền phán xử, cả thuộc địa phải mất nhiều năm để khôi phục pháp quyền.",
+    "en": "When those with guns decide they are the law, it can take years to restore the rule of law.",
+    "zh": "当手握枪杆的人自认为就是法律，恢复法治可能需要多年。"
+   },
+   "src": [
+    {
+     "t": "National Museum of Australia: Rum Rebellion (Defining Moments)",
+     "u": "https://www.nma.gov.au/defining-moments/resources/rum-rebellion",
+     "gov": true
+    },
+    {
+     "t": "Museum of Australian Democracy: George Johnston",
+     "u": "https://explore.moadoph.gov.au/people/george-johnston.html",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "ern-malley",
+   "year": "1944",
+   "place": {
+    "vi": "Melbourne và Adelaide",
+    "en": "Melbourne and Adelaide",
+    "zh": "墨尔本与阿德莱德"
+   },
+   "emoji": "📜",
+   "title": {
+    "vi": "Ern Malley: nhà thơ không hề tồn tại và phiên tòa vì hai chữ",
+    "en": "Ern Malley: the poet who never existed, and a trial over two words",
+    "zh": "厄恩·马利：从未存在的诗人与一场为两个词打的官司"
+   },
+   "lede": {
+    "vi": "Năm 1944, tạp chí thơ hiện đại Angry Penguins ở Adelaide đăng trang trọng 16 bài thơ của \"Ern Malley\", một thợ máy trẻ được cho là đã qua đời. Thật ra, Ern Malley do hai người lính ở Melbourne bịa ra, và các bài thơ được viết trong một buổi chiều.",
+    "en": "In 1944 the Adelaide modernist poetry magazine Angry Penguins proudly published 16 poems by \"Ern Malley\", a young mechanic said to have died. In fact Ern Malley was invented by two soldiers in Melbourne, and the poems were written in a single afternoon.",
+    "zh": "1944年，阿德莱德现代派诗刊《愤怒的企鹅》隆重刊登了“厄恩·马利”的16首诗，据说他是一位已故的年轻机械工。事实上，厄恩·马利是墨尔本两名士兵虚构的，这些诗只用一个下午写成。"
+   },
+   "body": {
+    "vi": [
+     "⚠ Theo các nguồn học thuật và báo chí, hai nhà thơ James McAuley và Harold Stewart, khi đó đóng quân ở doanh trại Victoria Barracks, muốn chứng minh thơ hiện đại chỉ là chữ nghĩa vô nghĩa. Họ nhờ \"chị gái\" của Ern gửi bản thảo cho biên tập viên Max Harris. Số tạp chí đặc biệt với bìa của họa sĩ Sidney Nolan ra mắt đầu tháng 6/1944, và trò lừa bị báo chí phanh phui ngay sau đó.",
+     "Rắc rối chưa dừng ở đó. Tháng 9/1944, cảnh sát Nam Úc truy tố Harris theo Luật Quảng cáo Khiếm nhã vì bài \"Egyptian Register\" có những chữ như \"genitals\". Một thám tử khai trước tòa rằng ông không hiểu nghĩa câu thơ \"nhưng nghĩ là có gợi ý khiếm nhã\". Harris lập luận các bài thơ không gợi dục hơn Chaucer hay Shakespeare, nhưng vẫn bị kết tội và phạt 5 bảng.",
+     "Điều trớ trêu là \"nhà thơ không tồn tại\" lại trở nên nổi tiếng. Nhiều nhà phê bình về sau coi thơ Ern Malley là tác phẩm đáng đọc thật sự, và vụ việc thường được nhắc đến trong các cuộc tranh luận về tự do ngôn luận và kiểm duyệt ở Úc. Bộ sưu tập giấy tờ của Max Harris hiện lưu tại Thư viện Đại học Adelaide."
+    ],
+    "en": [
+     "⚠ According to academic and press sources, poets James McAuley and Harold Stewart, then stationed at Victoria Barracks, wanted to prove modernist poetry was meaningless. They had Ern's \"sister\" send the manuscript to editor Max Harris. A special issue with a Sidney Nolan cover appeared in early June 1944, and the hoax was exposed in the press soon after.",
+     "The trouble didn't end there. In September 1944 South Australian police prosecuted Harris under the Indecent Advertisements Act over the poem \"Egyptian Register\", which used words such as \"genitals\". A detective told the court he didn't know what a line meant \"but I think there is a suggestion of indecency about it\". Harris argued the poems were no more suggestive than Chaucer or Shakespeare, but he was found guilty and fined £5.",
+     "The irony is that the poet who never existed became famous. Many later critics treated the Ern Malley poems as genuinely worth reading, and the affair is often cited in Australian debates on free expression and censorship. Max Harris's papers are held by the University of Adelaide Library."
+    ],
+    "zh": [
+     "⚠ 据学术和新闻资料，当时驻扎在维多利亚军营的诗人詹姆斯·麦考利和哈罗德·斯图尔特想证明现代派诗歌毫无意义。他们让厄恩的“姐姐”把手稿寄给编辑马克斯·哈里斯。配有西德尼·诺兰封面的特刊于1944年6月初出版，骗局随后很快被媒体揭穿。",
+     "麻烦并未结束。1944年9月，南澳警方依据《不雅广告法》起诉哈里斯，理由是诗作《埃及登记册》中有“genitals”等词。一名警探在法庭上说他不懂那句诗的意思，“但我觉得有不雅的暗示”。哈里斯辩称这些诗并不比乔叟或莎士比亚更露骨，但仍被判有罪，罚款5英镑。",
+     "讽刺的是，这位不存在的诗人反而出了名。后来许多评论家认为厄恩·马利的诗真正值得一读，这一事件也常在澳洲关于言论自由和审查的讨论中被提及。马克斯·哈里斯的文献现存于阿德莱德大学图书馆。"
+    ]
+   },
+   "lesson": {
+    "vi": "Một trò đùa có thể dẫn tới tòa án, và tòa án thì không phải lúc nào cũng hiểu thơ.",
+    "en": "A prank can end up in court, and courts don't always understand poetry.",
+    "zh": "一个恶作剧可能闹上法庭，而法庭未必懂诗。"
+   },
+   "src": [
+    {
+     "t": "⚠ The Law Society Gazette: Poetic licence (Ern Malley trial)",
+     "u": "https://www.lawgazette.co.uk/analysis/poetic-licence/64310.article",
+     "gov": false
+    },
+    {
+     "t": "⚠ University of Adelaide Library: Papers of Maxwell Henley Harris",
+     "u": "https://adelaide.edu.au/library/special/mss/harris",
+     "gov": false
+    }
+   ]
   }
  ]
 }

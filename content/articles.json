@@ -401,9 +401,635 @@
   "ha_sol": {
    "title": "Home Affairs: Skilled occupation list",
    "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+  },
+  "sa_vac26": {
+   "title": "Study Australia: Student Visa Application Charge increase",
+   "url": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase"
+  },
+  "pm_vn26": {
+   "title": "Prime Minister of Australia: Joint statement on deepening the Comprehensive Strategic Partnership between Viet Nam and Australia (11 Aug 2026)",
+   "url": "https://www.pm.gov.au/media/joint-statement-deepening-comprehensive-strategic-partnership-between-viet-nam-and-australia"
+  },
+  "dfat_dpp": {
+   "title": "DFAT: Australia–Vietnam Development Partnership Plan 2025–2030",
+   "url": "https://www.dfat.gov.au/sites/default/files/australia-vietnam-development-partnership-plan-2025-2030.pdf"
+  },
+  "tra_osap": {
+   "title": "Trades Recognition Australia: Offshore Skills Assessment Program",
+   "url": "https://www.tradesrecognitionaustralia.gov.au/our-programs/offshore-skills-assessment-program"
+  },
+  "ha_600bv": {
+   "title": "Home Affairs: Visitor visa (subclass 600) – Business Visitor stream",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/business-visitor-stream"
+  },
+  "emb_hcmc_bv": {
+   "title": "Australian Consulate-General Ho Chi Minh City: Visa information for organisations",
+   "url": "https://hcmc.vietnam.embassy.gov.au/hchi/Information1.html"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-vac26",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "coin",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Phí visa du học A$2.500 từ 1/7/2026, nhưng sinh viên Việt Nam được giữ mức cũ",
+    "en": "A$2,500 student visa fee from 1 July 2026, but Vietnamese students keep the old rate",
+    "zh": "2026年7月1日起学生签证费2,500澳元，越南学生保留原费率"
+   },
+   "lede": {
+    "vi": "Từ 1/7/2026, phí nộp đơn visa du học tăng từ A$2.000 lên A$2.500. Người nộp đơn chính mang hộ chiếu các nước ASEAN, trong đó có Việt Nam, vẫn trả mức hiện hành cộng điều chỉnh CPI hằng năm.",
+    "en": "From 1 July 2026 the Student visa application charge rose from A$2,000 to A$2,500. Primary applicants holding passports from ASEAN countries, including Vietnam, keep paying the current charge plus annual CPI indexation.",
+    "zh": "自2026年7月1日起，学生签证申请费由2,000澳元升至2,500澳元。持东盟国家（包括越南）护照的主申请人继续按现行费用缴纳，并每年按CPI调整。"
+   },
+   "body": {
+    "vi": [
+     "Theo Study Australia, mức ưu đãi áp dụng cho người nộp đơn chính có hộ chiếu Brunei, Campuchia, Indonesia, Lào, Malaysia, Myanmar, Philippines, Singapore, Thái Lan và Việt Nam, cùng các nước đảo Thái Bình Dương và Timor-Leste. Khóa tiếng Anh độc lập (ELICOS) và khóa không cấp bằng cũng được miễn mức tăng vì thời gian học ngắn.",
+     "Cùng ngày, phí visa Tốt nghiệp tạm thời (485) tăng từ A$4.600 lên A$5.750. Ưu đãi cho Thái Bình Dương và Timor-Leste vẫn áp dụng với visa 485, nhưng thông báo không nói ưu đãi ASEAN áp dụng cho 485, nên sinh viên Việt Nam nên dự trù mức mới khi tính chi phí sau tốt nghiệp.",
+     "Giáo dục là \"mặt hàng\" dịch vụ lớn nhất Úc bán sang Việt Nam; DFAT ghi nhận hơn 36.000 sinh viên Việt Nam học ở Úc năm 2025, là thị trường lớn thứ tư. Mức phí ưu đãi giúp gia đình Việt bớt một khoản, nhưng điều kiện visa du học (như yêu cầu Sinh viên thực sự, tài chính, tiếng Anh) không thay đổi. Đây là thông tin chung; trường hợp riêng nên hỏi đại lý di trú đăng ký OMARA."
+    ],
+    "en": [
+     "According to Study Australia, the concession covers primary applicants with passports from Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand and Vietnam, plus Pacific Island countries and Timor-Leste. Independent ELICOS and non-award courses are also exempt from the rise because they are shorter.",
+     "On the same date the Temporary Graduate (485) charge rose from A$4,600 to A$5,750. The Pacific and Timor-Leste concession still applies to the 485, but the notice does not say the ASEAN concession does, so Vietnamese students should budget for the new rate when planning post-study costs.",
+     "Education is Australia's biggest service \"export\" to Vietnam; DFAT counts more than 36,000 Vietnamese students in Australia in 2025, the fourth-largest market. The concession saves Vietnamese families money, but student visa criteria (Genuine Student, finances, English) are unchanged. This is general information; ask an OMARA-registered agent about an individual case."
+    ],
+    "zh": [
+     "据Study Australia，优惠适用于持文莱、柬埔寨、印尼、老挝、马来西亚、缅甸、菲律宾、新加坡、泰国和越南护照的主申请人，以及太平洋岛国和东帝汶。独立英语课程（ELICOS）和非学位课程因时间较短也免于涨价。",
+     "同日，临时毕业生签证（485）费用由4,600澳元升至5,750澳元。太平洋岛国和东帝汶的优惠仍适用于485，但公告未说明东盟优惠适用于485，越南学生规划毕业后开支时应按新费率预算。",
+     "教育是澳洲对越南最大的服务“出口”；据DFAT，2025年有超过36,000名越南学生在澳留学，是第四大生源市场。优惠为越南家庭省下一笔钱，但学生签证条件（真实学生要求、资金、英语）不变。本文为一般信息，个案请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Hộ chiếu Việt Nam: phí visa du học giữ mức cũ (+CPI). Visa 485: dự trù A$5.750.",
+    "en": "Vietnamese passport: student visa fee stays at the old rate (+CPI). For the 485, budget A$5,750.",
+    "zh": "越南护照：学生签证费维持原价（+CPI）；485签证请按5,750澳元预算。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Phí chung từ 1/7/2026",
+      "en": "General fee from 1 Jul 2026",
+      "zh": "2026年7月起一般费用"
+     },
+     "value": {
+      "vi": "A$2.500",
+      "en": "A$2,500",
+      "zh": "2,500澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mức trước đó",
+      "en": "Previous fee",
+      "zh": "此前费用"
+     },
+     "value": {
+      "vi": "A$2.000",
+      "en": "A$2,000",
+      "zh": "2,000澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Phí visa 485 mới",
+      "en": "New 485 charge",
+      "zh": "485新费用"
+     },
+     "value": {
+      "vi": "A$5.750",
+      "en": "A$5,750",
+      "zh": "5,750澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Sinh viên Việt Nam ở Úc (2025)",
+      "en": "Vietnamese students in Australia (2025)",
+      "zh": "在澳越南学生（2025）"
+     },
+     "value": {
+      "vi": "36.000+",
+      "en": "36,000+",
+      "zh": "36,000+"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn khóa học",
+     "en": "Choose a course",
+     "zh": "选择课程"
+    },
+    {
+     "vi": "Kiểm tra hộ chiếu ASEAN",
+     "en": "Check ASEAN passport",
+     "zh": "确认东盟护照"
+    },
+    {
+     "vi": "Trả phí ưu đãi + CPI",
+     "en": "Pay concession + CPI",
+     "zh": "缴纳优惠费+CPI"
+    },
+    {
+     "vi": "Dự trù phí 485",
+     "en": "Budget for the 485",
+     "zh": "预算485费用"
+    }
+   ],
+   "src": [
+    "sa_vac26",
+    "dfat_vn",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-joint26",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "globe",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Tuyên bố chung 11/8/2026: Aus4Skills thêm 9 năm, thịt chuột túi trở lại Việt Nam",
+    "en": "Joint statement, 11 August 2026: nine more years of Aus4Skills, kangaroo meat back to Vietnam",
+    "zh": "2026年8月11日联合声明：Aus4Skills延长九年，袋鼠肉重返越南"
+   },
+   "lede": {
+    "vi": "Ngày 11/8/2026, hai Thủ tướng ra Tuyên bố chung về làm sâu sắc Đối tác Chiến lược Toàn diện. Việt Nam hoan nghênh khoản đầu tư 9 năm tiếp theo cho Aus4Skills (2026–2035), và hai bên đồng ý khôi phục việc xuất khẩu thịt chuột túi và thịt hươu của Úc sang Việt Nam.",
+    "en": "On 11 August 2026 the two Prime Ministers issued a Joint Statement on deepening the Comprehensive Strategic Partnership. Vietnam welcomed a further nine-year investment in Aus4Skills (2026–2035), and leaders agreed to reinstate access for Australian kangaroo and deer meat.",
+    "zh": "2026年8月11日，两国总理发表深化全面战略伙伴关系联合声明。越南欢迎Aus4Skills再获九年投资（2026–2035），双方同意恢复澳洲袋鼠肉和鹿肉的市场准入。"
+   },
+   "body": {
+    "vi": [
+     "Theo tuyên bố, Việt Nam nhận hơn một phần ba nguồn tài chính hỗn hợp của Úc, khoảng 83 triệu đô, và Export Finance Australia đã cấp 1,3 tỷ đô tài chính cho Việt Nam từ năm 2017. Thương mại thịt chuột túi và hươu dự kiến bắt đầu sớm nhất có thể trong năm 2026.",
+     "Hai nước cam kết đạt phát thải ròng bằng 0 vào năm 2050, thúc đẩy điện khí hóa và năng lượng tái tạo, và hoan nghênh Đối thoại Bộ trưởng về Năng lượng và Khoáng sản. Tuyên bố cũng nhắc đến hợp tác giáo dục đại học, đào tạo nghề và trao đổi sinh viên, học giả.",
+     "Với người lao động, các cam kết này gắn với những ngành đang cần người ở Úc: chế biến thịt và nông nghiệp vùng, năng lượng (thợ điện, kỹ sư), giáo dục và đào tạo nghề. Tuyên bố không đề cập trực tiếp đến visa hay di chuyển lao động; đừng tin quảng cáo nói có \"chương trình visa mới\" từ tuyên bố này."
+    ],
+    "en": [
+     "According to the statement, Vietnam receives over a third of Australia's blended finance, about $83 million, and Export Finance Australia has provided $1.3 billion in finance to Vietnam since 2017. Kangaroo and deer meat trade is expected to start as soon as possible in 2026.",
+     "Both countries committed to net zero by 2050, faster electrification and renewables, and welcomed the Ministerial Energy and Minerals Dialogue. The statement also mentions cooperation in higher education, vocational training and student and academic exchanges.",
+     "For workers, these commitments link to sectors short of people in Australia: regional meat processing and agriculture, energy (electricians, engineers), and education and training. The statement does not mention visas or labour mobility directly; don't trust ads claiming a \"new visa program\" came from it."
+    ],
+    "zh": [
+     "据声明，越南获得澳洲混合融资的三分之一以上，约8,300万澳元；澳洲出口金融机构自2017年以来已向越南提供13亿澳元融资。袋鼠肉和鹿肉贸易预计在2026年尽早启动。",
+     "两国承诺2050年实现净零排放，加快电气化和可再生能源部署，并欢迎部长级能源与矿产对话。声明还提及高等教育、职业培训以及学生和学者交流合作。",
+     "对劳动者而言，这些承诺与澳洲缺人的行业相关：偏远地区肉类加工和农业、能源（电工、工程师）以及教育培训。声明并未直接提及签证或劳动力流动，不要轻信声称由此产生“新签证项目”的广告。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Đầu tư kỹ năng và năng lượng tăng, nhưng tuyên bố không tạo visa mới.",
+    "en": "More investment in skills and energy, but no new visa came from the statement.",
+    "zh": "技能和能源投资增加，但声明并未带来新签证。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Aus4Skills giai đoạn mới",
+      "en": "New Aus4Skills phase",
+      "zh": "Aus4Skills新阶段"
+     },
+     "value": {
+      "vi": "2026–2035",
+      "en": "2026–2035",
+      "zh": "2026–2035"
+     }
+    },
+    {
+     "label": {
+      "vi": "Tài chính hỗn hợp cho VN",
+      "en": "Blended finance to Vietnam",
+      "zh": "对越混合融资"
+     },
+     "value": {
+      "vi": "~83 triệu đô",
+      "en": "~$83m",
+      "zh": "约8,300万澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "EFA cấp từ 2017",
+      "en": "EFA finance since 2017",
+      "zh": "EFA自2017年融资"
+     },
+     "value": {
+      "vi": "1,3 tỷ đô",
+      "en": "$1.3b",
+      "zh": "13亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mục tiêu phát thải ròng 0",
+      "en": "Net zero target",
+      "zh": "净零目标"
+     },
+     "value": {
+      "vi": "2050",
+      "en": "2050",
+      "zh": "2050"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Tuyên bố 11/8/2026",
+     "en": "Statement, 11 Aug 2026",
+     "zh": "2026年8月11日声明"
+    },
+    {
+     "vi": "Đầu tư kỹ năng, năng lượng",
+     "en": "Skills and energy investment",
+     "zh": "技能与能源投资"
+    },
+    {
+     "vi": "Mở lại thị trường thịt",
+     "en": "Meat market reopens",
+     "zh": "肉类市场重开"
+    },
+    {
+     "vi": "Việc làm ở hai nước",
+     "en": "Jobs in both countries",
+     "zh": "两国就业"
+    }
+   ],
+   "src": [
+    "pm_vn26",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-dpp2530",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "trend",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Kế hoạch Đối tác Phát triển 2025–2030: Úc đầu tư vào kỹ năng nghề và đồng bằng sông Cửu Long",
+    "en": "Development Partnership Plan 2025–2030: Australia invests in vocational skills and the Mekong Delta",
+    "zh": "2025–2030发展伙伴计划：澳洲投资职业技能与湄公河三角洲"
+   },
+   "lede": {
+    "vi": "Kế hoạch của DFAT đặt mục tiêu \"một Việt Nam thịnh vượng, có sức chống chịu và ổn định\", hỗ trợ Việt Nam đạt thu nhập cao vào năm 2045. Úc đã hỗ trợ phát triển cho Việt Nam hơn 3 tỷ đô từ năm 1973.",
+    "en": "DFAT's plan aims for \"a prosperous, resilient and stable Vietnam\", supporting its goal of high-income status by 2045. Australia has provided more than $3 billion in development assistance to Vietnam since 1973.",
+    "zh": "DFAT的计划目标是“繁荣、有韧性、稳定的越南”，支持越南在2045年成为高收入国家。自1973年以来，澳洲已向越南提供逾30亿澳元发展援助。"
+   },
+   "body": {
+    "vi": [
+     "Kế hoạch có bốn mục tiêu: kinh tế bao trùm và bền vững; nâng cao nguồn nhân lực; chống chịu khí hậu và giảm phát thải; phát triển xã hội bao trùm. Ở mục nhân lực, Úc hỗ trợ hiện đại hóa đại học và giáo dục nghề nghiệp (VET), chú trọng đào tạo lại người lao động.",
+     "Mục tiêu 2024–25 là 4.155 người hoàn thành đào tạo đại học, nghề hoặc tại nơi làm việc, chia đều nam nữ. Các chương trình chính gồm Aus4Skills, Aus4Innovation (với CSIRO), Aus4Equality, Aus4Growth và Aus4Adaptation cho đồng bằng sông Cửu Long, nơi biến đổi khí hậu có thể gây thiệt hại tới 12–14,5% GDP vào năm 2050.",
+     "Kế hoạch cho thấy kỹ năng là trụ cột của quan hệ hai nước: hơn 100.000 cựu sinh viên đại học Úc đang ở Việt Nam. Người làm trong giáo dục nghề, nông nghiệp công nghệ cao, năng lượng tái tạo hay tư vấn khí hậu ở cả hai nước có thể thấy nhiều dự án hợp tác hơn. Đây là chương trình viện trợ, không phải con đường visa."
+    ],
+    "en": [
+     "The plan has four objectives: an inclusive, sustainable economy; stronger human resources; climate resilience and emissions reduction; and inclusive social development. Under human resources, Australia supports modernising higher education and vocational education and training (VET), with a focus on retraining workers.",
+     "The 2024–25 target is 4,155 people completing tertiary, vocational or work-related training, split evenly between men and women. Key programs include Aus4Skills, Aus4Innovation (with CSIRO), Aus4Equality, Aus4Growth, and Aus4Adaptation for the Mekong Delta, where climate change could cost 12 to 14.5 per cent of GDP by 2050.",
+     "The plan shows skills are a pillar of the relationship: more than 100,000 Australian tertiary alumni live in Vietnam. People working in vocational training, agri-tech, renewables or climate consulting in either country may see more joint projects. This is an aid program, not a visa pathway."
+    ],
+    "zh": [
+     "计划有四个目标：包容可持续的经济；加强人力资源；气候韧性与减排；包容性社会发展。在人力资源方面，澳洲支持高等教育和职业教育培训（VET）现代化，重点是工人再培训。",
+     "2024–25年目标是4,155人完成高等、职业或在职培训，男女各半。主要项目包括Aus4Skills、Aus4Innovation（与CSIRO合作）、Aus4Equality、Aus4Growth，以及针对湄公河三角洲的Aus4Adaptation；到2050年气候变化可能使越南损失12%至14.5%的GDP。",
+     "计划显示技能是两国关系的支柱：越南有逾10万名澳洲高校校友。在两国从事职业培训、农业科技、可再生能源或气候咨询的人可能会看到更多合作项目。这是援助项目，不是签证途径。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Úc đầu tư vào kỹ năng và khí hậu ở Việt Nam; cơ hội hợp tác lớn, nhưng không phải visa.",
+    "en": "Australia invests in skills and climate in Vietnam: big collaboration opportunities, but not a visa.",
+    "zh": "澳洲投资越南技能与气候：合作机会多，但不是签证。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Viện trợ từ 1973",
+      "en": "Aid since 1973",
+      "zh": "1973年以来援助"
+     },
+     "value": {
+      "vi": "3+ tỷ đô",
+      "en": "$3b+",
+      "zh": "30亿澳元以上"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mục tiêu đào tạo 2024–25",
+      "en": "Training target 2024–25",
+      "zh": "2024–25培训目标"
+     },
+     "value": {
+      "vi": "4.155 người",
+      "en": "4,155 people",
+      "zh": "4,155人"
+     }
+    },
+    {
+     "label": {
+      "vi": "Cựu sinh viên Úc ở VN",
+      "en": "Australian alumni in Vietnam",
+      "zh": "在越澳洲校友"
+     },
+     "value": {
+      "vi": "100.000+",
+      "en": "100,000+",
+      "zh": "100,000+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thiệt hại khí hậu 2050",
+      "en": "Climate cost by 2050",
+      "zh": "2050年气候损失"
+     },
+     "value": {
+      "vi": "12–14,5% GDP",
+      "en": "12–14.5% GDP",
+      "zh": "GDP的12–14.5%"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Kế hoạch 2025–2030",
+     "en": "2025–2030 plan",
+     "zh": "2025–2030计划"
+    },
+    {
+     "vi": "Đào tạo nghề, đại học",
+     "en": "VET and university",
+     "zh": "职业与高等教育"
+    },
+    {
+     "vi": "Thích ứng Mekong",
+     "en": "Mekong adaptation",
+     "zh": "湄公河适应"
+    },
+    {
+     "vi": "Việt Nam thu nhập cao 2045",
+     "en": "High-income Vietnam 2045",
+     "zh": "2045高收入越南"
+    }
+   ],
+   "src": [
+    "dfat_dpp",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-osap",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "check",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Thợ điện, thợ ống nước từ nước ngoài: đánh giá tay nghề OSAP tốn bao nhiêu và mất bao lâu?",
+    "en": "Overseas electricians and plumbers: what does an OSAP skills assessment cost and how long does it take?",
+    "zh": "海外电工和水管工：OSAP技能评估要花多少钱、多长时间？"
+   },
+   "lede": {
+    "vi": "Chương trình Đánh giá Tay nghề Ngoài nước (OSAP) của Trades Recognition Australia xác định bạn có làm được nghề đã chọn ở mức yêu cầu tại Úc hay không. Bước hồ sơ tốn A$1.120; kết quả thường có sau khoảng 15 tuần kể từ khi nộp đủ giấy tờ.",
+    "en": "Trades Recognition Australia's Offshore Skills Assessment Program (OSAP) determines whether you can work at the required skill level in your nominated occupation. The documentary step costs A$1,120; outcomes usually arrive about 15 weeks after complete evidence is submitted.",
+    "zh": "澳洲技工认证局（TRA）的海外技能评估项目（OSAP）用于判断你能否在澳洲达到所提名职业的技能要求。文件评估费1,120澳元，提交完整材料后约15周出结果。"
+   },
+   "body": {
+    "vi": [
+     "Điều kiện: làm một nghề trong Danh sách nghề OSAP, có hộ chiếu của một nước trong danh sách quốc gia, có kinh nghiệm liên quan và có thể tới địa điểm thi. TRA cho biết người từ nước không có tên vẫn có thể chọn chương trình nếu nghề có trong danh sách; hãy kiểm tra danh sách quốc gia hiện hành của TRA.",
+     "Có hai lộ trình. Lộ trình 1 (không có bằng nghề Úc): hồ sơ A$1.120, phỏng vấn kỹ thuật A$2.000, thi thực hành A$2.200 nếu được yêu cầu. Lộ trình 2 (có bằng nghề Úc hoặc giấy phép hành nghề): hồ sơ A$1.120, phỏng vấn A$900. TRA cho biết đánh giá này bắt buộc với bốn nghề cần giấy phép nếu muốn định cư.",
+     "Thợ điện và các nghề xây dựng luôn thiếu người khi Úc chuyển đổi năng lượng và xây nhà, nên đánh giá tay nghề là bước đầu tiên. Lưu ý: đậu đánh giá tay nghề chưa phải là có giấy phép hành nghề ở bang. Đây là thông tin chung; kiểm tra lộ trình visa với Bộ Nội vụ hoặc đại lý di trú đăng ký OMARA."
+    ],
+    "en": [
+     "Eligibility: work in an occupation on the OSAP occupation list, hold a passport from a listed country, have relevant experience, and be able to attend an assessment venue. TRA says people from non-listed countries may still choose the program if their occupation is listed; check TRA's current country list.",
+     "There are two pathways. Pathway 1 (no Australian VET qualification): documents A$1,120, technical interview A$2,000, practical assessment A$2,200 if required. Pathway 2 (Australian qualification or a current licence): documents A$1,120, interview A$900. TRA says the program is compulsory for permanent migration in four licensed occupations.",
+     "Electricians and construction trades are in constant demand as Australia builds homes and transitions its energy system, so the skills assessment is step one. Note that passing it is not the same as holding a state work licence. This is general information; check your visa path with Home Affairs or an OMARA-registered agent."
+    ],
+    "zh": [
+     "条件：从事OSAP职业清单上的职业，持有名单内国家的护照，有相关经验，并能前往评估地点。TRA表示，非名单国家的人如职业在清单上也可选择该项目；请查看TRA最新国家名单。",
+     "有两种途径。途径1（无澳洲职业资格）：文件1,120澳元，技术面试2,000澳元，如需实操评估2,200澳元。途径2（有澳洲资格或执照）：文件1,120澳元，面试900澳元。TRA表示，四个持照职业申请永久移民必须通过该评估。",
+     "随着澳洲建房和能源转型，电工和建筑行业持续缺人，技能评估是第一步。注意：通过评估不等于拿到州执业执照。本文为一般信息，请向内政部或OMARA注册移民代理核实签证途径。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Đánh giá tay nghề là bước một; giấy phép hành nghề bang là bước riêng.",
+    "en": "The skills assessment is step one; a state work licence is a separate step.",
+    "zh": "技能评估是第一步，州执照是另一步。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Phí hồ sơ",
+      "en": "Documentary step",
+      "zh": "文件评估费"
+     },
+     "value": {
+      "vi": "A$1.120",
+      "en": "A$1,120",
+      "zh": "1,120澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Phỏng vấn (lộ trình 1)",
+      "en": "Interview (Pathway 1)",
+      "zh": "面试（途径1）"
+     },
+     "value": {
+      "vi": "A$2.000",
+      "en": "A$2,000",
+      "zh": "2,000澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thi thực hành nếu cần",
+      "en": "Practical if required",
+      "zh": "如需实操"
+     },
+     "value": {
+      "vi": "A$2.200",
+      "en": "A$2,200",
+      "zh": "2,200澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thời gian ước tính",
+      "en": "Approx. timeframe",
+      "zh": "大约时间"
+     },
+     "value": {
+      "vi": "~15 tuần",
+      "en": "~15 weeks",
+      "zh": "约15周"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn RTO được duyệt",
+     "en": "Choose an approved RTO",
+     "zh": "选择认可RTO"
+    },
+    {
+     "vi": "Nộp bằng chứng",
+     "en": "Submit evidence",
+     "zh": "提交材料"
+    },
+    {
+     "vi": "Phỏng vấn, thi thực hành",
+     "en": "Interview and practical",
+     "zh": "面试与实操"
+    },
+    {
+     "vi": "TRA duyệt kết quả",
+     "en": "TRA approves outcome",
+     "zh": "TRA批准结果"
+    }
+   ],
+   "src": [
+    "tra_osap",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-bizvisit",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#8e8e93",
+   "icon": "doc",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Sang Úc dự hội chợ, đàm phán hợp đồng: visa công tác 600 cho doanh nhân Việt",
+    "en": "Coming to a trade fair or contract talks: the 600 Business Visitor visa for Vietnamese traders",
+    "zh": "来澳参展、谈合同：越南商人的600商务访客签证"
+   },
+   "lede": {
+    "vi": "Với hai chiều thương mại A$28,5 tỷ năm 2024–25, nhiều doanh nhân Việt sang Úc gặp đối tác. Luồng Business Visitor của visa 600 dành cho chuyến công tác ngắn, thường được cấp lưu trú tới 3 tháng.",
+    "en": "With two-way trade of A$28.5 billion in 2024–25, many Vietnamese business people visit Australian partners. The Business Visitor stream of the 600 visa is for short business trips, generally granted for stays of up to three months.",
+    "zh": "2024–25年双边贸易额达285亿澳元，许多越南商人赴澳拜访合作伙伴。600签证的商务访客类别用于短期商务出行，通常批准停留最长三个月。"
+   },
+   "body": {
+    "vi": [
+     "Theo Tổng Lãnh sự quán Úc tại TP.HCM, hoạt động được phép gồm: tìm hiểu kinh doanh hoặc việc làm, tìm hiểu và đàm phán hợp đồng, hoạt động giữa hai chính phủ, dự hội nghị, hội chợ, hội thảo. Học hoặc đào tạo ngắn cũng có thể được phép nếu không ảnh hưởng cơ hội đào tạo, việc làm của người Úc.",
+     "Không được phép: làm việc hoặc cung cấp dịch vụ cho doanh nghiệp, tổ chức ở Úc; bán hàng hóa, dịch vụ trực tiếp cho công chúng; làm diễn giả có trả phí ở sự kiện bán vé. Nếu cần làm việc thật sự, phải xem các loại visa khác như 400 hoặc 482.",
+     "Trang của Lãnh sự quán được cập nhật năm 2019, nên hãy kiểm tra điều kiện và lệ phí mới nhất trên trang Bộ Nội vụ trước khi nộp. Chuẩn bị thư mời của đối tác Úc và bằng chứng công việc ở Việt Nam là thói quen tốt. Đây là thông tin chung, không phải tư vấn di trú."
+    ],
+    "en": [
+     "According to the Australian Consulate-General in Ho Chi Minh City, permitted activities include business or employment enquiries, investigating and negotiating contracts, government-to-government activities, and attending conferences, trade fairs or seminars. Short study or training may be allowed if it doesn't harm Australians' training or job opportunities.",
+     "Not permitted: working for or providing services to a business or organisation in Australia, selling goods or services directly to the public, or being a paid speaker at ticketed events. Real work needs a different visa, such as the 400 or 482.",
+     "The consulate page was last updated in 2019, so check current criteria and fees on the Home Affairs site before applying. Bringing an invitation from your Australian partner and evidence of your role in Vietnam is good practice. This is general information, not migration advice."
+    ],
+    "zh": [
+     "据澳大利亚驻胡志明市总领事馆，允许的活动包括：商务或就业咨询、调研和洽谈合同、政府间活动，以及参加会议、展会或研讨会。短期学习或培训如不影响澳洲人的培训或就业机会也可能允许。",
+     "不允许：为澳洲企业或机构工作或提供服务；直接向公众销售商品或服务；在售票活动中担任付费演讲者。真正的工作需要其他签证，如400或482。",
+     "总领事馆页面最后更新于2019年，申请前请在内政部网站核实最新条件和费用。携带澳洲合作方的邀请函和在越南任职的证明是好习惯。本文为一般信息，并非移民建议。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Visa 600 để gặp gỡ, đàm phán, dự hội chợ; không để làm việc hay bán hàng.",
+    "en": "The 600 is for meeting, negotiating and trade fairs, not for working or selling.",
+    "zh": "600签证用于会面、谈判和参展，不能工作或销售。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Thương mại hai chiều 2024–25",
+      "en": "Two-way trade 2024–25",
+      "zh": "2024–25双边贸易"
+     },
+     "value": {
+      "vi": "A$28,5 tỷ",
+      "en": "A$28.5b",
+      "zh": "285亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lưu trú thường cấp",
+      "en": "Usual stay granted",
+      "zh": "通常停留期"
+     },
+     "value": {
+      "vi": "Tới 3 tháng",
+      "en": "Up to 3 months",
+      "zh": "最长3个月"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đầu tư hai chiều (2024)",
+      "en": "Two-way investment (2024)",
+      "zh": "双向投资（2024）"
+     },
+     "value": {
+      "vi": "A$1,8 tỷ",
+      "en": "A$1.8b",
+      "zh": "18亿澳元"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đối tác Chiến lược Toàn diện",
+      "en": "Comprehensive Strategic Partnership",
+      "zh": "全面战略伙伴关系"
+     },
+     "value": {
+      "vi": "7/3/2024",
+      "en": "7 Mar 2024",
+      "zh": "2024年3月7日"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Nhận thư mời đối tác",
+     "en": "Get a partner invitation",
+     "zh": "获取合作方邀请"
+    },
+    {
+     "vi": "Nộp visa 600 công tác",
+     "en": "Apply for 600 Business",
+     "zh": "申请600商务签证"
+    },
+    {
+     "vi": "Gặp gỡ, dự hội chợ",
+     "en": "Meet and attend fairs",
+     "zh": "会面与参展"
+    },
+    {
+     "vi": "Về nước đúng hạn",
+     "en": "Leave on time",
+     "zh": "按时离境"
+    }
+   ],
+   "src": [
+    "ha_600bv",
+    "emb_hcmc_bv",
+    "dfat_vn"
+   ]
+  },
   {
    "id": "vn-trade-prog2526",
    "date": "2026-12-06",
