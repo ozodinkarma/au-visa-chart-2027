@@ -1704,6 +1704,119 @@
      "gov": false
     }
    ]
+  },
+  {
+   "id": "batavia",
+   "year": "1629",
+   "emoji": "⚓",
+   "place": {
+    "vi": "Quần đảo Houtman Abrolhos, ngoài khơi Tây Úc",
+    "en": "Houtman Abrolhos Islands, off Western Australia",
+    "zh": "西澳外海的霍特曼阿布罗洛斯群岛"
+   },
+   "title": {
+    "vi": "Tàu Batavia: đắm tàu, nổi loạn và phiên toà châu Âu đầu tiên trên đất Úc",
+    "en": "The Batavia: shipwreck, mutiny and the first European trial on Australian soil",
+    "zh": "巴达维亚号：沉船、叛变与澳洲土地上的第一场欧洲审判"
+   },
+   "lede": {
+    "vi": "Rạng sáng 4/6/1629, tàu Batavia của Công ty Đông Ấn Hà Lan (VOC) đâm vào rạn Morning Reef ngoài khơi Tây Úc. Những gì xảy ra trên các hòn đảo sau đó trở thành một trong những câu chuyện đen tối nhất lịch sử hàng hải.",
+    "en": "In the early hours of 4 June 1629, the Dutch East India Company (VOC) ship Batavia struck Morning Reef off Western Australia. What happened on the islands afterwards became one of the darkest stories in maritime history.",
+    "zh": "1629年6月4日凌晨，荷兰东印度公司（VOC）的巴达维亚号撞上西澳外海的晨礁。此后在岛上发生的事，成为航海史上最黑暗的故事之一。"
+   },
+   "body": {
+    "vi": [
+     "Theo Bảo tàng Tây Úc, tàu rời Texel (Hà Lan) ngày 29/10/1628 với 341 người, trên đường tới Batavia (nay là Jakarta). Sau khi đắm, thương gia cao cấp Francisco Pelsaert, thuyền trưởng Jacobsz và 46 người đi chiếc thuyền duy nhất còn nguyên để tìm nước ngọt; không thấy, họ đi tiếp tới Batavia cầu cứu.",
+     "Trên đảo, một nhóm do Jeronimus Cornelisz cầm đầu nổi loạn. Từ ngày 3/7 đến tháng 8/1629, hơn 100 người sống sót bị sát hại. Một nhóm nhỏ do người lính Wiebbe Hayes dẫn đầu, bị đưa sang đảo khác, đã tìm được nước và thức ăn, chống lại nhóm nổi loạn và bắt được Cornelisz.",
+     "Giữa tháng 9/1629 Pelsaert trở lại trên tàu Sardam. Ông và hội đồng tàu xét xử những kẻ nổi loạn ngay trên quần đảo; Cornelisz và sáu người khác bị xử tử, còn hai người bị bỏ lại trên bờ biển lục địa Úc. Năm 1963, ngư dân bắt tôm hùm Dave Johnson tìm thấy xác tàu; hiện vật nay thuộc bộ sưu tập của Bảo tàng Tây Úc."
+    ],
+    "en": [
+     "According to the WA Museum, the ship left Texel in the Netherlands on 29 October 1628 with 341 people aboard, bound for Batavia (now Jakarta). After the wreck, senior merchant Francisco Pelsaert, skipper Jacobsz and 46 others took the only undamaged boat to look for fresh water; finding none, they sailed on to Batavia for help.",
+     "On the islands, a group led by Jeronimus Cornelisz mutinied. Between 3 July and August 1629, more than 100 survivors were murdered. A small group led by the soldier Wiebbe Hayes, who had been sent to another island, found water and food, held out against the mutineers and captured Cornelisz.",
+     "Pelsaert returned aboard the Sardam in mid-September 1629. He and the ship's council tried the mutineers on the islands; Cornelisz and six others were executed, and two men were marooned on the Australian mainland coast. In 1963 rock lobster fisher Dave Johnson found the wreck; its artefacts are now in the WA Museum collection."
+    ],
+    "zh": [
+     "据西澳博物馆记载，该船于1628年10月29日从荷兰特塞尔启航，载有341人，驶往巴达维亚（今雅加达）。沉船后，高级商务员佩尔萨特、船长雅各布斯和另外46人乘唯一完好的小艇寻找淡水；没有找到，便继续驶往巴达维亚求援。",
+     "岛上，以耶罗尼莫斯·科内利斯为首的一伙人发动叛变。1629年7月3日至8月间，100多名幸存者被杀害。士兵维伯·海斯带领的一小群人此前被送到另一座岛，他们找到了水和食物，抵挡住叛变者并抓获了科内利斯。",
+     "1629年9月中旬，佩尔萨特乘萨丹号返回。他与船务委员会在群岛上审判叛变者；科内利斯和另外六人被处决，两人被放逐到澳洲大陆海岸。1963年，捕龙虾的渔民戴夫·约翰逊发现了沉船；文物现藏于西澳博物馆。"
+    ]
+   },
+   "lesson": {
+    "vi": "Khi không còn luật lệ và người đứng đầu bỏ đi, kỷ luật sụp đổ rất nhanh; nhưng một nhóm nhỏ biết đoàn kết vẫn có thể giữ được lẽ phải.",
+    "en": "When law and leadership vanish, order can collapse quickly; but a small group that sticks together can still stand up for what is right.",
+    "zh": "当法律和领导者缺席时，秩序会迅速崩溃；但团结的一小群人仍能坚守正义。"
+   },
+   "src": [
+    {
+     "t": "WA Museum: Batavia, 1629",
+     "u": "https://visit.museum.wa.gov.au/batavia-1629",
+     "gov": true
+    },
+    {
+     "t": "WA Museum: Batavia's history, 1628–1963",
+     "u": "https://visit.museum.wa.gov.au/batavias-history-1628-1963",
+     "gov": true
+    },
+    {
+     "t": "WA Museum: Pelsaert's Journal",
+     "u": "https://journals.museum.wa.gov.au/about-pelsaert",
+     "gov": true
+    }
+   ]
+  },
+  {
+   "id": "bodyline",
+   "year": "1933",
+   "emoji": "🏏",
+   "place": {
+    "vi": "Sân Adelaide Oval, Nam Úc",
+    "en": "Adelaide Oval, South Australia",
+    "zh": "南澳阿德莱德椭圆球场"
+   },
+   "title": {
+    "vi": "Bodyline: khi một trận cricket suýt thành sự cố ngoại giao",
+    "en": "Bodyline: when a cricket series nearly became a diplomatic incident",
+    "zh": "Bodyline：一场板球系列赛差点演变成外交事件"
+   },
+   "lede": {
+    "vi": "Mùa Ashes 1932–33, đội tuyển Anh dùng chiến thuật \"fast leg theory\", ném bóng nhanh và thấp nhắm vào người đánh bóng. Đến tháng 1/1933, cả Thủ tướng Úc cũng phải can thiệp.",
+    "en": "In the 1932–33 Ashes, England used \"fast leg theory\": fast, short balls aimed at the batsman's body. By January 1933, even the Australian Prime Minister had to step in.",
+    "zh": "1932–33年灰烬杯系列赛中，英格兰队采用\"快速腿侧战术\"：快速短球瞄准击球手身体。到1933年1月，连澳洲总理都不得不出面。"
+   },
+   "body": {
+    "vi": [
+     "Theo Bảo tàng Quốc gia Úc, đội trưởng Anh Douglas Jardine xây dựng chiến thuật mà báo chí gọi là \"Bodyline\": bóng nhanh, nảy cao vào người, với nhiều cầu thủ đứng sát phía chân. Ở trận thứ ba tại Adelaide tháng 1/1933, đội trưởng Úc Bill Woodfull bị bóng trúng ngay trên tim, và người ta lo sợ khán giả bạo loạn.",
+     "Ngày 18/1/1933, Hội đồng Cricket Úc (Board of Control) gửi điện sang Câu lạc bộ Marylebone (MCC) ở London, gọi Bodyline là \"phi thể thao\" và cảnh báo nó có thể làm tổn hại quan hệ giữa hai nước. Ngày 23/1, MCC trả lời rằng họ \"lấy làm tiếc\" về bức điện và bác bỏ cáo buộc.",
+     "Sau khi Thủ tướng Joseph Lyons can thiệp, Hội đồng rút lại cáo buộc và các trận còn lại vẫn diễn ra. Anh thắng loạt trận 4–1 và giành lại chiếc bình Ashes. Câu chuyện cho thấy ở Úc, thể thao chưa bao giờ \"chỉ là thể thao\"."
+    ],
+    "en": [
+     "According to the National Museum of Australia, England captain Douglas Jardine developed the tactic the press called \"Bodyline\": fast, short deliveries at the body with fielders packed close on the leg side. In the third Test at Adelaide in January 1933, Australian captain Bill Woodfull was struck just above the heart, and a riot was feared.",
+     "On 18 January 1933 the Australian Board of Control cabled the Marylebone Cricket Club (MCC) in London, calling Bodyline \"unsportsmanlike\" and warning it could upset relations between the two countries. On 23 January the MCC replied that it \"deplored\" the cable and rejected the charge.",
+     "After Prime Minister Joseph Lyons intervened, the Board withdrew its charge and the remaining Tests went ahead. England won the series 4–1 and regained the Ashes. The episode shows that in Australia, sport has never been \"just sport\"."
+    ],
+    "zh": [
+     "据澳大利亚国家博物馆介绍，英格兰队长道格拉斯·贾丁发展出被媒体称为\"Bodyline\"的战术：快速短球直击身体，并在腿侧密集布置防守队员。1933年1月阿德莱德第三场测试赛中，澳洲队长比尔·伍德富尔被球击中心脏上方，人们担心会发生骚乱。",
+     "1933年1月18日，澳洲板球管理委员会致电伦敦的马里波恩板球俱乐部（MCC），称Bodyline\"有违体育精神\"，并警告这可能损害两国关系。1月23日，MCC回复称对这份电报\"深表遗憾\"，并驳斥了这一指控。",
+     "在总理约瑟夫·莱昂斯出面后，委员会撤回指控，其余比赛照常进行。英格兰以4比1赢得系列赛，夺回灰烬杯。这段往事说明，在澳洲，体育从来\"不只是体育\"。"
+    ]
+   },
+   "lesson": {
+    "vi": "Luật chơi không chỉ là chữ viết mà còn là tinh thần; khi tranh chấp leo thang, đối thoại cấp cao có thể hạ nhiệt.",
+    "en": "Rules are about spirit as well as wording; when a dispute escalates, high-level dialogue can cool it down.",
+    "zh": "规则不仅是条文，更是精神；争端升级时，高层对话可以降温。"
+   },
+   "src": [
+    {
+     "t": "National Museum of Australia: Bodyline (Defining Moments)",
+     "u": "https://www.nma.gov.au/defining-moments/resources/bodyline",
+     "gov": true
+    },
+    {
+     "t": "National Library of Australia, Trove: \"Bodyline misleading and improper\" (14 June 1933)",
+     "u": "https://trove.nla.gov.au/newspaper/article/68025182",
+     "gov": true
+    }
+   ]
   }
  ]
 }

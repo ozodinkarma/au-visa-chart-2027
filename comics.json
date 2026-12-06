@@ -2330,6 +2330,210 @@
     "en": "When a school crossing supervisor holds up the STOP sign, every car must stop.",
     "zh": "学校过街引导员举起STOP牌时，所有车辆都必须停下。"
    }
+  },
+  {
+   "id": "rental-inspection",
+   "title": {
+    "vi": "Ngày kiểm tra nhà thuê",
+    "en": "Rental inspection day",
+    "zh": "租房检查日"
+   },
+   "panels": [
+    {
+     "scene": "home",
+     "chars": [
+      "ba",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Mai chủ nhà cử người đến kiểm tra định kỳ đó mẹ.",
+      "en": "The agent is coming tomorrow for a routine inspection, Mum.",
+      "zh": "妈，明天中介要来做例行检查。"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "noi",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Lau nhà, lau cửa, lau cả... con vẹt!",
+      "en": "Mop the floor, wipe the doors, polish... the cockatoo!",
+      "zh": "拖地、擦门，连……鹦鹉也擦一擦！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "kiki",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Tôi đâu phải đồ đạc trong nhà!",
+      "en": "I'm not part of the fixtures!",
+      "zh": "我又不是房子里的家具！"
+     }
+    },
+    {
+     "scene": "home",
+     "chars": [
+      "ba",
+      "noi",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Người kiểm tra khen: \"Sạch nhất năm nay.\" Kiki thì bóng loáng.",
+      "en": "The inspector said: \"Cleanest this year.\" Kiki is shiny too.",
+      "zh": "检查员说：\"今年最干净的一家。\"琪琪也闪闪发亮。"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Kiểm tra định kỳ là quyền của chủ nhà khi báo trước; giữ nhà gọn gàng giúp bạn thuê lâu dài.",
+    "en": "Landlords may inspect with proper notice; a tidy home helps you keep a good rental record.",
+    "zh": "房东在提前通知后有权例行检查；保持整洁有助于积累良好的租房记录。"
+   }
+  },
+  {
+   "id": "forgot-bags",
+   "title": {
+    "vi": "Quên túi đi chợ",
+    "en": "Forgot the bags",
+    "zh": "忘了带购物袋"
+   },
+   "panels": [
+    {
+     "scene": "shop",
+     "chars": [
+      "me",
+      "be"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Mẹ ơi, túi vải để quên trong xe rồi!",
+      "en": "Mum, we left the shopping bags in the car!",
+      "zh": "妈妈，购物袋忘在车里了！"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "me",
+      "kiki"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Không sao, mình xếp đồ vào... ba lô, mũ, túi áo!",
+      "en": "No worries, we'll use backpacks, hats and pockets!",
+      "zh": "没关系，用书包、帽子和口袋装！"
+     }
+    },
+    {
+     "scene": "shop",
+     "chars": [
+      "be",
+      "roo"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Tôi có túi sẵn trên bụng nè. Cho mượn!",
+      "en": "I've got a built-in pouch. Borrow mine!",
+      "zh": "我肚子上有现成的袋子，借你用！"
+     }
+    },
+    {
+     "scene": "road",
+     "chars": [
+      "me",
+      "be",
+      "roo"
+     ],
+     "who": 1,
+     "say": {
+      "vi": "Lần sau con dán giấy nhắc lên vô lăng luôn!",
+      "en": "Next time I'm sticking a reminder on the steering wheel!",
+      "zh": "下次我把提醒贴在方向盘上！"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Mang túi dùng lại là thói quen nhỏ giúp bớt rác nhựa; để sẵn túi gấp trong xe hoặc ba lô.",
+    "en": "Bringing reusable bags is a small habit that cuts plastic waste; keep folded ones in the car or your backpack.",
+    "zh": "自带可重复使用的袋子是减少塑料垃圾的小习惯；在车里或书包里放几个折叠袋。"
+   }
+  },
+  {
+   "id": "southern-sky",
+   "title": {
+    "vi": "Bầu trời phương Nam",
+    "en": "The southern sky",
+    "zh": "南方的星空"
+   },
+   "panels": [
+    {
+     "scene": "night",
+     "chars": [
+      "be",
+      "ba"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Bố ơi, sao ở đây khác sao ở quê mình!",
+      "en": "Dad, the stars here look different from back home!",
+      "zh": "爸爸，这里的星星和老家的不一样！"
+     }
+    },
+    {
+     "scene": "night",
+     "chars": [
+      "ba",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Kia là chòm Thập Tự Phương Nam, có trên quốc kỳ Úc.",
+      "en": "That's the Southern Cross. It's on the Australian flag.",
+      "zh": "那是南十字星座，澳洲国旗上就有。"
+     }
+    },
+    {
+     "scene": "night",
+     "chars": [
+      "noi",
+      "be"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Nhưng trăng thì vẫn là trăng. Trung thu này mình vẫn rước đèn.",
+      "en": "But the moon is the same moon. We'll still carry lanterns at Mid-Autumn.",
+      "zh": "但月亮还是那个月亮。中秋我们照样提灯笼。"
+     }
+    },
+    {
+     "scene": "night",
+     "chars": [
+      "be",
+      "kiki",
+      "noi"
+     ],
+     "who": 0,
+     "say": {
+      "vi": "Vậy con có hai bầu trời và một ông trăng!",
+      "en": "So I've got two skies and one moon!",
+      "zh": "那我就有两片天空和一个月亮！"
+     }
+    }
+   ],
+   "moral": {
+    "vi": "Có những thứ thay đổi khi ta chuyển nhà, và có những thứ theo ta mãi.",
+    "en": "Some things change when you move countries, and some things come with you forever.",
+    "zh": "搬到新的国家，有些东西会改变，有些东西会永远陪着你。"
+   }
   }
  ]
 }

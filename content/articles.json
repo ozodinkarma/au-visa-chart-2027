@@ -545,9 +545,772 @@
   "efa_vdb": {
    "title": "Export Finance Australia: EFA and Vietnam Development Bank partner to deepen trade and investment (26 Jun 2025)",
    "url": "https://exportfinance.gov.au/newsroom/export-finance-australia-and-vietnam-development-bank-partner-to-deepen-trade-and-investment/"
+  },
+  "ha_stu_dec25": {
+   "title": "Home Affairs: Student visa and Temporary Graduate visa program report, 31 December 2025 (BR0097)",
+   "url": "https://www.homeaffairs.gov.au/research-and-stats/files/student-temporary-grad-program-report-dec-2025.pdf"
+  },
+  "ha_gs": {
+   "title": "Home Affairs: Genuine Student requirement (Student visa subclass 500)",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/genuine-student-requirement"
+  },
+  "ha_regional": {
+   "title": "Home Affairs: Regional migration",
+   "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/regional-migration"
+  },
+  "ha_regpostcodes": {
+   "title": "Home Affairs: Designated regional area postcodes",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-regional-provisional-489/regional-postcodes"
+  },
+  "ha_visitor_jun26": {
+   "title": "Home Affairs: Visitor Visa Program Report, 30 June 2026 (BR0112)",
+   "url": "https://www.homeaffairs.gov.au/research-and-stats/files/visitor-visa-june-2026.pdf"
+  },
+  "austrade_fintech_vn": {
+   "title": "Austrade: Vietnam Fintech and RegTech Playbook (September 2026)",
+   "url": "https://www.austrade.gov.au/sites/default/files/documents/2026-11/vietnam-fintech-and-regtech-playbook_0.pdf"
+  },
+  "austrade_housewares": {
+   "title": "Austrade: Vietnam Housewares, a single shipping container and a cross-cultural manufacturing story",
+   "url": "https://www.austrade.gov.au/en/news-and-analysis/news/vietnam-housewares-how-a-single-shipping-container-sparked-a-cross-cultural-manufacturing-success-story"
+  },
+  "austrade_khaingo": {
+   "title": "Austrade: Khai Ngo, building trade ties and connecting cultures (27 June 2025)",
+   "url": "https://www.austrade.gov.au/en/news-and-analysis/news/khai-ngo-building-trade-ties-and-connecting-cultures"
   }
  },
  "articles": [
+  {
+   "id": "vn-trade-gs2025",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#5e5ce6",
+   "icon": "doc",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Visa du học cho người Việt giảm 30,8% nửa đầu 2025–26: hiểu yêu cầu Genuine Student",
+    "en": "Student visa grants to Vietnamese down 30.8% in the first half of 2025–26: understanding the Genuine Student requirement",
+    "zh": "2025–26上半年越南学生签证获批下降30.8%：了解\"真实学生\"要求"
+   },
+   "lede": {
+    "vi": "Báo cáo chương trình visa du học của Bộ Nội vụ tính đến 31/12/2025 cho thấy người Việt nộp 5.647 hồ sơ (giảm 5,6%) và được cấp 4.487 visa (giảm 30,8%) so với cùng kỳ năm trước.",
+    "en": "Home Affairs' student visa program report to 31 December 2025 shows Vietnamese lodged 5,647 applications (down 5.6%) and received 4,487 grants (down 30.8%) compared with the same period a year earlier.",
+    "zh": "内政部截至2025年12月31日的学生签证项目报告显示，越南人递交5,647份申请（下降5.6%），获批4,487份（下降30.8%），与上年同期相比。"
+   },
+   "body": {
+    "vi": [
+     "Dù vậy, Việt Nam vẫn là nhóm quốc tịch đông thứ năm trong số người giữ visa du học đang ở Úc, với 22.322 người tại thời điểm 31/12/2025. Giáo dục vẫn là cầu nối lớn của quan hệ Úc–Việt: DFAT ghi nhận hơn 36.000 sinh viên Việt Nam năm 2025.",
+     "Từ ngày 23/3/2024, hồ sơ du học được xét theo yêu cầu Genuine Student (GS), thay cho Genuine Temporary Entrant (GTE). Đơn trực tuyến hỏi về hoàn cảnh hiện tại, lý do chọn khoá học và trường, lợi ích của khoá học, và mỗi câu trả lời giới hạn 150 từ bằng tiếng Anh. Bộ cũng xem lịch sử visa, việc tuân thủ điều kiện visa, ràng buộc ở quê nhà và giá trị của khoá học đối với nghề nghiệp sau này.",
+     "Với doanh nghiệp giao thương Úc–Việt, sinh viên là nguồn nhân lực song ngữ quan trọng, nhưng visa du học là để học, không phải con đường làm việc. Một kế hoạch học tập rõ ràng, gắn với nghề nghiệp thật ở Việt Nam hay ở nơi khác, giúp hồ sơ thuyết phục hơn. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "Even so, Vietnam remains the fifth-largest nationality among student visa holders in Australia, with 22,322 at 31 December 2025. Education is still a major bridge in the relationship: DFAT counts more than 36,000 Vietnamese students in 2025.",
+     "Since 23 March 2024, student applications have been assessed under the Genuine Student (GS) requirement, which replaced the Genuine Temporary Entrant (GTE) test. The online form asks about current circumstances, why this course and provider, and how the course will benefit the applicant, with a 150-word limit per answer, in English. Home Affairs also weighs immigration history, compliance with visa conditions, ties to the home country and the value of the course to future employment.",
+     "For Australia–Vietnam businesses, students are an important bilingual talent pool, but a student visa is for study, not a work pathway. A clear study plan linked to a real career, in Vietnam or elsewhere, makes an application more convincing. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "尽管如此，越南仍是在澳学生签证持有人中第五大国籍群体，截至2025年12月31日共22,322人。教育依然是两国关系的重要桥梁：据DFAT统计，2025年越南在澳学生超过36,000人。",
+     "自2024年3月23日起，学生签证申请按\"真实学生\"（GS）要求评估，取代了\"真实临时入境者\"（GTE）标准。网上申请表询问当前情况、选择该课程和院校的原因以及课程带来的益处，每个回答限150个英文单词。内政部还会考虑移民记录、遵守签证条件的情况、与本国的联系以及课程对未来就业的价值。",
+     "对澳越贸易企业而言，学生是重要的双语人才来源，但学生签证是为了学习，不是工作途径。与真实职业规划（在越南或其他地方）相衔接的清晰学习计划会让申请更有说服力。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Ít visa du học được cấp hơn, nhưng người Việt vẫn đứng thứ năm; yêu cầu GS đòi hỏi kế hoạch học tập thật và rõ ràng.",
+    "en": "Fewer student visas are being granted, but Vietnamese still rank fifth; the GS requirement asks for a genuine, clear study plan.",
+    "zh": "学生签证获批减少，但越南人仍排名第五；GS要求真实、清晰的学习计划。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Hồ sơ nộp (7–12/2025)",
+      "en": "Applications (Jul–Dec 2025)",
+      "zh": "申请数（2025年7–12月）"
+     },
+     "value": {
+      "vi": "5.647",
+      "en": "5,647",
+      "zh": "5,647"
+     }
+    },
+    {
+     "label": {
+      "vi": "Visa được cấp (7–12/2025)",
+      "en": "Grants (Jul–Dec 2025)",
+      "zh": "获批数（2025年7–12月）"
+     },
+     "value": {
+      "vi": "4.487 (−30,8%)",
+      "en": "4,487 (−30.8%)",
+      "zh": "4,487（−30.8%）"
+     }
+    },
+    {
+     "label": {
+      "vi": "Đang ở Úc (31/12/2025)",
+      "en": "Holders in Australia (31 Dec 2025)",
+      "zh": "在澳持有人（2025年12月31日）"
+     },
+     "value": {
+      "vi": "22.322 (hạng 5)",
+      "en": "22,322 (5th)",
+      "zh": "22,322（第5）"
+     }
+    },
+    {
+     "label": {
+      "vi": "Giới hạn mỗi câu trả lời GS",
+      "en": "GS answer limit",
+      "zh": "GS每题字数上限"
+     },
+     "value": {
+      "vi": "150 từ",
+      "en": "150 words",
+      "zh": "150词"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Chọn khoá học gắn với nghề",
+     "en": "Choose a course linked to a career",
+     "zh": "选择与职业相关的课程"
+    },
+    {
+     "vi": "Chuẩn bị hồ sơ tài chính, ràng buộc",
+     "en": "Prepare finances and ties",
+     "zh": "准备资金和联系证明"
+    },
+    {
+     "vi": "Trả lời câu hỏi GS (≤150 từ)",
+     "en": "Answer GS questions (≤150 words)",
+     "zh": "回答GS问题（≤150词）"
+    },
+    {
+     "vi": "Học, tuân thủ điều kiện visa",
+     "en": "Study and meet visa conditions",
+     "zh": "学习并遵守签证条件"
+    }
+   ],
+   "src": [
+    "ha_stu_dec25",
+    "ha_gs",
+    "dfat_vn",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-regional3",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#30b158",
+   "icon": "map",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Perth, Adelaide hay Gold Coast? Ba hạng \"vùng\" và thêm 1–2 năm visa 485",
+    "en": "Perth, Adelaide or the Gold Coast? Three regional categories and 1–2 extra years on a 485",
+    "zh": "珀斯、阿德莱德还是黄金海岸？三类\"地区\"与485签证多1至2年"
+   },
+   "lede": {
+    "vi": "Bộ Nội vụ chia nước Úc làm ba hạng: Sydney, Melbourne, Brisbane (hạng 1) không có ưu đãi vùng; hạng 2 và hạng 3 có thêm điểm, visa vùng và thời gian visa tốt nghiệp dài hơn.",
+    "en": "Home Affairs splits Australia into three categories: Sydney, Melbourne and Brisbane (Category 1) get no regional incentives, while Categories 2 and 3 offer extra points, regional visas and longer post-study visas.",
+    "zh": "内政部把澳洲分为三类：悉尼、墨尔本和布里斯班（第1类）没有地区优惠，第2类和第3类则有额外加分、地区签证和更长的毕业生签证。"
+   },
+   "body": {
+    "vi": [
+     "Hạng 2 \"Thành phố và trung tâm vùng lớn\" gồm Perth, Adelaide, Gold Coast, Sunshine Coast, Canberra, Newcastle/Lake Macquarie, Wollongong/Illawarra, Geelong và Hobart. Hạng 3 là các trung tâm vùng và khu vực khác, xác định theo mã bưu điện từng bang. Nhiều nơi trong số này là đầu mối xuất khẩu sang Việt Nam: than, lúa mì, quặng sắt và bông đi qua các cảng và vùng nông nghiệp ngoài ba thành phố lớn.",
+     "Sinh viên tốt nghiệp ở khu vực hạng 2 có thể được thêm một năm trên visa Temporary Graduate thứ hai; hạng 3 có thể thêm hai năm. Điều kiện là phải sống ở khu vực vùng trong suốt thời hạn visa mới, và cơ sở vùng của các trường đại học ở thành phố lớn cũng được tính. Ngoài ra, người được bang hoặc vùng đề cử còn có thêm điểm trong thang điểm tay nghề, và có hai visa tạm trú vùng dẫn tới thường trú.",
+     "Với người Việt, chọn học hoặc làm ở Adelaide, Perth hay Geelong có thể mở thêm cơ hội, nhưng điều kiện từng visa thay đổi thường xuyên và phụ thuộc nghề, mã bưu điện và ngày nộp hồ sơ. Hãy kiểm tra mã bưu điện trên trang Bộ Nội vụ trước khi quyết định. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "Category 2, \"Cities and Major Regional Centres\", covers Perth, Adelaide, the Gold Coast, the Sunshine Coast, Canberra, Newcastle/Lake Macquarie, Wollongong/Illawarra, Geelong and Hobart. Category 3, \"Regional Centres and Other Regional Areas\", is defined by postcode in each state. Many of these places are gateways for exports to Vietnam: coal, wheat, iron ore and cotton move through ports and farm regions outside the three biggest cities.",
+     "Graduates in Category 2 areas may be eligible for an additional year on a second Temporary Graduate visa; Category 3 graduates may get an additional two years. They must stay in a regional area for the length of the new visa, and regional campuses of metropolitan universities count. Skilled migrants nominated to regional areas also get extra points on the points test, and there are two skilled regional provisional visas with a pathway to permanent residence.",
+     "For Vietnamese students and workers, choosing Adelaide, Perth or Geelong can open doors, but each visa's criteria change often and depend on occupation, postcode and lodgement date. Check the postcode list on the Home Affairs site before deciding. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "第2类\"城市及主要地区中心\"包括珀斯、阿德莱德、黄金海岸、阳光海岸、堪培拉、纽卡斯尔/麦夸里湖、卧龙岗/伊拉瓦拉、吉朗和霍巴特。第3类\"地区中心及其他地区\"按各州邮编界定。其中许多地方是对越出口的门户：煤炭、小麦、铁矿石和棉花经由三大城市以外的港口和农业区运出。",
+     "在第2类地区毕业的学生，可能获得第二个临时毕业生签证多一年；第3类可能多两年。条件是在新签证期间住在地区，大城市大学的地区校区也算。此外，获地区提名的技术移民在打分测试中有额外加分，还有两种可通往永居的地区技术临时签证。",
+     "对越南学生和工作者来说，选择阿德莱德、珀斯或吉朗可能带来更多机会，但各签证条件经常变化，并取决于职业、邮编和递交日期。决定前请在内政部网站核对邮编。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Ngoài Sydney, Melbourne, Brisbane là các khu vực hạng 2 và 3 với ưu đãi visa; kiểm tra mã bưu điện trước khi chọn nơi học, nơi làm.",
+    "en": "Outside Sydney, Melbourne and Brisbane, Categories 2 and 3 carry visa incentives; check the postcode before choosing where to study or work.",
+    "zh": "悉尼、墨尔本、布里斯班以外的第2、3类地区有签证优惠；选择学习或工作地点前先核对邮编。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Số hạng khu vực",
+      "en": "Regional categories",
+      "zh": "地区类别数"
+     },
+     "value": {
+      "vi": "3",
+      "en": "3",
+      "zh": "3"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thành phố hạng 2 được nêu tên",
+      "en": "Named Category 2 cities",
+      "zh": "列名的第2类城市"
+     },
+     "value": {
+      "vi": "9",
+      "en": "9",
+      "zh": "9"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thêm cho 485 thứ hai (hạng 2)",
+      "en": "Extra on second 485 (Cat. 2)",
+      "zh": "第二个485额外（第2类）"
+     },
+     "value": {
+      "vi": "+1 năm",
+      "en": "+1 year",
+      "zh": "+1年"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thêm cho 485 thứ hai (hạng 3)",
+      "en": "Extra on second 485 (Cat. 3)",
+      "zh": "第二个485额外（第3类）"
+     },
+     "value": {
+      "vi": "+2 năm",
+      "en": "+2 years",
+      "zh": "+2年"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Tra mã bưu điện",
+     "en": "Look up the postcode",
+     "zh": "查询邮编"
+    },
+    {
+     "vi": "Xác định hạng 1, 2 hay 3",
+     "en": "Identify Category 1, 2 or 3",
+     "zh": "确定第1、2或3类"
+    },
+    {
+     "vi": "Học hoặc làm ở khu vực vùng",
+     "en": "Study or work in the region",
+     "zh": "在地区学习或工作"
+    },
+    {
+     "vi": "Xem điều kiện 485, 491, 494",
+     "en": "Check 485, 491, 494 criteria",
+     "zh": "查看485、491、494条件"
+    }
+   ],
+   "src": [
+    "ha_regional",
+    "ha_regpostcodes",
+    "dfat_vn",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-visitor26",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff9500",
+   "icon": "people",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Tỷ lệ đậu visa du lịch của người Việt lên 77,4%: thăm thân, du lịch và công tác",
+    "en": "Visitor visa grant rate for Vietnamese rises to 77.4%: family visits, tourism and business",
+    "zh": "越南人旅游签证获批率升至77.4%：探亲、旅游和商务"
+   },
+   "lede": {
+    "vi": "Từ 1/4 đến 30/6/2026, tỷ lệ cấp visa 600 diện Du lịch cho người Việt là 77,4%, tăng từ 67,0% cùng kỳ 2025, theo báo cáo visa du lịch của Bộ Nội vụ.",
+    "en": "Between 1 April and 30 June 2026, the grant rate for Vietnamese Tourist stream (600) visitor visas was 77.4%, up from 67.0% a year earlier, according to Home Affairs' visitor visa report.",
+    "zh": "据内政部旅游签证报告，2026年4月1日至6月30日，越南人600旅游类签证获批率为77.4%，高于上年同期的67.0%。"
+   },
+   "body": {
+    "vi": [
+     "Diện Bảo lãnh thăm thân (Sponsored Family) cũng tăng mạnh: 52,4%, so với 40,1% một năm trước. Diện Công tác (Business Visitor) ở mức cao 90,7% (từ 88,4%). Thời gian xử lý trung vị cho visa du lịch là 22 ngày, còn visa công tác chỉ 5 ngày.",
+     "Những con số này gắn với cả gia đình lẫn kinh tế. Gần nửa khách Việt đến Úc là để thăm người thân, và mỗi chuyến thăm tạo việc cho ngành du lịch, khách sạn, nhà hàng và hàng không. Visa công tác giúp thương nhân Việt dự hội chợ, đàm phán hợp đồng và gặp đối tác, những bước đầu của chuỗi xuất nhập khẩu A$28,5 tỷ (DFAT, 2024–25).",
+     "Lưu ý: báo cáo chỉ đưa tỷ lệ đậu và thời gian xử lý cho Việt Nam, không có tổng số hồ sơ vì Việt Nam không nằm trong top 15. Tỷ lệ cao không bảo đảm từng hồ sơ: người nộp vẫn cần chứng minh mục đích tạm thời, tài chính và ràng buộc. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "The Sponsored Family stream also jumped: 52.4%, up from 40.1% a year earlier. The Business Visitor stream stayed high at 90.7% (from 88.4%). Median processing time was 22 days for tourist visas and just 5 days for business visitors.",
+     "These numbers matter for families and the economy alike. Close to half of Vietnamese visitors come to see relatives, and every visit supports jobs in tourism, hotels, restaurants and aviation. Business visas let Vietnamese traders attend fairs, negotiate contracts and meet partners, the first steps in a A$28.5 billion trade relationship (DFAT, 2024–25).",
+     "Note: the report gives only grant rates and processing times for Vietnam, not total applications, because Vietnam is outside the top 15 countries. A high rate is no guarantee for any single application: applicants still need to show a temporary purpose, funds and ties. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "担保探亲类也大幅上升：52.4%，上年同期为40.1%。商务访客类保持高位，为90.7%（此前88.4%）。旅游签证处理时间中位数为22天，商务签证仅5天。",
+     "这些数字关系到家庭，也关系到经济。近一半越南访客是来探亲的，每次探访都为旅游、酒店、餐饮和航空业带来就业。商务签证让越南商人参加展会、洽谈合同、会见伙伴，这是285亿澳元双边贸易（DFAT，2024–25年）的第一步。",
+     "注意：报告只给出越南的获批率和处理时间，没有申请总数，因为越南不在前15名国家之列。获批率高不代表每份申请都能通过：申请人仍需证明临时目的、资金和联系。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Visa du lịch, thăm thân và công tác cho người Việt đều có tỷ lệ đậu cao hơn năm trước; visa công tác xử lý nhanh nhất.",
+    "en": "Tourist, family and business visitor grant rates for Vietnamese all rose; business visas are processed fastest.",
+    "zh": "越南人旅游、探亲和商务签证获批率均高于去年；商务签证处理最快。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Du lịch (4–6/2026)",
+      "en": "Tourist (Apr–Jun 2026)",
+      "zh": "旅游（2026年4–6月）"
+     },
+     "value": {
+      "vi": "77,4%",
+      "en": "77.4%",
+      "zh": "77.4%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Bảo lãnh thăm thân",
+      "en": "Sponsored Family",
+      "zh": "担保探亲"
+     },
+     "value": {
+      "vi": "52,4%",
+      "en": "52.4%",
+      "zh": "52.4%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Công tác",
+      "en": "Business Visitor",
+      "zh": "商务访客"
+     },
+     "value": {
+      "vi": "90,7%",
+      "en": "90.7%",
+      "zh": "90.7%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Xử lý trung vị (du lịch / công tác)",
+      "en": "Median processing (tourist / business)",
+      "zh": "处理中位数（旅游/商务）"
+     },
+     "value": {
+      "vi": "22 / 5 ngày",
+      "en": "22 / 5 days",
+      "zh": "22 / 5天"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Xác định mục đích chuyến đi",
+     "en": "Define the purpose of the trip",
+     "zh": "明确行程目的"
+    },
+    {
+     "vi": "Chọn diện 600 phù hợp",
+     "en": "Choose the right 600 stream",
+     "zh": "选择合适的600类别"
+    },
+    {
+     "vi": "Chứng minh tài chính, ràng buộc",
+     "en": "Show funds and ties",
+     "zh": "证明资金和联系"
+    },
+    {
+     "vi": "Rời Úc đúng hạn",
+     "en": "Leave on time",
+     "zh": "按时离境"
+    }
+   ],
+   "src": [
+    "ha_visitor_jun26",
+    "dfat_vn",
+    "tra_vn",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-fintech",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#64d2ff",
+   "icon": "coin",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "87% người lớn có tài khoản ngân hàng: cẩm nang Fintech và RegTech Việt Nam của Austrade",
+    "en": "87% of adults banked: Austrade's Vietnam Fintech and RegTech Playbook",
+    "zh": "87%的成年人有银行账户：Austrade越南金融科技与监管科技手册"
+   },
+   "lede": {
+    "vi": "Cẩm nang Austrade (9/2026) cho thấy 86,97% người Việt từ 15 tuổi có tài khoản ngân hàng, và mạng NAPAS xử lý 9,56 tỷ giao dịch năm 2024, so với 388,9 triệu năm 2018.",
+    "en": "Austrade's playbook (September 2026) reports that 86.97% of Vietnamese aged 15+ had a bank account, and the NAPAS network processed 9.56 billion transactions in 2024, up from 388.9 million in 2018.",
+    "zh": "Austrade手册（2026年9月）显示，86.97%的15岁以上越南人有银行账户，NAPAS网络2024年处理了95.6亿笔交易，2018年仅为3.889亿笔。"
+   },
+   "body": {
+    "vi": [
+     "Cẩm nang do Bloomberg Businessweek Việt Nam soạn cùng Austrade, tập trung vào ngân hàng như người mua công nghệ. Năm mảng cơ hội cho doanh nghiệp Úc: RegTech, an ninh mạng và niềm tin số, dữ liệu và AI hỗ trợ quyết định, cho vay số, và tài trợ thương mại, chuỗi cung ứng. Nghị định 94/2025/NĐ-CP (hiệu lực 7/2025) lập cơ chế thử nghiệm (sandbox) cho chấm điểm tín dụng, chia sẻ dữ liệu qua Open API và cho vay ngang hàng, thường không quá hai năm.",
+     "Kỹ năng nào được cần? Cẩm nang nhấn mạnh mô hình hoá rủi ro định lượng, truy xuất dữ liệu theo Basel III, khả năng giải thích AI, cùng một đội triển khai tại chỗ có hỗ trợ tiếng Việt. Đây là chỗ người song ngữ Úc–Việt có lợi thế: hiểu chuẩn mực ngân hàng Úc và nói được ngôn ngữ của khách hàng.",
+     "Cẩm nang khuyên bắt đầu nhỏ: một khoảng trống cụ thể, một ngân hàng, một dự án thử nghiệm rõ ràng. Nó cũng lưu ý các cơ hội tài trợ thương mại \"cần được kiểm chứng thêm ở từng ngân hàng\". Với người tìm việc ở Úc, kỹ năng an ninh mạng, dữ liệu và tuân thủ có giá trị ở cả hai thị trường. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "The playbook, prepared by Bloomberg Businessweek Vietnam with Austrade, looks at banks as technology buyers. It names five openings for Australian firms: RegTech, cybersecurity and digital trust, data and AI decision intelligence, digital lending, and trade and supply chain finance. Decree 94/2025/ND-CP (effective July 2025) created a banking sandbox for credit scoring, Open API data sharing and peer-to-peer lending, with tests normally capped at two years.",
+     "Which skills are needed? The playbook stresses quantitative risk modelling, Basel III data traceability and AI explainability, plus a named local delivery team with Vietnamese-language support. That is where bilingual Australian–Vietnamese professionals have an edge: they understand Australian banking standards and speak the client's language.",
+     "The playbook advises starting small: one specific gap, one bank, one clearly defined pilot. It also cautions that trade finance openings \"require further validation at individual banks\". For job seekers in Australia, cybersecurity, data and compliance skills are valued in both markets. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "该手册由越南彭博商业周刊与Austrade合作编写，聚焦作为技术买家的银行。它列出澳洲企业的五个机会领域：监管科技、网络安全与数字信任、数据与AI决策智能、数字贷款，以及贸易与供应链金融。第94/2025/ND-CP号法令（2025年7月生效）为信用评分、Open API数据共享和P2P借贷设立了银行沙盒，测试一般不超过两年。",
+     "需要哪些技能？手册强调量化风险建模、巴塞尔III数据可追溯性和AI可解释性，以及配备越南语支持的本地交付团队。这正是澳越双语专业人士的优势：既懂澳洲银行标准，又会说客户的语言。",
+     "手册建议从小处着手：一个具体缺口、一家银行、一个明确的试点项目。它也提醒，贸易金融机会\"需要在各银行进一步验证\"。对在澳求职者来说，网络安全、数据和合规技能在两个市场都有价值。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Ngân hàng Việt số hoá rất nhanh; kỹ năng an ninh mạng, dữ liệu, tuân thủ cùng tiếng Việt là lợi thế kép.",
+    "en": "Vietnam's banks are digitising fast; cybersecurity, data and compliance skills plus Vietnamese are a double advantage.",
+    "zh": "越南银行数字化很快；网络安全、数据、合规技能加上越南语是双重优势。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Người lớn có tài khoản (2024)",
+      "en": "Adults with a bank account (2024)",
+      "zh": "有银行账户的成年人（2024）"
+     },
+     "value": {
+      "vi": "86,97%",
+      "en": "86.97%",
+      "zh": "86.97%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Giao dịch NAPAS 2024",
+      "en": "NAPAS transactions 2024",
+      "zh": "NAPAS交易量2024"
+     },
+     "value": {
+      "vi": "9,56 tỷ",
+      "en": "9.56 billion",
+      "zh": "95.6亿"
+     }
+    },
+    {
+     "label": {
+      "vi": "Giao dịch NAPAS 2018",
+      "en": "NAPAS transactions 2018",
+      "zh": "NAPAS交易量2018"
+     },
+     "value": {
+      "vi": "388,9 triệu",
+      "en": "388.9 million",
+      "zh": "3.889亿"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mảng cơ hội cho doanh nghiệp Úc",
+      "en": "Opportunity areas for Australian firms",
+      "zh": "澳企机会领域"
+     },
+     "value": {
+      "vi": "5",
+      "en": "5",
+      "zh": "5"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Tìm một khoảng trống cụ thể",
+     "en": "Find one specific gap",
+     "zh": "找到一个具体缺口"
+    },
+    {
+     "vi": "Chọn một ngân hàng đối tác",
+     "en": "Pick one partner bank",
+     "zh": "选择一家合作银行"
+    },
+    {
+     "vi": "Chạy thử nghiệm (sandbox)",
+     "en": "Run a pilot (sandbox)",
+     "zh": "开展试点（沙盒）"
+    },
+    {
+     "vi": "Đội tại chỗ, hỗ trợ tiếng Việt",
+     "en": "Local team, Vietnamese support",
+     "zh": "本地团队，越南语支持"
+    }
+   ],
+   "src": [
+    "austrade_fintech_vn",
+    "dfat_vn",
+    "jsa_osl26",
+    "omara"
+   ]
+  },
+  {
+   "id": "vn-trade-housewares",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#ff2d55",
+   "icon": "globe",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "Từ một container đến 10.000 thợ đan: câu chuyện đồ gia dụng Úc–Việt",
+    "en": "From one container to 10,000 weavers: an Australia–Vietnam homewares story",
+    "zh": "从一个集装箱到一万名编织工：一个澳越家居用品故事"
+   },
+   "lede": {
+    "vi": "Austrade kể câu chuyện Vietnam Housewares, doanh nghiệp thiết kế và sản xuất do người Úc sở hữu, hợp tác với đối tác Việt Nam hơn 30 năm, nay có hơn 1.500 công nhân nhà máy và 10.000 thợ đan thủ công.",
+    "en": "Austrade tells the story of Vietnam Housewares, an Australian-owned design and manufacturing business that has worked with a Vietnamese partner for more than 30 years and now has over 1,500 factory workers and 10,000 hand-weavers.",
+    "zh": "Austrade讲述了Vietnam Housewares的故事：这家澳资设计制造企业与越南伙伴合作30多年，如今有1,500多名工厂工人和10,000名手工编织工。"
+   },
+   "body": {
+    "vi": [
+     "Doanh nghiệp bắt đầu đầu thập niên 1990 khi nhà bán buôn Úc Mark Etinger hợp tác với đối tác Việt Nam Lai Tri Moc. Lô gốm thử nghiệm đầu tiên bán hết trong ba ngày. Sau đó họ chuyển sang đồ đan, như giỏ lục bình, và nay thử nghiệm cỏ bàng (bulrush) làm vật liệu bền vững; một nhà máy mới đã mở ở Vĩnh Long.",
+     "Sản phẩm đi đến các nhà bán lẻ lớn ở Úc, châu Âu và Bắc Mỹ. Câu chuyện cho thấy mặt ít được nói của thương mại Úc–Việt: Úc nhập khẩu giày dép, thiết bị điện tử và hàng gia dụng từ Việt Nam, và phía sau mỗi lô hàng là việc làm ở cả hai nước, từ thợ đan ở Đồng bằng sông Cửu Long đến nhà thiết kế, nhân viên kho vận, khai báo hải quan và bán lẻ ở Úc.",
+     "Bài học về con người: hợp tác lâu dài dựa trên tin cậy, người hiểu văn hoá hai bên, và sẵn lòng thử nghiệm nhỏ trước khi mở rộng. Austrade gợi ý doanh nghiệp Úc liên hệ văn phòng Austrade Việt Nam và Campuchia khi tìm đối tác sản xuất."
+    ],
+    "en": [
+     "The business began in the early 1990s when Australian wholesaler Mark Etinger teamed up with his Vietnamese partner Lai Tri Moc. Their first trial batch of ceramics sold out in three days. They moved into woven pieces such as water hyacinth baskets, are now pioneering bulrush as a sustainable material, and have opened a new factory in Vinh Long.",
+     "Products go to major retailers in Australia, Europe and North America. The story shows a less-told side of Australia–Vietnam trade: Australia imports footwear, electronics and homewares from Vietnam, and behind every shipment are jobs in both countries, from weavers in the Mekong Delta to designers, warehouse staff, customs brokers and retail workers in Australia.",
+     "The people lesson: long partnerships built on trust, people who understand both cultures, and a willingness to test small before scaling. Austrade suggests Australian businesses contact its Vietnam and Cambodia office when looking for manufacturing partners."
+    ],
+    "zh": [
+     "这家企业始于1990年代初，澳洲批发商Mark Etinger与越南伙伴Lai Tri Moc合作。第一批试销陶瓷三天售罄。之后他们转向编织品，如水葫芦收纳篮，现在正试用香蒲作为可持续材料，并在永隆开设了新工厂。",
+     "产品销往澳洲、欧洲和北美的大型零售商。这个故事展现了澳越贸易较少被提及的一面：澳洲从越南进口鞋类、电子产品和家居用品，每批货背后都是两国的就业，从湄公河三角洲的编织工，到澳洲的设计师、仓储人员、报关员和零售员工。",
+     "关于人的启示：建立在信任上的长期合作、了解两种文化的人，以及先小规模试验再扩大的意愿。Austrade建议澳洲企业寻找制造伙伴时联系其越南和柬埔寨办事处。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Một container thử nghiệm đã thành chuỗi cung ứng hơn 11.000 người; thương mại tạo việc ở cả hai đầu.",
+    "en": "One trial container grew into a supply chain of over 11,000 people; trade creates jobs at both ends.",
+    "zh": "一个试销集装箱发展成超过11,000人的供应链；贸易在两端都创造就业。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "Năm hợp tác",
+      "en": "Years in partnership",
+      "zh": "合作年数"
+     },
+     "value": {
+      "vi": "30+",
+      "en": "30+",
+      "zh": "30+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Công nhân nhà máy",
+      "en": "Factory workers",
+      "zh": "工厂工人"
+     },
+     "value": {
+      "vi": "1,500+",
+      "en": "1,500+",
+      "zh": "1,500+"
+     }
+    },
+    {
+     "label": {
+      "vi": "Thợ đan thủ công",
+      "en": "Hand-weavers",
+      "zh": "手工编织工"
+     },
+     "value": {
+      "vi": "10.000",
+      "en": "10,000",
+      "zh": "10,000"
+     }
+    },
+    {
+     "label": {
+      "vi": "Lô gốm đầu bán hết",
+      "en": "First batch sold out in",
+      "zh": "首批售罄用时"
+     },
+     "value": {
+      "vi": "3 ngày",
+      "en": "3 days",
+      "zh": "3天"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Thử một lô nhỏ",
+     "en": "Test one small batch",
+     "zh": "试一小批"
+    },
+    {
+     "vi": "Xây niềm tin với đối tác",
+     "en": "Build trust with a partner",
+     "zh": "与伙伴建立信任"
+    },
+    {
+     "vi": "Mở rộng nhà máy, vật liệu mới",
+     "en": "Expand factories and materials",
+     "zh": "扩建工厂、开发新材料"
+    },
+    {
+     "vi": "Bán ra Úc và thế giới",
+     "en": "Sell in Australia and worldwide",
+     "zh": "销往澳洲和全球"
+    }
+   ],
+   "src": [
+    "austrade_housewares",
+    "dfat_vn_cef",
+    "dfat_vn"
+   ]
+  },
+  {
+   "id": "vn-trade-diaspora",
+   "date": "2026-12-06",
+   "cat": "trade",
+   "color": "#da251d,#0a84ff",
+   "icon": "heart",
+   "tag": {
+    "vi": "Giao thương Úc–Việt",
+    "en": "Australia–Vietnam trade",
+    "zh": "澳越贸易"
+   },
+   "title": {
+    "vi": "\"Nói một câu cảm ơn cũng được ghi điểm\": cộng đồng gốc Việt và lợi thế giao thương của Úc",
+    "en": "\"You get kudos for saying cảm ơn\": the Vietnamese diaspora as Australia's trade advantage",
+    "zh": "\"说一句cảm ơn就能加分\"：越裔社区是澳洲的贸易优势"
+   },
+   "lede": {
+    "vi": "Austrade giới thiệu doanh nhân Khai Ngo, lớn lên ở Bankstown và đồng sáng lập Đối thoại Lãnh đạo Úc–Việt (AVLD) năm 2015, như ví dụ về vai trò của cộng đồng người Việt trong thương mại hai nước.",
+    "en": "Austrade profiles businessman Khai Ngo, who grew up in Bankstown and co-founded the Australia-Vietnam Leadership Dialogue (AVLD) in 2015, as an example of how the Vietnamese community powers bilateral trade.",
+    "zh": "Austrade介绍了在班克斯敦长大、2015年共同创立澳越领导人对话（AVLD）的企业家Khai Ngo，以此说明越裔社区如何推动双边贸易。"
+   },
+   "body": {
+    "vi": [
+     "AVLD tổ chức sự kiện đầu tiên năm 2016 với sự hỗ trợ của DFAT, tập trung vào giáo dục, công nghệ và thương mại. Ông Khai cho rằng cộng đồng di cư là lợi thế lớn của Úc ở Đông Nam Á, và ngoại ngữ thứ hai, thứ ba nên là môn học cơ bản trong trường. Ông nhắc: ở Việt Nam, chỉ cần nói \"cảm ơn\" cũng được ghi nhận; và khiêm tốn là chìa khoá khi vào thị trường mới.",
+     "Bối cảnh: Việt Nam đặt mục tiêu thành nước thu nhập cao vào năm 2045, với mục tiêu tăng trưởng hằng năm 6,5–7,5% (theo Austrade). DFAT ghi nhận thương mại hai chiều A$28,5 tỷ năm 2024–25 và quan hệ được nâng lên Đối tác Chiến lược Toàn diện ngày 7/3/2024. Úc có 281.000 người sinh ra ở Việt Nam (DFAT, 2022).",
+     "Với người Việt ở Úc, song ngữ và hiểu văn hoá là kỹ năng nghề nghiệp thật: trong xuất nhập khẩu, ngân hàng, giáo dục, du lịch và dịch vụ công. Chứng chỉ NAATI CCL còn cộng 5 điểm trong thang điểm di trú tay nghề. Đây là thông tin chung, không phải tư vấn di trú cá nhân; hãy hỏi đại lý di trú đăng ký OMARA cho trường hợp của bạn."
+    ],
+    "en": [
+     "AVLD held its first event in 2016 with DFAT support, focusing on education, technology and trade. Khai argues that Australia's diaspora is a significant advantage in Southeast Asia, and that second and third languages should be a staple of the school curriculum. His tips: in Vietnam \"you get kudos for saying cảm ơn\", and humility is key in a new market.",
+     "Context: Vietnam aims to become a high-income country by 2045, with annual growth targets of 6.5% to 7.5% (Austrade). DFAT records two-way trade of A$28.5 billion in 2024–25 and an upgrade to a Comprehensive Strategic Partnership on 7 March 2024. Australia had 281,000 Vietnam-born residents (DFAT, 2022).",
+     "For Vietnamese Australians, bilingualism and cultural know-how are real career skills: in import-export, banking, education, tourism and public services. A NAATI CCL credential can also add 5 points on the skilled migration points test. This is general information, not personal migration advice; ask an OMARA-registered agent about your case."
+    ],
+    "zh": [
+     "AVLD在DFAT支持下于2016年举办首场活动，聚焦教育、科技和贸易。Khai认为，移民社区是澳洲在东南亚的重要优势，学校应把第二、第三外语作为基础课程。他的建议：在越南\"说一句cảm ơn（谢谢）就能加分\"，进入新市场时谦逊是关键。",
+     "背景：越南目标是到2045年成为高收入国家，年增长目标6.5%至7.5%（Austrade）。DFAT数据显示，2024–25年双边贸易额285亿澳元，两国于2024年3月7日升级为全面战略伙伴关系。澳洲有281,000名越南出生居民（DFAT，2022年）。",
+     "对越裔澳洲人来说，双语能力和文化理解是真正的职业技能：在进出口、银行、教育、旅游和公共服务领域都用得上。NAATI CCL资格还可在技术移民打分中加5分。本文为一般信息，不构成个人移民建议；具体情况请咨询OMARA注册移民代理。"
+    ]
+   },
+   "takeaway": {
+    "vi": "Cộng đồng gốc Việt là \"hạ tầng mềm\" của thương mại; ngôn ngữ và sự khiêm tốn mở cửa thị trường.",
+    "en": "The Vietnamese community is trade's soft infrastructure; language and humility open markets.",
+    "zh": "越裔社区是贸易的软基础设施；语言和谦逊能打开市场。"
+   },
+   "stats": [
+    {
+     "label": {
+      "vi": "AVLD thành lập",
+      "en": "AVLD founded",
+      "zh": "AVLD成立"
+     },
+     "value": {
+      "vi": "2015",
+      "en": "2015",
+      "zh": "2015"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mục tiêu thu nhập cao",
+      "en": "High-income target",
+      "zh": "高收入目标"
+     },
+     "value": {
+      "vi": "2045",
+      "en": "2045",
+      "zh": "2045"
+     }
+    },
+    {
+     "label": {
+      "vi": "Mục tiêu tăng trưởng/năm",
+      "en": "Annual growth target",
+      "zh": "年增长目标"
+     },
+     "value": {
+      "vi": "6,5–7,5%",
+      "en": "6.5–7.5%",
+      "zh": "6.5–7.5%"
+     }
+    },
+    {
+     "label": {
+      "vi": "Người sinh ra ở Việt Nam (2022)",
+      "en": "Vietnam-born (2022)",
+      "zh": "越南出生人口（2022）"
+     },
+     "value": {
+      "vi": "281.000",
+      "en": "281,000",
+      "zh": "281,000"
+     }
+    }
+   ],
+   "flow": [
+    {
+     "vi": "Học ngôn ngữ, văn hoá",
+     "en": "Learn language and culture",
+     "zh": "学习语言和文化"
+    },
+    {
+     "vi": "Tham gia mạng lưới doanh nhân",
+     "en": "Join business networks",
+     "zh": "加入商业网络"
+    },
+    {
+     "vi": "Kết nối đối tác hai nước",
+     "en": "Connect partners in both countries",
+     "zh": "连接两国伙伴"
+    },
+    {
+     "vi": "Biến song ngữ thành nghề",
+     "en": "Turn bilingualism into a career",
+     "zh": "把双语变成职业"
+    }
+   ],
+   "src": [
+    "austrade_khaingo",
+    "dfat_vn",
+    "naati_ccl",
+    "omara"
+   ]
+  },
   {
    "id": "vn-trade-firb",
    "date": "2026-12-06",
