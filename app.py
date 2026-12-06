@@ -576,15 +576,43 @@ if page == "home":
             (f"{T['POINTS_PASS']} điểm, mức đậu tối thiểu.", f"{T['POINTS_PASS']} points, the pass mark.", f"{T['POINTS_PASS']}分，最低及格线。")),
            (("Năm 2025-26, Úc mở bao nhiêu chỗ thường trú?", "How many permanent places did Australia plan for 2025-26?", "2025-26年度澳洲计划多少个永居名额？"),
             (f"{num(KP['program_2526'])} chỗ.", f"{num(KP['program_2526'])} places.", f"{num(KP['program_2526'])}个。"))]
-    _q, _a = _tq[_doy % len(_tq)]
+    _tq += [(("Muốn ở lâu dài tại Úc, bạn cam kết tôn trọng những giá trị nào?", "Which Australian values do you commit to when you apply for most visas?", "申请多数签证时，你承诺尊重哪些澳洲价值观？"),
+             ("Tự do và nhân phẩm, dân chủ, pháp quyền, bình đẳng nam nữ, tinh thần 'fair go' và nói tiếng Anh như ngôn ngữ chung. Đọc bản chính thức: ", "Freedom and dignity, democracy, the rule of law, equality of men and women, a 'fair go', and English as the national language. Official text: ", "自由与尊严、民主、法治、男女平等、公平机会，以及英语作为国语。官方资料："),
+             "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/australian-values"),
+            (("Vừa đặt chân tới Úc, việc gì nên làm ngay trong tuần đầu?", "Just landed in Australia: what should you do in the first week?", "刚到澳洲，第一周应该做什么？"),
+             ("Mở tài khoản ngân hàng, xin Tax File Number, đăng ký Medicare nếu đủ điều kiện, tìm chỗ ở và ghi danh học tiếng Anh (AMEP) nếu được. Hướng dẫn chính thức: ", "Open a bank account, get a Tax File Number, enrol in Medicare if eligible, sort housing and check free English classes (AMEP). Official guide: ", "开银行账户、申请税号、符合条件就登记Medicare、安排住处，并了解免费英语课程（AMEP）。官方指南："),
+             "https://immi.homeaffairs.gov.au/settlement-services-subsite/files/english-ausco-settling-in.pdf")]
+    _q, _a = _tq[_doy % len(_tq)][:2]
+    _qa_url = _tq[_doy % len(_tq)][2] if len(_tq[_doy % len(_tq)]) > 2 else ""
     _cmp = ('<svg class="cmp" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.6"/>'
             '<g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M32 6v5M32 53v5M6 32h5M53 32h5"/></g>'
             '<text x="32" y="21" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor">S</text>'
             '<g class="ndl"><path d="M32 32l-4.5 3L32 50l4.5-15z" fill="#ff5a36"/><path d="M32 32l-4.5-3L32 14l4.5 15z" fill="currentColor" opacity=".25"/><circle cx="32" cy="32" r="2.2" fill="currentColor"/></g></svg>')
     st.markdown(f"""<div class="hero2">{_cmp}<div><div class="stamp2">{esc(meta['as_at'])}</div><h1>{esc(u('app'))}</h1><p>{esc(u('tag'))}</p></div></div>
-<details class="tease"><summary><b>?</b><span>{esc(_q[I])}</span></summary><div>{esc(_a[I])}</div></details>
+<details class="tease"><summary><b>?</b><span>{esc(_q[I])}</span></summary><div>{esc(_a[I])}{f'<a href="{_qa_url}" target="_blank">{esc(_qa_url.split("/")[2])} ↗</a>' if _qa_url else ""}</div></details>
 <div class="kp2"><div><b>{num(T['CSIT'])}</b><span>CSIT</span></div><div><b>{num(T['SSIT'])}</b><span>SSIT</span></div><div><b>{T['POINTS_PASS']}</b><span>{esc(u('points'))}</span></div>
 <div class="x"><b>{num(KP['population'] / 1e6, 2)}M</b><span>{esc(u('m_pop').split(' (')[0])}</span></div><div class="x"><b>{num(KP['nom'])}</b><span>NOM</span></div><div class="x"><b>{num(KP['cash_rate'], 2)}%</b><span>RBA</span></div></div>""", unsafe_allow_html=True)
+    _DOCS = {"vi": ("📚 Tài liệu chính thức: giá trị Úc, thi quốc tịch, bằng lái", "Giá trị và bước đầu", "Thi quốc tịch", "Thi lý thuyết lái xe theo bang"),
+             "en": ("📚 Official guides: values, citizenship test, driver licence", "Values and first steps", "Citizenship test", "Learner driver test by state"),
+             "zh": ("📚 官方资料：价值观、入籍考试、驾照", "价值观与入门", "入籍考试", "各州驾照笔试")}[lang]
+    with st.expander(_DOCS[0]):
+        st.markdown(f"**{_DOCS[1]}**  \n- [Australian values · Home Affairs](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/australian-values)\n"
+                    "- [Settling in Australia (AUSCO, PDF)](https://immi.homeaffairs.gov.au/settlement-services-subsite/files/english-ausco-settling-in.pdf)\n"
+                    "- [Managing your finances after arrival](https://immi.homeaffairs.gov.au/settling-in-australia/settle-in-australia/key-settlement-topics/managing-your-finances)")
+        st.markdown(f"**{_DOCS[2]}**  \n- [Our Common Bond (booklet)](https://immi.homeaffairs.gov.au/citizenship/test-and-interview/our-common-bond)"
+                    " · [PDF](https://immi.homeaffairs.gov.au/citizenship-subsite/files/our-common-bond-testable.pdf)"
+                    " · [中文 PDF](https://immi.homeaffairs.gov.au/citizenship-subsite/files/our-common-bond-testable-chinese-simplified.pdf)\n"
+                    "- [Practice test · Home Affairs](https://immi.homeaffairs.gov.au/citizenship/test-and-interview/prepare-for-test/practice-test-new)\n"
+                    "- [Podcast](https://immi.homeaffairs.gov.au/citizenship/test-and-interview/listen-to-podcast)")
+        st.markdown(f"**{_DOCS[3]}**  \n"
+                    "- NSW: [DKT · Service NSW](https://www.service.nsw.gov.au/services/learner-driver-licence) · [Road User Handbook](https://www.nsw.gov.au/driving-boating-and-transport/roads-safety-and-rules/safety-updates-for-nsw-road-users/road-user-handbook)\n"
+                    "- VIC: [Practice learner permit test · VicRoads](https://www.vicroads.vic.gov.au/licences/your-ls/get-your-ls/lpt)\n"
+                    "- QLD: [Road rules practice test](https://www.qld.gov.au/transport/licensing/getting/practice-tests/road-rules) · [Your keys to driving](https://www.publications.qld.gov.au/dataset/your-keys-to-driving-in-queensland)\n"
+                    "- WA: [Road rules theory quiz](https://www.transport.wa.gov.au/licensing/road-rules-theory-test-quiz.asp)\n"
+                    "- SA: [Road rules quiz](https://dit.sa.gov.au/ontherighttrack/your_licence/getting_a_licence/learning_to_drive/road_rules_quiz)\n"
+                    "- TAS: [Practice driver knowledge test](https://transport.tas.gov.au/dkts/practiceDKTSWelcome.jsp)\n"
+                    "- ACT: [Road Rules Handbook (PDF)](https://www.accesscanberra.act.gov.au/__data/assets/pdf_file/0019/2228311/2019-Road-Rules-Handbook.pdf)\n"
+                    "- NT: [Practice knowledge test](https://service.nt.gov.au/services/driving-transport/licences/practice-driver-rider-knowledge-test)")
 
 
 def src_links(keys, pool=None):
