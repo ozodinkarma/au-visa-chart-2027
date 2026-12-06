@@ -413,6 +413,8 @@ div[data-baseweb="tab-panel"]{animation:slide .35s ease both}
 .fine a{color:inherit!important;text-decoration:underline}
 .giai .gh{font-weight:800;font-size:15px;color:#8a1c1c;margin-bottom:6px;font-family:-apple-system,"Be Vietnam Pro",sans-serif}
 .tv{border-radius:26px;color:#fff;padding:20px 22px;margin:8px 0 12px;text-align:center}.tvd{font-size:96px;font-weight:800;line-height:1}.tvm{font-size:15px;opacity:.9;margin:4px 0 12px}
+.almx{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 8px}.almx div{background:rgba(127,127,127,.09);border-radius:14px;padding:8px 11px}.almx span{display:block;font-size:11px;opacity:.65;text-transform:uppercase;letter-spacing:.04em}.almx b{font-size:14px;font-weight:600}
+.wx{display:flex;gap:12px;align-items:center;background:linear-gradient(135deg,rgba(80,150,255,.14),rgba(255,180,80,.12));border-radius:18px;padding:12px 14px;margin:6px 0}.wxi{font-size:42px}.wxb{font-size:13px;margin-top:3px}
 .tvc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.tvc span{background:rgba(255,255,255,.18);border-radius:12px;padding:6px 10px;font-size:13px}.tvb{margin-top:12px;font-weight:700;font-size:16px}
 .mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:6px 0}.mh{text-align:center;font-size:12px;color:#8e8e93;font-weight:600}
 .mc{background:#fff;border-radius:12px;padding:6px 4px;text-align:center;min-height:52px}.mc b{display:block;font-size:16px}.mc span{font-size:11px;color:#8e8e93}.mc.out{background:transparent}
@@ -668,6 +670,29 @@ def _tts(text, lng, slow):
 
 
 POEM_VOICE = "vi-VN-NamMinhNeural"  # generic Microsoft neural male voice; slowed and lowered, not modelled on any real person
+
+
+@st.cache_data(ttl=3600, show_spinner=False)
+def weather_day(lat, lon, d):
+    """One day of weather from Open-Meteo. Returns (dict, kind) with kind forecast | past | lastyear."""
+    import urllib.request
+    today = date.today()
+    fields = "weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,wind_speed_10m_max,sunrise,sunset"
+    if d > today + timedelta(days=15):
+        q, kind = d.replace(year=d.year - 1) if not (d.month == 2 and d.day == 29) else d - timedelta(days=366), "lastyear"
+    else:
+        q, kind = d, ("forecast" if d >= today else "past")
+    if (today - q).days <= 90:
+        url = f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&daily={fields},precipitation_probability_max,uv_index_max&timezone=auto&start_date={q}&end_date={q}"
+    else:
+        url = f"https://archive-api.open-meteo.com/v1/archive?latitude={lat}&longitude={lon}&daily={fields}&timezone=auto&start_date={q}&end_date={q}"
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "southern-compass"}), timeout=6) as r:
+            dd = json.loads(r.read().decode()).get("daily", {})
+        row = {k: (v[0] if isinstance(v, list) and v else None) for k, v in dd.items() if k != "time"}
+        return (row, kind) if row.get("temperature_2m_max") is not None else (None, kind)
+    except Exception:
+        return None, kind
 
 
 def poem_speech(verse, giai="", head=""):
@@ -1335,7 +1360,15 @@ elif page == "tuvi":
     st.info(u("tv_ent"))
     tab1, tab4, tab2, tab3 = st.tabs([u("tv_cal"), u("tv_xam"), u("tv_zod"), u("tv_match")])
     with tab1:
-        d = st.date_input(u("tv_day"), value=date.today(), min_value=date(1900, 1, 1), max_value=date(2100, 12, 31), format="DD/MM/YYYY")
+        if "tv_d" not in st.session_state:
+            st.session_state["tv_d"] = date.today()
+        def _tv_shift(k):
+            st.session_state["tv_d"] = date.today() if k == 0 else st.session_state["tv_d"] + timedelta(days=k)
+        d = st.date_input(u("tv_day"), min_value=date(1900, 1, 1), max_value=date(2100, 12, 31), format="DD/MM/YYYY", key="tv_d")
+        _n1, _n2, _n3 = st.columns(3)
+        _n1.button("◀ " + {"vi": "Hôm trước", "en": "Prev day", "zh": "前一天"}[lang], on_click=_tv_shift, args=(-1,), width="stretch", key="tv_prev")
+        _n2.button({"vi": "Hôm nay", "en": "Today", "zh": "今天"}[lang], on_click=_tv_shift, args=(0,), width="stretch", key="tv_today")
+        _n3.button({"vi": "Hôm sau", "en": "Next day", "zh": "后一天"}[lang] + " ▶", on_click=_tv_shift, args=(1,), width="stretch", key="tv_next")
         info = lunar.day_info(d, lang)
         ld, lm, ly, leap = info["lunar"]
         good = info["good"]
@@ -1346,6 +1379,47 @@ elif page == "tuvi":
         speak(f"{u('tv_lunar')} {ld} / {lm}. {u('tv_dayc')} {info['day']}, {u('tv_monc')} {info['month']}, {u('tv_yearc')} {info['year']}. {u('tv_good') if good else u('tv_bad')}, {info['than']}. {u('tv_hours')}: " + ", ".join(f"{c} {h}" for c, h in info["hours"]), "sp_cal")
         st.markdown(f"**{u('tv_hours')}**")
         st.markdown("".join(f'<span class="chip" style="font-size:13px">{esc(c)} · {h}</span>' for c, h in info["hours"]), unsafe_allow_html=True)
+        ex = lunar.extra_info(d, lang)
+        _X = {"vi": ["Tiết khí", "bắt đầu hôm nay", "Trực", "Nên làm", "Nên tránh", "Hướng xuất hành", "Hỷ thần", "Tài thần", "Tuổi xung với ngày", "Giờ hắc đạo", "Mặt trăng"],
+              "en": ["Solar term", "starts today", "Day officer (trực)", "Good for", "Avoid", "Lucky directions", "Joy", "Wealth", "Ages clashing with the day", "Inauspicious hours", "Moon"],
+              "zh": ["节气", "今日交节", "十二建除", "宜", "忌", "出行方位", "喜神", "财神", "冲煞", "黑道时辰", "月相"]}[lang]
+        _rows = [(_X[0], ex["term"] + (f" · {_X[1]}" if ex["term_new"] else "")), (_X[2], ex["truc"]), ("✅ " + _X[3], ex["truc_do"][0]), ("⛔ " + _X[4], ex["truc_do"][1]),
+                 (_X[5], f"{_X[6]}: {ex['hy']} · {_X[7]}: {ex['tai']}"), (_X[8], ", ".join(ex["clash"]) + f" ({ex['clash_zodiac']})"),
+                 (_X[9], ", ".join(f"{c} {h}" for c, h in ex["bad_hours"])), (_X[10], f"{ex['moon_e']} {ex['moon']}")]
+        st.markdown('<div class="almx">' + "".join(f'<div><span>{esc(a)}</span><b>{esc(b)}</b></div>' for a, b in _rows) + "</div>"
+                    + "".join(f'<div class="small">🔸 {esc(fl)}</div>' for fl in ex["flags"]), unsafe_allow_html=True)
+        # ---- weather (Open-Meteo, free, no key)
+        _CITIES = {"Brisbane": (-27.47, 153.03), "Sydney": (-33.87, 151.21), "Melbourne": (-37.81, 144.96), "Adelaide": (-34.93, 138.6), "Perth": (-31.95, 115.86),
+                   "Hobart": (-42.88, 147.33), "Darwin": (-12.46, 130.84), "Canberra": (-35.28, 149.13), "Gold Coast": (-28.0, 153.43), "Cairns": (-16.92, 145.77),
+                   "Hà Nội": (21.03, 105.85), "TP. Hồ Chí Minh": (10.82, 106.63), "Đà Nẵng": (16.05, 108.2)}
+        _city = st.selectbox("🌤 " + {"vi": "Thời tiết tại", "en": "Weather in", "zh": "天气城市"}[lang], list(_CITIES), key="tv_city")
+        _w, _wkind = weather_day(*_CITIES[_city], d)
+        if _w:
+            _WC = {0: ("☀️", "Trời quang", "Clear", "晴"), 1: ("🌤", "Ít mây", "Mostly clear", "少云"), 2: ("⛅", "Có mây", "Partly cloudy", "多云"), 3: ("☁️", "Nhiều mây", "Overcast", "阴"),
+                   45: ("🌫", "Sương mù", "Fog", "雾"), 48: ("🌫", "Sương mù", "Fog", "雾"), 51: ("🌦", "Mưa phùn", "Drizzle", "毛毛雨"), 53: ("🌦", "Mưa phùn", "Drizzle", "毛毛雨"), 55: ("🌦", "Mưa phùn dày", "Heavy drizzle", "毛毛雨"),
+                   61: ("🌧", "Mưa nhỏ", "Light rain", "小雨"), 63: ("🌧", "Mưa vừa", "Rain", "中雨"), 65: ("🌧", "Mưa to", "Heavy rain", "大雨"), 80: ("🌦", "Mưa rào", "Showers", "阵雨"),
+                   81: ("🌧", "Mưa rào vừa", "Showers", "阵雨"), 82: ("⛈", "Mưa rào rất to", "Violent showers", "强阵雨"), 95: ("⛈", "Dông", "Thunderstorm", "雷暴"),
+                   96: ("⛈", "Dông kèm mưa đá", "Storm with hail", "雷暴冰雹"), 99: ("⛈", "Dông kèm mưa đá", "Storm with hail", "雷暴冰雹"), 71: ("🌨", "Tuyết nhẹ", "Light snow", "小雪"), 73: ("🌨", "Tuyết", "Snow", "雪"), 75: ("❄️", "Tuyết dày", "Heavy snow", "大雪")}
+            _wc = _WC.get(int(_w.get("weather_code") or 0), ("🌡", "", "", ""))
+            _li = {"vi": 1, "en": 2, "zh": 3}[lang]
+            _lab = {"forecast": {"vi": "Dự báo", "en": "Forecast", "zh": "预报"}, "past": {"vi": "Đã ghi nhận", "en": "Recorded", "zh": "实测"},
+                    "lastyear": {"vi": "Chưa có dự báo cho ngày này, đây là số liệu cùng ngày năm trước để tham khảo", "en": "No forecast yet; this is the same date last year for reference", "zh": "暂无预报，以下为去年同日数据供参考"}}[_wkind][lang]
+            _bits = [f"🌡 {_w['temperature_2m_min']:.0f}–{_w['temperature_2m_max']:.0f}°C"]
+            if _w.get("precipitation_probability_max") is not None:
+                _bits.append(f"☔ {_w['precipitation_probability_max']:.0f}%")
+            if _w.get("precipitation_sum") is not None:
+                _bits.append(f"💧 {_w['precipitation_sum']:.1f} mm")
+            if _w.get("wind_speed_10m_max") is not None:
+                _bits.append(f"💨 {_w['wind_speed_10m_max']:.0f} km/h")
+            if _w.get("uv_index_max") is not None:
+                _bits.append(f"UV {_w['uv_index_max']:.0f}")
+            if _w.get("sunrise"):
+                _bits.append(f"🌅 {_w['sunrise'][-5:]} · 🌇 {_w['sunset'][-5:]}")
+            st.markdown(f'<div class="wx"><div class="wxi">{_wc[0]}</div><div><b>{esc(_wc[_li])}</b><div class="small">{esc(_lab)}</div>'
+                        f'<div class="wxb">{" · ".join(esc(b) for b in _bits)}</div></div></div>', unsafe_allow_html=True)
+            st.caption({"vi": "Nguồn thời tiết: Open-Meteo (miễn phí). Cảnh báo chính thức ở Úc: Bureau of Meteorology (bom.gov.au).", "en": "Weather: Open-Meteo (free). Official Australian warnings: Bureau of Meteorology (bom.gov.au).", "zh": "天气来源：Open-Meteo（免费）。澳洲官方预警：气象局 bom.gov.au。"}[lang])
+        else:
+            st.caption({"vi": "Chưa tải được thời tiết, thử lại sau.", "en": "Weather unavailable right now.", "zh": "暂时无法获取天气。"}[lang])
         st.caption(u("tv_visa"))
         st.markdown(f"**{u('tv_month')}** · {d.month}/{d.year}")
         wk = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"] if lang == "vi" else (["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] if lang == "en" else list("一二三四五六日"))

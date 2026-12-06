@@ -13,9 +13,9 @@ canvas{display:block;width:100%;height:420px}
 <body><div id="wrap"><canvas id="c"></canvas><div class="cap" id="cap"></div><div id="sub"></div><button id="snd"></button></div>
 <script>
 const N=__N__, RUN=__T__, LANG="__L__", DATA=__D__;
-const TX={vi:{cap:["Thành tâm khấn nguyện, rồi bấm Xin xăm","Đang lắc ống xăm…"],no:"Quẻ số ",who:"Lão sư giảng quẻ",on:"🔊 Nhạc thiền",off:"🔇 Bật âm thanh",tap:"chạm để nghe tiếp"},
+const TX={vi:{cap:["Thành tâm khấn nguyện, rồi bấm Xin xăm","Đang lắc ống xăm…"],no:"Quẻ số ",who:"Lão sư giảng quẻ",on:"🔊 Nhạc thư giãn",off:"🔇 Bật âm thanh",tap:"chạm để nghe tiếp"},
  en:{cap:["Make your wish, then tap Draw","Shaking the tube…"],no:"Stick no. ",who:"The old master explains",on:"🔊 Music",off:"🔇 Sound on",tap:"tap for next"},
- zh:{cap:["诚心默祷，然后点击求签","正在摇签…"],no:"第",who:"老师父解签",on:"🔊 禅乐",off:"🔇 开启声音",tap:"点击继续"}}[LANG]||{cap:["",""],no:"",who:"",on:"🔊",off:"🔇",tap:""};
+ zh:{cap:["诚心默祷，然后点击求签","正在摇签…"],no:"第",who:"老师父解签",on:"🔊 轻音乐",off:"🔇 开启声音",tap:"点击继续"}}[LANG]||{cap:["",""],no:"",who:"",on:"🔊",off:"🔇",tap:""};
 const cv=document.getElementById("c"),x=cv.getContext("2d");let W,H=420,D;
 function size(){D=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;cv.width=W*D;cv.height=H*D;x.setTransform(D,0,0,D,0,0)}size();addEventListener("resize",size);
 const HZ="〇一二三四五六七八九";function han(n){if(n==100)return"一百";let t=Math.floor(n/10),u=n%10,s="";if(t>1)s+=HZ[t];if(t>=1)s+="十";if(u)s+=HZ[u];return s}
@@ -47,17 +47,27 @@ function mo(t,vol=.12){if(!AC)return;const o=AC.createOscillator(),g=AC.createGa
 // zither-like pluck (pentatonic)
 function pluck(f,t,vol=.06){const o=AC.createOscillator(),lp=AC.createBiquadFilter(),g=AC.createGain();o.type="sawtooth";o.frequency.setValueAtTime(f*1.012,t);o.frequency.exponentialRampToValueAtTime(f,t+.08);lp.type="lowpass";lp.frequency.setValueAtTime(2400,t);lp.frequency.exponentialRampToValueAtTime(500,t+1.2);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+2.4);o.connect(lp).connect(g);out(g,.6);o.start(t);o.stop(t+2.5)}
 let drone=[];
-function startMusic(){if(!ac())return;if(AC.state==="suspended")AC.resume();if(musicOn)return;musicOn=true;const t=AC.currentTime;
- // soft drone D-A-D with slow breathing
- const dg=AC.createGain();dg.gain.setValueAtTime(.0001,t);dg.gain.exponentialRampToValueAtTime(.05,t+4);const lp=AC.createBiquadFilter();lp.type="lowpass";lp.frequency.value=520;dg.connect(lp);out(lp,.5);
- [73.42,110,146.83,220.5].forEach((f,i)=>{const o=AC.createOscillator();o.type=i<2?"sine":"triangle";o.frequency.value=f;const g=AC.createGain();g.gain.value=[1,.7,.35,.12][i];const l=AC.createOscillator(),lg=AC.createGain();l.frequency.value=.07+i*.03;lg.gain.value=g.gain.value*.4;l.connect(lg).connect(g.gain);o.connect(g).connect(dg);o.start();l.start();drone.push(o,l)});drone.push(dg);
- bowl(146.83,.16,t+.3);
- const PEN=[293.66,349.23,392,440,523.25,587.33];let next=t+2.5,bell=t+11,moT=t+1;
+// soft electric-piano note (sine + bell-like partial, gentle decay)
+function keyN(f,t,vol=.05,len=3.2){const o=AC.createOscillator(),o2=AC.createOscillator(),g=AC.createGain(),g2=AC.createGain(),lp=AC.createBiquadFilter();o.type="sine";o2.type="sine";o.frequency.value=f;o2.frequency.value=f*3.01;lp.type="lowpass";lp.frequency.value=1800;
+ g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+len);g2.gain.setValueAtTime(vol*.22,t);g2.gain.exponentialRampToValueAtTime(.0001,t+.6);
+ o.connect(g);o2.connect(g2).connect(g);g.connect(lp);out(lp,.45);o.start(t);o2.start(t);o.stop(t+len+.1);o2.stop(t+.7)}
+// warm pad chord that swells in and out
+function pad(fs,t,dur){fs.forEach(f=>{for(const det of[-4,4]){const o=AC.createOscillator(),g=AC.createGain(),lp=AC.createBiquadFilter();o.type="triangle";o.frequency.value=f;o.detune.value=det;lp.type="lowpass";lp.frequency.value=900;
+ g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(.012,t+dur*.4);g.gain.linearRampToValueAtTime(.0001,t+dur+1.5);o.connect(lp).connect(g);out(g,.5);o.start(t);o.stop(t+dur+1.6)}})}
+// gentle wind / far-away waves
+function waves(){const s=AC.createBufferSource(),L=AC.sampleRate*4,b=AC.createBuffer(1,L,AC.sampleRate),d=b.getChannelData(0);let last=0;for(let i=0;i<L;i++){last=(last+.02*(Math.random()*2-1))/1.02;d[i]=last*3}s.buffer=b;s.loop=true;
+ const lp=AC.createBiquadFilter();lp.type="lowpass";lp.frequency.value=700;const g=AC.createGain();g.gain.value=.0;const l=AC.createOscillator(),lg=AC.createGain();l.frequency.value=.09;lg.gain.value=.05;l.connect(lg).connect(g.gain);
+ const base=AC.createConstantSource?AC.createConstantSource():null;if(base){base.offset.value=.06;base.connect(g.gain);base.start();drone.push(base)}s.connect(lp).connect(g);out(g,.2);s.start();l.start();drone.push(s,l)}
+// I–vi–IV–V style progression in C major, slow (no chanting, no temple bells)
+const CH=[[130.81,196,246.94,329.63],[110,164.81,261.63,329.63],[87.31,174.61,220,329.63],[98,146.83,246.94,293.66]];
+const AR=[[523.25,659.25,783.99,987.77],[440,523.25,659.25,783.99],[349.23,440,523.25,659.25],[392,493.88,587.33,739.99]];
+function startMusic(){if(!ac())return;if(AC.state==="suspended")AC.resume();if(musicOn)return;musicOn=true;const t0=AC.currentTime+.2;waves();
+ let bar=0,next=t0;const BAR=6.4;
  musicT=setInterval(()=>{if(!musicOn)return;const now=AC.currentTime;
-  while(next<now+.5){if(Math.random()<.75){const f=PEN[Math.floor(Math.random()*PEN.length)];pluck(f,next);if(Math.random()<.35)pluck(f*(Math.random()<.5?1.5:.75),next+.42,.04)}next+=1.6+Math.random()*2.4}
-  while(bell<now+.5){bowl(Math.random()<.5?196:146.83,.13,bell);bell+=10+Math.random()*6}
-  if(phase==="master")while(moT<now+.5){mo(moT,.07);moT+=1.25}else moT=now+.6;
- },200);updBtn()}
+  while(next<now+.6){const c=bar%4;pad(CH[c],next,BAR);const notes=AR[c];
+   for(let k=0;k<4;k++){if(Math.random()<.8){const f=notes[Math.floor(Math.random()*notes.length)];keyN(f,next+k*1.6+Math.random()*.15,.035+Math.random()*.02)}}
+   if(Math.random()<.5)keyN(CH[c][0]*2,next,.05,5);bar++;next+=BAR}
+ },250);updBtn()}
 function stopMusic(){musicOn=false;clearInterval(musicT);if(AC){const t=AC.currentTime;drone.forEach(n=>{try{if(n.gain){n.gain.cancelScheduledValues(t);n.gain.setValueAtTime(n.gain.value,t);n.gain.linearRampToValueAtTime(0,t+.6)}else n.stop(t+.7)}catch(e){}})}drone=[];updBtn()}
 const btn=document.getElementById("snd");function updBtn(){const live=AC&&AC.state==="running"&&musicOn;btn.textContent=live?TX.on:TX.off;btn.style.display=N?"block":"none"}
 btn.onclick=e=>{e.stopPropagation();if(AC&&AC.state==="running"&&musicOn)stopMusic();else{ac();AC&&AC.resume().then(updBtn);startMusic()}};
@@ -163,7 +173,7 @@ function frame(now){const t=now/1000,ms=N&&RUN?now-T0:-1;x.clearRect(0,0,W,H);
   const sx=tx+60*e-Math.sin(ang)*120,sy=tyb-180+(ty+40-(tyb-180))*e-Math.sin(p*Math.PI)*60,bt=ms-LAND,bo=p>=1?Math.max(0,Math.sin(bt/45)*Math.max(0,8-bt/40)):0,rot=-.3+e*(Math.PI/2-.05);lx=sx;ly=sy-bo;
   if(mA<1){x.save();x.globalAlpha=1-mA;x.translate(sx,sy-bo);x.rotate(rot);x.shadowColor="rgba(255,190,90,.8)";x.shadowBlur=p>=1?16:6;x.fillStyle="#f0c66a";rr(-4,-60,8,120,3);x.fill();x.shadowBlur=0;x.fillStyle="#b3261e";x.fillRect(-4,-60,8,10);x.restore()}}
  // zoom the number out of the stick to the centre of the screen
- if(ms>=ZOOM){const z=cl((ms-ZOOM)/ZD),zb=back(z);if(RUN==1&&!fired.b){fired.b=1;bowl(392,.22);bowl(587.33,.08)}
+ if(ms>=ZOOM){const z=cl((ms-ZOOM)/ZD),zb=back(z);if(RUN==1&&!fired.b){fired.b=1;const t=AC?AC.currentTime:0;if(AC){[783.99,987.77,1174.66,1567.98].forEach((f,i)=>keyN(f,t+i*.09,.06,2.5))}}
   let cx=lx+(W/2-lx)*ease(z),cy=ly+(H*.42-ly)*ease(z),sc=.15+(Math.min(1.25,W/300)-.15)*zb,rays=cl(z*1.5)*(1-mA);
   if(mA>0){const m=ease(cl((ms-MAST)/900));cx=cx+(62*Math.min(1,W/360)-cx)*m;cy=cy+(44-cy)*m;sc=sc+(.42-sc)*m}
   badge(cx,cy,sc,cl(z*3),rays,t)}
