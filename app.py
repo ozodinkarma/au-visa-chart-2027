@@ -546,9 +546,10 @@ with c1:
 # Browsers block sound until the first tap, so it starts on the first tap anywhere unless the user
 # turned it off (localStorage bgm_off). Plays YouTube's own Mix of BGM_ID (list RD+id) on loop. Xin xăm posts {bgm:"pause"} when a stick is drawn.
 BGM_ID = "DL3NhRXGgCM"
-_BGM_JS = """export default function({data}){const W=window;if(W.__bgm)return;const B=W.__bgm={on:false,ready:false,want:false};
+_BGM_JS = """export default function({data,setTriggerValue}){const W=window;if(W.__bgm){W.__bgm.go=setTriggerValue;return}const B=W.__bgm={on:false,ready:false,want:false,go:setTriggerValue};
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="?"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||(a.target&&a.target!=='_self'))return;e.preventDefault();try{B.go('go',a.getAttribute('href').slice(1)+'&_t='+Date.now());setTimeout(()=>{document.querySelectorAll('[data-testid="stMain"],[data-testid="stAppViewContainer"],section.main').forEach(x=>x.scrollTo(0,0));scrollTo(0,0)},400)}catch(_){location.href=a.href}},true);
 const d=document,box=d.createElement('div'),btn=d.createElement('button');
-box.style.cssText='position:fixed;left:12px;bottom:66px;width:200px;height:200px;z-index:99998;border-radius:14px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.25);visibility:hidden;background:#000';
+box.style.cssText='position:fixed;left:12px;bottom:66px;width:200px;height:200px;z-index:99998;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.15);visibility:hidden;background:#000;opacity:.8';
 const inner=d.createElement('div');inner.id='sc_bgm_player';box.appendChild(inner);d.body.appendChild(box);
 btn.style.cssText='position:fixed;left:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,0,0,.15);background:#fff;font-size:20px;z-index:99999;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.18);opacity:.55';
 d.body.appendChild(btn);
@@ -568,9 +569,19 @@ if(W.YT&&W.YT.Player)mk();else{const o=W.onYouTubeIframeAPIReady;W.onYouTubeIfra
 ui()}"""
 try:
     import streamlit.components.v2 as _cv2b
-    _cv2b.component("sc_bgm", js=_BGM_JS)(key="sc_bgm", data={"id": BGM_ID})
+    _bgm = _cv2b.component("sc_bgm", js=_BGM_JS)(key="sc_bgm", data={"id": BGM_ID}, on_go_change=lambda: None)
 except Exception:
-    pass
+    _bgm = None
+# in-app links (?page=...) are routed here instead of reloading the browser page, so the music keeps playing
+if _bgm is not None and getattr(_bgm, "go", None):
+    from urllib.parse import parse_qsl
+    _q = {k: v for k, v in parse_qsl(_bgm.go) if k != "_t"}
+    st.query_params.from_dict(_q)
+    if _q.get("lang") in LANGS:
+        st.session_state["lang"] = _q["lang"]
+    st.session_state["asel"] = _q.get("a")
+    st.session_state["page"] = _q.get("page", "home"); st.session_state["_qp_page"] = st.session_state["page"]
+    st.rerun()
 
 try:
     import streamlit.components.v2 as _cv2c
