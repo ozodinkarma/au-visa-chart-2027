@@ -545,7 +545,7 @@ with c1:
 # button is shown; the player box (200x200, YouTube's minimum) appears only while music plays.
 # Browsers block sound until the first tap, so it starts on the first tap anywhere unless the user
 # turned it off (localStorage bgm_off). Reads YouTube's Mix of BGM_IDS[0] (RD list), inserts the other BGM_IDS after its track 1 and reloads it as one looping playlist, so Next works. Xin xăm posts {bgm:"pause"} when a stick is drawn.
-BGM_IDS = ["DL3NhRXGgCM", "gcUJw7PIzrg", "ccP68897sdE"]  # [0] = song whose YouTube Mix is the main list; the rest are inserted after track 1 (Liam)
+BGM_IDS = ["DL3NhRXGgCM", "dT7t2HSnmWY", "ccP68897sdE"]  # [0] = song whose YouTube Mix is the main list; the rest are inserted after track 1 (Liam)
 _BGM_JS = """export default function({data,setTriggerValue}){const W=window;if(W.__bgm){W.__bgm.go=setTriggerValue;return}const B=W.__bgm={on:false,ready:false,want:false,go:setTriggerValue};
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="?"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||(a.target&&a.target!=='_self'))return;e.preventDefault();try{B.go('go',a.getAttribute('href').slice(1)+'&_t='+Date.now());setTimeout(()=>{document.querySelectorAll('[data-testid="stMain"],[data-testid="stAppViewContainer"],section.main').forEach(x=>x.scrollTo(0,0));scrollTo(0,0)},400)}catch(_){location.href=a.href}},true);
 const d=document,box=d.createElement('div'),btn=d.createElement('button');
@@ -565,7 +565,7 @@ d.addEventListener('pointerdown',first,true);
 W.addEventListener('message',e=>{if(e.data&&e.data.bgm==='pause')pause()});
 const ids=data.ids,LIST='RD'+ids[0];B.ph='start';
 const build=()=>{if(B.ph!=='start')return 0;let m=[];try{m=B.p.getPlaylist()||[]}catch(_){}if(m.length<2)return 0;
- B.ph='built';const q=[m[0]].concat(ids.slice(1),m.slice(1)).filter((v,k,a)=>a.indexOf(v)===k);B.q=q;
+ B.ph='built';const q=[m[0]].concat(ids.slice(1),m.slice(1)).filter((v,k,a)=>a.indexOf(v)===k).slice(0,ids.length+20);B.q=q;
  let t=0;try{t=B.p.getPlayerState()===1?B.p.getCurrentTime():0}catch(_){}
  if(B.want)B.p.loadPlaylist(q,0,t);else B.p.cuePlaylist(q,0,0);B.p.setLoop(true);return 1};
 const mk=()=>{B.p=new YT.Player('sc_bgm_player',{width:200,height:200,
