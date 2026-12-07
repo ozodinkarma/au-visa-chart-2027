@@ -541,41 +541,46 @@ with c1:
     if page != "home" and st.button("‹ " + u("home").replace("🏠 ", "")):
         st.session_state["page"] = "home"; st.session_state["_qp_page"] = "home"; st.query_params.clear(); st.rerun()
 
-# background music: official YouTube IFrame API player (no download/re-hosting). Only a 🎵 on/off
-# button is shown; the player box (200x200, YouTube's minimum) appears only while music plays.
-# Browsers block sound until the first tap, so it starts on the first tap anywhere unless the user
-# turned it off (localStorage bgm_off). Reads YouTube's Mix of BGM_IDS[0] (RD list), inserts the other BGM_IDS after its track 1 and reloads it as one looping playlist, so Next works. Xin xăm posts {bgm:"pause"} when a stick is drawn.
-BGM_IDS = ["DL3NhRXGgCM", "dT7t2HSnmWY", "ccP68897sdE"]  # [0] = song whose YouTube Mix is the main list; the rest are inserted after track 1 (Liam)
-_BGM_JS = """export default function({data,setTriggerValue}){const W=window;if(W.__bgm){W.__bgm.go=setTriggerValue;return}const B=W.__bgm={on:false,ready:false,want:false,go:setTriggerValue};
-document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="?"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||(a.target&&a.target!=='_self'))return;e.preventDefault();try{B.go('go',a.getAttribute('href').slice(1)+'&_t='+Date.now());setTimeout(()=>{document.querySelectorAll('[data-testid="stMain"],[data-testid="stAppViewContainer"],section.main').forEach(x=>x.scrollTo(0,0));scrollTo(0,0)},400)}catch(_){location.href=a.href}},true);
-const d=document,box=d.createElement('div'),btn=d.createElement('button');
+# background music: official YouTube IFrame API player (no download/re-hosting).
+# Plays exactly BGM_IDS in this order, looping, as one playlist (so Next/⏭ walks them). Only a 🎵 on/off
+# and a ⏭ button show (bottom-left); the 200x200 player (YouTube's minimum, opacity .8) shows only while
+# playing. Sound starts on the first tap anywhere unless the user turned it off (localStorage bgm_off).
+# Xin xăm posts {bgm:"pause"} when a stick is drawn. Bump BGM_VER when changing this, so an open
+# browser tab replaces its old player instead of keeping the old list.
+BGM_IDS = ["DL3NhRXGgCM", "dT7t2HSnmWY", "ccP68897sdE"]  # Liam's order; add only verified video IDs
+BGM_VER = 4
+_BGM_JS = """export default function({data,setTriggerValue}){const W=window,d=document;
+if(W.__bgm&&W.__bgm.v===data.v){W.__bgm.go=setTriggerValue;return}
+if(W.__bgm){try{W.__bgm.p&&W.__bgm.p.destroy()}catch(_){}(W.__bgm.els||[]).forEach(x=>x.remove())}
+d.querySelectorAll('#sc_bgm_box,#sc_bgm_btn,#sc_bgm_nx').forEach(x=>x.remove());
+const B=W.__bgm={v:data.v,on:false,ready:false,want:false,go:setTriggerValue};
+if(!W.__bgmNav){W.__bgmNav=1;d.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="?"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||(a.target&&a.target!=='_self')||!W.__bgm)return;e.preventDefault();
+ try{W.__bgm.go('go',a.getAttribute('href').slice(1)+'&_t='+Date.now());setTimeout(()=>{d.querySelectorAll('[data-testid="stMain"],[data-testid="stAppViewContainer"],section.main').forEach(x=>x.scrollTo(0,0));scrollTo(0,0)},400)}catch(_){location.href=a.href}},true);
+ W.addEventListener('message',e=>{if(e.data&&e.data.bgm==='pause'&&W.__bgm&&W.__bgm.pause)W.__bgm.pause()})}
+const box=d.createElement('div'),btn=d.createElement('button'),nx=d.createElement('button'),inner=d.createElement('div');
+box.id='sc_bgm_box';btn.id='sc_bgm_btn';nx.id='sc_bgm_nx';inner.id='sc_bgm_player';box.appendChild(inner);
 box.style.cssText='position:fixed;left:12px;bottom:66px;width:200px;height:200px;z-index:99998;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.15);visibility:hidden;background:#000;opacity:.8';
-const inner=d.createElement('div');inner.id='sc_bgm_player';box.appendChild(inner);d.body.appendChild(box);
-btn.style.cssText='position:fixed;left:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,0,0,.15);background:#fff;font-size:20px;z-index:99999;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.18);opacity:.55';
-d.body.appendChild(btn);const nx=d.createElement('button');nx.textContent='⏭';nx.title='Bài tiếp';nx.style.cssText=btn.style.cssText.replace('left:12px','left:64px');nx.style.display='none';d.body.appendChild(nx);
-nx.onclick=e=>{e.stopPropagation();try{B.p.nextVideo()}catch(_){}};
+const bs='position:fixed;bottom:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,0,0,.15);background:#fff;font-size:20px;z-index:99999;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.18);';
+btn.style.cssText=bs+'left:12px';nx.style.cssText=bs+'left:64px;display:none';nx.textContent='⏭';nx.title='Bài tiếp';
+B.els=[box,btn,nx];B.els.forEach(x=>d.body.appendChild(x));
 const ui=()=>{nx.style.display=B.on?'block':'none';btn.textContent=B.on?'🎵':'🔇';btn.style.opacity=B.on?'1':'.55';box.style.visibility=B.on?'visible':'hidden';btn.title=B.on?'Tắt nhạc nền':'Bật nhạc nền'};
 const play=()=>{B.want=true;if(B.ready){B.p.unMute();B.p.setVolume(60);B.p.playVideo()}};
-const pause=()=>{B.want=false;if(B.ready)B.p.pauseVideo();B.on=false;ui()};
-B.pause=pause;
+const pause=()=>{B.want=false;if(B.ready)B.p.pauseVideo();B.on=false;ui()};B.pause=pause;
 btn.onclick=e=>{e.stopPropagation();if(B.on||B.want){pause();try{localStorage.setItem('bgm_off','1')}catch(_){}}else{try{localStorage.removeItem('bgm_off')}catch(_){}play()}};
+nx.onclick=e=>{e.stopPropagation();try{B.p.nextVideo()}catch(_){}};
 let off=false;try{off=localStorage.getItem('bgm_off')==='1'}catch(_){}
-const first=()=>{d.removeEventListener('pointerdown',first,true);if(!off&&!B.on)play()};
-d.addEventListener('pointerdown',first,true);
-W.addEventListener('message',e=>{if(e.data&&e.data.bgm==='pause')pause()});
-const ids=data.ids,LIST='RD'+ids[0];B.ph='start';
-const build=()=>{if(B.ph!=='start')return 0;let m=[];try{m=B.p.getPlaylist()||[]}catch(_){}if(m.length<2)return 0;
- B.ph='built';const q=[m[0]].concat(ids.slice(1),m.slice(1)).filter((v,k,a)=>a.indexOf(v)===k).slice(0,ids.length+20);B.q=q;
- let t=0;try{t=B.p.getPlayerState()===1?B.p.getCurrentTime():0}catch(_){}
- if(B.want)B.p.loadPlaylist(q,0,t);else B.p.cuePlaylist(q,0,0);B.p.setLoop(true);return 1};
+const first=()=>{d.removeEventListener('pointerdown',first,true);if(!off&&!B.on&&W.__bgm===B)play()};d.addEventListener('pointerdown',first,true);
+const ids=data.ids;
 const mk=()=>{B.p=new YT.Player('sc_bgm_player',{width:200,height:200,
- playerVars:{listType:'playlist',list:LIST,playsinline:1,rel:0,controls:0,origin:location.origin},
- events:{onError:()=>{if(B.ph==='start'){B.ph='fb';B.p.loadPlaylist(ids);B.p.setLoop(true)}else{try{B.p.nextVideo()}catch(_){}}},onReady:()=>{B.ready=true;build();if(B.want)play()},onStateChange:ev=>{if(build())return;B.on=ev.data===1||(ev.data===3&&B.want);if(ev.data===2||ev.data===0)B.on=false;ui()}}})};
-if(W.YT&&W.YT.Player)mk();else{const o=W.onYouTubeIframeAPIReady;W.onYouTubeIframeAPIReady=()=>{o&&o();mk()};const sc=d.createElement('script');sc.src='https://www.youtube.com/iframe_api';d.head.appendChild(sc)}
+ playerVars:{playsinline:1,rel:0,controls:0,origin:location.origin},
+ events:{onReady:()=>{B.p.cuePlaylist(ids,0,0);B.p.setLoop(true);B.ready=true;if(B.want)play()},
+  onError:()=>{try{B.p.nextVideo()}catch(_){}},
+  onStateChange:ev=>{B.on=ev.data===1||(ev.data===3&&B.want);if(ev.data===2||ev.data===0)B.on=false;ui()}}})};
+if(W.YT&&W.YT.Player)mk();else{const o=W.onYouTubeIframeAPIReady;W.onYouTubeIframeAPIReady=()=>{o&&o();mk()};if(!d.getElementById('sc_yt_api')){const sc=d.createElement('script');sc.id='sc_yt_api';sc.src='https://www.youtube.com/iframe_api';d.head.appendChild(sc)}}
 ui()}"""
 try:
     import streamlit.components.v2 as _cv2b
-    _bgm = _cv2b.component("sc_bgm", js=_BGM_JS)(key="sc_bgm", data={"ids": BGM_IDS}, on_go_change=lambda: None)
+    _bgm = _cv2b.component("sc_bgm", js=_BGM_JS)(key="sc_bgm", data={"ids": BGM_IDS, "v": BGM_VER}, on_go_change=lambda: None)
 except Exception:
     _bgm = None
 # in-app links (?page=...) are routed here instead of reloading the browser page, so the music keeps playing
