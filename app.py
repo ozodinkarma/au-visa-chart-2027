@@ -544,7 +544,7 @@ with c1:
 # background music: official YouTube IFrame API player (no download/re-hosting). Only a 🎵 on/off
 # button is shown; the player box (200x200, YouTube's minimum) appears only while music plays.
 # Browsers block sound until the first tap, so it starts on the first tap anywhere unless the user
-# turned it off (localStorage bgm_off). Xin xăm posts {bgm:"pause"} when a stick is drawn.
+# turned it off (localStorage bgm_off). Plays YouTube's own Mix of BGM_ID (list RD+id) on loop. Xin xăm posts {bgm:"pause"} when a stick is drawn.
 BGM_ID = "DL3NhRXGgCM"
 _BGM_JS = """export default function({data}){const W=window;if(W.__bgm)return;const B=W.__bgm={on:false,ready:false,want:false};
 const d=document,box=d.createElement('div'),btn=d.createElement('button');
@@ -562,8 +562,8 @@ const first=()=>{d.removeEventListener('pointerdown',first,true);if(!off&&!B.on)
 d.addEventListener('pointerdown',first,true);
 W.addEventListener('message',e=>{if(e.data&&e.data.bgm==='pause')pause()});
 const mk=()=>{B.p=new YT.Player('sc_bgm_player',{width:200,height:200,videoId:data.id,
- playerVars:{loop:1,playlist:data.id,playsinline:1,rel:0,controls:0,origin:location.origin},
- events:{onReady:()=>{B.ready=true;if(B.want)play()},onStateChange:ev=>{B.on=ev.data===1||(ev.data===3&&B.want);if(ev.data===2||ev.data===0)B.on=false;ui()}}})};
+ playerVars:{loop:1,listType:'playlist',list:'RD'+data.id,playsinline:1,rel:0,controls:0,origin:location.origin},
+ events:{onError:()=>{if(!B.fb){B.fb=1;B.p.loadPlaylist([data.id]);B.p.setLoop(true)}},onReady:()=>{B.ready=true;if(B.want)play()},onStateChange:ev=>{B.on=ev.data===1||(ev.data===3&&B.want);if(ev.data===2||ev.data===0)B.on=false;ui()}}})};
 if(W.YT&&W.YT.Player)mk();else{const o=W.onYouTubeIframeAPIReady;W.onYouTubeIframeAPIReady=()=>{o&&o();mk()};const sc=d.createElement('script');sc.src='https://www.youtube.com/iframe_api';d.head.appendChild(sc)}
 ui()}"""
 try:
