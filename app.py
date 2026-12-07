@@ -544,8 +544,8 @@ with c1:
 # background music: official YouTube IFrame API player (no download/re-hosting). Only a 🎵 on/off
 # button is shown; the player box (200x200, YouTube's minimum) appears only while music plays.
 # Browsers block sound until the first tap, so it starts on the first tap anywhere unless the user
-# turned it off (localStorage bgm_off). Plays YouTube's own Mix of BGM_ID (list RD+id) on loop. Xin xăm posts {bgm:"pause"} when a stick is drawn.
-BGM_ID = "DL3NhRXGgCM"
+# turned it off (localStorage bgm_off). Plays BGM_IDS in order, then YouTube's Mix of the first, then repeats. Xin xăm posts {bgm:"pause"} when a stick is drawn.
+BGM_IDS = ["DL3NhRXGgCM", "gcUJw7PIzrg"]  # fixed order chosen by Liam; then YouTube's Mix of the first
 _BGM_JS = """export default function({data,setTriggerValue}){const W=window;if(W.__bgm){W.__bgm.go=setTriggerValue;return}const B=W.__bgm={on:false,ready:false,want:false,go:setTriggerValue};
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="?"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||(a.target&&a.target!=='_self'))return;e.preventDefault();try{B.go('go',a.getAttribute('href').slice(1)+'&_t='+Date.now());setTimeout(()=>{document.querySelectorAll('[data-testid="stMain"],[data-testid="stAppViewContainer"],section.main').forEach(x=>x.scrollTo(0,0));scrollTo(0,0)},400)}catch(_){location.href=a.href}},true);
 const d=document,box=d.createElement('div'),btn=d.createElement('button');
@@ -562,14 +562,15 @@ let off=false;try{off=localStorage.getItem('bgm_off')==='1'}catch(_){}
 const first=()=>{d.removeEventListener('pointerdown',first,true);if(!off&&!B.on)play()};
 d.addEventListener('pointerdown',first,true);
 W.addEventListener('message',e=>{if(e.data&&e.data.bgm==='pause')pause()});
-const mk=()=>{B.p=new YT.Player('sc_bgm_player',{width:200,height:200,videoId:data.id,
- playerVars:{loop:1,listType:'playlist',list:'RD'+data.id,playsinline:1,rel:0,controls:0,origin:location.origin},
- events:{onError:()=>{if(!B.fb){B.fb=1;B.p.loadPlaylist([data.id]);B.p.setLoop(true)}},onReady:()=>{B.ready=true;if(B.want)play()},onStateChange:ev=>{B.on=ev.data===1||(ev.data===3&&B.want);if(ev.data===2||ev.data===0)B.on=false;ui()}}})};
+const ids=data.ids,fixed=()=>{B.mix=0;B.p.loadPlaylist(ids)},mix=()=>{B.mix=1;B.p.loadPlaylist({list:'RD'+ids[0],listType:'playlist'})};
+const mk=()=>{B.p=new YT.Player('sc_bgm_player',{width:200,height:200,videoId:ids[0],
+ playerVars:{playlist:ids.slice(1).join(','),playsinline:1,rel:0,controls:0,origin:location.origin},
+ events:{onError:()=>{if(B.mix&&!B.fb){B.fb=1;fixed();B.p.setLoop(true)}else{try{B.p.nextVideo()}catch(_){}}},onReady:()=>{B.ready=true;if(B.want)play()},onStateChange:ev=>{if(ev.data===0&&!B.fb){const i=B.p.getPlaylistIndex(),n=(B.p.getPlaylist()||[]).length;if(i>=n-1){B.mix?fixed():mix();return}}B.on=ev.data===1||(ev.data===3&&B.want);if(ev.data===2||ev.data===0)B.on=false;ui()}}})};
 if(W.YT&&W.YT.Player)mk();else{const o=W.onYouTubeIframeAPIReady;W.onYouTubeIframeAPIReady=()=>{o&&o();mk()};const sc=d.createElement('script');sc.src='https://www.youtube.com/iframe_api';d.head.appendChild(sc)}
 ui()}"""
 try:
     import streamlit.components.v2 as _cv2b
-    _bgm = _cv2b.component("sc_bgm", js=_BGM_JS)(key="sc_bgm", data={"id": BGM_ID}, on_go_change=lambda: None)
+    _bgm = _cv2b.component("sc_bgm", js=_BGM_JS)(key="sc_bgm", data={"ids": BGM_IDS}, on_go_change=lambda: None)
 except Exception:
     _bgm = None
 # in-app links (?page=...) are routed here instead of reloading the browser page, so the music keeps playing
