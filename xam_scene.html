@@ -61,7 +61,7 @@ function flute(f,t,len,vol=.045){const o=AC.createOscillator(),g=AC.createGain()
 // gentle piano + bamboo flute, major pentatonic; no drone, no bells, no chant-like sounds
 const PENT=[261.63,293.66,329.63,392,440,523.25,587.33,659.25];
 const PROG=[[130.81,196,261.63,329.63],[110,164.81,220,261.63],[87.31,130.81,174.61,220],[98,146.83,196,246.94]];
-function startMusic(){if(!ac())return;if(AC.state==="suspended")AC.resume();if(musicOn)return;musicOn=true;const t0=AC.currentTime+.2;
+function startMusic(){try{parent.postMessage({bgm:"pause"},"*")}catch(e){}if(!ac())return;if(AC.state==="suspended")AC.resume();if(musicOn)return;musicOn=true;const t0=AC.currentTime+.2;
  let bar=0,next=t0,pos=4;const BAR=6;
  musicT=setInterval(()=>{if(!musicOn)return;const now=AC.currentTime;
   while(next<now+.6){const c=PROG[bar%4];

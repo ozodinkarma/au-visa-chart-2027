@@ -539,12 +539,36 @@ with c1:
     if page != "home" and st.button("‹ " + u("home").replace("🏠 ", "")):
         st.session_state["page"] = "home"; st.session_state["_qp_page"] = "home"; st.query_params.clear(); st.rerun()
 
-# background music: official YouTube embed (no download/re-hosting). Kept at a fixed spot so the
-# iframe is not reloaded on reruns; browsers block autoplay with sound, so the user taps play.
+# background music: official YouTube IFrame API player (no download/re-hosting). Only a 🎵 on/off
+# button is shown; the player box (200x200, YouTube's minimum) appears only while music plays.
+# Browsers block sound until the first tap, so it starts on the first tap anywhere unless the user
+# turned it off (localStorage bgm_off). Xin xăm posts {bgm:"pause"} when a stick is drawn.
 BGM_ID = "DL3NhRXGgCM"
-_m1, _m2 = st.columns([3, 1])
-with _m2:
-    (getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["iframe"]).iframe)(f"https://www.youtube.com/embed/{BGM_ID}?loop=1&playlist={BGM_ID}&playsinline=1&rel=0&modestbranding=1", height=86)
+_BGM_JS = """export default function({data}){const W=window;if(W.__bgm)return;const B=W.__bgm={on:false,ready:false,want:false};
+const d=document,box=d.createElement('div'),btn=d.createElement('button');
+box.style.cssText='position:fixed;right:12px;bottom:66px;width:200px;height:200px;z-index:99998;border-radius:14px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.25);visibility:hidden;background:#000';
+const inner=d.createElement('div');inner.id='sc_bgm_player';box.appendChild(inner);d.body.appendChild(box);
+btn.style.cssText='position:fixed;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,0,0,.15);background:#fff;font-size:20px;z-index:99999;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.18);opacity:.55';
+d.body.appendChild(btn);
+const ui=()=>{btn.textContent=B.on?'🎵':'🔇';btn.style.opacity=B.on?'1':'.55';box.style.visibility=B.on?'visible':'hidden';btn.title=B.on?'Tắt nhạc nền':'Bật nhạc nền'};
+const play=()=>{B.want=true;if(B.ready){B.p.unMute();B.p.setVolume(60);B.p.playVideo()}};
+const pause=()=>{B.want=false;if(B.ready)B.p.pauseVideo();B.on=false;ui()};
+B.pause=pause;
+btn.onclick=e=>{e.stopPropagation();if(B.on||B.want){pause();try{localStorage.setItem('bgm_off','1')}catch(_){}}else{try{localStorage.removeItem('bgm_off')}catch(_){}play()}};
+let off=false;try{off=localStorage.getItem('bgm_off')==='1'}catch(_){}
+const first=()=>{d.removeEventListener('pointerdown',first,true);if(!off&&!B.on)play()};
+d.addEventListener('pointerdown',first,true);
+W.addEventListener('message',e=>{if(e.data&&e.data.bgm==='pause')pause()});
+const mk=()=>{B.p=new YT.Player('sc_bgm_player',{width:200,height:200,videoId:data.id,
+ playerVars:{loop:1,playlist:data.id,playsinline:1,rel:0,controls:0,origin:location.origin},
+ events:{onReady:()=>{B.ready=true;if(B.want)play()},onStateChange:ev=>{B.on=ev.data===1||(ev.data===3&&B.want);if(ev.data===2||ev.data===0)B.on=false;ui()}}})};
+if(W.YT&&W.YT.Player)mk();else{const o=W.onYouTubeIframeAPIReady;W.onYouTubeIframeAPIReady=()=>{o&&o();mk()};const sc=d.createElement('script');sc.src='https://www.youtube.com/iframe_api';d.head.appendChild(sc)}
+ui()}"""
+try:
+    import streamlit.components.v2 as _cv2b
+    _cv2b.component("sc_bgm", js=_BGM_JS)(key="sc_bgm", data={"id": BGM_ID})
+except Exception:
+    pass
 
 try:
     import streamlit.components.v2 as _cv2c
