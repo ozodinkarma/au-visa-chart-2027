@@ -544,8 +544,8 @@ with c1:
 # background music: official YouTube IFrame API player (no download/re-hosting). Only a 🎵 on/off
 # button is shown; the player box (200x200, YouTube's minimum) appears only while music plays.
 # Browsers block sound until the first tap, so it starts on the first tap anywhere unless the user
-# turned it off (localStorage bgm_off). Plays BGM_IDS in order, then YouTube's Mix of the first, then repeats. Xin xăm posts {bgm:"pause"} when a stick is drawn.
-BGM_IDS = ["DL3NhRXGgCM", "gcUJw7PIzrg"]  # fixed order chosen by Liam; then YouTube's Mix of the first
+# turned it off (localStorage bgm_off). Plays YouTube's Mix of BGM_IDS[0] (RD list); the other BGM_IDS are inserted right after track 1, then the Mix continues from its track 2. Xin xăm posts {bgm:"pause"} when a stick is drawn.
+BGM_IDS = ["DL3NhRXGgCM", "gcUJw7PIzrg"]  # [0] = song whose YouTube Mix is the main list; the rest are inserted after track 1 (Liam)
 _BGM_JS = """export default function({data,setTriggerValue}){const W=window;if(W.__bgm){W.__bgm.go=setTriggerValue;return}const B=W.__bgm={on:false,ready:false,want:false,go:setTriggerValue};
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="?"]');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||(a.target&&a.target!=='_self'))return;e.preventDefault();try{B.go('go',a.getAttribute('href').slice(1)+'&_t='+Date.now());setTimeout(()=>{document.querySelectorAll('[data-testid="stMain"],[data-testid="stAppViewContainer"],section.main').forEach(x=>x.scrollTo(0,0));scrollTo(0,0)},400)}catch(_){location.href=a.href}},true);
 const d=document,box=d.createElement('div'),btn=d.createElement('button');
@@ -562,10 +562,15 @@ let off=false;try{off=localStorage.getItem('bgm_off')==='1'}catch(_){}
 const first=()=>{d.removeEventListener('pointerdown',first,true);if(!off&&!B.on)play()};
 d.addEventListener('pointerdown',first,true);
 W.addEventListener('message',e=>{if(e.data&&e.data.bgm==='pause')pause()});
-const ids=data.ids,fixed=()=>{B.mix=0;B.p.loadPlaylist(ids)},mix=()=>{B.mix=1;B.p.loadPlaylist({list:'RD'+ids[0],listType:'playlist'})};
-const mk=()=>{B.p=new YT.Player('sc_bgm_player',{width:200,height:200,videoId:ids[0],
- playerVars:{playlist:ids.slice(1).join(','),playsinline:1,rel:0,controls:0,origin:location.origin},
- events:{onError:()=>{if(B.mix&&!B.fb){B.fb=1;fixed();B.p.setLoop(true)}else{try{B.p.nextVideo()}catch(_){}}},onReady:()=>{B.ready=true;if(B.want)play()},onStateChange:ev=>{if(ev.data===0&&!B.fb){const i=B.p.getPlaylistIndex(),n=(B.p.getPlaylist()||[]).length;if(i>=n-1){B.mix?fixed():mix();return}}B.on=ev.data===1||(ev.data===3&&B.want);if(ev.data===2||ev.data===0)B.on=false;ui()}}})};
+const ids=data.ids,LIST='RD'+ids[0];B.ph='start';
+const mixFrom=k=>B.p.loadPlaylist({list:LIST,listType:'playlist',index:k});
+const vid=()=>{try{return (B.p.getVideoData()||{}).video_id||''}catch(_){return ''}};
+const step=st=>{if(B.ph==='start'&&(st===1||st===-1||st===5)){const v=vid();if(v&&v!==ids[0]&&ids.length>1){B.ph='ins';B.qi=1;B.p.loadVideoById(ids[1]);return 1}}
+ if(st===0){if(B.ph==='ins'){B.qi++;if(B.qi<ids.length){B.p.loadVideoById(ids[B.qi])}else{B.ph='rest';mixFrom(1)}return 1}
+  if(B.ph==='rest'||B.ph==='start'){const i=B.p.getPlaylistIndex(),n=(B.p.getPlaylist()||[]).length;if(i>=n-1){B.ph='start';mixFrom(0);return 1}}}return 0};
+const mk=()=>{B.p=new YT.Player('sc_bgm_player',{width:200,height:200,
+ playerVars:{listType:'playlist',list:LIST,playsinline:1,rel:0,controls:0,origin:location.origin},
+ events:{onError:()=>{if(B.ph==='ins'){B.qi++;if(B.qi<ids.length)B.p.loadVideoById(ids[B.qi]);else{B.ph='rest';mixFrom(1)}}else if(B.ph!=='fb'&&!vid()){B.ph='fb';B.p.loadPlaylist(ids);B.p.setLoop(true)}else{try{B.p.nextVideo()}catch(_){}}},onReady:()=>{B.ready=true;if(B.want)play()},onStateChange:ev=>{if(step(ev.data))return;B.on=ev.data===1||(ev.data===3&&B.want);if(ev.data===2||ev.data===0)B.on=false;ui()}}})};
 if(W.YT&&W.YT.Player)mk();else{const o=W.onYouTubeIframeAPIReady;W.onYouTubeIframeAPIReady=()=>{o&&o();mk()};const sc=d.createElement('script');sc.src='https://www.youtube.com/iframe_api';d.head.appendChild(sc)}
 ui()}"""
 try:
