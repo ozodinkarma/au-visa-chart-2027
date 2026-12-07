@@ -539,6 +539,13 @@ with c1:
     if page != "home" and st.button("‹ " + u("home").replace("🏠 ", "")):
         st.session_state["page"] = "home"; st.session_state["_qp_page"] = "home"; st.query_params.clear(); st.rerun()
 
+# background music: official YouTube embed (no download/re-hosting). Kept at a fixed spot so the
+# iframe is not reloaded on reruns; browsers block autoplay with sound, so the user taps play.
+BGM_ID = "DL3NhRXGgCM"
+_m1, _m2 = st.columns([3, 1])
+with _m2:
+    (getattr(st, "iframe", None) or __import__("streamlit.components.v1", fromlist=["iframe"]).iframe)(f"https://www.youtube.com/embed/{BGM_ID}?loop=1&playlist={BGM_ID}&playsinline=1&rel=0&modestbranding=1", height=86)
+
 try:
     import streamlit.components.v2 as _cv2c
     _CONSENT = _cv2c.component("sc_consent", js="""export default function({data,setTriggerValue}){try{if(data&&data.save){localStorage.setItem('sc_ok','1')}else if(localStorage.getItem('sc_ok')==='1'){setTriggerValue('ok',true)}}catch(e){}}""")
