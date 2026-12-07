@@ -524,6 +524,8 @@ div[data-testid="stExpander"],div[data-testid="stMetric"],div[data-testid="stSli
  .card,.vcard,.fact,.story,.state,.q,.crit,.stp div,.mc,.art,.joke,div[data-testid="stExpander"],div[data-testid="stMetric"],div[data-testid="stSlider"]{background:var(--card)!important}
  div[data-testid="stButton"] button[kind="primary"]{background:var(--ink)!important;color:#0d0d0d!important}
 }
+/* hide Streamlit's own chrome; the Cloud badge (bottom-right, outside the app) cannot be hidden, so keep that corner free */
+header[data-testid="stHeader"],div[data-testid="stToolbar"],div[data-testid="stDecoration"],div[data-testid="stStatusWidget"],#MainMenu,footer{display:none!important;visibility:hidden!important}
 </style>""", unsafe_allow_html=True)
 
 # ---------------------------------------------------------------- header
@@ -546,9 +548,9 @@ with c1:
 BGM_ID = "DL3NhRXGgCM"
 _BGM_JS = """export default function({data}){const W=window;if(W.__bgm)return;const B=W.__bgm={on:false,ready:false,want:false};
 const d=document,box=d.createElement('div'),btn=d.createElement('button');
-box.style.cssText='position:fixed;right:12px;bottom:66px;width:200px;height:200px;z-index:99998;border-radius:14px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.25);visibility:hidden;background:#000';
+box.style.cssText='position:fixed;left:12px;bottom:66px;width:200px;height:200px;z-index:99998;border-radius:14px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.25);visibility:hidden;background:#000';
 const inner=d.createElement('div');inner.id='sc_bgm_player';box.appendChild(inner);d.body.appendChild(box);
-btn.style.cssText='position:fixed;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,0,0,.15);background:#fff;font-size:20px;z-index:99999;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.18);opacity:.55';
+btn.style.cssText='position:fixed;left:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,0,0,.15);background:#fff;font-size:20px;z-index:99999;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.18);opacity:.55';
 d.body.appendChild(btn);
 const ui=()=>{btn.textContent=B.on?'🎵':'🔇';btn.style.opacity=B.on?'1':'.55';box.style.visibility=B.on?'visible':'hidden';btn.title=B.on?'Tắt nhạc nền':'Bật nhạc nền'};
 const play=()=>{B.want=true;if(B.ready){B.p.unMute();B.p.setVolume(60);B.p.playVideo()}};
