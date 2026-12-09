@@ -1,267 +1,548 @@
 {
- "_readme": "Expert analysis of migration law changes. Summaries in our own words (never copy text), 3 languages, real URL checked. kind: academic | peak_body | think_tank. All are non-government sources, shown with a warning mark. Newest first is done by the app (sort by date). Daily task adds 5 per day.",
- "items": [
-  {
-   "id": "kaldor-humanitarian-2026-27",
-   "date": "2026-04-14",
-   "kind": "academic",
-   "tag": "humanitarian",
-   "org": "Kaldor Centre for International Refugee Law, UNSW Sydney",
-   "author": "Kaldor Centre (submission)",
-   "url": "https://www.unsw.edu.au/news/2026/04/kaldor-centre-calls-for-stronger--fairer-humanitarian-program-in",
-   "title": {"vi": "Kaldor Centre: chương trình nhân đạo 2026–27 cần mạnh và công bằng hơn", "en": "Kaldor Centre: a stronger, fairer Humanitarian Program for 2026–27", "zh": "Kaldor中心：2026–27年人道主义项目应更强、更公平"},
-   "summary": {
-    "vi": ["Trong bài nộp cho Bộ Nội vụ về chương trình nhân đạo 2026–27, Kaldor Centre đề xuất ưu tiên người tị nạn gặp nguy cấp nhất, qua giới thiệu của UNHCR và cộng đồng.", "Trung tâm đề nghị tách phần trong nước và ngoài nước của chương trình để tăng chỗ tái định cư mà không nâng tổng hạn mức, đồng thời bỏ lệnh cấm tái định cư người tị nạn từ Indonesia.", "Các đề xuất khác: nới quyền bảo lãnh gia đình, biến lối đi tay nghề cho người tị nạn thành chính thức, và tạo một loại visa khẩn cấp khi có khủng hoảng nhân đạo."],
-    "en": ["In its submission to Home Affairs on the 2026–27 Humanitarian Program, the Kaldor Centre urges priority for refugees at most acute risk, via UNHCR and community referrals.", "It proposes 'unlinking' the onshore and offshore components to add resettlement places without raising the overall cap, and lifting the ban on resettling refugees from Indonesia.", "Other proposals: ease family sponsorship limits, make the skilled refugee pathway permanent, and create an emergency visa for humanitarian crises."],
-    "zh": ["Kaldor中心在提交给内政部的2026–27年人道主义项目意见中，建议通过联合国难民署和社区推荐优先安置处境最危急的难民。", "它建议将境内与境外部分“脱钩”，在不提高总上限的情况下增加安置名额，并取消对来自印尼难民的安置禁令。", "其他建议：放宽家庭担保限制、将技术难民通道常态化，以及设立应对人道危机的紧急签证。"]
-   },
-   "why": {"vi": "Nếu được chấp nhận, người có thân nhân là người tị nạn có thể dễ bảo lãnh đoàn tụ hơn.", "en": "If adopted, refugees in Australia could find it easier to sponsor separated family.", "zh": "若被采纳，在澳难民担保离散家人可能会更容易。"}
-  },
-  {
-   "id": "kaldor-skilled-refugee-brief-2026",
-   "date": "2026-05-19",
-   "kind": "academic",
-   "tag": "skilled",
-   "org": "Kaldor Centre, UNSW Sydney; Regional Australia Institute; Talent Beyond Boundaries",
-   "author": "Dr Louise Olliff, Dr Claire Higgins",
-   "url": "https://www.unsw.edu.au/news/2026/05/new-policy-brief--how-skilled-refugee-pathways-can-support-regio",
-   "title": {"vi": "Lối đi tay nghề cho người tị nạn có thể giúp vùng regional", "en": "How skilled refugee pathways can support regional Australia", "zh": "技术难民通道如何助力澳洲地区"},
-   "summary": {
-    "vi": ["Từ năm 2021, chương trình thí điểm Skilled Refugee Labour Agreement đã đưa 182 người tị nạn có tay nghề (tổng cộng 393 người tính cả gia đình) sang Úc định cư bằng visa chủ bảo lãnh. Thí điểm kéo dài đến 30/6/2026.", "Nơi nào tuyển thành công, chủ lao động cho biết nhân viên ở lại lâu và đội ngũ vùng regional ổn định hơn.", "Rào cản chính là chi phí trả trước, thủ tục phức tạp với doanh nghiệp vừa và nhỏ, và hỗ trợ định cư chưa đồng đều. Nhóm tác giả đề nghị gỡ các rào cản này."],
-    "en": ["Since 2021 the Skilled Refugee Labour Agreement Pilot has brought 182 skilled refugees (393 people with family) to Australia permanently on employer-sponsored visas. The pilot runs to 30 June 2026.", "Where placements work, employers report high retention and more stable regional workforces.", "Main barriers are upfront costs, complex processes for small and medium employers, and uneven settlement support. The authors recommend removing these barriers."],
-    "zh": ["自2021年以来，技术难民劳工协议试点已通过雇主担保签证让182名技术难民（连同家属共393人）永久移居澳洲。试点持续到2026年6月30日。", "安置成功的地方，雇主反映员工留任率高，地区劳动力更稳定。", "主要障碍是前期费用、中小企业手续复杂以及安置支持不均。作者建议消除这些障碍。"]
-   },
-   "why": {"vi": "Cho thấy hướng visa chủ bảo lãnh ở vùng regional đang được giới học thuật ủng hộ.", "en": "Shows academic support for employer-sponsored pathways in regional areas.", "zh": "显示学界支持地区雇主担保通道。"}
-  },
-  {
-   "id": "kaldor-offshore-inquiry-2026",
-   "date": "2026-03-13",
-   "kind": "academic",
-   "tag": "humanitarian",
-   "org": "Kaldor Centre, UNSW Sydney",
-   "author": "Dr Madeline Gleeson",
-   "url": "https://www.unsw.edu.au/news/2026/03/offshore-inquiry--read-the-full-analysis-",
-   "title": {"vi": "Phân tích chính sách xử lý hồ sơ ngoài khơi trước Thượng viện", "en": "Offshore processing: analysis for the Senate inquiry", "zh": "离岸处理政策：提交参议院调查的分析"},
-   "summary": {
-    "vi": ["Tiến sĩ Madeline Gleeson phân tích chính sách xử lý hồ sơ và tái định cư ngoài khơi cho cuộc điều tra của Thượng viện.", "Theo bài phân tích, chính sách gây tổn hại nghiêm trọng, nhất là với trẻ em, tốn kém rất lớn và không ngăn được tàu thuyền đến.", "Tác giả cho rằng chính sách vi phạm nghĩa vụ của Úc theo Công ước Tị nạn, và đề nghị hợp tác khu vực, mở thêm lối đi an toàn và hợp pháp."],
-    "en": ["Dr Madeline Gleeson analyses offshore processing and resettlement for a Senate inquiry.", "The analysis finds the policies cause severe harm, especially to children, cost a great deal and have not deterred boat arrivals.", "She argues they breach Australia's Refugee Convention obligations and recommends regional cooperation and more safe, legal pathways."],
-    "zh": ["Madeline Gleeson博士为参议院调查分析了离岸处理和安置政策。", "分析认为这些政策造成严重伤害，尤其是对儿童，成本极高，且未能阻止船只抵达。", "她认为这违反了澳洲在《难民公约》下的义务，建议加强区域合作并扩大安全合法的通道。"]
-   },
-   "why": {"vi": "Giúp hiểu bối cảnh pháp lý của luật bảo hộ, một phần của môn Visa System và Review.", "en": "Background on protection law, relevant to visa system and review studies.", "zh": "有助了解保护签证法律背景。"}
-  },
-  {
-   "id": "lca-value-skilled-migration-2026",
-   "date": "2026-01-09",
-   "kind": "peak_body",
-   "tag": "skilled",
-   "org": "Law Council of Australia",
-   "author": "Law Council of Australia (submission to the Joint Standing Committee on Migration)",
-   "url": "https://lawcouncil.au/resources/submissions/inquiry-into-the-value-of-skilled-migration-to-australia",
-   "title": {"vi": "Law Council: sáu nguyên tắc cho chương trình di trú tay nghề", "en": "Law Council: six principles for skilled migration", "zh": "澳洲律师协会：技术移民六项原则"},
-   "summary": {
-    "vi": ["Trong bài nộp cho Uỷ ban Thường trực Liên viện về Di trú, Law Council ủng hộ mục tiêu thu hút người có tay nghề cao để bù thiếu hụt lao động.", "Hội nhắc lại sáu nguyên tắc: lối đi rõ ràng lên thường trú cho diện độc lập và chủ bảo lãnh, bớt phụ thuộc danh sách 'thiếu hụt tay nghề' cứng nhắc, quy trình xét duyệt linh hoạt hơn.", "Ba nguyên tắc còn lại: chống bóc lột lao động di cư một cách đồng bộ, cho đoàn tụ gia đình thực chất, và giảm tồn đọng hồ sơ kéo dài."],
-    "en": ["In its submission to the Joint Standing Committee on Migration, the Law Council supports bringing in highly skilled people to fill shortages.", "It restates six principles: clear PR pathways for independent and employer-sponsored streams, less reliance on rigid 'skill shortage' lists, and more flexible processing rules.", "The rest: a joined-up response to migrant worker exploitation, meaningful family reunion, and faster action on chronic processing backlogs."],
-    "zh": ["澳洲律师协会在提交给移民联合常设委员会的意见中，支持引进高技能人才以填补短缺。", "它重申六项原则：独立和雇主担保类别有清晰的永居通道、减少对僵化“技能短缺”清单的依赖、更灵活的审理规则。", "其余三项：协同应对移民工人剥削、切实的家庭团聚，以及加快解决长期积压。"]
-   },
-   "why": {"vi": "Quan điểm của giới luật sư thường ảnh hưởng đến cách Quốc hội sửa luật.", "en": "The legal profession's view often shapes how Parliament amends the law.", "zh": "法律界意见常影响议会修法。"}
-  },
-  {
-   "id": "anu-permanent-program-2025",
-   "date": "2025-09-09",
-   "kind": "academic",
-   "tag": "skilled",
-   "org": "ANU Migration Hub; ANU School of Demography",
-   "author": "Prof Alan Gamlen, Emeritus Prof Peter McDonald",
-   "url": "https://policybrief.anu.edu.au/problems-with-australias-skilled-migration",
-   "title": {"vi": "Vấn đề của chương trình di trú thường trú và cách sửa", "en": "The problems with Australia's Permanent Migration Program", "zh": "澳洲永久移民计划的问题及对策"},
-   "summary": {
-    "vi": ["Hai giáo sư ANU tính rằng chỉ khoảng 12% chỗ trong chương trình thường trú dành cho người có tay nghề nộp từ nước ngoài. Tính cả người phụ thuộc, diện gia đình chiếm hơn 60%.", "Họ cho rằng người visa tạm trú (du học sinh, visa tốt nghiệp, working holiday) là nguồn lao động có tay nghề lớn nhưng hay bị hiểu sai. Người visa tốt nghiệp gặp vòng luẩn quẩn: cần việc tay nghề để lên PR, mà chủ lại ngại tuyển khi chưa có PR.", "Đề xuất: chỉ tính người nộp chính diện tay nghề vào chương trình thường trú, để mở lối rõ hơn từ tạm trú lên thường trú."],
-    "en": ["Two ANU professors estimate only about 12% of permanent places go to offshore skilled entrants; counting dependants, family migrants make up over 60%.", "They argue temporary migrants (students, graduates, working holiday makers) are a major, misunderstood source of skilled labour. Graduate visa holders face a Catch-22: they need skilled jobs for PR, but employers hesitate without PR.", "Proposal: count only Skilled stream primary applicants in the permanent program, opening clearer temporary-to-permanent pathways."],
-    "zh": ["两位澳国立大学教授估算，永久名额中只有约12%给海外技术移民；计入随行家属，家庭类移民占60%以上。", "他们认为临时移民（留学生、毕业生签证、打工度假者）是重要却常被误解的技术劳动力来源。毕业生签证持有人陷入两难：需要技术工作才能拿永居，雇主却不愿雇用无永居者。", "建议：永久移民计划只计技术类主申请人，为临时转永久开辟更清晰的通道。"]
-   },
-   "why": {"vi": "Liên quan trực tiếp đến du học sinh và người visa 485 đang tìm đường lên PR.", "en": "Directly relevant to students and 485 holders seeking PR.", "zh": "与寻求永居的留学生和485签证持有人直接相关。"}
-  },
-  {
-   "id": "lca-arc-migration-inquiry-2026",
-   "date": "2026-02-27",
-   "kind": "peak_body",
-   "tag": "review",
-   "org": "Law Council of Australia",
-   "author": "Law Council of Australia",
-   "url": "https://www.lawcouncil.au/resources/submissions/migration-inquiry",
-   "title": {"vi": "Góp ý của Law Council cho cuộc điều tra về xét lại di trú của ARC", "en": "Law Council submission to the ARC migration inquiry", "zh": "澳洲律师理事会就行政审查委员会移民调查提交的意见"},
-   "summary": {
-    "vi": ["Law Council gửi ý kiến cho Hội đồng Xét lại Hành chính (ARC), trả lời Issues Paper tháng 11/2025 về cách Tòa ART xử lý hồ sơ di trú. Ý kiến dựa trên kinh nghiệm thực tế của luật sư và đại diện di trú trong hơn một năm đầu ART hoạt động.", "Điểm chính: các Thủ tục Đặc biệt (SPPs) riêng cho mảng di trú là khiếm khuyết nghiêm trọng, gây khó cho người nộp đơn và người đại diện. Law Council đề nghị cho thủ tục xét lại di trú giống với các mảng khác của ART."],
-    "en": ["The Law Council responded to the Administrative Review Council's November 2025 Issues Paper on how the ART handles migration reviews, drawing on practitioners' experience in the Tribunal's first year or so.", "Its core point: the Special Procedural Provisions that apply only to migration matters are a serious flaw that burdens applicants and representatives. It urges aligning migration review procedures with the ART's other jurisdictions."],
-    "zh": ["澳洲律师理事会回应行政审查委员会2025年11月的问题文件，依据执业者在行政审查仲裁庭（ART）运作约一年间的经验，评论移民案件的审查方式。", "核心观点：仅适用于移民案件的特别程序条款存在严重缺陷，给申请人和代理人带来负担。理事会建议移民审查程序应与ART其他管辖领域保持一致。"]
-   },
-   "why": {"vi": "Người học luật di trú cần nắm thủ tục ART (Part 5/7 cũ) vì đây là nơi xử lý phần lớn kháng cáo visa; cải cách SPPs có thể đổi cách chuẩn bị hồ sơ xét lại.", "en": "Migration agents must know ART procedure, where most visa appeals land; reform of the SPPs could change how review cases are prepared.", "zh": "移民代理必须熟悉ART程序，大多数签证上诉都在此审理；特别程序条款的改革可能改变审查案件的准备方式。"}
-  },
-  {
-   "id": "uq-billings-crimmigration-2026",
-   "date": "2026-02-04",
-   "kind": "academic",
-   "tag": "detention",
-   "org": "TC Beirne School of Law, University of Queensland (Oxford Border Criminologies blog)",
-   "author": "Peter Billings",
-   "url": "https://blogs.law.ox.ac.uk/border-criminologies-blog/blog-post/2026/02/crimmigration-control-australias-overregulation",
-   "title": {"vi": "Kiểm soát 'hình sự hóa di trú': Úc quản lý quá mức người không có quốc tịch", "en": "Crimmigration control: Australia's (over)regulation of unwanted non-citizens", "zh": "刑事移民管控：澳洲对不受欢迎非公民的（过度）规管"},
-   "summary": {
-    "vi": ["Billings lần theo chuỗi án Tòa Tối cao: NZYQ (2023) cấm giam vô thời hạn khi không thể trục xuất, YBFZ (2024) coi giới nghiêm và vòng đeo điện tử là trừng phạt, ASF17 (2024) cho phép giam người từ chối hợp tác. Sau mỗi phán quyết, chính phủ vội ra luật mới: điều kiện visa kèm tội hình sự có án tù bắt buộc, lệnh an toàn cộng đồng, và thỏa thuận nước thứ ba như Nauru.", "Ông cho rằng đây là kiểu 'crimmigration' mở rộng nhất, trộn luật hình sự với luật di trú. Làm luật nhanh để lách phán quyết sẽ kéo theo vòng kiện tụng mới và đặt ra câu hỏi lớn về tính tương xứng."],
-    "en": ["Billings traces the High Court line from NZYQ (2023, no indefinite detention where removal is not practicable) through YBFZ (2024, curfew and ankle monitoring held punitive) to ASF17 (2024, detention allowed where a person refuses to cooperate). Each ruling drew rushed legislation: visa conditions backed by mandatory-minimum offences, community safety orders and third-country arrangements such as Nauru.", "He calls this crimmigration control at its most expansive. Legislating quickly to get around unwelcome rulings, he warns, fuels fresh litigation and raises serious proportionality concerns."],
-    "zh": ["Billings梳理了高等法院系列判例：NZYQ（2023，无法遣返时不得无限期拘留）、YBFZ（2024，宵禁和电子脚环被认定为惩罚性）、ASF17（2024，拒不配合遣返者可被拘留）。每次判决后政府都仓促立法：以强制最低刑罚支撑的签证条件、社区安全令以及与瑙鲁等第三国的安排。", "他认为这是最广泛形式的“刑事移民”管控。为规避不利判决而快速立法，会引发新一轮诉讼并带来严重的比例原则问题。"]
-   },
-   "why": {"vi": "Án NZYQ, YBFZ, ASF17 là kiến thức nền cho môn giam giữ và hủy visa (s501); bài này tóm gọn cả chuỗi phản ứng lập pháp.", "en": "NZYQ, YBFZ and ASF17 are core reading for detention and s501 cancellation; this piece maps the whole legislative response in one place.", "zh": "NZYQ、YBFZ和ASF17是拘留及第501条取消签证课程的核心内容；本文一次性梳理了整个立法回应。"}
-  },
-  {
-   "id": "flinders-foley-labour-migration-2026",
-   "date": "2026-08-11",
-   "kind": "academic",
-   "tag": "skilled",
-   "org": "Jeff Bleich Centre, Flinders University",
-   "author": "Dr Emily Foley",
-   "url": "https://news.flinders.edu.au/blog/2026/08/11/migration-reforms-at-a-crossroads/",
-   "title": {"vi": "Cải cách di trú ở ngã ba đường", "en": "Migration reforms at a crossroads", "zh": "处于十字路口的移民改革"},
-   "summary": {
-    "vi": ["Dr Emily Foley xem lại tài liệu của Đảng Lao động, phát biểu bộ trưởng và thông báo của Bộ về lao động tạm trú giai đoạn 2022–2025 (đăng trên Australian Journal of Political Science). Lúc đầu các cải cách đi theo hướng bảo vệ người lao động: chống bóc lột, mở thêm đường lên PR, nâng lương sàn cho lao động tay nghề, đưa công đoàn vào giám sát labour agreement.", "Nhưng khi di trú thành vấn đề nhạy cảm về bầu cử, trọng tâm chuyển sang nhà ở, an ninh biên giới và 'bền vững', và chính phủ lùi lại dưới áp lực One Nation và dư luận. Foley gọi đây là thế khó chung của các đảng dân chủ xã hội: giữ cam kết với người nhập cư hay siết lại."],
-    "en": ["Dr Emily Foley analysed Labor documents, ministerial statements and departmental notices on temporary labour migration from 2022 to 2025 (published in the Australian Journal of Political Science). Early reforms leaned social democratic: tackling exploitation, widening PR pathways, lifting skilled migrant wage floors and giving unions a role via labour agreements.", "As migration became electorally sensitive, the focus shifted to housing, border security and sustainability, and the government retreated under pressure from One Nation and public opinion. Foley frames this as a classic social democratic dilemma: keep migrant protections or turn restrictive."],
-    "zh": ["Emily Foley博士分析了2022至2025年工党关于临时劳务移民的文件、部长声明和部门通知（发表于《澳大利亚政治科学杂志》）。早期改革偏向社会民主路线：打击剥削、扩大永居途径、提高技术移民工资门槛，并通过劳工协议让工会参与监督。", "随着移民成为选举敏感议题，重点转向住房、边境安全和“可持续性”，政府在一国党和舆论压力下大幅后退。Foley认为这是社会民主政党的典型困境：坚持保护移民，还是转向收紧。"]
-   },
-   "why": {"vi": "Giúp hiểu bối cảnh chính sách đằng sau các thay đổi visa 482/SID, lương sàn CSIT và labour agreement mà đại lý di trú gặp hằng ngày.", "en": "Explains the policy backdrop to the 482/SID, CSIT and labour agreement changes agents deal with daily.", "zh": "有助理解482/SID签证、CSIT工资门槛和劳工协议变化背后的政策背景。"}
-  },
-  {"id": "lsnsw-art-judicial-review-bill-2026", "date": "2026-07-13", "kind": "peak_body", "tag": "review", "org": "Law Society of NSW", "author": "Ronan MacSweeney (President)", "url": "https://www.lawsociety.com.au/sites/default/files/2026-09/Ltr%20to%20LCA%20-%20Administrative%20and%20Judicial%20Review%20Legislation%20Amendment%20Bill%202026%20%28Cth%29%20-%2013.7.26_Redacted.pdf", "title": {"vi": "Góp ý Dự luật sửa đổi Xem xét hành chính và tư pháp 2026", "en": "Administrative and Judicial Review Legislation Amendment Bill 2026 (Cth)", "zh": "《2026年行政与司法审查立法修正案》意见"}, "summary": {"vi": ["Hội Luật sư NSW gửi Law Council ý kiến về dự luật sửa đổi quy trình của ART. Hội phản đối việc cho registrar quyền bác đơn vì 'không có triển vọng thành công hợp lý' khi luật không có tiêu chí rõ ràng, vì người xin bảo hộ thường khó trình bày lý do bằng văn bản và có thể mất cơ hội được nghe. Hội đề nghị phải hỏi ý kiến Senior Member và cho đương đơn phản hồi trước.", "Hội cũng lo mẫu đơn bắt buộc quá chi tiết cho hồ sơ theo Migration Act sẽ cản trở tiếp cận; muốn lý do miệng chỉ dùng khi đương đơn thắng; và phản đối việc tự động bác đơn khi không xác minh được danh tính, vì có người không thể có giấy tờ."], "en": ["The Law Society of NSW wrote to the Law Council on the Bill changing ART procedure. It opposes letting registrars dismiss applications with 'no reasonable prospects of success' without statutory criteria, since protection applicants often struggle to put claims in writing and could lose a hearing. It wants a Senior Member consulted and the applicant given a chance to respond first.", "It also warns that prescriptive approved forms for Migration Act reviews could block access, prefers oral reasons only where the applicant succeeds, and rejects mandatory dismissal for failed identity checks because some applicants cannot obtain documents."], "zh": ["新南威尔士州律师协会就修改行政审查庭（ART）程序的法案致函澳大利亚律师理事会。协会反对在缺乏法定标准的情况下，允许登记官以“无合理胜诉前景”为由驳回申请，因为保护签证申请人往往难以书面陈述理由，可能失去听证机会。协会建议先征询高级成员意见并让申请人回应。", "协会还担心移民法复审的强制表格过于繁琐、妨碍申请；主张仅在申请人胜诉时才可口头说明理由；并反对因身份核实失败而强制驳回，因为部分申请人根本无法取得证件。"]}, "why": {"vi": "Ảnh hưởng trực tiếp đến cách đại lý chuẩn bị hồ sơ kháng cáo lên ART, nhất là hồ sơ bảo hộ.", "en": "Directly affects how agents prepare ART review applications, especially protection cases.", "zh": "直接影响代理人准备ART复审申请的方式，尤其是保护签证案件。"}},
-  {"id": "lowy-fathana-migration-dilemma-2026", "date": "2026-09-29", "kind": "think_tank", "tag": "student", "org": "Lowy Institute – The Interpreter", "author": "Asst Prof Hangga Fathana (Universitas Islam Indonesia)", "url": "https://www.lowyinstitute.org/the-interpreter/australia-s-migration-dilemma-short-term-pressures-long-term-costs", "title": {"vi": "Thế khó di trú của Úc: áp lực ngắn hạn, cái giá dài hạn", "en": "Australia's migration dilemma: short-term pressures, long-term costs", "zh": "澳大利亚的移民困境：短期压力，长期代价"}, "summary": {"vi": ["Tác giả cho rằng các quy định di trú mới của Úc có sửa những điểm yếu thật, nhưng chủ yếu do áp lực chính trị muốn tỏ ra 'kiểm soát'. Ông đối chiếu với Intergenerational Report 2026, vốn coi di trú là động lực dân số và kinh tế, và hỏi liệu các hạn chế ngắn hạn có hợp với nhu cầu dài hạn.", "Điều kiện visa riêng cho sinh viên Đông Nam Á được ghi nhận, nhưng không bù được thông điệp chung. Các trường đại học chịu thiệt vì lập kế hoạch nhiều năm mà chính sách đổi liên tục; ông đề nghị theo dõi minh bạch, tham vấn các trường và sẵn sàng điều chỉnh."], "en": ["The author argues Australia's new migration rules fix real weaknesses but are driven mainly by political pressure to look in control. He contrasts them with the 2026 Intergenerational Report, which treats migration as central to population and economic growth, and asks whether short-term limits fit long-term needs.", "He credits special visa settings for Southeast Asian students but says they don't offset the wider message. Universities pay the price because they plan years ahead while policy keeps shifting; he calls for transparent monitoring, consultation with universities and willingness to adjust."], "zh": ["作者认为，澳大利亚的新移民规定确实修补了一些漏洞，但主要出于展示“掌控”的政治压力。他将其与把移民视为人口和经济增长核心的《2026年代际报告》对照，质疑短期限制是否符合长期需要。", "他肯定了针对东南亚学生的特殊签证安排，但认为不足以抵消整体信号。大学因需提前多年规划而在频繁的政策变动中受损；他呼吁透明监测、与大学协商并适时调整。"]}, "why": {"vi": "Giúp tư vấn khách du học (visa 500/485) hiểu vì sao chính sách sinh viên thay đổi liên tục.", "en": "Helps agents advising student (500/485) clients understand why student settings keep changing.", "zh": "帮助为留学（500/485）客户提供咨询的代理人理解学生政策为何频繁变动。"}},
-  {
-   "id": "wsu-phillips-athletes-bans-2026",
-   "date": "2026-03-11",
-   "kind": "academic",
-   "tag": "humanitarian",
-   "org": "Western Sydney University (via The Conversation)",
-   "author": "Dr Melissa Phillips (School of Social Sciences, WSU)",
-   "url": "https://www.westernsydney.edu.au/news-centre/stories/2026/help-for-athletes-bans-for-others-unpacking-australias-complex-chaotic-migration-developments",
-   "title": {
-    "vi": "Giúp vận động viên, cấm người khác: gỡ rối các diễn biến di trú phức tạp của Úc",
-    "en": "Help for athletes, bans for others: unpacking Australia's complex, chaotic migration developments",
-    "zh": "帮助运动员、禁止他人：解析澳大利亚复杂混乱的移民动态"
-   },
-   "summary": {
-    "vi": [
-     "Bài viết đặt cạnh nhau hai quyết định gần như cùng lúc: cấp visa nhân đạo cho các cầu thủ bóng đá nữ Iran có nguy cơ bị trừng phạt, và dự luật cho Bộ trưởng Nội vụ quyền chặn người giữ visa tạm trú từ các nước bị chỉ định vào Úc, kể cả khi visa còn hiệu lực.",
-     "Tác giả cho rằng cách làm ứng biến tạo ra kết quả không đồng đều, ảnh hưởng cả sinh viên đã đóng phí, trong khi nhiều người Iran trong nhóm hồ sơ tồn đọng vẫn chờ lâu. Bà kêu gọi chính sách minh bạch, áp dụng công bằng."
-    ],
-    "en": [
-     "The piece sets two near-simultaneous decisions side by side: humanitarian visas for Iranian women footballers at risk of punishment, and a bill letting the Home Affairs Minister bar temporary visa holders from designated countries even with valid visas.",
-     "The author argues improvised decision-making produces uneven outcomes, hitting students who have already paid fees while many Iranians in the legacy caseload still wait. She calls for transparent, equitably applied policy."
-    ],
-    "zh": [
-     "文章对比了几乎同时作出的两项决定：向面临惩罚风险的伊朗女足球员发放人道签证，以及一项允许内政部长禁止指定国家临时签证持有人入境（即使签证有效）的法案。",
-     "作者认为临时拼凑的决策导致结果不均，已缴费的学生受到影响，而许多“遗留案件”中的伊朗人仍在漫长等待。她呼吁透明、公平适用的政策。"
-    ]
-   },
-   "why": {
-    "vi": "Giúp hiểu rủi ro chính sách cấm theo quốc tịch với khách visa tạm trú và hồ sơ bảo hộ.",
-    "en": "Shows the risk of nationality-based entry bars for temporary-visa and protection clients.",
-    "zh": "帮助了解按国籍禁止入境的政策对临时签证及保护签证客户的风险。"
-   }
-  },
-  {
-   "id": "acu-jones-five-myths-2026",
-   "date": "2026-07-01",
-   "kind": "academic",
-   "tag": "review",
-   "org": "Thomas More Law School, Australian Catholic University (via The Conversation)",
-   "author": "Louisa Jones (Lecturer & Discipline Lead, Migration, ACU)",
-   "url": "https://www.acu.edu.au/about-acu/news/2026/july/how-does-australias-migration-system-actually-work-5-common-myths-busted",
-   "title": {
-    "vi": "Hệ thống di trú Úc thực sự vận hành ra sao? Bác bỏ 5 lầm tưởng phổ biến",
-    "en": "How does Australia's migration system actually work? 5 common myths busted",
-    "zh": "澳大利亚移民体系究竟如何运作？破解5个常见误解"
-   },
-   "summary": {
-    "vi": [
-     "Giảng viên luật di trú giải thích rằng visa không dễ xin: mỗi diện có tiêu chí chặt, bảo lãnh gia đình chỉ cho người thân trực hệ, và nộp đơn bảo hộ là quyền nhưng tỉ lệ cấp chỉ khoảng 16% (4/2026).",
-     "Bà cũng chỉ ra Úc rất nghiêm về nhân thân (37.033 visa bị huỷ năm 2024–25), và người di cư đóng góp tài chính ròng, đóng thuế, phần lớn không được hưởng Medicare hay Centrelink khi chưa có thường trú."
-    ],
-    "en": [
-     "A migration law lecturer explains that visas are not easy to get: every stream has strict criteria, family sponsorship is limited to close relatives, and while seeking protection is a right, the grant rate was about 16% in April 2026.",
-     "She also shows Australia is strict on character (37,033 cancellations in 2024–25), and that migrants make a net fiscal contribution, pay tax and mostly lack Medicare or Centrelink access before permanent residency."
-    ],
-    "zh": [
-     "移民法讲师指出签证并不容易获得：各类别标准严格，家庭担保仅限近亲；申请保护是权利，但2026年4月批准率仅约16%。",
-     "她还说明澳洲品行审查严格（2024–25年取消37,033个签证），移民对财政有净贡献、需纳税，且多数在获得永居前无法享受Medicare或Centrelink。"
-    ]
-   },
-   "why": {
-    "vi": "Tài liệu dễ dùng để giải thích cho khách và cộng đồng những hiểu lầm cơ bản về visa.",
-    "en": "Handy material to correct basic visa misconceptions with clients and community.",
-    "zh": "便于向客户和社区纠正关于签证的基本误解。"
-   }
-  },
-  {
-   "id": "vu-mitchell-student-rules-2026",
-   "date": "2026-09-18",
-   "kind": "academic",
-   "tag": "student",
-   "org": "Mitchell Institute, Victoria University (via The Conversation)",
-   "author": "Prof Peter Hurley; Melinda Hildebrandt",
-   "url": "https://www.vu.edu.au/about-vu/news-events/news/life-just-got-tougher-for-international-students-under-new-visa-rules-why-is-this-group-being",
-   "title": {
-    "vi": "Du học sinh gặp khó hơn với quy định visa mới: vì sao nhóm này bị nhắm tới?",
-    "en": "Life just got tougher for international students under new visa rules. Why is this group being targeted?",
-    "zh": "新签证规定令国际学生处境更难：为何这一群体成为目标？"
-   },
-   "summary": {
-    "vi": [
-     "Quy định mới hạn chế du học sinh đưa người thân theo và chặn việc chuyển khoá để kéo dài thời gian ở lại. Chính phủ coi đây là cách giảm di cư ròng; tác giả thấy đây là bước tiếp theo trong nhiều năm thu hẹp số sinh viên, sau phí visa cao và xử lý chậm.",
-     "Tỉ lệ từ chối visa du học đang ở mức kỷ lục. Tác giả cảnh báo cắt sâu sẽ ảnh hưởng đại học và các ngành như khách sạn, chăm sóc người già, và đề nghị một tầm nhìn rõ ràng nối giáo dục, kỹ năng và di trú."
-    ],
-    "en": [
-     "New rules restrict students bringing family members and curb course-hopping to extend stays. The government frames this as cutting net overseas migration; the authors see it as the latest step in a multi-year squeeze after higher fees and slower processing.",
-     "Student visa refusal rates are at record highs. The authors warn deep cuts would hurt universities and sectors like hospitality and aged care, and call for a clear vision linking education, skills and migration."
-    ],
-    "zh": [
-     "新规限制学生携带家属，并遏制以换课延长逗留。政府称此举为降低净海外移民；作者认为这是继提高签证费、放缓审理之后多年收紧的又一步。",
-     "学生签证拒签率创历史新高。作者警告大幅削减将冲击大学及酒店、养老等行业，呼吁建立连接教育、技能与移民的清晰愿景。"
-    ]
-   },
-   "why": {
-    "vi": "Cập nhật trực tiếp cho tư vấn visa 500 kèm người phụ thuộc và chuyển khoá.",
-    "en": "Directly relevant when advising 500 applicants with dependants or course changes.",
-    "zh": "与为带家属或换课的500签证申请人提供咨询直接相关。"
-   }
-  },
-  {
-   "id": "mia-humanitarian-2026-27",
-   "date": "2026-04-20",
-   "kind": "peak_body",
-   "tag": "humanitarian",
-   "org": "Migration Institute of Australia",
-   "author": "Peter van Vliet (CEO, MIA)",
-   "url": "https://mia.org.au/common/Uploaded files/Web/Public Resources/Submissions/2026/MIA-Submission-Humanitarian-Prog-2026-27-20-Apr-2026.pdf",
-   "title": {
-    "vi": "Đệ trình của MIA về Chương trình Nhân đạo 2026-27",
-    "en": "MIA submission on Australia's Humanitarian Program 2026-27",
-    "zh": "澳大利亚移民协会关于2026-27人道主义计划的意见书"
-   },
-   "summary": {
-    "vi": [
-     "MIA đề nghị nâng Chương trình Nhân đạo lên ít nhất 27.000 suất, chia sẻ trách nhiệm khu vực châu Á–Thái Bình Dương, và gỡ lệnh cấm tái định cư vĩnh viễn với một số người tị nạn ở Indonesia.",
-     "Về đoàn tụ gia đình, MIA đề xuất giảm hoặc trả góp phí visa, mở rộng định nghĩa gia đình, bỏ yêu cầu học toàn thời gian với visa Con. Skilled Refugee Pilot và lộ trình cho sinh viên tị nạn nên được làm vĩnh viễn, với ưu đãi lương 15% cho vùng regional."
-    ],
-    "en": [
-     "The MIA asks for at least 27,000 humanitarian places, a regional burden-sharing framework in the Asia-Pacific, and removal of the permanent resettlement bar on some refugees in Indonesia.",
-     "On family reunion it proposes fee concessions or instalments, a broader family definition and dropping the full-time study rule for Child visas. It wants the Skilled Refugee Pilot and refugee student pathway made permanent, with 15% salary concessions for regional roles."
-    ],
-    "zh": [
-     "移民协会建议人道主义名额至少增至27,000个，建立亚太区域责任分担机制，并取消对部分印尼难民的永久安置禁令。",
-     "在家庭团聚方面，建议减免或分期支付签证费、扩大家庭定义、取消子女签证的全日制学习要求，并将技术难民试点和难民学生通道永久化，偏远地区岗位工资优惠提高至15%。"
-    ]
-   },
-   "why": {
-    "vi": "Cho thấy quan điểm của hiệp hội nghề nghiệp về diện nhân đạo và bảo lãnh gia đình.",
-    "en": "Shows the profession's peak body position on humanitarian and family pathways.",
-    "zh": "展示行业协会对人道与家庭类别的立场。"
-   }
-  }
-]
+  "_readme": "Expert analysis of migration law changes. Summaries in our own words (never copy text), 3 languages, real URL checked. kind: academic | peak_body | think_tank. All are non-government sources, shown with a warning mark. Newest first is done by the app (sort by date). Daily task adds 5 per day.",
+  "items": [
+    {
+      "id": "kaldor-humanitarian-2026-27",
+      "date": "2026-04-14",
+      "kind": "academic",
+      "tag": "humanitarian",
+      "org": "Kaldor Centre for International Refugee Law, UNSW Sydney",
+      "author": "Kaldor Centre (submission)",
+      "url": "https://www.unsw.edu.au/news/2026/04/kaldor-centre-calls-for-stronger--fairer-humanitarian-program-in",
+      "title": {
+        "vi": "Kaldor Centre: chương trình nhân đạo 2026–27 cần mạnh và công bằng hơn",
+        "en": "Kaldor Centre: a stronger, fairer Humanitarian Program for 2026–27",
+        "zh": "Kaldor中心：2026–27年人道主义项目应更强、更公平"
+      },
+      "summary": {
+        "vi": [
+          "Trong bài nộp cho Bộ Nội vụ về chương trình nhân đạo 2026–27, Kaldor Centre đề xuất ưu tiên người tị nạn gặp nguy cấp nhất, qua giới thiệu của UNHCR và cộng đồng.",
+          "Trung tâm đề nghị tách phần trong nước và ngoài nước của chương trình để tăng chỗ tái định cư mà không nâng tổng hạn mức, đồng thời bỏ lệnh cấm tái định cư người tị nạn từ Indonesia.",
+          "Các đề xuất khác: nới quyền bảo lãnh gia đình, biến lối đi tay nghề cho người tị nạn thành chính thức, và tạo một loại visa khẩn cấp khi có khủng hoảng nhân đạo."
+        ],
+        "en": [
+          "In its submission to Home Affairs on the 2026–27 Humanitarian Program, the Kaldor Centre urges priority for refugees at most acute risk, via UNHCR and community referrals.",
+          "It proposes 'unlinking' the onshore and offshore components to add resettlement places without raising the overall cap, and lifting the ban on resettling refugees from Indonesia.",
+          "Other proposals: ease family sponsorship limits, make the skilled refugee pathway permanent, and create an emergency visa for humanitarian crises."
+        ],
+        "zh": [
+          "Kaldor中心在提交给内政部的2026–27年人道主义项目意见中，建议通过联合国难民署和社区推荐优先安置处境最危急的难民。",
+          "它建议将境内与境外部分“脱钩”，在不提高总上限的情况下增加安置名额，并取消对来自印尼难民的安置禁令。",
+          "其他建议：放宽家庭担保限制、将技术难民通道常态化，以及设立应对人道危机的紧急签证。"
+        ]
+      },
+      "why": {
+        "vi": "Nếu được chấp nhận, người có thân nhân là người tị nạn có thể dễ bảo lãnh đoàn tụ hơn.",
+        "en": "If adopted, refugees in Australia could find it easier to sponsor separated family.",
+        "zh": "若被采纳，在澳难民担保离散家人可能会更容易。"
+      }
+    },
+    {
+      "id": "kaldor-skilled-refugee-brief-2026",
+      "date": "2026-05-19",
+      "kind": "academic",
+      "tag": "skilled",
+      "org": "Kaldor Centre, UNSW Sydney; Regional Australia Institute; Talent Beyond Boundaries",
+      "author": "Dr Louise Olliff, Dr Claire Higgins",
+      "url": "https://www.unsw.edu.au/news/2026/05/new-policy-brief--how-skilled-refugee-pathways-can-support-regio",
+      "title": {
+        "vi": "Lối đi tay nghề cho người tị nạn có thể giúp vùng regional",
+        "en": "How skilled refugee pathways can support regional Australia",
+        "zh": "技术难民通道如何助力澳洲地区"
+      },
+      "summary": {
+        "vi": [
+          "Từ năm 2021, chương trình thí điểm Skilled Refugee Labour Agreement đã đưa 182 người tị nạn có tay nghề (tổng cộng 393 người tính cả gia đình) sang Úc định cư bằng visa chủ bảo lãnh. Thí điểm kéo dài đến 30/6/2026.",
+          "Nơi nào tuyển thành công, chủ lao động cho biết nhân viên ở lại lâu và đội ngũ vùng regional ổn định hơn.",
+          "Rào cản chính là chi phí trả trước, thủ tục phức tạp với doanh nghiệp vừa và nhỏ, và hỗ trợ định cư chưa đồng đều. Nhóm tác giả đề nghị gỡ các rào cản này."
+        ],
+        "en": [
+          "Since 2021 the Skilled Refugee Labour Agreement Pilot has brought 182 skilled refugees (393 people with family) to Australia permanently on employer-sponsored visas. The pilot runs to 30 June 2026.",
+          "Where placements work, employers report high retention and more stable regional workforces.",
+          "Main barriers are upfront costs, complex processes for small and medium employers, and uneven settlement support. The authors recommend removing these barriers."
+        ],
+        "zh": [
+          "自2021年以来，技术难民劳工协议试点已通过雇主担保签证让182名技术难民（连同家属共393人）永久移居澳洲。试点持续到2026年6月30日。",
+          "安置成功的地方，雇主反映员工留任率高，地区劳动力更稳定。",
+          "主要障碍是前期费用、中小企业手续复杂以及安置支持不均。作者建议消除这些障碍。"
+        ]
+      },
+      "why": {
+        "vi": "Cho thấy hướng visa chủ bảo lãnh ở vùng regional đang được giới học thuật ủng hộ.",
+        "en": "Shows academic support for employer-sponsored pathways in regional areas.",
+        "zh": "显示学界支持地区雇主担保通道。"
+      }
+    },
+    {
+      "id": "kaldor-offshore-inquiry-2026",
+      "date": "2026-03-13",
+      "kind": "academic",
+      "tag": "humanitarian",
+      "org": "Kaldor Centre, UNSW Sydney",
+      "author": "Dr Madeline Gleeson",
+      "url": "https://www.unsw.edu.au/news/2026/03/offshore-inquiry--read-the-full-analysis-",
+      "title": {
+        "vi": "Phân tích chính sách xử lý hồ sơ ngoài khơi trước Thượng viện",
+        "en": "Offshore processing: analysis for the Senate inquiry",
+        "zh": "离岸处理政策：提交参议院调查的分析"
+      },
+      "summary": {
+        "vi": [
+          "Tiến sĩ Madeline Gleeson phân tích chính sách xử lý hồ sơ và tái định cư ngoài khơi cho cuộc điều tra của Thượng viện.",
+          "Theo bài phân tích, chính sách gây tổn hại nghiêm trọng, nhất là với trẻ em, tốn kém rất lớn và không ngăn được tàu thuyền đến.",
+          "Tác giả cho rằng chính sách vi phạm nghĩa vụ của Úc theo Công ước Tị nạn, và đề nghị hợp tác khu vực, mở thêm lối đi an toàn và hợp pháp."
+        ],
+        "en": [
+          "Dr Madeline Gleeson analyses offshore processing and resettlement for a Senate inquiry.",
+          "The analysis finds the policies cause severe harm, especially to children, cost a great deal and have not deterred boat arrivals.",
+          "She argues they breach Australia's Refugee Convention obligations and recommends regional cooperation and more safe, legal pathways."
+        ],
+        "zh": [
+          "Madeline Gleeson博士为参议院调查分析了离岸处理和安置政策。",
+          "分析认为这些政策造成严重伤害，尤其是对儿童，成本极高，且未能阻止船只抵达。",
+          "她认为这违反了澳洲在《难民公约》下的义务，建议加强区域合作并扩大安全合法的通道。"
+        ]
+      },
+      "why": {
+        "vi": "Giúp hiểu bối cảnh pháp lý của luật bảo hộ, một phần của môn Visa System và Review.",
+        "en": "Background on protection law, relevant to visa system and review studies.",
+        "zh": "有助了解保护签证法律背景。"
+      }
+    },
+    {
+      "id": "lca-value-skilled-migration-2026",
+      "date": "2026-01-09",
+      "kind": "peak_body",
+      "tag": "skilled",
+      "org": "Law Council of Australia",
+      "author": "Law Council of Australia (submission to the Joint Standing Committee on Migration)",
+      "url": "https://lawcouncil.au/resources/submissions/inquiry-into-the-value-of-skilled-migration-to-australia",
+      "title": {
+        "vi": "Law Council: sáu nguyên tắc cho chương trình di trú tay nghề",
+        "en": "Law Council: six principles for skilled migration",
+        "zh": "澳洲律师协会：技术移民六项原则"
+      },
+      "summary": {
+        "vi": [
+          "Trong bài nộp cho Uỷ ban Thường trực Liên viện về Di trú, Law Council ủng hộ mục tiêu thu hút người có tay nghề cao để bù thiếu hụt lao động.",
+          "Hội nhắc lại sáu nguyên tắc: lối đi rõ ràng lên thường trú cho diện độc lập và chủ bảo lãnh, bớt phụ thuộc danh sách 'thiếu hụt tay nghề' cứng nhắc, quy trình xét duyệt linh hoạt hơn.",
+          "Ba nguyên tắc còn lại: chống bóc lột lao động di cư một cách đồng bộ, cho đoàn tụ gia đình thực chất, và giảm tồn đọng hồ sơ kéo dài."
+        ],
+        "en": [
+          "In its submission to the Joint Standing Committee on Migration, the Law Council supports bringing in highly skilled people to fill shortages.",
+          "It restates six principles: clear PR pathways for independent and employer-sponsored streams, less reliance on rigid 'skill shortage' lists, and more flexible processing rules.",
+          "The rest: a joined-up response to migrant worker exploitation, meaningful family reunion, and faster action on chronic processing backlogs."
+        ],
+        "zh": [
+          "澳洲律师协会在提交给移民联合常设委员会的意见中，支持引进高技能人才以填补短缺。",
+          "它重申六项原则：独立和雇主担保类别有清晰的永居通道、减少对僵化“技能短缺”清单的依赖、更灵活的审理规则。",
+          "其余三项：协同应对移民工人剥削、切实的家庭团聚，以及加快解决长期积压。"
+        ]
+      },
+      "why": {
+        "vi": "Quan điểm của giới luật sư thường ảnh hưởng đến cách Quốc hội sửa luật.",
+        "en": "The legal profession's view often shapes how Parliament amends the law.",
+        "zh": "法律界意见常影响议会修法。"
+      }
+    },
+    {
+      "id": "anu-permanent-program-2025",
+      "date": "2025-09-09",
+      "kind": "academic",
+      "tag": "skilled",
+      "org": "ANU Migration Hub; ANU School of Demography",
+      "author": "Prof Alan Gamlen, Emeritus Prof Peter McDonald",
+      "url": "https://policybrief.anu.edu.au/problems-with-australias-skilled-migration",
+      "title": {
+        "vi": "Vấn đề của chương trình di trú thường trú và cách sửa",
+        "en": "The problems with Australia's Permanent Migration Program",
+        "zh": "澳洲永久移民计划的问题及对策"
+      },
+      "summary": {
+        "vi": [
+          "Hai giáo sư ANU tính rằng chỉ khoảng 12% chỗ trong chương trình thường trú dành cho người có tay nghề nộp từ nước ngoài. Tính cả người phụ thuộc, diện gia đình chiếm hơn 60%.",
+          "Họ cho rằng người visa tạm trú (du học sinh, visa tốt nghiệp, working holiday) là nguồn lao động có tay nghề lớn nhưng hay bị hiểu sai. Người visa tốt nghiệp gặp vòng luẩn quẩn: cần việc tay nghề để lên PR, mà chủ lại ngại tuyển khi chưa có PR.",
+          "Đề xuất: chỉ tính người nộp chính diện tay nghề vào chương trình thường trú, để mở lối rõ hơn từ tạm trú lên thường trú."
+        ],
+        "en": [
+          "Two ANU professors estimate only about 12% of permanent places go to offshore skilled entrants; counting dependants, family migrants make up over 60%.",
+          "They argue temporary migrants (students, graduates, working holiday makers) are a major, misunderstood source of skilled labour. Graduate visa holders face a Catch-22: they need skilled jobs for PR, but employers hesitate without PR.",
+          "Proposal: count only Skilled stream primary applicants in the permanent program, opening clearer temporary-to-permanent pathways."
+        ],
+        "zh": [
+          "两位澳国立大学教授估算，永久名额中只有约12%给海外技术移民；计入随行家属，家庭类移民占60%以上。",
+          "他们认为临时移民（留学生、毕业生签证、打工度假者）是重要却常被误解的技术劳动力来源。毕业生签证持有人陷入两难：需要技术工作才能拿永居，雇主却不愿雇用无永居者。",
+          "建议：永久移民计划只计技术类主申请人，为临时转永久开辟更清晰的通道。"
+        ]
+      },
+      "why": {
+        "vi": "Liên quan trực tiếp đến du học sinh và người visa 485 đang tìm đường lên PR.",
+        "en": "Directly relevant to students and 485 holders seeking PR.",
+        "zh": "与寻求永居的留学生和485签证持有人直接相关。"
+      }
+    },
+    {
+      "id": "lca-arc-migration-inquiry-2026",
+      "date": "2026-02-27",
+      "kind": "peak_body",
+      "tag": "review",
+      "org": "Law Council of Australia",
+      "author": "Law Council of Australia",
+      "url": "https://www.lawcouncil.au/resources/submissions/migration-inquiry",
+      "title": {
+        "vi": "Góp ý của Law Council cho cuộc điều tra về xét lại di trú của ARC",
+        "en": "Law Council submission to the ARC migration inquiry",
+        "zh": "澳洲律师理事会就行政审查委员会移民调查提交的意见"
+      },
+      "summary": {
+        "vi": [
+          "Law Council gửi ý kiến cho Hội đồng Xét lại Hành chính (ARC), trả lời Issues Paper tháng 11/2025 về cách Tòa ART xử lý hồ sơ di trú. Ý kiến dựa trên kinh nghiệm thực tế của luật sư và đại diện di trú trong hơn một năm đầu ART hoạt động.",
+          "Điểm chính: các Thủ tục Đặc biệt (SPPs) riêng cho mảng di trú là khiếm khuyết nghiêm trọng, gây khó cho người nộp đơn và người đại diện. Law Council đề nghị cho thủ tục xét lại di trú giống với các mảng khác của ART."
+        ],
+        "en": [
+          "The Law Council responded to the Administrative Review Council's November 2025 Issues Paper on how the ART handles migration reviews, drawing on practitioners' experience in the Tribunal's first year or so.",
+          "Its core point: the Special Procedural Provisions that apply only to migration matters are a serious flaw that burdens applicants and representatives. It urges aligning migration review procedures with the ART's other jurisdictions."
+        ],
+        "zh": [
+          "澳洲律师理事会回应行政审查委员会2025年11月的问题文件，依据执业者在行政审查仲裁庭（ART）运作约一年间的经验，评论移民案件的审查方式。",
+          "核心观点：仅适用于移民案件的特别程序条款存在严重缺陷，给申请人和代理人带来负担。理事会建议移民审查程序应与ART其他管辖领域保持一致。"
+        ]
+      },
+      "why": {
+        "vi": "Người học luật di trú cần nắm thủ tục ART (Part 5/7 cũ) vì đây là nơi xử lý phần lớn kháng cáo visa; cải cách SPPs có thể đổi cách chuẩn bị hồ sơ xét lại.",
+        "en": "Migration agents must know ART procedure, where most visa appeals land; reform of the SPPs could change how review cases are prepared.",
+        "zh": "移民代理必须熟悉ART程序，大多数签证上诉都在此审理；特别程序条款的改革可能改变审查案件的准备方式。"
+      }
+    },
+    {
+      "id": "uq-billings-crimmigration-2026",
+      "date": "2026-02-04",
+      "kind": "academic",
+      "tag": "detention",
+      "org": "TC Beirne School of Law, University of Queensland (Oxford Border Criminologies blog)",
+      "author": "Peter Billings",
+      "url": "https://blogs.law.ox.ac.uk/border-criminologies-blog/blog-post/2026/02/crimmigration-control-australias-overregulation",
+      "title": {
+        "vi": "Kiểm soát 'hình sự hóa di trú': Úc quản lý quá mức người không có quốc tịch",
+        "en": "Crimmigration control: Australia's (over)regulation of unwanted non-citizens",
+        "zh": "刑事移民管控：澳洲对不受欢迎非公民的（过度）规管"
+      },
+      "summary": {
+        "vi": [
+          "Billings lần theo chuỗi án Tòa Tối cao: NZYQ (2023) cấm giam vô thời hạn khi không thể trục xuất, YBFZ (2024) coi giới nghiêm và vòng đeo điện tử là trừng phạt, ASF17 (2024) cho phép giam người từ chối hợp tác. Sau mỗi phán quyết, chính phủ vội ra luật mới: điều kiện visa kèm tội hình sự có án tù bắt buộc, lệnh an toàn cộng đồng, và thỏa thuận nước thứ ba như Nauru.",
+          "Ông cho rằng đây là kiểu 'crimmigration' mở rộng nhất, trộn luật hình sự với luật di trú. Làm luật nhanh để lách phán quyết sẽ kéo theo vòng kiện tụng mới và đặt ra câu hỏi lớn về tính tương xứng."
+        ],
+        "en": [
+          "Billings traces the High Court line from NZYQ (2023, no indefinite detention where removal is not practicable) through YBFZ (2024, curfew and ankle monitoring held punitive) to ASF17 (2024, detention allowed where a person refuses to cooperate). Each ruling drew rushed legislation: visa conditions backed by mandatory-minimum offences, community safety orders and third-country arrangements such as Nauru.",
+          "He calls this crimmigration control at its most expansive. Legislating quickly to get around unwelcome rulings, he warns, fuels fresh litigation and raises serious proportionality concerns."
+        ],
+        "zh": [
+          "Billings梳理了高等法院系列判例：NZYQ（2023，无法遣返时不得无限期拘留）、YBFZ（2024，宵禁和电子脚环被认定为惩罚性）、ASF17（2024，拒不配合遣返者可被拘留）。每次判决后政府都仓促立法：以强制最低刑罚支撑的签证条件、社区安全令以及与瑙鲁等第三国的安排。",
+          "他认为这是最广泛形式的“刑事移民”管控。为规避不利判决而快速立法，会引发新一轮诉讼并带来严重的比例原则问题。"
+        ]
+      },
+      "why": {
+        "vi": "Án NZYQ, YBFZ, ASF17 là kiến thức nền cho môn giam giữ và hủy visa (s501); bài này tóm gọn cả chuỗi phản ứng lập pháp.",
+        "en": "NZYQ, YBFZ and ASF17 are core reading for detention and s501 cancellation; this piece maps the whole legislative response in one place.",
+        "zh": "NZYQ、YBFZ和ASF17是拘留及第501条取消签证课程的核心内容；本文一次性梳理了整个立法回应。"
+      }
+    },
+    {
+      "id": "flinders-foley-labour-migration-2026",
+      "date": "2026-08-11",
+      "kind": "academic",
+      "tag": "skilled",
+      "org": "Jeff Bleich Centre, Flinders University",
+      "author": "Dr Emily Foley",
+      "url": "https://news.flinders.edu.au/blog/2026/08/11/migration-reforms-at-a-crossroads/",
+      "title": {
+        "vi": "Cải cách di trú ở ngã ba đường",
+        "en": "Migration reforms at a crossroads",
+        "zh": "处于十字路口的移民改革"
+      },
+      "summary": {
+        "vi": [
+          "Dr Emily Foley xem lại tài liệu của Đảng Lao động, phát biểu bộ trưởng và thông báo của Bộ về lao động tạm trú giai đoạn 2022–2025 (đăng trên Australian Journal of Political Science). Lúc đầu các cải cách đi theo hướng bảo vệ người lao động: chống bóc lột, mở thêm đường lên PR, nâng lương sàn cho lao động tay nghề, đưa công đoàn vào giám sát labour agreement.",
+          "Nhưng khi di trú thành vấn đề nhạy cảm về bầu cử, trọng tâm chuyển sang nhà ở, an ninh biên giới và 'bền vững', và chính phủ lùi lại dưới áp lực One Nation và dư luận. Foley gọi đây là thế khó chung của các đảng dân chủ xã hội: giữ cam kết với người nhập cư hay siết lại."
+        ],
+        "en": [
+          "Dr Emily Foley analysed Labor documents, ministerial statements and departmental notices on temporary labour migration from 2022 to 2025 (published in the Australian Journal of Political Science). Early reforms leaned social democratic: tackling exploitation, widening PR pathways, lifting skilled migrant wage floors and giving unions a role via labour agreements.",
+          "As migration became electorally sensitive, the focus shifted to housing, border security and sustainability, and the government retreated under pressure from One Nation and public opinion. Foley frames this as a classic social democratic dilemma: keep migrant protections or turn restrictive."
+        ],
+        "zh": [
+          "Emily Foley博士分析了2022至2025年工党关于临时劳务移民的文件、部长声明和部门通知（发表于《澳大利亚政治科学杂志》）。早期改革偏向社会民主路线：打击剥削、扩大永居途径、提高技术移民工资门槛，并通过劳工协议让工会参与监督。",
+          "随着移民成为选举敏感议题，重点转向住房、边境安全和“可持续性”，政府在一国党和舆论压力下大幅后退。Foley认为这是社会民主政党的典型困境：坚持保护移民，还是转向收紧。"
+        ]
+      },
+      "why": {
+        "vi": "Giúp hiểu bối cảnh chính sách đằng sau các thay đổi visa 482/SID, lương sàn CSIT và labour agreement mà đại lý di trú gặp hằng ngày.",
+        "en": "Explains the policy backdrop to the 482/SID, CSIT and labour agreement changes agents deal with daily.",
+        "zh": "有助理解482/SID签证、CSIT工资门槛和劳工协议变化背后的政策背景。"
+      }
+    },
+    {
+      "id": "lsnsw-art-judicial-review-bill-2026",
+      "date": "2026-07-13",
+      "kind": "peak_body",
+      "tag": "review",
+      "org": "Law Society of NSW",
+      "author": "Ronan MacSweeney (President)",
+      "url": "https://www.lawsociety.com.au/sites/default/files/2026-09/Ltr%20to%20LCA%20-%20Administrative%20and%20Judicial%20Review%20Legislation%20Amendment%20Bill%202026%20%28Cth%29%20-%2013.7.26_Redacted.pdf",
+      "title": {
+        "vi": "Góp ý Dự luật sửa đổi Xem xét hành chính và tư pháp 2026",
+        "en": "Administrative and Judicial Review Legislation Amendment Bill 2026 (Cth)",
+        "zh": "《2026年行政与司法审查立法修正案》意见"
+      },
+      "summary": {
+        "vi": [
+          "Hội Luật sư NSW gửi Law Council ý kiến về dự luật sửa đổi quy trình của ART. Hội phản đối việc cho registrar quyền bác đơn vì 'không có triển vọng thành công hợp lý' khi luật không có tiêu chí rõ ràng, vì người xin bảo hộ thường khó trình bày lý do bằng văn bản và có thể mất cơ hội được nghe. Hội đề nghị phải hỏi ý kiến Senior Member và cho đương đơn phản hồi trước.",
+          "Hội cũng lo mẫu đơn bắt buộc quá chi tiết cho hồ sơ theo Migration Act sẽ cản trở tiếp cận; muốn lý do miệng chỉ dùng khi đương đơn thắng; và phản đối việc tự động bác đơn khi không xác minh được danh tính, vì có người không thể có giấy tờ."
+        ],
+        "en": [
+          "The Law Society of NSW wrote to the Law Council on the Bill changing ART procedure. It opposes letting registrars dismiss applications with 'no reasonable prospects of success' without statutory criteria, since protection applicants often struggle to put claims in writing and could lose a hearing. It wants a Senior Member consulted and the applicant given a chance to respond first.",
+          "It also warns that prescriptive approved forms for Migration Act reviews could block access, prefers oral reasons only where the applicant succeeds, and rejects mandatory dismissal for failed identity checks because some applicants cannot obtain documents."
+        ],
+        "zh": [
+          "新南威尔士州律师协会就修改行政审查庭（ART）程序的法案致函澳大利亚律师理事会。协会反对在缺乏法定标准的情况下，允许登记官以“无合理胜诉前景”为由驳回申请，因为保护签证申请人往往难以书面陈述理由，可能失去听证机会。协会建议先征询高级成员意见并让申请人回应。",
+          "协会还担心移民法复审的强制表格过于繁琐、妨碍申请；主张仅在申请人胜诉时才可口头说明理由；并反对因身份核实失败而强制驳回，因为部分申请人根本无法取得证件。"
+        ]
+      },
+      "why": {
+        "vi": "Ảnh hưởng trực tiếp đến cách đại lý chuẩn bị hồ sơ kháng cáo lên ART, nhất là hồ sơ bảo hộ.",
+        "en": "Directly affects how agents prepare ART review applications, especially protection cases.",
+        "zh": "直接影响代理人准备ART复审申请的方式，尤其是保护签证案件。"
+      }
+    },
+    {
+      "id": "lowy-fathana-migration-dilemma-2026",
+      "date": "2026-09-29",
+      "kind": "think_tank",
+      "tag": "student",
+      "org": "Lowy Institute – The Interpreter",
+      "author": "Asst Prof Hangga Fathana (Universitas Islam Indonesia)",
+      "url": "https://www.lowyinstitute.org/the-interpreter/australia-s-migration-dilemma-short-term-pressures-long-term-costs",
+      "title": {
+        "vi": "Thế khó di trú của Úc: áp lực ngắn hạn, cái giá dài hạn",
+        "en": "Australia's migration dilemma: short-term pressures, long-term costs",
+        "zh": "澳大利亚的移民困境：短期压力，长期代价"
+      },
+      "summary": {
+        "vi": [
+          "Tác giả cho rằng các quy định di trú mới của Úc có sửa những điểm yếu thật, nhưng chủ yếu do áp lực chính trị muốn tỏ ra 'kiểm soát'. Ông đối chiếu với Intergenerational Report 2026, vốn coi di trú là động lực dân số và kinh tế, và hỏi liệu các hạn chế ngắn hạn có hợp với nhu cầu dài hạn.",
+          "Điều kiện visa riêng cho sinh viên Đông Nam Á được ghi nhận, nhưng không bù được thông điệp chung. Các trường đại học chịu thiệt vì lập kế hoạch nhiều năm mà chính sách đổi liên tục; ông đề nghị theo dõi minh bạch, tham vấn các trường và sẵn sàng điều chỉnh."
+        ],
+        "en": [
+          "The author argues Australia's new migration rules fix real weaknesses but are driven mainly by political pressure to look in control. He contrasts them with the 2026 Intergenerational Report, which treats migration as central to population and economic growth, and asks whether short-term limits fit long-term needs.",
+          "He credits special visa settings for Southeast Asian students but says they don't offset the wider message. Universities pay the price because they plan years ahead while policy keeps shifting; he calls for transparent monitoring, consultation with universities and willingness to adjust."
+        ],
+        "zh": [
+          "作者认为，澳大利亚的新移民规定确实修补了一些漏洞，但主要出于展示“掌控”的政治压力。他将其与把移民视为人口和经济增长核心的《2026年代际报告》对照，质疑短期限制是否符合长期需要。",
+          "他肯定了针对东南亚学生的特殊签证安排，但认为不足以抵消整体信号。大学因需提前多年规划而在频繁的政策变动中受损；他呼吁透明监测、与大学协商并适时调整。"
+        ]
+      },
+      "why": {
+        "vi": "Giúp tư vấn khách du học (visa 500/485) hiểu vì sao chính sách sinh viên thay đổi liên tục.",
+        "en": "Helps agents advising student (500/485) clients understand why student settings keep changing.",
+        "zh": "帮助为留学（500/485）客户提供咨询的代理人理解学生政策为何频繁变动。"
+      }
+    },
+    {
+      "id": "wsu-phillips-athletes-bans-2026",
+      "date": "2026-03-11",
+      "kind": "academic",
+      "tag": "humanitarian",
+      "org": "Western Sydney University (via The Conversation)",
+      "author": "Dr Melissa Phillips (School of Social Sciences, WSU)",
+      "url": "https://www.westernsydney.edu.au/news-centre/stories/2026/help-for-athletes-bans-for-others-unpacking-australias-complex-chaotic-migration-developments",
+      "title": {
+        "vi": "Giúp vận động viên, cấm người khác: gỡ rối các diễn biến di trú phức tạp của Úc",
+        "en": "Help for athletes, bans for others: unpacking Australia's complex, chaotic migration developments",
+        "zh": "帮助运动员、禁止他人：解析澳大利亚复杂混乱的移民动态"
+      },
+      "summary": {
+        "vi": [
+          "Bài viết đặt cạnh nhau hai quyết định gần như cùng lúc: cấp visa nhân đạo cho các cầu thủ bóng đá nữ Iran có nguy cơ bị trừng phạt, và dự luật cho Bộ trưởng Nội vụ quyền chặn người giữ visa tạm trú từ các nước bị chỉ định vào Úc, kể cả khi visa còn hiệu lực.",
+          "Tác giả cho rằng cách làm ứng biến tạo ra kết quả không đồng đều, ảnh hưởng cả sinh viên đã đóng phí, trong khi nhiều người Iran trong nhóm hồ sơ tồn đọng vẫn chờ lâu. Bà kêu gọi chính sách minh bạch, áp dụng công bằng."
+        ],
+        "en": [
+          "The piece sets two near-simultaneous decisions side by side: humanitarian visas for Iranian women footballers at risk of punishment, and a bill letting the Home Affairs Minister bar temporary visa holders from designated countries even with valid visas.",
+          "The author argues improvised decision-making produces uneven outcomes, hitting students who have already paid fees while many Iranians in the legacy caseload still wait. She calls for transparent, equitably applied policy."
+        ],
+        "zh": [
+          "文章对比了几乎同时作出的两项决定：向面临惩罚风险的伊朗女足球员发放人道签证，以及一项允许内政部长禁止指定国家临时签证持有人入境（即使签证有效）的法案。",
+          "作者认为临时拼凑的决策导致结果不均，已缴费的学生受到影响，而许多“遗留案件”中的伊朗人仍在漫长等待。她呼吁透明、公平适用的政策。"
+        ]
+      },
+      "why": {
+        "vi": "Giúp hiểu rủi ro chính sách cấm theo quốc tịch với khách visa tạm trú và hồ sơ bảo hộ.",
+        "en": "Shows the risk of nationality-based entry bars for temporary-visa and protection clients.",
+        "zh": "帮助了解按国籍禁止入境的政策对临时签证及保护签证客户的风险。"
+      }
+    },
+    {
+      "id": "acu-jones-five-myths-2026",
+      "date": "2026-07-01",
+      "kind": "academic",
+      "tag": "review",
+      "org": "Thomas More Law School, Australian Catholic University (via The Conversation)",
+      "author": "Louisa Jones (Lecturer & Discipline Lead, Migration, ACU)",
+      "url": "https://www.acu.edu.au/about-acu/news/2026/july/how-does-australias-migration-system-actually-work-5-common-myths-busted",
+      "title": {
+        "vi": "Hệ thống di trú Úc thực sự vận hành ra sao? Bác bỏ 5 lầm tưởng phổ biến",
+        "en": "How does Australia's migration system actually work? 5 common myths busted",
+        "zh": "澳大利亚移民体系究竟如何运作？破解5个常见误解"
+      },
+      "summary": {
+        "vi": [
+          "Giảng viên luật di trú giải thích rằng visa không dễ xin: mỗi diện có tiêu chí chặt, bảo lãnh gia đình chỉ cho người thân trực hệ, và nộp đơn bảo hộ là quyền nhưng tỉ lệ cấp chỉ khoảng 16% (4/2026).",
+          "Bà cũng chỉ ra Úc rất nghiêm về nhân thân (37.033 visa bị huỷ năm 2024–25), và người di cư đóng góp tài chính ròng, đóng thuế, phần lớn không được hưởng Medicare hay Centrelink khi chưa có thường trú."
+        ],
+        "en": [
+          "A migration law lecturer explains that visas are not easy to get: every stream has strict criteria, family sponsorship is limited to close relatives, and while seeking protection is a right, the grant rate was about 16% in April 2026.",
+          "She also shows Australia is strict on character (37,033 cancellations in 2024–25), and that migrants make a net fiscal contribution, pay tax and mostly lack Medicare or Centrelink access before permanent residency."
+        ],
+        "zh": [
+          "移民法讲师指出签证并不容易获得：各类别标准严格，家庭担保仅限近亲；申请保护是权利，但2026年4月批准率仅约16%。",
+          "她还说明澳洲品行审查严格（2024–25年取消37,033个签证），移民对财政有净贡献、需纳税，且多数在获得永居前无法享受Medicare或Centrelink。"
+        ]
+      },
+      "why": {
+        "vi": "Tài liệu dễ dùng để giải thích cho khách và cộng đồng những hiểu lầm cơ bản về visa.",
+        "en": "Handy material to correct basic visa misconceptions with clients and community.",
+        "zh": "便于向客户和社区纠正关于签证的基本误解。"
+      }
+    },
+    {
+      "id": "vu-mitchell-student-rules-2026",
+      "date": "2026-09-18",
+      "kind": "academic",
+      "tag": "student",
+      "org": "Mitchell Institute, Victoria University (via The Conversation)",
+      "author": "Prof Peter Hurley; Melinda Hildebrandt",
+      "url": "https://www.vu.edu.au/about-vu/news-events/news/life-just-got-tougher-for-international-students-under-new-visa-rules-why-is-this-group-being",
+      "title": {
+        "vi": "Du học sinh gặp khó hơn với quy định visa mới: vì sao nhóm này bị nhắm tới?",
+        "en": "Life just got tougher for international students under new visa rules. Why is this group being targeted?",
+        "zh": "新签证规定令国际学生处境更难：为何这一群体成为目标？"
+      },
+      "summary": {
+        "vi": [
+          "Quy định mới hạn chế du học sinh đưa người thân theo và chặn việc chuyển khoá để kéo dài thời gian ở lại. Chính phủ coi đây là cách giảm di cư ròng; tác giả thấy đây là bước tiếp theo trong nhiều năm thu hẹp số sinh viên, sau phí visa cao và xử lý chậm.",
+          "Tỉ lệ từ chối visa du học đang ở mức kỷ lục. Tác giả cảnh báo cắt sâu sẽ ảnh hưởng đại học và các ngành như khách sạn, chăm sóc người già, và đề nghị một tầm nhìn rõ ràng nối giáo dục, kỹ năng và di trú."
+        ],
+        "en": [
+          "New rules restrict students bringing family members and curb course-hopping to extend stays. The government frames this as cutting net overseas migration; the authors see it as the latest step in a multi-year squeeze after higher fees and slower processing.",
+          "Student visa refusal rates are at record highs. The authors warn deep cuts would hurt universities and sectors like hospitality and aged care, and call for a clear vision linking education, skills and migration."
+        ],
+        "zh": [
+          "新规限制学生携带家属，并遏制以换课延长逗留。政府称此举为降低净海外移民；作者认为这是继提高签证费、放缓审理之后多年收紧的又一步。",
+          "学生签证拒签率创历史新高。作者警告大幅削减将冲击大学及酒店、养老等行业，呼吁建立连接教育、技能与移民的清晰愿景。"
+        ]
+      },
+      "why": {
+        "vi": "Cập nhật trực tiếp cho tư vấn visa 500 kèm người phụ thuộc và chuyển khoá.",
+        "en": "Directly relevant when advising 500 applicants with dependants or course changes.",
+        "zh": "与为带家属或换课的500签证申请人提供咨询直接相关。"
+      }
+    },
+    {
+      "id": "mia-humanitarian-2026-27",
+      "date": "2026-04-20",
+      "kind": "peak_body",
+      "tag": "humanitarian",
+      "org": "Migration Institute of Australia",
+      "author": "Peter van Vliet (CEO, MIA)",
+      "url": "https://mia.org.au/common/Uploaded files/Web/Public Resources/Submissions/2026/MIA-Submission-Humanitarian-Prog-2026-27-20-Apr-2026.pdf",
+      "title": {
+        "vi": "Đệ trình của MIA về Chương trình Nhân đạo 2026-27",
+        "en": "MIA submission on Australia's Humanitarian Program 2026-27",
+        "zh": "澳大利亚移民协会关于2026-27人道主义计划的意见书"
+      },
+      "summary": {
+        "vi": [
+          "MIA đề nghị nâng Chương trình Nhân đạo lên ít nhất 27.000 suất, chia sẻ trách nhiệm khu vực châu Á–Thái Bình Dương, và gỡ lệnh cấm tái định cư vĩnh viễn với một số người tị nạn ở Indonesia.",
+          "Về đoàn tụ gia đình, MIA đề xuất giảm hoặc trả góp phí visa, mở rộng định nghĩa gia đình, bỏ yêu cầu học toàn thời gian với visa Con. Skilled Refugee Pilot và lộ trình cho sinh viên tị nạn nên được làm vĩnh viễn, với ưu đãi lương 15% cho vùng regional."
+        ],
+        "en": [
+          "The MIA asks for at least 27,000 humanitarian places, a regional burden-sharing framework in the Asia-Pacific, and removal of the permanent resettlement bar on some refugees in Indonesia.",
+          "On family reunion it proposes fee concessions or instalments, a broader family definition and dropping the full-time study rule for Child visas. It wants the Skilled Refugee Pilot and refugee student pathway made permanent, with 15% salary concessions for regional roles."
+        ],
+        "zh": [
+          "移民协会建议人道主义名额至少增至27,000个，建立亚太区域责任分担机制，并取消对部分印尼难民的永久安置禁令。",
+          "在家庭团聚方面，建议减免或分期支付签证费、扩大家庭定义、取消子女签证的全日制学习要求，并将技术难民试点和难民学生通道永久化，偏远地区岗位工资优惠提高至15%。"
+        ]
+      },
+      "why": {
+        "vi": "Cho thấy quan điểm của hiệp hội nghề nghiệp về diện nhân đạo và bảo lãnh gia đình.",
+        "en": "Shows the profession's peak body position on humanitarian and family pathways.",
+        "zh": "展示行业协会对人道与家庭类别的立场。"
+      }
+    },
+    {
+      "id": "hrw-arrival-control-bill-2026",
+      "date": "2026-03-12",
+      "kind": "peak_body",
+      "tag": "humanitarian",
+      "org": "Human Rights Watch",
+      "author": "Annabel Hennessy (Australia Researcher, HRW)",
+      "url": "https://www.hrw.org/news/2026/03/12/australias-cynical-and-cruel-bill-to-suspend-temporary-visas-0",
+      "title": {
+        "vi": "Dự luật “tàn nhẫn” cho phép đình chỉ visa tạm trú của Úc",
+        "en": "Australia's cynical and cruel bill to suspend temporary visas",
+        "zh": "澳大利亚暂停临时签证的“冷酷”法案"
+      },
+      "summary": {
+        "vi": [
+          "HRW phân tích Migration Amendment (2026 Measures No. 1) Bill 2026: Bộ trưởng Nội vụ có thể ra “arrival control determination”, chặn người từ một khu vực được chỉ định nhập cảnh bằng visa tạm trú như du lịch, du học hay thể thao, và đóng băng cả visa đang có, kể cả khi người đó đang quá cảnh.",
+          "Tổ chức này cho rằng dự luật được đưa ra không tham vấn ngành di trú, mở rộng thêm quyền lực của bộ trưởng mà ít bị giám sát, và loại trừ người xin tị nạn từng vào Úc bằng visa khác. HRW kêu gọi mở rộng các con đường an toàn, hợp pháp thay vì đóng cửa."
+        ],
+        "en": [
+          "HRW examines the Migration Amendment (2026 Measures No. 1) Bill 2026, which lets the Home Affairs Minister make an 'arrival control determination' barring people from a designated region from entering on temporary visas such as visitor, student or sports visas, and freezing visas already held, even mid-transit.",
+          "It argues the bill was introduced without sector consultation, adds to a pattern of broad ministerial power with little scrutiny, and leaves out asylum seekers who first arrived on other visas. HRW urges wider safe and legal pathways instead."
+        ],
+        "zh": [
+          "人权观察分析了《2026年移民修正（第1号措施）法案》：内政部长可发布“入境管控决定”，禁止指定地区人员持旅游、学生或体育等临时签证入境，并冻结已持有的签证，即使当事人正在转机途中。",
+          "该组织认为法案未经业界咨询，延续了赋予部长广泛权力而缺乏监督的做法，并把先持其他签证入境的寻求庇护者排除在外。人权观察呼吁扩大安全、合法的途径。"
+        ]
+      },
+      "why": {
+        "vi": "Cho thấy rủi ro mới với người giữ visa tạm trú từ các khu vực bất ổn.",
+        "en": "Shows a new risk for temporary visa holders from unstable regions.",
+        "zh": "揭示来自不稳定地区的临时签证持有人面临的新风险。"
+      }
+    },
+    {
+      "id": "lawsociety-nsw-arc-migration-inquiry",
+      "date": "2026-02-06",
+      "kind": "peak_body",
+      "tag": "review",
+      "org": "Law Society of NSW",
+      "author": "Ronan MacSweeney (President, Law Society of NSW)",
+      "url": "https://www.lawsociety.com.au/sites/default/files/2026-09/Ltr%20to%20LCA%20-%20ARC%20Migration%20Inquiry%20-%206.2.26_redacted.pdf",
+      "title": {
+        "vi": "Góp ý của Law Society NSW cho Cuộc điều tra Di trú của Hội đồng Xét lại Hành chính (ARC)",
+        "en": "Law Society of NSW input to the Administrative Review Council Migration Inquiry",
+        "zh": "新州律师协会对行政复审委员会移民调查的意见"
+      },
+      "summary": {
+        "vi": [
+          "Trong thư gửi Law Council, Law Society NSW chỉ ra tỷ lệ quyết định bị Tribunal đảo ngược cao, nhất là ở khâu đánh giá nhân thân (character), và đề nghị Bộ Nội vụ cải thiện đào tạo, xử lý nhanh hồ sơ mạnh, đưa thông tin bất lợi trực tiếp cho đương đơn thay vì qua FOI.",
+          "Hội chỉ ủng hộ xét lại nội bộ cho các vấn đề khách quan, phản đối thay thế xét lại độc lập. Với ART, hội đề xuất nới thời hạn 9 ngày nộp đơn theo s500, nới hạn 84 ngày ra quyết định, cho phép gia hạn trong trường hợp đặc biệt, và có thông dịch viên, thành viên phù hợp giới tính."
+        ],
+        "en": [
+          "Writing to the Law Council, the Law Society of NSW points to high tribunal set-aside rates, especially in character cases, and asks Home Affairs to improve training, fast-track strong applications and give adverse information directly rather than via FOI.",
+          "It backs internal review only for objective matters and opposes replacing independent merits review. For the ART it proposes extending the nine-day s500 filing period, relaxing the 84-day decision limit, allowing extensions in exceptional cases, and providing gender-appropriate interpreters and members."
+        ],
+        "zh": [
+          "新州律师协会致函澳大利亚律师理事会，指出审裁处撤销原决定的比例很高，品格评估尤甚，建议内政部加强培训、快速处理优质申请，并直接而非通过信息自由申请提供不利信息。",
+          "协会只支持对客观事项进行内部复审，反对取代独立的实体复审。对行政复审审裁处，建议延长第500条9天的申请期限、放宽84天决定期限、在特殊情况下允许延期，并提供性别合适的口译员和成员。"
+        ]
+      },
+      "why": {
+        "vi": "Liên quan trực tiếp đến thời hạn và thủ tục kháng cáo tại ART mà người hành nghề cần nắm.",
+        "en": "Bears directly on ART deadlines and procedure that practitioners must track.",
+        "zh": "直接关系到从业者需掌握的审裁处期限和程序。"
+      }
+    }
+  ]
 }
