@@ -543,6 +543,72 @@
         "en": "Bears directly on ART deadlines and procedure that practitioners must track.",
         "zh": "直接关系到从业者需掌握的审裁处期限和程序。"
       }
+    },
+    {
+      "id": "compas-gamlen-mcdonald-net-migration-temporary",
+      "date": "2026-04-13",
+      "kind": "academic",
+      "tag": "skilled",
+      "org": "COMPAS, University of Oxford / ANU Migration Hub",
+      "author": "Alan Gamlen (Director, ANU Migration Hub) & Emeritus Prof. Peter McDonald",
+      "url": "https://www.compas.ox.ac.uk/article/why-net-migration-targets-wont-solve-australias-temporary-migration-problem",
+      "title": {
+        "vi": "Vì sao chỉ tiêu di cư ròng không giải quyết được bài toán di cư tạm trú của Úc",
+        "en": "Why net migration targets won't solve Australia's temporary migration problem",
+        "zh": "为何净移民目标无法解决澳大利亚的临时移民问题"
+      },
+      "summary": {
+        "vi": [
+          "Hai tác giả cho rằng con số di cư ròng (NOM) chỉ là kết quả kế toán, gộp cả người thường trú, tạm trú và công dân, nên không phải là công cụ chính sách. Vấn đề thật là số người tạm trú (du học sinh, working holiday, lao động tay nghề tạm thời) ngày càng lớn.",
+          "Họ đề xuất cân bằng dòng người tạm trú vào với số người được chuyển lên thường trú mỗi năm; muốn giảm số tạm trú thì số chuyển đổi phải cao hơn dòng vào trong một thời gian. Canada được nêu như mô hình tham khảo một phần."
+        ],
+        "en": [
+          "The authors argue net overseas migration (NOM) is an accounting outcome mixing permanent, temporary and citizen movements, not a policy lever. The real issue is the large and growing stock of temporary residents such as students, working holiday makers and temporary skilled workers.",
+          "They propose matching temporary net inflows to the number of temporary residents allowed to move to permanent residence each year; shrinking the temporary stock needs conversions to exceed inflows for a while. Canada is cited as a partial model."
+        ],
+        "zh": [
+          "作者认为净海外移民(NOM)只是统计结果，混合了永久、临时和公民的流动，并非政策工具。真正的问题是学生、打工度假者和临时技术工人等临时居民规模不断扩大。",
+          "他们建议让临时居民净流入与每年获准转为永居的人数相匹配；若要减少临时居民存量，一段时间内转永居人数须超过流入。加拿大被视为部分可参考的模式。"
+        ]
+      },
+      "why": {
+        "vi": "Có thể ảnh hưởng đến số suất chuyển từ visa tạm trú (482, 485, du học) lên thường trú.",
+        "en": "Could shape how many temporary visa holders (482, 485, students) get a path to permanent residence.",
+        "zh": "可能影响临时签证持有人(482、485、学生)转永居的名额。"
+      }
+    },
+    {
+      "id": "monash-intl-students-migration-churn",
+      "date": "2026-10-09",
+      "kind": "academic",
+      "tag": "student",
+      "org": "Monash University (via The Conversation / The Jakarta Post)",
+      "author": "Professor of higher education policy, Monash University",
+      "url": "https://www.thejakartapost.com/opinion/2026/10/09/international-students-face-australias-migration-churn",
+      "title": {
+        "vi": "Du học sinh quốc tế trước vòng xoáy chính sách di trú của Úc",
+        "en": "International students face Australia's migration churn",
+        "zh": "国际学生面对澳大利亚移民政策的频繁变动"
+      },
+      "summary": {
+        "vi": [
+          "Bài phân tích ba đề xuất của Liên minh đối lập (6/10): hạn chế visa cho vợ/chồng, con của du học sinh, buộc nộp đơn visa tạm trú lần hai từ nước ngoài, và bỏ visa tốt nghiệp tạm thời (485), thay bằng visa chuyển tiếp hẹp cho tiến sĩ, ngành y tế, giáo dục và trường vùng.",
+          "Tác giả nhận định dù đảng nào cầm quyền, số du học sinh sẽ giảm; các trường phụ thuộc thị trường Ấn Độ, Nepal bị ảnh hưởng nặng nhất. Ngành giáo dục cần luật lệ ổn định sau ba năm thay đổi liên tục."
+        ],
+        "en": [
+          "The piece analyses three Coalition proposals from 6 October: limiting visas for students' partners and children, requiring second temporary visa applications to be lodged offshore, and abolishing the temporary graduate (485) visa in favour of a narrow transitional visa for PhD, health, education and regional graduates.",
+          "The author expects student numbers to fall whoever governs, with universities reliant on India and Nepal hit hardest, and argues the sector deserves stable rules after three years of constant change."
+        ],
+        "zh": [
+          "文章分析了反对党联盟10月6日提出的三项政策：限制学生配偶及子女签证、要求第二次临时签证须在境外申请，以及取消485临时毕业生签证，改为仅限博士、医疗、教育和偏远地区毕业生的过渡签证。",
+          "作者认为无论哪党执政，国际学生人数都会下降，依赖印度和尼泊尔市场的大学受冲击最大；经历三年频繁变动后，行业需要稳定的规则。"
+        ]
+      },
+      "why": {
+        "vi": "Nếu Liên minh thắng cử, du học sinh có thể mất visa 485 và không được gia hạn visa trong nước Úc.",
+        "en": "If the Coalition wins, students could lose the 485 visa and onshore visa renewals.",
+        "zh": "若联盟胜选，学生可能失去485签证及境内续签资格。"
+      }
     }
   ]
 }
