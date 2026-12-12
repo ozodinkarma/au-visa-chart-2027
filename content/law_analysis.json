@@ -609,6 +609,39 @@
         "en": "If the Coalition wins, students could lose the 485 visa and onshore visa renewals.",
         "zh": "若联盟胜选，学生可能失去485签证及境内续签资格。"
       }
+    },
+    {
+      "id": "rli-stump-externalisation-2026",
+      "date": "2026-06-23",
+      "kind": "academic",
+      "tag": "humanitarian",
+      "org": "UNSW Kaldor Centre (via Refugee Law Initiative Blog)",
+      "author": "Charlotte Stump, PhD researcher, Kaldor Centre",
+      "url": "https://rli.blogs.sas.ac.uk/2026/06/23/australias-long-history-of-externalisation/",
+      "title": {
+        "vi": "Lịch sử lâu dài của việc \"đẩy ra ngoài\" người tị nạn của Úc",
+        "en": "Australia's long history of externalisation",
+        "zh": "澳大利亚将难民问题外移的长期历史"
+      },
+      "summary": {
+        "vi": [
+          "Bài viết coi thỏa thuận năm 2025 đưa người tị nạn và người cần bảo vệ sang Nauru là bước mới nhất trong chuỗi chính sách xử lý ngoài khơi kéo dài từ 'Pacific Solution' 2001, qua Nauru, Papua New Guinea và các thử nghiệm với Malaysia, Đông Timor, Campuchia.",
+          "Tác giả nối phán quyết NZYQ (2023) với luật 2024 cho phép trục xuất sang nước thứ ba. Thỏa thuận Nauru dự kiến tốn 2,5 tỷ AUD, có nguy cơ gửi trả gián tiếp, chia cắt gia đình, thiếu công bằng thủ tục và vi phạm luật quốc tế."
+        ],
+        "en": [
+          "The post frames the 2025 deal to send refugees and people owed protection to Nauru as the latest step in an offshore pattern running from the 2001 Pacific Solution through Nauru and PNG and failed attempts with Malaysia, East Timor and Cambodia.",
+          "It links the 2023 NZYQ ruling to 2024 third-country removal laws, notes the Nauru deal's forecast A$2.5 billion cost, and warns of chain refoulement, family separation, lost procedural fairness and breaches of international law."
+        ],
+        "zh": [
+          "文章认为2025年将难民和需保护者送往瑙鲁的协议，是自2001年“太平洋方案”以来离岸处理模式的延续，涵盖瑙鲁、巴布亚新几内亚，以及与马来西亚、东帝汶、柬埔寨的失败尝试。",
+          "作者将2023年NZYQ案与2024年第三国遣返立法相联系，指出瑙鲁协议预计花费25亿澳元，并警告连锁遣返、家庭分离、程序公正缺失及违反国际法的风险。"
+        ]
+      },
+      "why": {
+        "vi": "Người không thể hồi hương (nhóm NZYQ) có thể bị chuyển sang nước thứ ba như Nauru.",
+        "en": "People who cannot be returned home (the NZYQ cohort) may be moved to third countries such as Nauru.",
+        "zh": "无法遣返原籍的人（NZYQ群体）可能被转移到瑙鲁等第三国。"
+      }
     }
   ]
 }
