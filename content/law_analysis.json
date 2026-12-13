@@ -642,6 +642,105 @@
         "en": "People who cannot be returned home (the NZYQ cohort) may be moved to third countries such as Nauru.",
         "zh": "无法遣返原籍的人（NZYQ群体）可能被转移到瑙鲁等第三国。"
       }
+    },
+    {
+      "id": "acu-jones-whm-2026",
+      "date": "2026-11-25",
+      "kind": "academic",
+      "tag": "regional",
+      "org": "Australian Catholic University (via The Conversation)",
+      "author": "Louisa Jones, Lecturer and Discipline Lead (Migration), Thomas More Law School, ACU",
+      "url": "https://www.acu.edu.au/about-acu/news/2026/november/australias-backpacker-visa-rules-are-changing-again-heres-how-the-new-system-will-work",
+      "title": {
+        "vi": "Luật visa working holiday lại thay đổi: hệ thống mới vận hành ra sao",
+        "en": "Australia's backpacker visa rules are changing again: how the new system will work",
+        "zh": "澳大利亚打工度假签证规则再次变化：新制度如何运作"
+      },
+      "summary": {
+        "vi": [
+          "Chính phủ bỏ ý tưởng bốc thăm cho visa working holiday và thay bằng 'Next Year Regional Work Guarantee': người xin (trừ công dân Anh) phải đăng ký quan tâm và được mời nộp, đăng ký từ tháng 12/2026, thư mời từ tháng 1/2027.",
+          "Suất năm thứ ba tăng lên 25.000, năm thứ hai giữ 45.000; từ 1/3/2027 phần lớn người xin năm hai phải làm 4 tháng ở vùng regional thay vì 3. Tác giả lo ngại thêm bridging visa kéo dài và cho rằng chương trình bỏ qua người có tay nghề như y tá, kỹ sư, giáo viên."
+        ],
+        "en": [
+          "The government dropped its ballot idea for working holiday visas in favour of a 'Next Year Regional Work Guarantee': applicants (except UK citizens) must register interest and be invited, with registrations from December 2026 and invitations from January 2027.",
+          "Third-year places rise to 25,000 and second-year places stay at 45,000; from 1 March 2027 most second-year applicants need four months of regional work, not three. The author warns of longer bridging visa waits and says skilled holders such as nurses, engineers and teachers are overlooked."
+        ],
+        "zh": [
+          "政府放弃打工度假签证抽签方案，改为“次年地区工作保障”：申请人（英国公民除外）需先登记意向并获邀请，2026年12月开始登记，2027年1月起发邀请。",
+          "第三年名额增至2.5万，第二年维持4.5万；自2027年3月1日起，多数第二年申请人须在地区工作4个月而非3个月。作者担心过桥签证等待时间更长，并认为护士、工程师、教师等技术人才被忽视。"
+        ]
+      },
+      "why": {
+        "vi": "Người đang hoặc sắp giữ visa 417/462 cần đăng ký đúng hạn và tính đủ 4 tháng làm việc regional.",
+        "en": "Current and future 417/462 holders must register on time and plan for four months of regional work.",
+        "zh": "现有及未来417/462签证持有人需按时登记，并安排满4个月的地区工作。"
+      }
+    },
+    {
+      "id": "rails-arrival-determination-2026",
+      "date": "2026-09-08",
+      "kind": "peak_body",
+      "tag": "compliance",
+      "org": "RAILS – Refugee and Immigration Legal Service (Queensland community legal centre)",
+      "author": "RAILS (no individual author named)",
+      "url": "https://www.rails.org.au/node/239",
+      "title": {
+        "vi": "Hiểu khung 'Arrival Determination' mới trong luật di trú Úc",
+        "en": "Understanding the new 'Arrival Determination' framework in Australian migration law",
+        "zh": "解读澳大利亚移民法中新的“入境决定”框架"
+      },
+      "summary": {
+        "vi": [
+          "Bài giải thích Migration Amendment (2026 Measures No. 1) Act 2026: Bộ trưởng được ra 'arrival determination' khi xung đột, thiên tai hay khủng hoảng kinh tế ở nước ngoài làm giảm khả năng người giữ visa tạm trú rời Úc đúng hạn. Mỗi quyết định kéo dài tối đa 6 tháng và có thể gia hạn.",
+          "Trong thời gian đó visa không bị huỷ nhưng không dùng để nhập cảnh; người giữ visa bảo vệ, vợ/chồng và con của công dân/PR, cha mẹ có con nhỏ ở Úc được miễn, người khác có thể xin 'permitted travel certificate'. Quyết định đầu tiên nhắm vào visa 600 cấp theo hộ chiếu Iran; RAILS phê phán việc nhắm theo quốc tịch."
+        ],
+        "en": [
+          "The post explains the Migration Amendment (2026 Measures No. 1) Act 2026, which lets the Minister make 'arrival determinations' when conflict, disaster or economic collapse abroad makes it less likely temporary visa holders will leave on time. Each lasts up to six months and can be renewed.",
+          "During a determination the visa is not cancelled but cannot be used to enter; protection visa holders, partners and children of citizens or PRs, and parents of young children in Australia are exempt, and others may seek a 'permitted travel certificate'. The first one targets subclass 600 visas on Iranian passports, which RAILS criticises as nationality-based."
+        ],
+        "zh": [
+          "文章解读《2026年移民修正（第1号措施）法》：当海外发生冲突、灾害或经济崩溃，使临时签证持有人按时离境的可能性降低时，部长可作出“入境决定”，每次最长6个月，可续期。",
+          "决定期间签证不被取消但不能用于入境；保护类签证持有人、公民或永久居民的配偶子女、以及在澳有未成年子女的父母获豁免，其他人可申请“许可旅行证明”。首个决定针对持伊朗护照的600签证，RAILS批评其以国籍为对象。"
+        ]
+      },
+      "why": {
+        "vi": "Người giữ visa tạm trú ở nước ngoài có thể bị chặn nhập cảnh dù visa vẫn còn hạn.",
+        "en": "Temporary visa holders who are offshore may be barred from entering even though their visa is still valid.",
+        "zh": "身在海外的临时签证持有人即使签证仍有效，也可能被禁止入境。"
+      }
+    },
+    {
+      "id": "lca-wolff-ilc-2026",
+      "date": "2026-03-19",
+      "kind": "peak_body",
+      "tag": "policy",
+      "org": "Law Council of Australia",
+      "author": "Tania Wolff, President, Law Council of Australia",
+      "url": "https://lawcouncil.au/media/speeches/2026-immigration-law-conference-opening-remarks",
+      "title": {
+        "vi": "Phát biểu khai mạc Hội nghị Luật Di trú 2026",
+        "en": "2026 Immigration Law Conference opening remarks",
+        "zh": "2026年移民法会议开幕致辞"
+      },
+      "summary": {
+        "vi": [
+          "Phát biểu tại Brisbane, Chủ tịch Law Council nhận xét thế giới kết nối hơn bao giờ hết nhưng cũng chia rẽ hơn, buộc các xã hội như Úc phải cân nhắc lại giữa cởi mở và an ninh.",
+          "Bà cho rằng luật di trú là nơi giao nhau của chính sách quốc gia, phẩm giá con người và pháp quyền; câu trả lời hiếm khi đơn giản và cần dựa trên bằng chứng, sự công bằng, lòng nhân ái và pháp quyền."
+        ],
+        "en": [
+          "Speaking in Brisbane, the Law Council President observed that the world is more connected yet more divided, pushing societies like Australia to rethink the balance between openness and security.",
+          "She described migration law as the meeting point of national policy, human dignity and the rule of law, where answers are rarely simple and should rest on evidence, fairness, compassion and the rule of law."
+        ],
+        "zh": [
+          "澳大利亚法律委员会主席在布里斯班致辞时指出，世界联系空前紧密却也更加分裂，促使澳大利亚等社会重新权衡开放与安全。",
+          "她认为移民法处于国家政策、人的尊严与法治的交汇点，答案很少简单，应以证据、公平、同情心和法治为基础。"
+        ]
+      },
+      "why": {
+        "vi": "Cho thấy lập trường của giới luật sư đỉnh cao trước loạt luật di trú siết chặt năm 2026.",
+        "en": "Shows where the legal profession's peak body stands as tougher 2026 migration laws arrive.",
+        "zh": "反映律师界最高机构对2026年收紧移民法的立场。"
+      }
     }
   ]
 }
