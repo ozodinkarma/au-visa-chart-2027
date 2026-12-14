@@ -26,6 +26,11 @@ P = {
  "game":    '<rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M7.5 11v3M6 12.5h3"/><circle cx="15.5" cy="11.5" r=".6"/><circle cx="17.5" cy="13.5" r=".6"/>',
  "case":    '<path d="M4 7.5h6l1.5 2H20v9.5H4z"/><circle cx="12.5" cy="14" r="2.6"/><path d="M14.4 15.9l2.1 2.1"/>',
  "comic":   '<rect x="3.5" y="4" width="17" height="16" rx="2.5"/><path d="M12 4v16M3.5 12h8.5"/><path d="M14.5 9.5h4l-1.2 1.6M14.8 15.5c1.2 1 2.6 1 3.7 0"/>',
+ "home":    '<path d="M4 11l8-6.5 8 6.5"/><path d="M6.5 9.5V20h11V9.5"/><path d="M10 20v-5h4v5"/>',
+ "chat":    '<path d="M4.5 6.5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H11l-4.5 3.5v-3.5h0a2 2 0 0 1-2-2z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/>',
+ "scale":   '<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-2.5 6a2.5 2.5 0 0 0 5 0zM19 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/>',
+ "lock":    '<rect x="5" y="10.5" width="14" height="9.5" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/><path d="M12 14.5v2"/>',
+ "clock":   '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
  "share":   '<path d="M12 3.5v11M8 7.5l4-4 4 4"/><path d="M6 11.5v7a1.5 1.5 0 0 0 1.5 1.5h9a1.5 1.5 0 0 0 1.5-1.5v-7"/>',
 }
 

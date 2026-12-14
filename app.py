@@ -255,7 +255,7 @@ import random
 import altair as alt
 import importlib
 import icons as _icons
-if "moon" not in _icons.P:  # Streamlit Cloud may keep an older icons module in memory after a push
+if "lock" not in _icons.P:  # Streamlit Cloud may keep an older icons module in memory after a push
     _icons = importlib.reload(_icons)
 svg = _icons.svg
 import calendar as _cal
@@ -528,18 +528,68 @@ div[data-testid="stExpander"],div[data-testid="stMetric"],div[data-testid="stSli
 header[data-testid="stHeader"],div[data-testid="stToolbar"],div[data-testid="stDecoration"],div[data-testid="stStatusWidget"],#MainMenu,footer{display:none!important;visibility:hidden!important}
 </style>""", unsafe_allow_html=True)
 
+
+st.markdown("""<style>
+/* ===== Floating, text-free UI (Liam 2026-12-14): navigation is icons only; names stay for screen readers + hover ===== */
+.sr{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+:root{--lift:0 1px 2px rgba(20,20,20,.06),0 8px 18px rgba(20,20,20,.08),0 22px 40px -12px rgba(20,20,20,.18)}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px) scale(.9)}to{opacity:1;transform:none}}
+.fhero{justify-content:center;margin:4px 0 6px}.fhero .cmp{width:110px!important;height:110px!important;filter:drop-shadow(0 14px 20px rgba(20,20,20,.18));animation:drift 6s ease-in-out infinite}
+.spring.float{display:flex!important;flex-wrap:wrap;justify-content:center;gap:22px 14px!important;margin:18px 0 8px!important;padding:18px 10px;border-radius:32px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.15));backdrop-filter:blur(10px);box-shadow:var(--lift)}
+.spring.float .app{flex:0 0 86px}@media (max-width:420px){.spring.float .app{flex:0 0 28%}}@media (min-width:820px){.spring.float{padding:26px 24px;gap:26px 22px!important}}
+.spring.float .app{animation:rise .55s cubic-bezier(.2,1.4,.4,1) both}
+.spring.float .app .ic{width:70px;height:70px;border-radius:24px!important;border:0!important;box-shadow:var(--lift)!important;animation:drift 5.5s ease-in-out infinite;
+ background:radial-gradient(120% 120% at 30% 20%,#fff 0%,var(--card) 55%,color-mix(in srgb,var(--a) 10%,var(--card)) 100%)!important;color:var(--a)!important}
+.spring.float .app:nth-child(2n) .ic{animation-delay:-1.4s}.spring.float .app:nth-child(3n) .ic{animation-delay:-2.7s}.spring.float .app:nth-child(5n) .ic{animation-delay:-4s}
+.spring.float .app:nth-child(2){animation-delay:.04s}.spring.float .app:nth-child(3){animation-delay:.08s}.spring.float .app:nth-child(4){animation-delay:.12s}.spring.float .app:nth-child(5){animation-delay:.16s}.spring.float .app:nth-child(6){animation-delay:.2s}.spring.float .app:nth-child(n+7){animation-delay:.24s}
+.spring.float .app:hover .ic,.spring.float .app:focus-visible .ic{animation-play-state:paused;transform:translateY(-8px) scale(1.08) rotate(-4deg);box-shadow:0 2px 4px rgba(20,20,20,.06),0 18px 34px -8px color-mix(in srgb,var(--a) 55%,transparent)!important}
+.spring.float .app:active .ic{transform:scale(.92)}
+.fhome{position:fixed;left:max(12px,env(safe-area-inset-left));top:max(12px,env(safe-area-inset-top));z-index:1002;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;
+ background:var(--card);color:var(--ink)!important;box-shadow:var(--lift);transition:transform .25s cubic-bezier(.2,1.6,.4,1);animation:rise .4s both}
+.fhome:hover{transform:translateY(-3px) scale(1.06)}.fhome:active{transform:scale(.92)}
+.ftitle{display:flex;justify-content:center;margin:10px 0 14px}
+.ftitle .fb{width:86px;height:86px;border-radius:30px;display:grid;place-items:center;color:var(--a);background:radial-gradient(120% 120% at 30% 20%,#fff 0%,var(--card) 55%,color-mix(in srgb,var(--a) 12%,var(--card)) 100%);
+ box-shadow:0 2px 4px rgba(20,20,20,.06),0 20px 38px -10px color-mix(in srgb,var(--a) 45%,transparent);animation:rise .5s cubic-bezier(.2,1.4,.4,1) both,drift 6s 1s ease-in-out infinite}
+.ltitle{text-align:center}
+/* every card floats */
+.card,.vcard,.fact,.story,.state,.q,.crit,.stp div,.art,.joke,.stat div,.consent,.tease,.gauge,div[data-testid="stExpander"],div[data-testid="stMetric"],div[data-testid="stSlider"]{border:0!important;box-shadow:var(--lift)!important;transition:transform .25s cubic-bezier(.2,1.4,.4,1),box-shadow .25s}
+.card:hover,.vcard:hover,.fact:hover,.art:hover,.q:hover,.stat div:hover{transform:translateY(-4px)}
+div[data-testid="stButton"] button,a[data-testid="stLinkButton"],div[data-testid="stDownloadButton"] button{border:0!important;box-shadow:var(--lift)!important;transition:transform .2s cubic-bezier(.2,1.6,.4,1)}
+div[data-testid="stButton"] button:hover,a[data-testid="stLinkButton"]:hover,div[data-testid="stDownloadButton"] button:hover{transform:translateY(-2px)}
+div[data-testid="stButton"] button:active{transform:scale(.95)}
+.st-key-vgrid button{box-shadow:var(--lift)!important;border:0!important;border-left:6px solid var(--a,var(--ink))!important}
+.st-key-aichat button{width:58px!important;height:58px!important;min-height:58px!important;padding:0!important;border-radius:50%!important;font-size:24px!important;animation:drift 5s ease-in-out infinite}
+.st-key-aichat button svg{display:none}
+.kp2{border:0!important;gap:10px}.kp2 div,.kp2 div+div{border:0!important;background:var(--card);border-radius:18px;padding:10px 12px!important;box-shadow:var(--lift)}
+.ffoot{display:flex;gap:16px;align-items:center;justify-content:center;border-top:0!important}.ffoot a,.ffoot span{display:inline-flex;align-items:center;gap:5px;text-decoration:none!important}
+.ffoot a{width:36px;height:36px;justify-content:center;border-radius:50%;background:var(--card);box-shadow:var(--lift)}
+.block-container{padding-top:20px!important}
+.st-key-langsw{position:fixed;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));z-index:1002;width:auto!important}
+.st-key-langsw div[data-baseweb="button-group"],.st-key-langsw [data-testid="stButtonGroup"]{background:var(--card);border-radius:999px;box-shadow:var(--lift);padding:4px}
+.st-key-langsw button{border:0!important;border-radius:999px!important;box-shadow:none!important;min-height:36px!important}
+.st-key-aichat [data-testid="stIconMaterial"],.st-key-aichat button [data-testid="stMarkdownContainer"]+div{display:none!important}
+@media (max-width:819px){.block-container{padding-top:64px!important}}
+@media (prefers-color-scheme: dark){
+ :root{--lift:0 1px 2px rgba(0,0,0,.5),0 10px 22px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.05)}
+ .spring.float{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02))}
+ .spring.float .app .ic,.ftitle .fb{background:radial-gradient(120% 120% at 30% 20%,#2a2a2a 0%,var(--card) 60%,color-mix(in srgb,var(--a) 18%,var(--card)) 100%)!important}
+}
+@media (prefers-reduced-motion: reduce){.spring.float .app .ic,.ftitle .fb,.fhero .cmp,.st-key-aichat button{animation:none!important}}
+</style>""", unsafe_allow_html=True)
+
 # ---------------------------------------------------------------- header
 page = st.session_state.get("page", "home")
-c1, c2 = st.columns([1, 2])
-with c2:
+with st.container(key="langsw"):  # floating flag switch, top-right
     new_lang = st.segmented_control("Language", list(LANGS), default=lang, format_func=LANGS.get, label_visibility="collapsed") or lang
     if new_lang != lang:
         st.session_state["lang"] = new_lang
         if st.query_params.get("lang"): st.query_params["lang"] = new_lang
         st.rerun()
-with c1:
-    if page != "home" and st.button("‹ " + u("home").replace("🏠 ", "")):
-        st.session_state["page"] = "home"; st.session_state["_qp_page"] = "home"; st.query_params.clear(); st.rerun()
+if True:
+    if page != "home":  # floating, text-free home bubble (label only for screen readers / hover)
+        _hl = esc(u("home").replace("🏠 ", ""))
+        st.markdown(f'<a class="fhome" href="?page=home&lang={lang}" target="_self" aria-label="{_hl}" title="{_hl}">{svg("home", 24, "currentColor", 1.8)}</a>', unsafe_allow_html=True)
 
 # background music: official YouTube IFrame API player (no download/re-hosting).
 # Plays exactly BGM_IDS in this order, looping, as one playlist (so Next/⏭ walks them). Only a 🎵 on/off
@@ -644,7 +694,7 @@ if page == "home":
             '<g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M32 6v5M32 53v5M6 32h5M53 32h5"/></g>'
             '<text x="32" y="21" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor">S</text>'
             '<g class="ndl"><path d="M32 32l-4.5 3L32 50l4.5-15z" fill="#ff5a36"/><path d="M32 32l-4.5-3L32 14l4.5 15z" fill="currentColor" opacity=".25"/><circle cx="32" cy="32" r="2.2" fill="currentColor"/></g></svg>')
-    st.markdown(f"""<div class="hero2">{_cmp}<div><div class="stamp2">{esc(meta['as_at'])}</div><h1>{esc(u('app'))}</h1><p>{esc(u('tag'))}</p></div></div>
+    st.markdown(f"""<div class="hero2 fhero" title="{esc(u('app'))}">{_cmp}<div class="sr"><h1>{esc(u('app'))}</h1><p>{esc(u('tag'))}</p></div></div>
 <details class="tease"><summary><b>?</b><span>{esc(_q[I])}</span></summary><div>{esc(_a[I])}{f'<a href="{_qa_url}" target="_blank">{esc(_qa_url.split("/")[2])} ↗</a>' if _qa_url else ""}</div></details>
 <div class="kp2"><div><b>{num(T['CSIT'])}</b><span>CSIT</span></div><div><b>{num(T['SSIT'])}</b><span>SSIT</span></div><div><b>{T['POINTS_PASS']}</b><span>{esc(u('points'))}</span></div>
 <div class="x"><b>{num(KP['population'] / 1e6, 2)}M</b><span>{esc(u('m_pop').split(' (')[0])}</span></div><div class="x"><b>{num(KP['nom'])}</b><span>NOM</span></div><div class="x"><b>{num(KP['cash_rate'], 2)}%</b><span>RBA</span></div></div>""", unsafe_allow_html=True)
@@ -957,7 +1007,11 @@ const u=new SpeechSynthesisUtterance({json.dumps(text[:3000])});u.lang={json.dum
 
 
 def title(key, icon=None):
-    st.markdown(f'<div class="ltitle">{esc(u(key))}</div>', unsafe_allow_html=True)
+    """Text-free page header: the page's icon floats in a raised bubble; the name stays for screen readers and hover."""
+    k = next((t for t, v in TILES.items() if v[1] == key), None)
+    ic, a = (TILES[k][0], TILES[k][2].split(",")[0]) if k else (icon or "spark", "#ff5a36")
+    lab = esc(u(key))
+    st.markdown(f'<div class="ftitle" style="--a:{a}" role="heading" aria-level="1" aria-label="{lab}" title="{lab}"><div class="fb">{svg(ic, 40, "currentColor", 1.6)}</div><span class="sr">{lab}</span></div>', unsafe_allow_html=True)
 
 
 ENG = {"none": ("Chưa có", "None", "无"), "functional": ("Functional (IELTS ~4.5)",) * 3, "vocational": ("Vocational (IELTS 5)",) * 3,
@@ -987,8 +1041,9 @@ HINT = {"check": "2’", "chart": str(len(data["visas"])), "points": "65", "cost
 def icon_link(k):
     ic, lab, g = TILES[k]
     a = g.split(",")[0]
-    return (f'<a class="app" href="?page={k}&lang={lang}" target="_self" style="--a:{a}"><div class="ic">{svg(ic, 28, "currentColor", 1.6)}<i class="dot">{esc(HINT.get(k, ""))}</i></div>'
-            f'<span>{esc(u(lab))}</span></a>')
+    t = esc(u(lab))
+    return (f'<a class="app" href="?page={k}&lang={lang}" target="_self" style="--a:{a}" aria-label="{t}" title="{t}"><div class="ic">{svg(ic, 30, "currentColor", 1.6)}<i class="dot">{esc(HINT.get(k, ""))}</i></div>'
+            f'<span class="sr">{t}</span></a>')
 
 
 # ---------------------------------------------------------------- voice driving mode + AI chat
@@ -1167,7 +1222,7 @@ if True:
             st.rerun()
 
 with st.container(key="aichat"):
-    with st.popover("💬 " + VL["ask"]):
+    with st.popover("💬", help=VL["ask"]):
         st.caption(VL["priv"])
         chat = st.session_state.setdefault("chat", [])
         box = st.container(height=340)
@@ -1222,8 +1277,7 @@ def joke_svg(j):
 # ---------------------------------------------------------------- pages
 if page == "home":
     for sec, keys in (("sec_tools", ["check", "chart", "points", "cost", "naati", "agent"]), ("sec_explore", ["data", "articles", "cases", "aus", "jokes", "comics", "games", "tuvi", "news"]), ("sec_help", ["guide", "gopy", "install"])):
-        st.markdown(f'<div class="sect">{esc(u(sec))}</div><div class="spring">' + "".join(icon_link(k) for k in keys) + "</div>", unsafe_allow_html=True)
-    st.markdown(f'<a class="cta" style="background:linear-gradient(160deg,#0a84ff,#5e5ce6)" href="?page=guide&lang={lang}" target="_self">👋 {esc(u("g_hi"))} · {esc(u("t_guide"))} · {esc(u("t_fb"))}</a>', unsafe_allow_html=True)
+        st.markdown(f'<div class="spring float" role="navigation" aria-label="{esc(u(sec))}">' + "".join(icon_link(k) for k in keys) + "</div>", unsafe_allow_html=True)
     a = ARTS["articles"][0]
     st.markdown(f'<a class="art" href="?page=articles&lang={lang}&a={a["id"]}" target="_self"><span class="top" style="--a:{a["color"].split(",")[0]}"><span class="tg">{esc(loc(a["tag"]))}</span><span class="h">{esc(loc(a["title"]))}</span></span><span class="p">{esc(loc(a["lede"]))}</span></a>', unsafe_allow_html=True)
 
@@ -1897,5 +1951,5 @@ elif page == "news":
         for s in SRC.values():
             st.markdown(f"- [{s['title']}]({s['url']})")
 
-st.markdown(f'<div class="fine">{esc(u("as_at"))} {esc(meta["as_at"])} · <a href="?page=terms&lang={lang}" target="_self">{esc(u("cs_full"))}</a> · <a href="?page=privacy&lang={lang}" target="_self">{ {"vi": "Quyền riêng tư", "en": "Privacy", "zh": "隐私"}[lang] }</a></div>'
+st.markdown(f'<div class="fine ffoot"><span title="{esc(u("as_at"))}">{svg("clock", 14)} {esc(meta["as_at"])}</span><a href="?page=terms&lang={lang}" target="_self" aria-label="{esc(u("cs_full"))}" title="{esc(u("cs_full"))}">{svg("scale", 18)}</a><a href="?page=privacy&lang={lang}" target="_self" aria-label="{ {"vi": "Quyền riêng tư", "en": "Privacy", "zh": "隐私"}[lang] }" title="{ {"vi": "Quyền riêng tư", "en": "Privacy", "zh": "隐私"}[lang] }">{svg("lock", 18)}</a></div>'
             f'<div class="wmark">{esc(re.sub(r"[*🎓]", "", u("credit")).strip())}</div>', unsafe_allow_html=True)
