@@ -696,8 +696,14 @@ if page == "home":
     _q, _a = _tq[_doy % len(_tq)][:2]
     _qa_url = _tq[_doy % len(_tq)][2] if len(_tq[_doy % len(_tq)]) > 2 else ""
     # rotating quiz (Liam 2026-12-14): every question cycles on its own, CSS only; pauses on hover or while an answer is open
-    _n = len(_tq); _per = 3  # Liam: one question every 3 s
-    _ord = [_tq[(_doy + j) % _n] for j in range(_n)]
+    import quiz as _quiz
+    _qmt = (HERE / "quiz.py").stat().st_mtime
+    if getattr(_quiz, "_MTIME", None) != _qmt:  # Streamlit Cloud keeps old modules after a push
+        _quiz = importlib.reload(_quiz); _quiz._MTIME = _qmt
+    _ord = list(_tq) + [((q["vi"], q["en"], q["zh"]), (a["vi"], a["en"], a["zh"])) + ((url,) if url else ())
+                        for q, a, url in _quiz.build(data, json.loads((HERE / "visa_extra.json").read_text(encoding="utf-8"))["visas"], INS, json.load(open(HERE / "cases.json", encoding="utf-8"))["items"])]
+    random.Random(_doy).shuffle(_ord)  # Liam: 500+ questions, a new order each day
+    _n = len(_ord); _per = 3  # Liam: one question every 3 s
     _tqs = '<div class="tqs" style="--n:%d">' % _n + "".join(
         f'<details class="tease tq" style="animation-delay:{j * _per}s"><summary><b>?</b><span>{esc(it[0][I])}</span></summary><div>{esc(it[1][I])}'
         + (f' <a href="{it[2]}" target="_blank">{esc(it[2].split("/")[2])} ↗</a>' if len(it) > 2 else "") + "</div></details>" for j, it in enumerate(_ord)) + "</div>"
