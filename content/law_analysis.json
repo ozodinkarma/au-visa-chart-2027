@@ -741,6 +741,39 @@
         "en": "Shows where the legal profession's peak body stands as tougher 2026 migration laws arrive.",
         "zh": "反映律师界最高机构对2026年收紧移民法的立场。"
       }
+    },
+    {
+      "id": "kaldor-skilled-refugee-jscm-2025",
+      "date": "2025-12-27",
+      "kind": "academic",
+      "tag": "skilled",
+      "org": "Kaldor Centre for International Refugee Law, UNSW",
+      "author": "Dr Louise Olliff, Dr Claire Higgins",
+      "url": "https://www.unsw.edu.au/content/dam/pdfs/law/kaldor/submissions/2025-12-Inquiry-into-value-of-skilled-migration-to-Australia.pdf",
+      "title": {
+        "vi": "Đệ trình lên Uỷ ban Di trú về giá trị của di cư tay nghề",
+        "en": "Submission to the JSCM inquiry into the value of skilled migration",
+        "zh": "就技术移民价值调查向移民联合委员会提交的意见"
+      },
+      "summary": {
+        "vi": [
+          "Hai nhà nghiên cứu của Kaldor Centre đề xuất biến chương trình thí điểm Skilled Refugee Labour Agreement thành một kênh lâu dài trong chương trình di cư tay nghề, kèm nguồn tài trợ ổn định cho tổ chức trung gian kết nối người tị nạn với chủ lao động.",
+          "Họ chỉ ra chủ doanh nghiệp vùng miền gặp khó vì quy định chồng chéo và chi phí tuyển dụng cao (khoảng 15.000 đô/người), nên kiến nghị giảm gánh nặng cho doanh nghiệp nhỏ, mở rộng mô hình đào tạo rồi tuyển dụng, và tăng hỗ trợ định cư ở vùng."
+        ],
+        "en": [
+          "Two Kaldor Centre researchers urge that the Skilled Refugee Labour Agreement Pilot become a permanent stream of the skilled program, with steady funding for the intermediaries that match refugees with employers.",
+          "They note regional employers struggle with overlapping rules and hiring costs of around $15,000 per worker, and recommend easing costs for small businesses, expanding train-then-hire models and boosting regional settlement support."
+        ],
+        "zh": [
+          "卡尔多中心的两位研究人员建议将技术难民劳工协议试点转为技术移民计划中的常设渠道，并为连接难民与雇主的中介机构提供稳定资金。",
+          "她们指出地区雇主面临规则重叠和每人约1.5万澳元的招聘成本，建议减轻小企业负担、扩大先培训后雇用模式，并加强地区安置支持。"
+        ]
+      },
+      "why": {
+        "vi": "Gợi ý một con đường di cư tay nghề mới cho người tị nạn có thể xuất hiện trong luật những năm tới.",
+        "en": "Points to a possible new skilled pathway for refugees in future migration settings.",
+        "zh": "预示未来移民制度中可能出现的难民技术移民新途径。"
+      }
     }
   ]
 }
