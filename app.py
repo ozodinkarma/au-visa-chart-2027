@@ -693,7 +693,7 @@ if page == "home":
     _q, _a = _tq[_doy % len(_tq)][:2]
     _qa_url = _tq[_doy % len(_tq)][2] if len(_tq[_doy % len(_tq)]) > 2 else ""
     # rotating quiz (Liam 2026-12-14): every question cycles on its own, CSS only; pauses on hover or while an answer is open
-    _n = len(_tq); _per = 9
+    _n = len(_tq); _per = 3  # Liam: one question every 3 s
     _ord = [_tq[(_doy + j) % _n] for j in range(_n)]
     _tqs = '<div class="tqs" style="--n:%d">' % _n + "".join(
         f'<details class="tease tq" style="animation-delay:{j * _per}s"><summary><b>?</b><span>{esc(it[0][I])}</span></summary><div>{esc(it[1][I])}'
