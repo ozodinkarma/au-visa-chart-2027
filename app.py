@@ -599,8 +599,11 @@ if True:
 # playing. Sound starts on the first tap anywhere unless the user turned it off (localStorage bgm_off).
 # Xin xăm posts {bgm:"pause"} when a stick is drawn. Bump BGM_VER when changing this, so an open
 # browser tab replaces its old player instead of keeping the old list.
-BGM_IDS = ["DL3NhRXGgCM", "dT7t2HSnmWY", "ccP68897sdE"]  # Liam's order; add only verified video IDs
-BGM_VER = 4
+# 2026-12-14 Liam: instrumental only, gentle, soft, cheerful. Embeddable checked via YouTube oEmbed; official/verified channels.
+BGM_IDS = ["GsrIZ1mnOvU",   # Ocb Relax: Morning Guitar Instrumental Music (3 h)
+           "BqbF2W0gwyg",   # Khoảng Lặng Cuộc Sống: Nhạc không lời vui tươi, yêu đời (1 h 28)
+           "1w1rqnZjQdE"]   # Nguyễn Văn Chung Music: 30 bản guitar không lời nhẹ nhàng (2 h 16)
+BGM_VER = 5
 _BGM_JS = """export default function({data,setTriggerValue}){const W=window,d=document;
 if(W.__bgm&&W.__bgm.v===data.v){W.__bgm.go=setTriggerValue;return}
 if(W.__bgm){try{W.__bgm.p&&W.__bgm.p.destroy()}catch(_){}(W.__bgm.els||[]).forEach(x=>x.remove())}
