@@ -559,7 +559,9 @@ div[data-testid="stButton"] button,a[data-testid="stLinkButton"],div[data-testid
 div[data-testid="stButton"] button:hover,a[data-testid="stLinkButton"]:hover,div[data-testid="stDownloadButton"] button:hover{transform:translateY(-2px)}
 div[data-testid="stButton"] button:active{transform:scale(.95)}
 .st-key-vgrid button{box-shadow:var(--lift)!important;border:0!important;border-left:6px solid var(--a,var(--ink))!important}
-.st-key-aichat button{width:58px!important;height:58px!important;min-height:58px!important;padding:0!important;border-radius:50%!important;font-size:24px!important;animation:drift 5s ease-in-out infinite}
+.st-key-aichat{opacity:0!important;pointer-events:none!important;right:max(18px,env(safe-area-inset-right))!important;bottom:calc(150px + env(safe-area-inset-bottom))!important}
+.st-key-roobox{bottom:calc(96px + env(safe-area-inset-bottom))!important;right:max(16px,env(safe-area-inset-right))!important}
+@media (min-width:820px){.st-key-roobox{bottom:84px!important;right:30px!important}.st-key-aichat{bottom:150px!important;right:34px!important}}
 .st-key-aichat button svg{display:none}
 .kp2{border:0!important;gap:10px}.kp2 div,.kp2 div+div{border:0!important;background:var(--card);border-radius:18px;padding:10px 12px!important;box-shadow:var(--lift)}
 .ffoot{display:flex;gap:16px;align-items:center;justify-content:center;border-top:0!important}.ffoot a,.ffoot span{display:inline-flex;align-items:center;gap:5px;text-decoration:none!important}
@@ -690,12 +692,21 @@ if page == "home":
              "https://immi.homeaffairs.gov.au/settlement-services-subsite/files/english-ausco-settling-in.pdf")]
     _q, _a = _tq[_doy % len(_tq)][:2]
     _qa_url = _tq[_doy % len(_tq)][2] if len(_tq[_doy % len(_tq)]) > 2 else ""
+    # rotating quiz (Liam 2026-12-14): every question cycles on its own, CSS only; pauses on hover or while an answer is open
+    _n = len(_tq); _per = 9
+    _ord = [_tq[(_doy + j) % _n] for j in range(_n)]
+    _tqs = '<div class="tqs" style="--n:%d">' % _n + "".join(
+        f'<details class="tease tq" style="animation-delay:{j * _per}s"><summary><b>?</b><span>{esc(it[0][I])}</span></summary><div>{esc(it[1][I])}'
+        + (f' <a href="{it[2]}" target="_blank">{esc(it[2].split("/")[2])} ↗</a>' if len(it) > 2 else "") + "</div></details>" for j, it in enumerate(_ord)) + "</div>"
+    _tqs += (f"<style>.tqs{{display:grid}}.tqs .tq{{grid-area:1/1;opacity:0;visibility:hidden;animation:tqcy {_n * _per}s linear infinite}}"
+             f"@keyframes tqcy{{0%{{opacity:0;visibility:visible;transform:translateY(8px)}}{100 / _n * .08:.2f}%{{opacity:1;transform:none}}{100 / _n * .92:.2f}%{{opacity:1;transform:none;visibility:visible}}{100 / _n:.2f}%,100%{{opacity:0;visibility:hidden}}}}"
+             ".tqs:hover .tq,.tqs:has(details[open]) .tq{animation-play-state:paused}@media (prefers-reduced-motion: reduce){.tqs .tq{animation-duration:0s}.tqs .tq:first-child{opacity:1;visibility:visible}}</style>")
     _cmp = ('<svg class="cmp" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.6"/>'
             '<g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M32 6v5M32 53v5M6 32h5M53 32h5"/></g>'
             '<text x="32" y="21" text-anchor="middle" font-size="7" font-weight="700" fill="currentColor">S</text>'
             '<g class="ndl"><path d="M32 32l-4.5 3L32 50l4.5-15z" fill="#ff5a36"/><path d="M32 32l-4.5-3L32 14l4.5 15z" fill="currentColor" opacity=".25"/><circle cx="32" cy="32" r="2.2" fill="currentColor"/></g></svg>')
     st.markdown(f"""<div class="hero2 fhero" title="{esc(u('app'))}">{_cmp}<div class="sr"><h1>{esc(u('app'))}</h1><p>{esc(u('tag'))}</p></div></div>
-<details class="tease"><summary><b>?</b><span>{esc(_q[I])}</span></summary><div>{esc(_a[I])}{f'<a href="{_qa_url}" target="_blank">{esc(_qa_url.split("/")[2])} ↗</a>' if _qa_url else ""}</div></details>
+{_tqs}
 <div class="kp2"><div><b>{num(T['CSIT'])}</b><span>CSIT</span></div><div><b>{num(T['SSIT'])}</b><span>SSIT</span></div><div><b>{T['POINTS_PASS']}</b><span>{esc(u('points'))}</span></div>
 <div class="x"><b>{num(KP['population'] / 1e6, 2)}M</b><span>{esc(u('m_pop').split(' (')[0])}</span></div><div class="x"><b>{num(KP['nom'])}</b><span>NOM</span></div><div class="x"><b>{num(KP['cash_rate'], 2)}%</b><span>RBA</span></div></div>""", unsafe_allow_html=True)
     _DOCS = {"vi": ("📚 Tài liệu chính thức: giá trị Úc, thi quốc tịch, bằng lái", "Giá trị và bước đầu", "Thi quốc tịch", "Thi lý thuyết lái xe theo bang"),
@@ -1154,11 +1165,20 @@ export default function(component){
   W.send = setTriggerValue; W.d = data;
   let root = parentElement.querySelector('.vu');
   if(!root){ root=document.createElement('div'); root.className='vu';
-    root.innerHTML='<button class="vb" type="button">'+ROO+'</button><div class="vs"><i></i><i></i><i></i></div>'; parentElement.appendChild(root);
-    root.querySelector('.vb').addEventListener('click', ()=>W.toggle()); }
+    const ORB='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l1.8 5.2 5.2 1.8-5.2 1.8L12 17.5l-1.8-5.2L5 10.5l5.2-1.8z"/><path d="M18.5 16.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg>';
+    const CHAT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 6.5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H11l-4.5 3.5v-3.5a2 2 0 0 1-2-2z"/><path d="M9 10.5h.01M12 10.5h.01M15 10.5h.01"/></svg>';
+    // one master AI button: tap opens a small fan with voice (kangaroo) and chat
+    root.innerHTML='<div class="mfan"><button class="mc" type="button">'+CHAT+'</button><button class="vb" type="button">'+ROO+'</button></div><button class="morb" type="button">'+ORB+'</button><div class="vs"><i></i><i></i><i></i></div>'; parentElement.appendChild(root);
+    root.querySelector('.morb').addEventListener('click', e=>{ e.stopPropagation(); root.classList.toggle('open'); });
+    root.querySelector('.vb').addEventListener('click', e=>{ e.stopPropagation(); W.toggle(); });
+    root.querySelector('.mc').addEventListener('click', e=>{ e.stopPropagation(); root.classList.remove('open');
+      const b=document.querySelector('.st-key-aichat [data-testid="stPopover"] button')||document.querySelector('.st-key-aichat button'); if(b) b.click(); });
+    document.addEventListener('click', ()=>root.classList.remove('open')); }
   const btn=root.querySelector('.vb'), stx=root.querySelector('.vs');
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   W.ui = function(){ const L=W.d.l; btn.title = (W.on ? L.off : L.on) + (W.state ? ' · '+W.state : ''); btn.setAttribute('aria-label', btn.title);
+    const ob=root.querySelector('.morb'), mc=root.querySelector('.mc'); if(ob){ ob.title=L.master||'AI'; ob.setAttribute('aria-label', ob.title); root.classList.toggle('live', W.on); }
+    if(mc){ mc.title=L.ask||''; mc.setAttribute('aria-label', mc.title); }
     btn.className='vb'+(W.on?' on':'')+(W.speaking?' sp':''); stx.className='vs'+(W.on?' show':''); };
   function stopRec(){ if(W.rec){ try{W.rec.abort()}catch(e){} W.rec=null; } }
   W.listen = function(){
@@ -1189,8 +1209,20 @@ export default function(component){
 }
 """
 VOICE_CSS = """
-.vu{display:flex;flex-direction:column;align-items:center;gap:4px}
-.vb{width:64px;height:64px;padding:0;border:2px solid #fff;border-radius:50%;background:#fff4e6;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.22);overflow:hidden;transition:transform .2s}
+.vu{display:flex;flex-direction:column;align-items:center;gap:4px;position:relative}
+.morb{width:62px;height:62px;padding:0;border:0;border-radius:50%;cursor:pointer;color:#fff;display:grid;place-items:center;
+ background:radial-gradient(120% 120% at 30% 20%,#ff8a6a 0%,#ff5a36 45%,#141414 120%);box-shadow:0 2px 4px rgba(0,0,0,.1),0 14px 30px -6px rgba(255,90,54,.55);
+ transition:transform .25s cubic-bezier(.2,1.6,.4,1);animation:mfloat 5s ease-in-out infinite}
+.morb svg{width:30px;height:30px;transition:transform .3s cubic-bezier(.2,1.6,.4,1)}.morb:active{transform:scale(.9)}
+.vu.open .morb svg{transform:rotate(135deg)}.vu.live .morb{animation:pulse 1.6s infinite}
+@keyframes mfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.mfan{position:absolute;bottom:72px;left:50%;display:flex;flex-direction:column;gap:12px;align-items:center;pointer-events:none}
+.mfan button{opacity:0;transform:translate(-50%,16px) scale(.6);transition:opacity .2s,transform .28s cubic-bezier(.2,1.6,.4,1)}
+.vu.open .mfan{pointer-events:auto}.vu.open .mfan button{opacity:1;transform:translate(-50%,0) scale(1)}.vu.open .mfan button:nth-child(1){transition-delay:.05s}
+.mc{width:56px;height:56px;padding:0;border:0;border-radius:50%;background:#141414;color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.mc svg{width:26px;height:26px}
+@media (prefers-reduced-motion: reduce){.morb{animation:none}}
+.vb{width:56px;height:56px;padding:0;border:2px solid #fff;border-radius:50%;background:#fff4e6;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.22);overflow:hidden;transition:transform .2s}
 .vb svg{display:block;width:100%;height:100%}.vb:active{transform:scale(.92)}
 .vb.on{border-color:#ff5a36;animation:pulse 1.6s infinite}.vb.sp svg{animation:nod .5s ease-in-out infinite alternate}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,90,54,.45)}50%{box-shadow:0 0 0 10px rgba(255,90,54,0)}}
@@ -1212,7 +1244,7 @@ if True:
         if VOICE is not None:
             res = VOICE(key="voicebar", data={"lang": SR_LANG, "id": vs.get("id", 0), "audio": vs.get("audio", ""), "text": vs.get("text", ""),
                                                "off": vs.get("off", False), "silent": _SILENT,
-                                               "l": {k: VL[k] for k in ("on", "off", "listening", "speaking", "think", "nosr", "denied")}},
+                                               "l": {**{k: VL[k] for k in ("on", "off", "listening", "speaking", "think", "nosr", "denied", "ask")}, "master": VL["drive"].split("(")[0].strip()}},
                         on_heard_change=lambda: None)
         heard = getattr(res, "heard", None) if res is not None else None
         if heard and heard != st.session_state.get("v_seen"):
