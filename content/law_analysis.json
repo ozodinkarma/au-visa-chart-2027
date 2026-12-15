@@ -774,6 +774,39 @@
         "en": "Points to a possible new skilled pathway for refugees in future migration settings.",
         "zh": "预示未来移民制度中可能出现的难民技术移民新途径。"
       }
+    },
+    {
+      "id": "ijrl-crimmigration-nzyq-2026",
+      "date": "2026-05-28",
+      "kind": "academic",
+      "tag": "detention",
+      "org": "International Journal of Refugee Law (Murdoch University / UWA)",
+      "author": "Tamara Tulich, Mary Anne Kenny, Sarah Murray",
+      "url": "https://researchportal.murdoch.edu.au/esploro/outputs/journalArticle/The-changing-landscape-of-immigration-detention/991005884933107891",
+      "title": {
+        "vi": "Bức tranh thay đổi của tạm giữ di trú tại Úc sau vụ NZYQ",
+        "en": "The changing landscape of immigration detention in Australia: preventive 'crimmigration' and the legislative response to NZYQ",
+        "zh": "澳大利亚移民拘留格局的变化：预防性“刑事移民”与针对NZYQ案的立法回应"
+      },
+      "summary": {
+        "vi": [
+          "Ba học giả phân tích cách Tối cao Pháp viện, Chính phủ và Quốc hội giằng co quanh việc tạm giữ di trú, sau khi phán quyết NZYQ (2023) chấm dứt giam giữ vô thời hạn và khoảng 300 người được thả.",
+          "Họ cho rằng các phản ứng lập pháp như giới nghiêm, vòng theo dõi điện tử, án tối thiểu bắt buộc khi vi phạm điều kiện visa và đưa người sang nước thứ ba cho thấy logic hình sự đang lấn sang luật di trú theo hướng 'phòng ngừa trước tội phạm'."
+        ],
+        "en": [
+          "Three scholars examine how the High Court, government and Parliament have contested immigration detention since NZYQ (2023) ended indefinite detention and about 300 people were released.",
+          "They argue the legislative responses, from curfews and electronic monitoring to mandatory minimum sentences for visa breaches and third-country removals, show criminal-law logic spreading into migration law as preventive 'pre-crime' control."
+        ],
+        "zh": [
+          "三位学者分析了自2023年NZYQ案终结无限期拘留、约300人获释以来，高等法院、政府与议会围绕移民拘留的角力。",
+          "她们认为，从宵禁、电子监控到违反签证条件的强制最低刑期以及遣送第三国等立法回应，显示刑法逻辑正以预防性“犯罪前”管控的方式渗入移民法。"
+        ]
+      },
+      "why": {
+        "vi": "Giúp hiểu nền tảng hiến pháp và các vụ án then chốt về tạm giữ, điều kiện visa và huỷ visa.",
+        "en": "Explains the key cases and constitutional limits behind detention, visa conditions and cancellation.",
+        "zh": "有助于理解拘留、签证条件与取消签证背后的关键判例和宪法限制。"
+      }
     }
   ]
 }
