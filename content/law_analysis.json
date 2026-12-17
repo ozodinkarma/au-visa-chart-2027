@@ -807,6 +807,39 @@
         "en": "Explains the key cases and constitutional limits behind detention, visa conditions and cancellation.",
         "zh": "有助于理解拘留、签证条件与取消签证背后的关键判例和宪法限制。"
       }
+    },
+    {
+      "id": "kaldor-budget-2026-27-refugees",
+      "date": "2026-05-13",
+      "kind": "academic",
+      "tag": "humanitarian",
+      "org": "Kaldor Centre for International Refugee Law, UNSW Sydney",
+      "author": "Claire Higgins",
+      "url": "https://www.unsw.edu.au/news/2026/05/The-2026-Federal-Budget-and-refugees-and-asylum-seekers",
+      "title": {
+        "vi": "Ngân sách Liên bang 2026–27: ưu tiên và tác động đối với người tị nạn",
+        "en": "Federal Budget 2026-27: Priorities and impacts for refugees and asylum seekers",
+        "zh": "2026-27年联邦预算：对难民和寻求庇护者的重点与影响"
+      },
+      "summary": {
+        "vi": [
+          "Tiến sĩ Claire Higgins nhận định ngân sách giữ nguyên 20.000 suất nhân đạo, dù cương lĩnh 2023 của Công đảng hướng tới 27.000, và chưa mở rộng kênh tái định cư bổ sung như đã hứa.",
+          "Chi phí xử lý ngoài khơi tiếp tục tăng, tổng cộng khoảng 14,35 tỷ đô từ 2012, năm 2025–26 vượt xa dự toán; trong khi đó hơn 70% chương trình định cư dành cho diện tay nghề và quỹ hỗ trợ SRSS vẫn thấp hơn trước."
+        ],
+        "en": [
+          "Dr Claire Higgins notes the budget holds the humanitarian intake at 20,000 places, short of Labor's 2023 aim of 27,000, and does not yet deliver the promised growth in complementary resettlement.",
+          "Offshore processing costs keep climbing, to about $14.35 billion since 2012 with a 2025-26 overrun, while more than 70% of the permanent program goes to skilled migrants and SRSS support stays below earlier levels."
+        ],
+        "zh": [
+          "Claire Higgins博士指出，预算将人道主义名额维持在2万个，低于工党2023年纲领提出的2.7万个目标，承诺的补充性安置渠道也尚未扩大。",
+          "离岸处理费用持续上升，自2012年起累计约143.5亿澳元，2025-26年度严重超支；同时永久移民计划70%以上分配给技术类别，SRSS援助仍低于以往水平。"
+        ]
+      },
+      "why": {
+        "vi": "Giúp hiểu cách ngân sách định hướng chương trình nhân đạo và di trú tay nghề năm 2026–27.",
+        "en": "Shows how the budget shapes the humanitarian and skilled programs for 2026-27.",
+        "zh": "有助于理解预算如何塑造2026-27年度人道主义和技术移民计划。"
+      }
     }
   ]
 }
