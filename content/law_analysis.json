@@ -840,6 +840,39 @@
         "en": "Shows how the budget shapes the humanitarian and skilled programs for 2026-27.",
         "zh": "有助于理解预算如何塑造2026-27年度人道主义和技术移民计划。"
       }
+    },
+    {
+      "id": "uts-sun-student-family-2026",
+      "date": "2026-09-22",
+      "kind": "academic",
+      "tag": "student",
+      "org": "Australia-China Relations Institute, University of Technology Sydney (via Crikey)",
+      "author": "Wanning Sun (Deputy Director, ACRI, UTS)",
+      "url": "https://www.uts.edu.au/news/2026/09/labor-is-throwing-international-students-under-a-pauline-hanson-driven-bus",
+      "title": {
+        "vi": "Công đảng đang hy sinh sinh viên quốc tế vì sức ép từ Pauline Hanson",
+        "en": "Labor is throwing international students under a Pauline Hanson-driven bus",
+        "zh": "工党在波琳·汉森的压力下牺牲国际学生"
+      },
+      "summary": {
+        "vi": [
+          "Tác giả Wanning Sun cho rằng quy định mới, theo đó sinh viên quốc tế không còn được đưa người thân sang Úc trừ khi học tiến sĩ, chịu ảnh hưởng từ sức ép của One Nation, dù chính phủ phủ nhận. Các nước Thái Bình Dương và ASEAN được miễn, nên sinh viên Trung Quốc và Ấn Độ chịu tác động nhiều nhất.",
+          "Bài viết dẫn số liệu của Universities Australia: hơn 80% sinh viên quốc tế về nước sau khi học xong và nhóm này chỉ chiếm khoảng 6% thị trường thuê nhà. Tác giả cảnh báo việc thu hẹp lộ trình ở lại sẽ làm yếu nguồn di dân tay nghề của Úc."
+        ],
+        "en": [
+          "Wanning Sun argues that the new rule stopping international students from bringing family members, unless they are doing a PhD, reflects pressure from One Nation, although the government denies this. Pacific and ASEAN countries are exempt, so students from China and India are hit hardest.",
+          "The article cites Universities Australia figures that more than 80% of international students go home after their studies and that they make up only about 6% of the rental market. Sun warns that closing off pathways to stay would weaken a major source of Australia's skilled migrants."
+        ],
+        "zh": [
+          "作者Wanning Sun认为，除博士生外国际学生不得再携带家属来澳的新规，反映了单一民族党的压力，尽管政府对此否认。太平洋国家和东盟国家获豁免，因此中国和印度学生受影响最大。",
+          "文章引用澳大利亚大学联盟的数据：超过80%的国际学生毕业后回国，且他们仅占租房市场约6%。作者警告，收紧留澳途径会削弱澳大利亚技术移民的重要来源。"
+        ]
+      },
+      "why": {
+        "vi": "Cho thấy quy định về người thân của sinh viên khác nhau theo quốc tịch và bậc học; theo bài viết, các nước ASEAN được miễn.",
+        "en": "Shows that the student family rule differs by nationality and level of study; the article says ASEAN countries are exempt.",
+        "zh": "说明学生家属规定因国籍和学习层次而异；文章称东盟国家获豁免。"
+      }
     }
   ]
 }
