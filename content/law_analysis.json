@@ -873,6 +873,138 @@
         "en": "Shows that the student family rule differs by nationality and level of study; the article says ASEAN countries are exempt.",
         "zh": "说明学生家属规定因国籍和学习层次而异；文章称东盟国家获豁免。"
       }
+    },
+    {
+      "id": "lca-genuine-student-2026",
+      "date": "2026-11-25",
+      "kind": "peak_body",
+      "tag": "student",
+      "org": "Law Council of Australia",
+      "author": "Law Council of Australia (submission)",
+      "url": "https://www.lawcouncil.au/resources/submissions/strengthening-the-genuine-student-requirement-and-financial-capacity-framework",
+      "title": {
+        "vi": "Siết yêu cầu sinh viên thực sự và khung năng lực tài chính",
+        "en": "Strengthening the Genuine Student Requirement and Financial Capacity Framework",
+        "zh": "加强真实学生要求与资金能力框架"
+      },
+      "summary": {
+        "vi": [
+          "Góp ý cho tài liệu tham vấn của Bộ Nội vụ, Hội đồng Luật Úc phê bình việc thay đổi chính sách du học gần đây mà ít tham vấn và ít giải thích, trong đó có các thay đổi luật từ ngày 2/10/2026.",
+          "Hội đồng cho rằng tiêu chí khách quan giúp luật sư tư vấn rõ ràng, dễ đoán hơn, và ủng hộ việc xem xét thuận lợi các khóa học dẫn tới nghề có lộ trình di trú tốt. Theo họ, một người rất muốn ở lại Úc vẫn có thể là sinh viên thực sự, tương tự khái niệm \"ý định kép\" của Mỹ."
+        ],
+        "en": [
+          "Responding to a Home Affairs consultation paper, the Law Council criticises recent changes to overseas student policy made with little consultation or justification, including legislative changes from 2 October 2026.",
+          "It says objective criteria let lawyers give clearer and more predictable advice, and it supports treating courses that lead to occupations with strong migration pathways favourably. In its view a person can be keen to stay in Australia and still be a genuine student, much like the US idea of \"dual intent\"."
+        ],
+        "zh": [
+          "澳大利亚法律委员会在回应内政部咨询文件时，批评近期留学政策的变动缺乏充分咨询和理由，包括自2026年10月2日起的立法修改。",
+          "委员会认为，客观标准有助于律师提供更清晰、更可预测的建议，并支持对通向移民前景良好职业的课程给予有利考虑。其观点是，即使强烈希望留在澳大利亚，也仍可以是真实学生，类似美国的“双重意图”概念。"
+        ]
+      },
+      "why": {
+        "vi": "Cho thấy tranh luận về việc muốn định cư có mâu thuẫn với tiêu chí sinh viên thực sự hay không. Đây là góp ý, không phải luật hiện hành.",
+        "en": "Shows the debate over whether wanting to settle conflicts with being a genuine student. This is a submission, not current law.",
+        "zh": "反映了“希望定居是否与真实学生身份相冲突”的争论。这是意见书，并非现行法律。"
+      }
+    },
+    {
+      "id": "lca-lawyers-migrants-justice-2026",
+      "date": "2026-10-15",
+      "kind": "peak_body",
+      "tag": "policy",
+      "org": "Law Council of Australia",
+      "author": "Law Council of Australia",
+      "url": "https://www.lawcouncil.au/media/news/independence-and-high-standards-ensure-lawyers-help-migrants-access-justice",
+      "title": {
+        "vi": "Tính độc lập và chuẩn mực cao giúp luật sư hỗ trợ di dân tiếp cận công lý",
+        "en": "Independence and high standards ensure lawyers help migrants access justice",
+        "zh": "独立性与高标准确保律师帮助移民获得司法公正"
+      },
+      "summary": {
+        "vi": [
+          "Hội đồng Luật Úc lên tiếng sau bài phát biểu của Trợ lý Bộ trưởng tại hội nghị thường niên của Viện Di trú Úc (MIA). Hội đồng nhấn mạnh nghề luật độc lập là điều kiện để mọi người hiểu và bảo vệ quyền của mình.",
+          "Luật sư có nghĩa vụ cao nhất với tòa án và phải tự phán đoán, không chỉ nói thay khách hàng. Cáo buộc sai phạm, kể cả việc theo đuổi vụ kiện không có triển vọng, nên chuyển cho cơ quan quản lý nghề luật; Đạo luật Di trú cũng đã có chế tài với đơn kiện vô căn cứ tại tòa."
+        ],
+        "en": [
+          "The Law Council was responding to a speech by the Assistant Minister at the annual conference of the Migration Institute of Australia. It stresses that people need an independent legal profession to understand and assert their rights.",
+          "Lawyers owe their highest duty to the court and must use their own judgment, not simply speak for the client. Alleged misconduct, including running hopeless cases, should go to the professional regulators, and the Migration Act already penalises meritless court applications."
+        ],
+        "zh": [
+          "澳大利亚法律委员会此番表态，是回应助理部长在澳大利亚移民协会年会上的讲话。委员会强调，独立的法律职业是人们了解并维护自身权利的前提。",
+          "律师对法院负有最高义务，必须独立判断，而不只是替客户传话。涉嫌不当行为，包括提起毫无胜算的案件，应交由行业监管机构处理；《移民法》也已对向法院提出无依据申请的行为设有处罚。"
+        ]
+      },
+      "why": {
+        "vi": "Hữu ích cho người học luật di trú: nêu rõ ranh giới giữa bảo vệ khách hàng và nghĩa vụ với tòa án.",
+        "en": "Useful for migration law students: it sets out the line between acting for a client and the duty to the court.",
+        "zh": "对学习移民法的人有帮助：说明了维护客户利益与对法院义务之间的界限。"
+      }
+    },
+    {
+      "id": "lca-ajr-bill-2026",
+      "date": "2026-07-15",
+      "kind": "peak_body",
+      "tag": "review",
+      "org": "Law Council of Australia",
+      "author": "Law Council of Australia (submission)",
+      "url": "https://www.lawcouncil.au/resources/submissions/administrative-and-judicial-review-legislation-amendment-bill-2026",
+      "title": {
+        "vi": "Góp ý Dự luật sửa đổi về xem xét hành chính và tư pháp 2026",
+        "en": "Administrative and Judicial Review Legislation Amendment Bill 2026",
+        "zh": "对《2026年行政与司法复审立法修正案》的意见"
+      },
+      "summary": {
+        "vi": [
+          "Hội đồng Luật Úc thừa nhận Tòa Xem xét Hành chính (ART) đang tồn đọng nhiều hồ sơ và ủng hộ một số biện pháp, như cho lục sự sửa lỗi và làm rõ việc xin phép đối chất nhân chứng.",
+          "Tuy vậy, Hội đồng lo ngại về công bằng thủ tục, nhất là với người xin visa không có luật sư. Họ phản đối việc lục sự được bác đơn vì không có triển vọng, chỉ cấp lý do bằng văn bản cho quyết định miệng khi có yêu cầu, và bỏ quyền ART xem lại quyết định của chính mình."
+        ],
+        "en": [
+          "The Law Council accepts that the Administrative Review Tribunal (ART) has a large backlog and supports some measures, such as letting registrars correct errors and clarifying when parties can seek leave to cross-examine witnesses.",
+          "It is nevertheless worried about procedural fairness, especially for migration applicants without a lawyer. It objects to registrars dismissing cases for having no reasonable prospects, to written reasons for oral decisions being given only on request, and to the ART losing its power to reconsider its own decisions."
+        ],
+        "zh": [
+          "澳大利亚法律委员会承认行政复审法庭（ART）积压案件众多，并支持部分措施，例如允许司法常务官更正错误，以及明确当事方何时可申请许可盘问证人。",
+          "但委员会担忧程序公正，尤其是没有律师的移民申请人。它反对由司法常务官以“无合理胜诉前景”为由驳回申请、反对口头决定仅在当事方要求时才提供书面理由，也反对取消ART重新考虑自身决定的权力。"
+        ]
+      },
+      "why": {
+        "vi": "Người xin xem xét lại visa nên để ý: nếu dự luật được thông qua như đề xuất, có thể phải chủ động yêu cầu lý do bằng văn bản.",
+        "en": "Relevant to anyone seeking visa review: if passed as proposed, applicants may have to ask for written reasons themselves.",
+        "zh": "与申请签证复审者相关：若法案按提案通过，申请人可能需要主动索取书面理由。"
+      }
+    },
+    {
+      "id": "lca-refugees-offshore-refoulement-2026",
+      "date": "2026-05-05",
+      "kind": "peak_body",
+      "tag": "humanitarian",
+      "org": "Law Council of Australia",
+      "author": "Law Council of Australia (President Tania Wolff)",
+      "url": "https://www.lawcouncil.au/media/media-releases/even-when-refugees-not-on-our-shores-australia-still-responsible-for-protecting-their-rights",
+      "title": {
+        "vi": "Dù người tị nạn không ở trên đất Úc, Úc vẫn có trách nhiệm bảo vệ quyền của họ",
+        "en": "Even when refugees not on our shores, Australia still responsible for protecting their rights",
+        "zh": "即使难民不在澳大利亚境内，澳大利亚仍有责任保护其权利"
+      },
+      "summary": {
+        "vi": [
+          "Hội đồng Luật Úc khẳng định việc xử lý hồ sơ hoặc tái định cư ở nước ngoài không làm mất nghĩa vụ nhân quyền của Úc. Mối lo chính là nước thứ ba, như Nauru, có thể trả người về nơi họ gặp nguy hiểm.",
+          "Hội đồng nhắc lại rằng bản ghi nhớ với Nauru về nhóm người được thả sau phán quyết NZYQ chưa được công bố, làm giảm tính minh bạch. Họ đề nghị mọi thỏa thuận chuyển người phải có cam kết thực thi được về không trả về nơi nguy hiểm, kèm giám sát độc lập."
+        ],
+        "en": [
+          "The Law Council says that processing or resettling people offshore does not remove Australia's human rights obligations. Its main worry is that a third country such as Nauru could send people on to a place where they face harm.",
+          "It repeats that the memorandum with Nauru covering people released after the NZYQ ruling has not been made public, which weakens transparency. It wants every transfer arrangement to include enforceable guarantees against return to harm, backed by independent monitoring."
+        ],
+        "zh": [
+          "澳大利亚法律委员会指出，离岸审理或安置并不免除澳大利亚的人权义务。其主要担忧是，瑙鲁等第三国可能将有关人员再送往会遭受伤害的地方。",
+          "委员会重申，与瑙鲁签订的、涉及NZYQ判决后获释人员的谅解备忘录尚未公开，削弱了透明度。它建议所有转移安排都应包含可执行的不推回保证，并设独立监督。"
+        ]
+      },
+      "why": {
+        "vi": "Giải thích nguyên tắc không trả về nơi nguy hiểm (non-refoulement) và vì sao nó vẫn áp dụng khi Úc chuyển người sang nước khác.",
+        "en": "Explains the principle of non-refoulement and why it still matters when Australia transfers people to another country.",
+        "zh": "解释了不推回原则，以及为何在澳大利亚将人员转移至他国时该原则仍然重要。"
+      }
     }
   ]
 }
