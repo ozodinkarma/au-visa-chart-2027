@@ -1104,6 +1104,39 @@
         "en": "Shows how the ART backlog and bridging visas feed into the net migration figure often quoted in the news.",
         "zh": "说明ART积案和过桥签证如何影响新闻中常引用的净移民数字。"
       }
+    },
+    {
+      "id": "kaldor-climate-toolkit-2026",
+      "date": "2026-09-01",
+      "kind": "academic",
+      "tag": "humanitarian",
+      "org": "Kaldor Centre for International Refugee Law, UNSW Sydney",
+      "author": "Jane McAdam & Tamara Wood",
+      "url": "https://www.unsw.edu.au/content/dam/pdfs/law/kaldor/resource/2026-09-australian-climate-protection-toolkit.pdf",
+      "title": {
+        "vi": "Bộ công cụ của Úc về bảo hộ quốc tế trong bối cảnh biến đổi khí hậu và thiên tai",
+        "en": "Australian Toolkit on International Protection in the context of Climate Change and Disasters",
+        "zh": "澳大利亚气候变化与灾害背景下的国际保护工具手册"
+      },
+      "summary": {
+        "vi": [
+          "Tài liệu tháng 9/2026 này giải thích luật bảo hộ của Úc áp dụng ra sao khi biến đổi khí hậu hoặc thiên tai là một phần của hồ sơ. Theo hai tác giả, thiên tai hiếm khi là nguyên nhân duy nhất khiến người ta phải rời đi, nên người xét hồ sơ cần nhìn cả bối cảnh xã hội, kinh tế và chính trị, kể cả sự phân biệt đối xử.",
+          "Để là người tị nạn theo Migration Act 1958, đương đơn vẫn phải đáp ứng các yếu tố như tổn hại nghiêm trọng, nguy cơ thực sự bị bức hại và một lý do được luật bảo vệ. Việc nhà nước không cứu trợ có thể là bức hại nếu mang tính phân biệt đối xử. Bảo hộ bổ sung hẹp hơn: không tính rủi ro mà toàn dân cùng chịu, nhưng tác giả lưu ý thiên tai vẫn có thể ảnh hưởng đến mỗi người một cách khác nhau."
+        ],
+        "en": [
+          "This September 2026 resource explains how Australian protection law applies when climate change or a disaster forms part of a claim. The authors say disasters are rarely the only reason people are displaced, so decision-makers should look at the whole social, economic and political setting, including discrimination.",
+          "To be a refugee under the Migration Act 1958, a person must still meet elements such as serious harm, a real chance of persecution and a protected ground. A government's failure to help can be persecution if it is discriminatory. Complementary protection is narrower and leaves out risks faced by the population generally, but the authors note that a disaster can still affect individuals differently."
+        ],
+        "zh": [
+          "这份2026年9月的资料说明，当气候变化或灾害构成申请理由的一部分时，澳大利亚保护法应如何适用。两位作者认为，灾害很少是人们流离失所的唯一原因，因此审理者应考察整体的社会、经济和政治环境，包括歧视问题。",
+          "要成为《1958年移民法》下的难民，申请人仍须满足严重伤害、真实的受迫害可能以及受保护理由等要件。政府不提供救助，如带有歧视性，可构成迫害。补充保护的范围较窄，不包括全体居民普遍面临的风险，但作者指出，灾害对每个人的影响仍可能不同。"
+        ]
+      },
+      "why": {
+        "vi": "Giúp hiểu vì sao thiên tai tự nó thường chưa đủ để được visa bảo hộ, và những yếu tố nào có thể làm hồ sơ khác đi.",
+        "en": "Helps explain why a disaster alone is often not enough for a protection visa, and which factors can change the picture.",
+        "zh": "有助于理解为何仅凭灾害通常不足以获得保护签证，以及哪些因素可能改变结果。"
+      }
     }
   ]
 }
