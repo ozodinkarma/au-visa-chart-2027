@@ -1137,6 +1137,39 @@
         "en": "Helps explain why a disaster alone is often not enough for a protection visa, and which factors can change the picture.",
         "zh": "有助于理解为何仅凭灾害通常不足以获得保护签证，以及哪些因素可能改变结果。"
       }
+    },
+    {
+      "id": "uwalr-ananianwelsh-billings-lim-nzyq-2026",
+      "date": "2026",
+      "kind": "academic",
+      "tag": "detention",
+      "org": "University of Western Australia Law Review (TC Beirne School of Law, University of Queensland)",
+      "author": "Rebecca Ananian-Welsh & Peter Billings",
+      "url": "https://www.uwa.edu.au/schools/-/media/documents/uwa-law-review/volume-54-issue-1/2026-541-uwalr-advance--ananianwelsh-and-billings.pdf",
+      "title": {
+        "vi": "Nguyên tắc Lim sau NZYQ: Hiến pháp giới hạn quyền trừng phạt người không có quốc tịch Úc đến đâu?",
+        "en": "Lim After NZYQ: Delimiting Constitutional Constraints on State Power to Punish Non-Citizens",
+        "zh": "NZYQ案之后的Lim原则：宪法如何限制国家惩罚非公民的权力"
+      },
+      "summary": {
+        "vi": [
+          "Bài nghiên cứu năm 2026 này (bản đăng trước) bàn về nguyên tắc Lim, bắt nguồn từ vụ Chu Kheng Lim năm 1992: về cơ bản, việc trừng phạt thuộc về tòa án, không thuộc về chính phủ. Theo hai tác giả, nguyên tắc này đã được hồi sinh trong giai đoạn 2020–2025 qua các vụ như NZYQ và YBFZ, và nay chạm tới cả những biện pháp nhẹ hơn giam giữ, như giờ giới nghiêm và giám sát điện tử.",
+          "Hai tác giả cho rằng cần xét một biện pháp có phải là trừng phạt hay không qua tác động thực tế lên tự do và thân thể, chứ không chỉ qua tên gọi trong luật. Mục đích của biện pháp phải cụ thể và khả thi; những lý do chung chung như răn đe hay “bảo vệ cộng đồng” là yếu. Họ đề nghị tòa công khai dùng tiêu chuẩn tương xứng để so biện pháp với mục đích."
+        ],
+        "en": [
+          "This 2026 article (advance version) looks at the Lim principle, which comes from the 1992 Chu Kheng Lim case: broadly, punishment is a job for courts, not the government. The authors say the principle was revived between 2020 and 2025 in cases such as NZYQ and YBFZ, and now reaches measures short of detention, such as curfews and electronic monitoring.",
+          "They argue that whether a measure is punishment should turn on its real effect on a person's liberty and body, not only on the label in the statute. Its purpose should be specific and achievable, and broad aims such as deterrence or “community protection” are weak justifications. They suggest courts openly use proportionality to test whether the measure fits its purpose."
+        ],
+        "zh": [
+          "这篇2026年的论文（预先发布版）讨论源自1992年Chu Kheng Lim案的Lim原则：大体而言，惩罚应由法院而非政府作出。两位作者认为，该原则在2020至2025年间通过NZYQ、YBFZ等案件重新受到重视，如今也适用于宵禁、电子监控等未达到拘留程度的措施。",
+          "作者主张，判断一项措施是否属于惩罚，应看它对人身自由和身体的实际影响，而不只是看法律条文中的名称。措施的目的应当具体且可以实现，威慑或“保护社区”等笼统理由说服力较弱。他们建议法院明确采用比例原则，检验措施与目的是否相称。"
+        ]
+      },
+      "why": {
+        "vi": "Giúp hiểu vì sao các điều kiện visa như vòng giám sát hay giờ giới nghiêm có thể bị kiện ra Tòa Tối cao.",
+        "en": "Helps explain why visa conditions such as ankle monitors or curfews can be challenged in the High Court.",
+        "zh": "有助于理解为何电子脚环、宵禁等签证条件可能在高等法院受到挑战。"
+      }
     }
   ]
 }
