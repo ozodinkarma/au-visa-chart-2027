@@ -1170,6 +1170,39 @@
         "en": "Helps explain why visa conditions such as ankle monitors or curfews can be challenged in the High Court.",
         "zh": "有助于理解为何电子脚环、宵禁等签证条件可能在高等法院受到挑战。"
       }
+    },
+    {
+      "id": "auspublaw-rock-abdel-hady-2026",
+      "date": "2026-06-19",
+      "kind": "academic",
+      "tag": "detention",
+      "org": "UNSW Faculty of Law and Justice (Australian Public Law blog)",
+      "author": "Ellen Rock (Associate Professor, UNSW)",
+      "url": "https://www.auspublaw.org/blog/2026/6/government-liability-for-false-imprisonment-relying-on-past-reasoning-from-the-high-court-is-no-excuse",
+      "title": {
+        "vi": "Trách nhiệm của chính phủ khi giam giữ trái luật: dựa vào án lệ cũ của Tòa Tối cao không phải là lý do bào chữa",
+        "en": "Government Liability for False Imprisonment: Relying on Past Reasoning from the High Court is No Excuse",
+        "zh": "政府非法拘禁的责任：依赖高等法院过往判例不能作为免责理由"
+      },
+      "summary": {
+        "vi": [
+          "Bài viết phân tích vụ Abdel-Hady v Commonwealth [2026] HCA 17. Ông Abdel-Hady bị hủy visa vì lý do nhân thân và bị giam giữ di trú từ năm 2017; đến năm 2024 chính phủ đồng ý với tuyên bố rằng việc tiếp tục giam giữ ông là trái luật. Khi bị kiện đòi bồi thường, chính phủ lập luận rằng nhân viên đã làm theo án lệ Al-Kateb, lúc đó vẫn còn hiệu lực. Cả bảy thẩm phán đều bác lý do bào chữa này.",
+          "Tác giả thông cảm với những nhân viên đã tin vào hướng dẫn của tòa, nhưng cho rằng điều đó không thể biến một luật vô hiệu thành căn cứ hợp pháp để giam người. Theo bài viết, khoảng 350 người được cho là đã được thả sau vụ NZYQ, song không phải ai cũng được bồi thường nhiều: có yêu cầu có thể đã hết thời hiệu, và mức bồi thường có thể chỉ mang tính tượng trưng nếu việc giam giữ đằng nào cũng xảy ra."
+        ],
+        "en": [
+          "This post examines Abdel-Hady v Commonwealth [2026] HCA 17. Mr Abdel-Hady's visa was cancelled on character grounds and he was held in immigration detention from 2017; in 2024 the Commonwealth agreed to a declaration that his continued detention was unlawful. Facing a damages claim, it argued that officers had followed Al-Kateb, which was still the binding precedent at the time. All seven judges rejected that defence.",
+          "The author has sympathy for officials who trusted the court's earlier guidance, but argues this cannot turn an invalid law into lawful authority to detain. The post notes that about 350 people were reportedly released after NZYQ, though large payouts are not assured: some claims may be out of time, and damages may be only nominal where detention would have happened anyway."
+        ],
+        "zh": [
+          "本文分析Abdel-Hady v Commonwealth [2026] HCA 17案。Abdel-Hady先生因品行理由被取消签证，自2017年起被移民拘留；2024年，联邦政府同意法院宣告对他的持续拘留违法。面对索赔，政府辩称官员当时遵循的是仍具约束力的Al-Kateb判例。七名法官一致驳回了这一抗辩。",
+          "作者对信赖法院先前指引的官员表示理解，但认为这不能使无效的法律变成合法的拘留依据。文章提到，据报道NZYQ案后约有350人获释，但并非人人都能获得高额赔偿：部分索赔可能已过时效；如果拘留无论如何都会发生，赔偿也可能只是象征性的。"
+        ]
+      },
+      "why": {
+        "vi": "Cho thấy người từng bị giam giữ di trú trái luật có thể kiện đòi bồi thường, nhưng cần hỏi luật sư sớm vì có thời hiệu.",
+        "en": "Shows that people unlawfully held in immigration detention may be able to seek damages, but should get legal advice early because time limits apply.",
+        "zh": "说明曾被非法移民拘留的人可能有权索赔，但因有时效限制，应尽早咨询律师。"
+      }
     }
   ]
 }
