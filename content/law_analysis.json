@@ -1203,6 +1203,39 @@
         "en": "Shows that people unlawfully held in immigration detention may be able to seek damages, but should get legal advice early because time limits apply.",
         "zh": "说明曾被非法移民拘留的人可能有权索赔，但因有时效限制，应尽早咨询律师。"
       }
+    },
+    {
+      "id": "conversation-norton-coalition-students-2026",
+      "date": "2026-10-06",
+      "kind": "academic",
+      "tag": "student",
+      "org": "The Conversation / Monash University",
+      "author": "Prof. Andrew Norton",
+      "url": "https://theconversation.com/the-coalitions-migration-changes-would-slash-international-student-enrolments-293678",
+      "title": {
+        "vi": "Andrew Norton: đề xuất di trú của Liên đảng sẽ làm giảm mạnh số du học sinh",
+        "en": "Andrew Norton: the Coalition's migration plan would sharply cut student numbers",
+        "zh": "Andrew Norton：联盟党移民方案将大幅减少留学生人数"
+      },
+      "summary": {
+        "vi": [
+          "Giáo sư Norton phân tích ba đề xuất của Liên đảng (phe đối lập) công bố ngày 6/10/2026: hạn chế phần lớn vợ/chồng, con đi kèm du học sinh; buộc nộp đơn visa tạm trú thứ hai trở đi từ ngoài nước Úc; và bỏ visa tốt nghiệp 485, thay bằng visa chuyển tiếp cho một số nhóm như tiến sĩ, ngành y tế, giáo dục và trường vùng regional.",
+          "Theo ông, bỏ visa 485 là khác biệt lớn nhất so với chính sách của Công đảng, vì năm 2025–26 có khoảng 144.000 visa loại này được cấp. Các trường dựa nhiều vào sinh viên Nam Á sẽ chịu ảnh hưởng nặng nhất, và số du học sinh nhiều khả năng giảm dù đảng nào cầm quyền."
+        ],
+        "en": [
+          "Professor Norton examines three Coalition (opposition) proposals announced on 6 October 2026: limiting most partners and children of students; requiring second and later temporary visa applications to be lodged offshore; and scrapping the 485 graduate visa in favour of a transitional visa for groups such as PhD, health, education and regional university graduates.",
+          "He sees ending the 485 as the biggest break from Labor's settings, since about 144,000 were granted in 2025–26. Universities relying on South Asian students would be hit hardest, and he expects enrolments to fall whichever side governs."
+        ],
+        "zh": [
+          "Norton教授分析了联盟党（反对党）2026年10月6日公布的三项提议：限制大部分留学生的配偶和子女随行；要求第二次及以后的临时签证须在境外申请；取消485毕业生签证，改为面向博士、医疗、教育及偏远地区大学毕业生等群体的过渡签证。",
+          "他认为，取消485签证是与工党现行政策的最大差别，因为2025–26年度约发放了14.4万份。依赖南亚生源的大学受冲击最大，而且无论哪一方执政，留学生人数都可能下降。"
+        ]
+      },
+      "why": {
+        "vi": "Đây mới là đề xuất của phe đối lập, chưa phải luật; nhưng ai định học rồi xin visa 485 nên theo dõi.",
+        "en": "These are opposition proposals, not law, but anyone planning to study and then apply for a 485 should watch them.",
+        "zh": "这只是反对党的提议，尚未成为法律；但计划毕业后申请485签证的人应持续关注。"
+      }
     }
   ]
 }
