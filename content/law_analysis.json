@@ -1368,6 +1368,39 @@
         "en": "These are recommendations, not law: skilled applicants must still meet the current age and health rules.",
         "zh": "这些只是建议，并非法律：技术签证申请人仍须符合现行年龄和健康要求。"
       }
+    },
+    {
+      "id": "lca-hate-bill-character-test-2026",
+      "date": "2026-01-15",
+      "kind": "peak_body",
+      "tag": "compliance",
+      "org": "Law Council of Australia",
+      "author": "Law Council of Australia (submission)",
+      "url": "https://lawcouncil.au/resources/submissions/combatting-antisemitism-hate-and-extremism-bill-2026-cth",
+      "title": {
+        "vi": "Law Council: mở rộng tiêu chí nhân thân để hủy visa cần có lý do và rào chắn rõ ràng",
+        "en": "Law Council: wider character grounds for visa cancellation need justification and safeguards",
+        "zh": "澳大利亚法律委员会：扩大以品行为由取消签证，须有充分理由和保障"
+      },
+      "summary": {
+        "vi": [
+          "Góp ý cho bản dự thảo luật chống thù ghét và cực đoan tháng 1/2026, Law Council cho rằng các căn cứ mới để từ chối hoặc hủy visa có thể không cần thiết, vì điều 501 Đạo luật Di trú vốn đã trao cho Bộ trưởng quyền rất rộng.",
+          "Hội lo ngại việc áp dụng cho cả hành vi xảy ra trước khi luật có hiệu lực, việc xét một người liên quan đến tội thù ghét khi chưa có bản án, và ngưỡng rủi ro hạ từ “would” (sẽ) xuống “might” (có thể). Hội đề nghị ghi thẳng vào luật ngưỡng chứng cứ và cơ hội phản hồi. Đây là ý kiến về bản dự thảo, luật cuối cùng có thể khác."
+        ],
+        "en": [
+          "Commenting on the January 2026 exposure draft of the hate and extremism bill, the Law Council says new grounds to refuse or cancel visas may be unnecessary, because section 501 of the Migration Act already gives the Minister very broad power.",
+          "It is concerned about reaching back to conduct before commencement, treating someone as involved in a hate crime without a conviction, and lowering the risk test from 'would' to 'might'. It wants an evidence threshold and a chance to respond written into the Act. These comments address the draft; the final law may differ."
+        ],
+        "zh": [
+          "针对2026年1月反仇恨与极端主义法案的征求意见稿，法律委员会认为，新增的拒签或取消签证理由可能并无必要，因为《移民法》第501条已赋予部长非常广泛的权力。",
+          "委员会担忧的问题包括：追溯适用于生效前的行为、在没有定罪的情况下认定某人涉及仇恨犯罪，以及把风险标准从“会”（would）降为“可能”（might）。它建议将证据门槛和当事人回应的机会写入法律。以上意见针对草案，最终法律可能有所不同。"
+        ]
+      },
+      "why": {
+        "vi": "Người giữ visa nên biết rằng lời nói công khai, kể cả trên mạng xã hội, có thể bị xem xét khi đánh giá nhân thân.",
+        "en": "Visa holders should know that public statements, including on social media, may be considered in a character assessment.",
+        "zh": "签证持有人应了解，公开言论（包括社交媒体上的言论）可能在品行评估中被考虑。"
+      }
     }
   ]
 }
