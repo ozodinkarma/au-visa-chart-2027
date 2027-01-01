@@ -1401,6 +1401,39 @@
         "en": "Visa holders should know that public statements, including on social media, may be considered in a character assessment.",
         "zh": "签证持有人应了解，公开言论（包括社交媒体上的言论）可能在品行评估中被考虑。"
       }
+    },
+    {
+      "id": "conversation-gamlen-what-migration-for-2026",
+      "date": "2026-06-29",
+      "kind": "academic",
+      "tag": "policy",
+      "org": "The Conversation / ANU Migration Hub",
+      "author": "Prof. Alan Gamlen (Director, ANU Migration Hub)",
+      "url": "https://theconversation.com/what-is-migration-for-how-national-needs-wrestle-with-a-basic-human-desire-284958",
+      "title": {
+        "vi": "Di cư để làm gì? Khi nhu cầu quốc gia gặp khát vọng của con người",
+        "en": "What is migration for? National needs meet a basic human desire",
+        "zh": "移民究竟为了什么？国家需求与人类基本愿望的碰撞"
+      },
+      "summary": {
+        "vi": [
+          "Giáo sư Gamlen cho rằng tranh luận thường bắt đầu sai chỗ: trước khi hỏi nên nhận bao nhiêu người, cần hỏi di cư nhằm mục đích gì. Ông nêu ba lý do: bù thiếu hụt tay nghề, giảm áp lực dân số già, và đáp ứng mong muốn di chuyển của con người.",
+          "Theo ông, nhận quá nhanh có thể gây sức ép lên nhà ở và dịch vụ, còn đóng cửa thì dẫn tới già hóa và trì trệ. Đổ lỗi cho người di cư về các vấn đề mang tính cơ cấu là sai lệch. Điều quan trọng là quản lý ổn định, không xử lý di cư như tình trạng khẩn cấp."
+        ],
+        "en": [
+          "Professor Gamlen argues the debate often starts in the wrong place: before asking how many people to admit, ask what migration is meant to achieve. He gives three reasons for it: filling skill gaps, easing the pressure of an ageing population, and the human wish to move.",
+          "In his view, growth that is too fast can strain housing and services, while closing the door brings ageing and stagnation. Blaming migrants for structural problems is misleading. What matters is steady governance, not treating migration as an emergency."
+        ],
+        "zh": [
+          "Gamlen教授认为，相关辩论往往从错误的问题开始：在讨论接收多少人之前，应先问移民的目的是什么。他提出三个理由：填补技能缺口、缓解人口老龄化压力，以及回应人们迁移的愿望。",
+          "他认为，增长过快会给住房和公共服务带来压力，而关上大门则会导致老龄化和停滞。把结构性问题归咎于移民具有误导性。关键在于稳定治理，而不是把移民当作紧急事件处理。"
+        ]
+      },
+      "why": {
+        "vi": "Giúp hiểu các mục tiêu thường được nêu ra khi chính phủ thay đổi visa; bài bàn về chính sách, không thay đổi điều kiện visa nào.",
+        "en": "Helps explain the goals often cited when governments change visas; it is policy commentary and changes no visa requirement.",
+        "zh": "有助于理解政府调整签证时常提到的目标；本文属政策评论，并未改变任何签证要求。"
+      }
     }
   ]
 }
